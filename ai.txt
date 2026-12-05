@@ -10,5 +10,5 @@
 
 ## Links Rápidos de Documentação
 - [llms.txt](llms.txt) - Índice Semântico e Mapeamento de Tabelas por Mapeamento Funcional.
-- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (>74.000 linhas de definições de tabelas e colunas).
+- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (149.476 linhas de definições de tabelas e colunas).
 - [README.md](README.md) - Guia de Ingestão de Prompts, Módulos do ERP e Configuração de GitHub Pages.
