@@ -1,17 +1,17 @@
-# 📊 Tabela: PCTMPMONDEVFORNEC
-
-### Estrutura de Colunas e Restrições
-
-           Tabela        Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTMPMONDEVFORNEC       DTDEVOL         DATE                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC    CODFUNCDEV  NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC     CODFORNEC  NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC    NUMNOTAENT NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC    NUMNOTADEV NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC   NUMTRANSENT NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC NUMTRANSVENDA NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC        MOTIVO VARCHAR2(80)                 NaN            OPERACIONAL                        NaN
-PCTMPMONDEVFORNEC      DTCANCEL         DATE                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCTMPMONDEVFORNEC
+
+### Estrutura de Colunas e Restrições
+
+           Tabela        Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCTMPMONDEVFORNEC       DTDEVOL         DATE                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC    CODFUNCDEV  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC     CODFORNEC  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC    NUMNOTAENT NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC    NUMNOTADEV NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC   NUMTRANSENT NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC NUMTRANSVENDA NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC        MOTIVO VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONDEVFORNEC      DTCANCEL         DATE                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*

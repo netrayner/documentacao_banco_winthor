@@ -1,12 +1,12 @@
-# 📊 Tabela: PCTMPMONLANCINTERMEDIARIA
-
-### Estrutura de Colunas e Restrições
-
-                   Tabela           Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTMPMONLANCINTERMEDIARIA NUMTRANSOPERACAO NUMBER(12,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONLANCINTERMEDIARIA   CODFATOGERADOR  NUMBER(3,0)                 NaN            OPERACIONAL                        NaN
-PCTMPMONLANCINTERMEDIARIA        CODFILIAL  VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCTMPMONLANCINTERMEDIARIA   DATAINTEGRACAO         DATE                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCTMPMONLANCINTERMEDIARIA
+
+### Estrutura de Colunas e Restrições
+
+                   Tabela           Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCTMPMONLANCINTERMEDIARIA NUMTRANSOPERACAO NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONLANCINTERMEDIARIA   CODFATOGERADOR  NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONLANCINTERMEDIARIA        CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCTMPMONLANCINTERMEDIARIA   DATAINTEGRACAO         DATE                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*
