@@ -1,13 +1,13 @@
-# 📊 Tabela: PCFILAATUALIZACX
-
-### Estrutura de Colunas e Restrições
-
-          Tabela         Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFILAATUALIZACX             ID       NUMBER                 NaN    CHAVE PRIMÁRIA (PK)                        NaN
-PCFILAATUALIZACX     NOMETABELA VARCHAR2(30)                 NaN            OPERACIONAL                        NaN
-PCFILAATUALIZACX       VALORSEQ       NUMBER                 NaN            OPERACIONAL                        NaN
-PCFILAATUALIZACX       NUMCAIXA  NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCFILAATUALIZACX INDRATUALIZADO  VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCFILAATUALIZACX
+
+### Estrutura de Colunas e Restrições
+
+          Tabela         Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCFILAATUALIZACX             ID       NUMBER                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
+PCFILAATUALIZACX     NOMETABELA VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
+PCFILAATUALIZACX       VALORSEQ       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCFILAATUALIZACX       NUMCAIXA  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCFILAATUALIZACX INDRATUALIZADO  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*
