@@ -1,17 +1,17 @@
-# 📊 Tabela: PCWMSCONFEMBARQUE
-
-### Estrutura de Colunas e Restrições
-
-           Tabela            Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCWMSCONFEMBARQUE             NUMOS NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE            TIPOOS  NUMBER(3,0)                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE CODFUNCCONFERENTE NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE            NUMVOL  NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE        NUMVOLCONF  NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE      DTINICIOCONF         DATE                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE         DTFIMCONF         DATE                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE            NUMPED NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCWMSCONFEMBARQUE            NUMCAR NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCWMSCONFEMBARQUE
+
+### Estrutura de Colunas e Restrições
+
+           Tabela            Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCWMSCONFEMBARQUE             NUMOS NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE            TIPOOS  NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE CODFUNCCONFERENTE NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE            NUMVOL  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE        NUMVOLCONF  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE      DTINICIOCONF         DATE                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE         DTFIMCONF         DATE                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE            NUMPED NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCWMSCONFEMBARQUE            NUMCAR NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*

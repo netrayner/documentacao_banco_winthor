@@ -1,14 +1,14 @@
-# 📊 Tabela: PCWMSOS
-
-### Estrutura de Colunas e Restrições
-
- Tabela      Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCWMSOS       NUMOS NUMBER(10,0)                 NaN    CHAVE PRIMÁRIA (PK)                        NaN
-PCWMSOS DTINICIOSEP         DATE                 NaN            OPERACIONAL                        NaN
-PCWMSOS    DTFIMSEP         DATE                 NaN            OPERACIONAL                        NaN
-PCWMSOS TEMPOSEPMIN  NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCWMSOS      STATUS  VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCWMSOS        DATA         DATE                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCWMSOS
+
+### Estrutura de Colunas e Restrições
+
+ Tabela      Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCWMSOS       NUMOS NUMBER(10,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
+PCWMSOS DTINICIOSEP         DATE                 Sem descrição            OPERACIONAL                        —
+PCWMSOS    DTFIMSEP         DATE                 Sem descrição            OPERACIONAL                        —
+PCWMSOS TEMPOSEPMIN  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCWMSOS      STATUS  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCWMSOS        DATA         DATE                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*
