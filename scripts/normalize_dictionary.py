@@ -27,7 +27,7 @@ from pathlib import Path
 
 # Linha de dados de tabela: começa com o nome da tabela (PC...) e tem
 # pelo menos nome da coluna e tipo. Ex.: "PCPEDC   NUMPED  NUMBER(8,0) ..."
-DATA_LINE = re.compile(r"^PC[A-Z0-9_]+[ \t]+")
+DATA_LINE = re.compile(r"^\s*PC[A-Z0-9_]+[ \t]+")  # algumas tabelas têm espaço à esquerda
 NAN_TOKEN = re.compile(r"\bNaN\b")
 
 
@@ -35,7 +35,10 @@ def normalize_text(text: str) -> tuple[str, int]:
     """Retorna (texto normalizado, nº de NaN trocados)."""
     if text.startswith("\ufeff"):
         text = text[1:]
-    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    # Arquivos originais usam "\r\r\n" como quebra de linha (e alguns
+    # "\r\n"). Normalizar do mais longo para o mais curto, senão cada
+    # quebra vira duas linhas em branco.
+    text = text.replace("\r\r\n", "\n").replace("\r\n", "\n").replace("\r", "\n")
     count = 0
     out_lines = []
     for line in text.split("\n"):
