@@ -1,16 +1,16 @@
-# 📊 Tabela: PCPEDCAN
-
-### Estrutura de Colunas e Restrições
-
-  Tabela       Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPEDCAN       NUMPED NUMBER(10,0)                 NaN    CHAVE PRIMÁRIA (PK)                        NaN
-PCPEDCAN CODFUNCEMITE  NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCPEDCAN  DATAEMISSAO         DATE                 NaN            OPERACIONAL                        NaN
-PCPEDCAN  CODFUNCCANC  NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCPEDCAN     DATACANC         DATE                 NaN            OPERACIONAL                        NaN
-PCPEDCAN      VLTOTAL NUMBER(12,2)                 NaN            OPERACIONAL                        NaN
-PCPEDCAN       CODCLI  NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCPEDCAN       MOTIVO VARCHAR2(60)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCPEDCAN
+
+### Estrutura de Colunas e Restrições
+
+  Tabela       Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCPEDCAN       NUMPED NUMBER(10,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
+PCPEDCAN CODFUNCEMITE  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCPEDCAN  DATAEMISSAO         DATE                 Sem descrição            OPERACIONAL                        —
+PCPEDCAN  CODFUNCCANC  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCPEDCAN     DATACANC         DATE                 Sem descrição            OPERACIONAL                        —
+PCPEDCAN      VLTOTAL NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
+PCPEDCAN       CODCLI  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCPEDCAN       MOTIVO VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*

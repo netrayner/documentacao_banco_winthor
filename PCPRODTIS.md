@@ -1,15 +1,15 @@
-# 📊 Tabela: PCPRODTIS
-
-### Estrutura de Colunas e Restrições
-
-   Tabela          Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPRODTIS         CODPROD  NUMBER(6,0)                 NaN    CHAVE PRIMÁRIA (PK)                        NaN
-PCPRODTIS              UF  VARCHAR2(2)                 NaN    CHAVE PRIMÁRIA (PK)                        NaN
-PCPRODTIS             TIS  VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCPRODTIS        PORTARIA  VARCHAR2(3)                 NaN            OPERACIONAL                        NaN
-PCPRODTIS        ALIQUOTA  NUMBER(4,2)                 NaN            OPERACIONAL                        NaN
-PCPRODTIS     NUMNFULTENT NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCPRODTIS CODFORNECULTENT NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCPRODTIS
+
+### Estrutura de Colunas e Restrições
+
+   Tabela          Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCPRODTIS         CODPROD  NUMBER(6,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
+PCPRODTIS              UF  VARCHAR2(2)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
+PCPRODTIS             TIS  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCPRODTIS        PORTARIA  VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
+PCPRODTIS        ALIQUOTA  NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
+PCPRODTIS     NUMNFULTENT NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCPRODTIS CODFORNECULTENT NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*

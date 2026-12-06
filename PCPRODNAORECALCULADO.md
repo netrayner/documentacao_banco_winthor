@@ -1,18 +1,18 @@
-# 📊 Tabela: PCPRODNAORECALCULADO
-
-### Estrutura de Colunas e Restrições
-
-              Tabela      Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPRODNAORECALCULADO      FUNCAO  VARCHAR2(300)                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO   DTGERACAO           DATE                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO      DTBASE           DATE                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO   DTINICIAL           DATE                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO     DTFINAL           DATE                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO   CODFILIAL    VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO     CODPROD    NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO     NUMLOTE   VARCHAR2(15)                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO TIPOCHAMADA  VARCHAR2(300)                 NaN            OPERACIONAL                        NaN
-PCPRODNAORECALCULADO  OBSERVACAO VARCHAR2(3000)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCPRODNAORECALCULADO
+
+### Estrutura de Colunas e Restrições
+
+              Tabela      Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCPRODNAORECALCULADO      FUNCAO  VARCHAR2(300)                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO   DTGERACAO           DATE                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO      DTBASE           DATE                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO   DTINICIAL           DATE                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO     DTFINAL           DATE                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO   CODFILIAL    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO     CODPROD    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO     NUMLOTE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO TIPOCHAMADA  VARCHAR2(300)                 Sem descrição            OPERACIONAL                        —
+PCPRODNAORECALCULADO  OBSERVACAO VARCHAR2(3000)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*
