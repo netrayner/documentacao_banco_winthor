@@ -1,22 +1,22 @@
-# 📊 Tabela: PCMONITORMOVROT111
-
-### Estrutura de Colunas e Restrições
-
-            Tabela        Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMONITORMOVROT111 NUMTRANSVENDA NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111       NUMNOTA NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111   CODFILIALNF  VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111     CONDVENDA  NUMBER(5,0)                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111     CODFILIAL  VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111        VLFECP       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111    ICMSRETIDO       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111     QTBONIFIC       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111         VLIPI       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111     VLREPASSE       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111    VLCUSTOFIN       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111   VLCUSTOFINB       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111       VLVENDA       NUMBER                 NaN            OPERACIONAL                        NaN
-PCMONITORMOVROT111       DTSAIDA         DATE                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCMONITORMOVROT111
+
+### Estrutura de Colunas e Restrições
+
+            Tabela        Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCMONITORMOVROT111 NUMTRANSVENDA NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111       NUMNOTA NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111   CODFILIALNF  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111     CONDVENDA  NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111     CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111        VLFECP       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111    ICMSRETIDO       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111     QTBONIFIC       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111         VLIPI       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111     VLREPASSE       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111    VLCUSTOFIN       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111   VLCUSTOFINB       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111       VLVENDA       NUMBER                 Sem descrição            OPERACIONAL                        —
+PCMONITORMOVROT111       DTSAIDA         DATE                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*

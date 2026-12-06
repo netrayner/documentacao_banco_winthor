@@ -1,24 +1,24 @@
-# 📊 Tabela: PCMOVENDLOTE
-
-### Estrutura de Colunas e Restrições
-
-      Tabela         Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMOVENDLOTE           DATA         DATE                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE         MODULO  NUMBER(2,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE            RUA  NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE         NUMERO  NUMBER(8,2)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE           APTO  NUMBER(2,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE        CODPROD  NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE             QT  NUMBER(8,2)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE        CODOPER  VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE       NUMTRANS  NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE         NUMDOC  NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE       CODEMITE  NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE    CODOPERADOR  NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE           HORA  NUMBER(2,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE         MINUTO  NUMBER(2,0)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE COMANDAEMITIDA  VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVENDLOTE        NUMLOTE VARCHAR2(15)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCMOVENDLOTE
+
+### Estrutura de Colunas e Restrições
+
+      Tabela         Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCMOVENDLOTE           DATA         DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE         MODULO  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE            RUA  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE         NUMERO  NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE           APTO  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE        CODPROD  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE             QT  NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE        CODOPER  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE       NUMTRANS  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE         NUMDOC  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE       CODEMITE  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE    CODOPERADOR  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE           HORA  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE         MINUTO  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE COMANDAEMITIDA  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVENDLOTE        NUMLOTE VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*

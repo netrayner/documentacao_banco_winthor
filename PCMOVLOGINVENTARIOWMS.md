@@ -1,421 +1,421 @@
-# 📊 Tabela: PCMOVLOGINVENTARIOWMS
-
-### Estrutura de Colunas e Restrições
-
-               Tabela                    Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMOVLOGINVENTARIOWMS                     DTMOV          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   CODPROD   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   NUMNOTA  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   CODOPER   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                        QT  NUMBER(20,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     PUNIT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 CODFILIAL   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    STATUS   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    CODCLI  NUMBER(15,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   CODUSUR   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  CUSTOFIN  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    NUMCAR   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    NUMPED  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PTABELA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 NUMREGIAO   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 CUSTOCONT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                        ST  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 SITTRIBUT   VARCHAR2(3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  BASEICMS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  BASEICST  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  ALIQICST   NUMBER(4,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    QTCONT  NUMBER(20,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PUNITCONT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 CUSTOREAL  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                NUMNOTADEV  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             NUMTRANSVENDA  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   CODEPTO   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    CODSEC   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   VLFRETE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  VLOUTROS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CUSTOCONTANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CUSTOREALANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CUSTOFINANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  NUMBONUS  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               NUMTRANSENT  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 CODFORNEC   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  CODPLPAG   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCIPI  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCICM  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    PERCST  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCBON  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PERCFRETE  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  PERCDESC  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               NUMTRANSDEV  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            CUSTOULTENTANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VALORULTENTANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CUSTOULTENT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               VALORULTENT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               QTESTGERANT  NUMBER(16,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  QTESTANT  NUMBER(16,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             QTSALDOESTGER  NUMBER(16,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                QTSALDOEST  NUMBER(16,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLBASEIPI  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     VLIPI  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CODMOTORISTA   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         PERICMSANTECIPADO  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 NUMLANCCP   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 CODFISCAL   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     CODST   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PUNITNF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    PERCOM   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CODFILIALNF   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                VLDESCONTO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  CODDEVOL   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       ESTOQUEDESBLOQUEADO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLBONIFIC  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         PERCDESPADICIONAL  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCDESPFIN  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERCFRETEFOB  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            PERCOUTRASDESP  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              VLOUTRASDESP  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCDESCFIN  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLDESCCUSTOCMV  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCIVA  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCINTEIRO   NUMBER(6,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERCQUEBRADO   NUMBER(6,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERCIMPUREZA   NUMBER(6,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERCVERMELHO   NUMBER(6,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCUMIDADE   NUMBER(6,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   NUMBONO   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PERCICMRED  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                QTVENDAEMB  NUMBER(12,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PVENDAEMB  NUMBER(12,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    NUMSEQ  NUMBER(20,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               QTEMBALAGEM  NUMBER(12,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PVENDAEMBALAGEM  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  CUSTOREP  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    NUMIDF  VARCHAR2(30)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             NUMFORMULARIO  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CODCERTIFIC   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CODAUXILIAR  NUMBER(20,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  DTCANCEL          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  DTMOVLOG          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CODPRODPRINC   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    PERPIS  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLCREDPIS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                VLCREDICMS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERICMFRETE   NUMBER(6,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLCREDICMSFRETE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               QTULTENTANT  NUMBER(16,3)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               DTULTENTANT          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            CUSTOULTENTMED  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VALORULTENTMED  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         CUSTOULTENTMEDANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         VALORULTENTMEDANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  PTABELA2  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  QTAVARIA  NUMBER(20,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              HORAPRODUCAO          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             VLDESCSUFRAMA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          PERCOUTROSCUSTOS  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                CODFUNCREQ   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            DATAFABRICACAO          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              DATAVALIDADE          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    REFCOR  VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CODFUNCLANC   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         DATALIBQUARENTENA          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         CODFUNCQUARENTENA   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   QTHORAS   NUMBER(6,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   QTDEVOL  NUMBER(20,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          VLDESCICMISENCAO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   NUMLOTE  VARCHAR2(15)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     NUMOP   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                NUMTRANSOP  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         CUSTOREALSEMSTANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            CUSTOREALSEMST  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLINDENIZ  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCSUFRAMA  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLSUFRAMA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   TIPOTIS   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               ALIQUOTATIS   NUMBER(5,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  INDLOCAL   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         PERICMGUIAPROPRIA   NUMBER(5,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CUSTOREPANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PERCICMCP  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            NUMTRANSAVULSA  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                       IVA   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 ALIQICMS1  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 ALIQICMS2  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     PAUTA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCBASERED   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLDESCCOM  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PERDESCCOM  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLDESCFIN  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PERDESCFIN  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PERBONIFIC  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  HORALANC   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                MINUTOLANC   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                ROTINALANC  VARCHAR2(48)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 EQUIPLANC  VARCHAR2(64)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  FUNCLANC  VARCHAR2(30)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CODPROMOCAO  VARCHAR2(10)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PRAZOMEDIO   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERFRETECMV   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              VLDESCRODAPE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             STCLIENTEGNRE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               COMPLEMENTO  VARCHAR2(40)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CUSTOFINEST  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS        PERCBASEREDSTFONTE   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             PERCBASEREDST   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERDESCCUSTO   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 CODICMTAB   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   TXVENDA   NUMBER(8,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            NUMFORMULARIO2  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCOM2   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCOM3   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCISS   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     VLISS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      PERCCREDICMPRESUMIDO   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            CUSTOULTENTFIN  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         CUSTOULTENTFINANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   BASEBCR  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     STBCR  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               LOCALIZACAO  VARCHAR2(40)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLCREDPRESUMIDO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PVENDABASE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERDESCFLEX  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                VLDESCFLEX  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERREDCOMISS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               VLREDCOMISS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          TIPODESCAPLICADO   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLREPASSE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  PBONIFIC  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               QTBLOQUEADA  NUMBER(20,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              VLFRETEPORKG  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             VLFRETECONHEC  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PERCVENDA   NUMBER(5,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         NUMTRANSENTULTENT  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      NUMTRANSENTULTENTANT  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  PERCIVA2  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERCALIQINT2  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  VLPAUTA2  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PERCALIQEXT2  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                VLBASEGNRE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          VLDESCPISSUFRAMA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    BRINDE   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            ITEMDIVERGENTE   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           QUALDIVERGENCIA   VARCHAR2(6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           CUSTOULTENTANT2  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            PRODBONIFICADO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PERCMEXIVA  NUMBER(10,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCMEXIEPS  NUMBER(10,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCMEXFPGC  NUMBER(10,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  VLMEXIVA  NUMBER(10,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLMEXIEPS  NUMBER(10,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLMEXFPGC  NUMBER(10,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLADICIONALBCST  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  PBASERCA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PESOBRUTO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                VLVERBACMV  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            NUMVERBAREBCMV   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            CODEQUIPAMENTO  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               BASEICMSBCR  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLICMSBCR  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PERCOMSUP   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               ALIQSTSAIDA   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               BASESTSAIDA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   STSAIDA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PERREDCOMISSSUP  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLREDCOMISSSUP  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  PERCICM2  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                      QTCX  NUMBER(14,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   QTPECAS  NUMBER(14,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    CODECF   VARCHAR2(4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PERCIVAMEX   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                BASEIVAMEX  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  VLIVAMEX  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 NUMSEQPED   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            PERACRESCIMOPF   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           BASEACRESCIMOPF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             VLACRESCIMOPF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 BASEICMS2  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLACRESCRODAPE  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             NUMNEGOCIACAO   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           CODFILIALRETIRA   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            NUMVERBAOUTRAS   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             PERCBONOUTRAS  NUMBER(12,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLBONIFICOUTRAS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            PERCIMPORTACAO   NUMBER(8,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                VLSISCOMEX  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               VLADUANEIRA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              VLIMPORTACAO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PERCOFINS  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              VLCREDCOFINS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLOUTRASDESPIMP  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                REDBASEIVA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            REDBASEALIQEXT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     VLPIS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            NUMTRANSDEVFOR  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         PERDESCISENTOICMS   NUMBER(4,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PLIQPED  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              PROMOCAOBIRO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLBASESTFORANF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLDESPADICIONAL  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PVENDA1  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PERCAGREGADORST   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PRECOPAUTA  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      PERCBASEREDADICIONAL  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         BASEICMSADICIONAL  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS    CODFISCALOUTRASDESPENT   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      ALIQICMOUTRASDESPENT   NUMBER(4,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         CODFISCALFRETEENT   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           ALIQICMFRETEENT   NUMBER(4,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             VLVERBACMVCLI  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS        FATORCUSTONATRANSF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PERCICMORIGINAL  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 VLPERCBON  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             PERCVLBONIFIC  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         APROVEITACREDICMS   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  TIPOITEM   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                VLIPIPORKG  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCREDICMS  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLDIFALIQUOTAS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          BASEDIFALIQUOTAS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          PERCDIFALIQUOTAS   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      GERAGNRE_CNPJCLIENTE   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         VLULTENTCONTSEMST  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      VLULTENTCONTSEMSTANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               TRUNCARITEM   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS    APROVEITACREDPISCOFINS   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       DTEXPORTACAOSERVINT          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          EXPORTADOSERVINT   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS        IMPORTADOSERVPRINC   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS     DTIMPORTACAOSERVPRINC          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CODVASILHAME   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                DTAPURACAO          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           DTEXPORTACAOWMS          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      CODFUNCEXPORTACAOWMS   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           DTIMPORTACAOWMS          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      CODFUNCIMPORTACAOWMS   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS     PRODDESCRICAOCONTRATO VARCHAR2(300)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS    PERCDIREITOSADUANEIROS   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS        PERCIMPOSTOCONSUMO   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PERCIMPOSTOSELO   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS   VALORDIREITOSADUANEIROS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       VALORIMPOSTOCONSUMO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          VALORIMPOSTOSELO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          PERCICMSDIFERIDO   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLICMSDIFERIDO  NUMBER(14,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       PERCIMPPRODUTORURAL  NUMBER(12,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLBASEPISCOFINS  NUMBER(20,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    QTCONF   NUMBER(8,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              DTINICIOCONF          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 DTFIMCONF          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CODFUNCCONF   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CODFUNCEMBAL   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 QTUNITEMB  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLFRETE_RATEIO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           VLOUTRAS_RATEIO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                NUMLOTEFAB  VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       GERAICMSLIVROFISCAL   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 TRGPCLOTE   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 DESCRICAO  VARCHAR2(40)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    PERICM  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           ALIQICMSVIGENTE   NUMBER(5,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   UNIDADE   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             TIPOMERCDEPTO   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                       NBM  VARCHAR2(15)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                        DV   NUMBER(1,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 IVATRIBUT   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           CODPRODSINTEGRA  VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 IMPORTADO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 EMBALAGEM  VARCHAR2(12)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           CLASSIFICFISCAL  VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PESOLIQ  NUMBER(12,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                       RUA   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  UFFORNEC   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 HISTORICO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PISCOFINSRETIDO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS        PERCICMSFRETEFOBST  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   PERCOM4   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                TIPOFORNEC   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    VOLUME  NUMBER(20,8)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                DESCRICAO1  VARCHAR2(45)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                IVARESSARC  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               ICMSRESSARC  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CALCCREDIPI   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            ALIQAVULSADARE   NUMBER(5,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          VLPAUTAICMSANTEC  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         PERCIVAICMANTECIP  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS     PERCALIQINTICMANTECIP  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS     PERCALIQEXTICMANTECIP  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               TRIBFEDERAL  VARCHAR2(15)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    QTUNIT   NUMBER(6,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  QTUNITCX   NUMBER(8,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            CODPASSEFISCAL   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PASSELIVRE   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           TIPOTRIBUTMEDIC   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             CODFORNECPROD   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           CODGENEROFISCAL   NUMBER(6,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  TIPOMERC   VARCHAR2(2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  PERCINSS   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    VLINSS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            NUMCARANTERIOR   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  VLCOFINS  NUMBER(24,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               PERCDESCPIS  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            PERCDESCCOFINS  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          VLDESCREDUCAOPIS  NUMBER(24,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       VLDESCREDUCAOCOFINS  NUMBER(24,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS        PERCOMFILIALBROKER   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PERCOMMOT   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      TRANSACAOTRANSFERIDA   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            PERCDESPFORANF  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              VLDESPFORANF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CUSTOFORNEC  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     DTWMS          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         PERACRESCIMOCUSTO   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               VLPAUTAICMS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                     BCISS  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          COMPRACONSIGNADO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          CONTROLANUMSERIE   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             TIPOSEPARACAO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS     NUMVOLUMESCONFERENCIA   NUMBER(4,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS  PAGTOGNRENOMEDOREMETENTE   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                PERCSEGURO  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                  VLSEGURO  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS          PERCDESPDENTRONF  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLDESPDENTRONF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PERCDESCICMSDIF   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             VLDESCICMSDIF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               ALTERNATIVO  VARCHAR2(10)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            SIGLAQUALIDADE  VARCHAR2(10)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VOLUMEDESEJADO  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                   CODBASE  VARCHAR2(40)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                CODFORMULA  VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS        USADEBCREDRCABRIND   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 PERCICMOP  NUMBER(10,2)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS               CODDESCONTO   NUMBER(8,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 ISSRETIDO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           PERCALIQEXTGUIA  NUMBER(12,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            VLDIFPUNITCONT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 NUMADICAO   NUMBER(3,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              NUMSEQADICAO   NUMBER(3,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CODPRODRELEV  NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       CODSITTRIBPISCOFINS   NUMBER(3,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            PERCIISUSPENSO   NUMBER(8,4)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                FUNDAPIANO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              CUSTONFSEMST  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS            BASEICMSULTENT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS           CUSTONFSEMSTANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         BASEICMSULTENTANT  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                CODPRODDNF   NUMBER(3,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 CAPVOLDNF   NUMBER(5,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              FATORCONVDNF  NUMBER(18,6)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS MOVIMENTACONTACORRENTERCA   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS              NUMTRANSITEM  NUMBER(18,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS         APLICPERCIVAPAUTA   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                 ROTINACAD  VARCHAR2(48)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                DTDENEGADA          DATE                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                    SEQMOV  NUMBER(18,0)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS       TIPOEMBALAGEMPEDIDO   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS      APROVEITACREDITOICMS   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS             CALCBCRMANUAL   VARCHAR2(1)                 NaN            OPERACIONAL                        NaN
-PCMOVLOGINVENTARIOWMS                CODINTERNO  VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCMOVLOGINVENTARIOWMS
+
+### Estrutura de Colunas e Restrições
+
+               Tabela                    Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCMOVLOGINVENTARIOWMS                     DTMOV          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   CODPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   NUMNOTA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   CODOPER   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                        QT  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     PUNIT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 CODFILIAL   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    STATUS   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    CODCLI  NUMBER(15,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   CODUSUR   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  CUSTOFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    NUMCAR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    NUMPED  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PTABELA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 NUMREGIAO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 CUSTOCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                        ST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 SITTRIBUT   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  BASEICMS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  BASEICST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  ALIQICST   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    QTCONT  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PUNITCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 CUSTOREAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                NUMNOTADEV  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             NUMTRANSVENDA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   CODEPTO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    CODSEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   VLFRETE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  VLOUTROS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CUSTOCONTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CUSTOREALANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CUSTOFINANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  NUMBONUS  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               NUMTRANSENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 CODFORNEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  CODPLPAG   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCIPI  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCICM  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    PERCST  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCBON  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PERCFRETE  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  PERCDESC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               NUMTRANSDEV  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            CUSTOULTENTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VALORULTENTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CUSTOULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               VALORULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               QTESTGERANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  QTESTANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             QTSALDOESTGER  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                QTSALDOEST  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLBASEIPI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     VLIPI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CODMOTORISTA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         PERICMSANTECIPADO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 NUMLANCCP   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 CODFISCAL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     CODST   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PUNITNF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    PERCOM   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CODFILIALNF   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                VLDESCONTO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  CODDEVOL   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       ESTOQUEDESBLOQUEADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLBONIFIC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         PERCDESPADICIONAL  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCDESPFIN  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERCFRETEFOB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            PERCOUTRASDESP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              VLOUTRASDESP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCDESCFIN  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLDESCCUSTOCMV  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCIVA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCINTEIRO   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERCQUEBRADO   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERCIMPUREZA   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERCVERMELHO   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCUMIDADE   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   NUMBONO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PERCICMRED  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                QTVENDAEMB  NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PVENDAEMB  NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    NUMSEQ  NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               QTEMBALAGEM  NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PVENDAEMBALAGEM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  CUSTOREP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    NUMIDF  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             NUMFORMULARIO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CODCERTIFIC   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CODAUXILIAR  NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  DTCANCEL          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  DTMOVLOG          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CODPRODPRINC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    PERPIS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLCREDPIS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                VLCREDICMS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERICMFRETE   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLCREDICMSFRETE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               QTULTENTANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               DTULTENTANT          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            CUSTOULTENTMED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VALORULTENTMED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         CUSTOULTENTMEDANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         VALORULTENTMEDANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  PTABELA2  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  QTAVARIA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              HORAPRODUCAO          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             VLDESCSUFRAMA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          PERCOUTROSCUSTOS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                CODFUNCREQ   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            DATAFABRICACAO          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              DATAVALIDADE          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    REFCOR  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CODFUNCLANC   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         DATALIBQUARENTENA          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         CODFUNCQUARENTENA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   QTHORAS   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   QTDEVOL  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          VLDESCICMISENCAO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   NUMLOTE  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     NUMOP   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                NUMTRANSOP  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         CUSTOREALSEMSTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            CUSTOREALSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLINDENIZ  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCSUFRAMA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLSUFRAMA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   TIPOTIS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               ALIQUOTATIS   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  INDLOCAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         PERICMGUIAPROPRIA   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CUSTOREPANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PERCICMCP  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            NUMTRANSAVULSA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                       IVA   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 ALIQICMS1  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 ALIQICMS2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     PAUTA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCBASERED   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLDESCCOM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PERDESCCOM  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLDESCFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PERDESCFIN  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PERBONIFIC  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  HORALANC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                MINUTOLANC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                ROTINALANC  VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 EQUIPLANC  VARCHAR2(64)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  FUNCLANC  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CODPROMOCAO  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PRAZOMEDIO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERFRETECMV   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              VLDESCRODAPE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             STCLIENTEGNRE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               COMPLEMENTO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CUSTOFINEST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS        PERCBASEREDSTFONTE   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             PERCBASEREDST   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERDESCCUSTO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 CODICMTAB   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   TXVENDA   NUMBER(8,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            NUMFORMULARIO2  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCOM2   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCOM3   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCISS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     VLISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      PERCCREDICMPRESUMIDO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            CUSTOULTENTFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         CUSTOULTENTFINANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   BASEBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     STBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               LOCALIZACAO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLCREDPRESUMIDO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PVENDABASE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERDESCFLEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                VLDESCFLEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERREDCOMISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               VLREDCOMISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          TIPODESCAPLICADO   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLREPASSE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  PBONIFIC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               QTBLOQUEADA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              VLFRETEPORKG  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             VLFRETECONHEC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PERCVENDA   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         NUMTRANSENTULTENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      NUMTRANSENTULTENTANT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  PERCIVA2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERCALIQINT2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  VLPAUTA2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PERCALIQEXT2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                VLBASEGNRE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          VLDESCPISSUFRAMA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    BRINDE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            ITEMDIVERGENTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           QUALDIVERGENCIA   VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           CUSTOULTENTANT2  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            PRODBONIFICADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PERCMEXIVA  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCMEXIEPS  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCMEXFPGC  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  VLMEXIVA  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLMEXIEPS  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLMEXFPGC  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLADICIONALBCST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  PBASERCA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PESOBRUTO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                VLVERBACMV  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            NUMVERBAREBCMV   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            CODEQUIPAMENTO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               BASEICMSBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLICMSBCR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PERCOMSUP   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               ALIQSTSAIDA   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               BASESTSAIDA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   STSAIDA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PERREDCOMISSSUP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLREDCOMISSSUP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  PERCICM2  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                      QTCX  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   QTPECAS  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    CODECF   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PERCIVAMEX   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                BASEIVAMEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  VLIVAMEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 NUMSEQPED   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            PERACRESCIMOPF   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           BASEACRESCIMOPF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             VLACRESCIMOPF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 BASEICMS2  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLACRESCRODAPE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             NUMNEGOCIACAO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           CODFILIALRETIRA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            NUMVERBAOUTRAS   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             PERCBONOUTRAS  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLBONIFICOUTRAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            PERCIMPORTACAO   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                VLSISCOMEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               VLADUANEIRA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              VLIMPORTACAO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PERCOFINS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              VLCREDCOFINS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLOUTRASDESPIMP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                REDBASEIVA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            REDBASEALIQEXT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     VLPIS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            NUMTRANSDEVFOR  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         PERDESCISENTOICMS   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PLIQPED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              PROMOCAOBIRO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLBASESTFORANF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLDESPADICIONAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PVENDA1  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PERCAGREGADORST   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PRECOPAUTA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      PERCBASEREDADICIONAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         BASEICMSADICIONAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS    CODFISCALOUTRASDESPENT   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      ALIQICMOUTRASDESPENT   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         CODFISCALFRETEENT   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           ALIQICMFRETEENT   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             VLVERBACMVCLI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS        FATORCUSTONATRANSF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PERCICMORIGINAL  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 VLPERCBON  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             PERCVLBONIFIC  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         APROVEITACREDICMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  TIPOITEM   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                VLIPIPORKG  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCREDICMS  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLDIFALIQUOTAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          BASEDIFALIQUOTAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          PERCDIFALIQUOTAS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      GERAGNRE_CNPJCLIENTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         VLULTENTCONTSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      VLULTENTCONTSEMSTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               TRUNCARITEM   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS    APROVEITACREDPISCOFINS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       DTEXPORTACAOSERVINT          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          EXPORTADOSERVINT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS        IMPORTADOSERVPRINC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS     DTIMPORTACAOSERVPRINC          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CODVASILHAME   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                DTAPURACAO          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           DTEXPORTACAOWMS          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      CODFUNCEXPORTACAOWMS   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           DTIMPORTACAOWMS          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      CODFUNCIMPORTACAOWMS   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS     PRODDESCRICAOCONTRATO VARCHAR2(300)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS    PERCDIREITOSADUANEIROS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS        PERCIMPOSTOCONSUMO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PERCIMPOSTOSELO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS   VALORDIREITOSADUANEIROS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       VALORIMPOSTOCONSUMO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          VALORIMPOSTOSELO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          PERCICMSDIFERIDO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLICMSDIFERIDO  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       PERCIMPPRODUTORURAL  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLBASEPISCOFINS  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    QTCONF   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              DTINICIOCONF          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 DTFIMCONF          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CODFUNCCONF   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CODFUNCEMBAL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 QTUNITEMB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLFRETE_RATEIO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           VLOUTRAS_RATEIO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                NUMLOTEFAB  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       GERAICMSLIVROFISCAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 TRGPCLOTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 DESCRICAO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    PERICM  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           ALIQICMSVIGENTE   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   UNIDADE   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             TIPOMERCDEPTO   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                       NBM  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                        DV   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 IVATRIBUT   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           CODPRODSINTEGRA  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 IMPORTADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 EMBALAGEM  VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           CLASSIFICFISCAL  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PESOLIQ  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                       RUA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  UFFORNEC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 HISTORICO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PISCOFINSRETIDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS        PERCICMSFRETEFOBST  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   PERCOM4   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                TIPOFORNEC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    VOLUME  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                DESCRICAO1  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                IVARESSARC  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               ICMSRESSARC  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CALCCREDIPI   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            ALIQAVULSADARE   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          VLPAUTAICMSANTEC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         PERCIVAICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS     PERCALIQINTICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS     PERCALIQEXTICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               TRIBFEDERAL  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    QTUNIT   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  QTUNITCX   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            CODPASSEFISCAL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PASSELIVRE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           TIPOTRIBUTMEDIC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             CODFORNECPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           CODGENEROFISCAL   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  TIPOMERC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  PERCINSS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    VLINSS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            NUMCARANTERIOR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  VLCOFINS  NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               PERCDESCPIS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            PERCDESCCOFINS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          VLDESCREDUCAOPIS  NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       VLDESCREDUCAOCOFINS  NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS        PERCOMFILIALBROKER   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PERCOMMOT   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      TRANSACAOTRANSFERIDA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            PERCDESPFORANF  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              VLDESPFORANF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CUSTOFORNEC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     DTWMS          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         PERACRESCIMOCUSTO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               VLPAUTAICMS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                     BCISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          COMPRACONSIGNADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          CONTROLANUMSERIE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             TIPOSEPARACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS     NUMVOLUMESCONFERENCIA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS  PAGTOGNRENOMEDOREMETENTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                PERCSEGURO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                  VLSEGURO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS          PERCDESPDENTRONF  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLDESPDENTRONF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PERCDESCICMSDIF   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             VLDESCICMSDIF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               ALTERNATIVO  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            SIGLAQUALIDADE  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VOLUMEDESEJADO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                   CODBASE  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                CODFORMULA  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS        USADEBCREDRCABRIND   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 PERCICMOP  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS               CODDESCONTO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 ISSRETIDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           PERCALIQEXTGUIA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            VLDIFPUNITCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 NUMADICAO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              NUMSEQADICAO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CODPRODRELEV  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       CODSITTRIBPISCOFINS   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            PERCIISUSPENSO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                FUNDAPIANO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              CUSTONFSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS            BASEICMSULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS           CUSTONFSEMSTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         BASEICMSULTENTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                CODPRODDNF   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 CAPVOLDNF   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              FATORCONVDNF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS MOVIMENTACONTACORRENTERCA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS              NUMTRANSITEM  NUMBER(18,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS         APLICPERCIVAPAUTA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                 ROTINACAD  VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                DTDENEGADA          DATE                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                    SEQMOV  NUMBER(18,0)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS       TIPOEMBALAGEMPEDIDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS      APROVEITACREDITOICMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS             CALCBCRMANUAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+PCMOVLOGINVENTARIOWMS                CODINTERNO  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*
