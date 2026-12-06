@@ -26,6 +26,11 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 - Remover um dos dois arquivos duplicados (`llms-full.txt` ou `DICIONARIO_WINTHOR_COMPLETO.md`) e manter só um como fonte canônica.
 - Registrar a versão do WinThor e a data da extração a cada regeneração do dicionário.
 
+## 2026-12-06
+
+- Corrigidos os marcadores `NaN` em todos os arquivos de tabela: 215.109 marcadores trocados em 2.507 arquivos — `Sem descrição` no lugar da descrição ausente e `—` na coluna de tabela relacionada (sem FK). Nenhum arquivo do repositório contém mais `NaN`.
+- Corrigido o script `scripts/normalize_dictionary.py`: os arquivos originais usam `\r\r\n` como quebra de linha (uma primeira versão do script dobrava as linhas em branco) e algumas tabelas têm espaço à esquerda do nome da tabela.
+
 ## 2026-10-07
 
 - Última atualização do conteúdo do dicionário antes desta leva de melhorias (último push no GitHub).
