@@ -1,20 +1,20 @@
-# 📊 Tabela: PCDOTZ
-
-### Estrutura de Colunas e Restrições
-
-Tabela              Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDOTZ           CODFILIAL VARCHAR2(10)                 NaN            OPERACIONAL                        NaN
-PCDOTZ      FATORCONVERSAO NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCDOTZ          IDPARCEIRO VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-PCDOTZ         CODPARCEIRO NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCDOTZ         CODLOJADOTZ VARCHAR2(20)                 NaN            OPERACIONAL                        NaN
-PCDOTZ          DTCADASTRO         DATE                 NaN            OPERACIONAL                        NaN
-PCDOTZ     CODFUNCCADASTRO NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCDOTZ      DTULTALTERACAO         DATE                 NaN            OPERACIONAL                        NaN
-PCDOTZ CODFUNCULTALTERACAO NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCDOTZ           ROTINACAD NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCDOTZ     CODPROMOCAODOTZ NUMBER(10,0)                 NaN            OPERACIONAL                        NaN
-PCDOTZ        VLRPONTODOTZ NUMBER(20,6)                 NaN            OPERACIONAL                        NaN
-
----
+# 📊 Tabela: PCDOTZ
+
+### Estrutura de Colunas e Restrições
+
+Tabela              Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
+PCDOTZ           CODFILIAL VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ      FATORCONVERSAO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ          IDPARCEIRO VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ         CODPARCEIRO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ         CODLOJADOTZ VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ          DTCADASTRO         DATE                 Sem descrição            OPERACIONAL                        —
+PCDOTZ     CODFUNCCADASTRO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ      DTULTALTERACAO         DATE                 Sem descrição            OPERACIONAL                        —
+PCDOTZ CODFUNCULTALTERACAO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ           ROTINACAD NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ     CODPROMOCAODOTZ NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+PCDOTZ        VLRPONTODOTZ NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+
+---
 *Documentação gerada automaticamente.*
