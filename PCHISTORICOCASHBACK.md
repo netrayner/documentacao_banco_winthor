@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela          Coluna Tipo/Tamanho                                        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCHISTORICOCASHBACK     NUMDOCTOPDV NUMBER(11,0)      Numero de identificação de venda do PDV Supermercados    CHAVE PRIMÁRIA (PK)                        —
-PCHISTORICOCASHBACK   CODEMPRESAPDV  NUMBER(3,0) Numero da filial que realizou a venda no PDV Supermercados    CHAVE PRIMÁRIA (PK)                        —
-PCHISTORICOCASHBACK  CODCHECKOUTPDV  NUMBER(3,0)   Numero do caixa que realizou a venda no PDV Supermercado    CHAVE PRIMÁRIA (PK)                        —
-PCHISTORICOCASHBACK         CODPROD  NUMBER(6,0)                    Codigo do produto que originou cashback CHAVE ESTRANGEIRA (FK)                   PCPRODUT
-PCHISTORICOCASHBACK CODFINALIZADORA  NUMBER(4,0)             Codigo da finalizadora que originou o cashback CHAVE ESTRANGEIRA (FK)             PCFINALIZADORA
-PCHISTORICOCASHBACK   VALORCASHBACK NUMBER(12,2)                                   Valor gerado do cashback            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMDOCTOPDV | NUMBER(11,0) | Numero de identificação de venda do PDV Supermercados | CHAVE PRIMÁRIA (PK) | — |
+| CODEMPRESAPDV | NUMBER(3,0) | Numero da filial que realizou a venda no PDV Supermercados | CHAVE PRIMÁRIA (PK) | — |
+| CODCHECKOUTPDV | NUMBER(3,0) | Numero do caixa que realizou a venda no PDV Supermercado | CHAVE PRIMÁRIA (PK) | — |
+| CODPROD | NUMBER(6,0) | Codigo do produto que originou cashback | CHAVE ESTRANGEIRA (FK) | [PCPRODUT](PCPRODUT.md) |
+| CODFINALIZADORA | NUMBER(4,0) | Codigo da finalizadora que originou o cashback | CHAVE ESTRANGEIRA (FK) | [PCFINALIZADORA](PCFINALIZADORA.md) |
+| VALORCASHBACK | NUMBER(12,2) | Valor gerado do cashback | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

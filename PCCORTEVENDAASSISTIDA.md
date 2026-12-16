@@ -2,18 +2,19 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela    Coluna Tipo/Tamanho                                                                         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCORTEVENDAASSISTIDA    NUMPED NUMBER(10,0) Campo para armazenar o número do pedido de venda assistida que sofreu exclusão de produtos.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA   CODPROD  NUMBER(6,0)                                          Campo para armazenar o código do produto excluído.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA    NUMSEQ NUMBER(20,0)                             Campo para armazenar o número da seqüência do produto excluído.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA        QT NUMBER(20,6)                                        Campo para armazenar quantidade do produto excluído.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA      DATA         DATE                                    Campo para armazenar data e hora da exclusão do produto.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA   CODFUNC  NUMBER(8,0)                       Campo para armazenar código do funcionário responsável pela exclusão.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA    PVENDA NUMBER(18,6)                                    Campo para armazenar preço de venda do produto excluído.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA  DTPEDIDO         DATE                                    Campo para armazenar data do pedido que sofreu exclusão.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA CODFILIAL  VARCHAR2(2)                        Campo para armazenar código da filial do pedido que sofreu exclusão.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA    CODCLI  NUMBER(6,0)                       Campo para armazenar código do cliente do pedido que sofreu exclusão.            OPERACIONAL                        —
-PCCORTEVENDAASSISTIDA   CODUSUR  NUMBER(4,0)                      Campo para armazenar código do vendedor do pedido que sofreu exclusão.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMPED | NUMBER(10,0) | Campo para armazenar o número do pedido de venda assistida que sofreu exclusão de produtos. | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Campo para armazenar o código do produto excluído. | OPERACIONAL | — |
+| NUMSEQ | NUMBER(20,0) | Campo para armazenar o número da seqüência do produto excluído. | OPERACIONAL | — |
+| QT | NUMBER(20,6) | Campo para armazenar quantidade do produto excluído. | OPERACIONAL | — |
+| DATA | DATE | Campo para armazenar data e hora da exclusão do produto. | OPERACIONAL | — |
+| CODFUNC | NUMBER(8,0) | Campo para armazenar código do funcionário responsável pela exclusão. | OPERACIONAL | — |
+| PVENDA | NUMBER(18,6) | Campo para armazenar preço de venda do produto excluído. | OPERACIONAL | — |
+| DTPEDIDO | DATE | Campo para armazenar data do pedido que sofreu exclusão. | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Campo para armazenar código da filial do pedido que sofreu exclusão. | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Campo para armazenar código do cliente do pedido que sofreu exclusão. | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Campo para armazenar código do vendedor do pedido que sofreu exclusão. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

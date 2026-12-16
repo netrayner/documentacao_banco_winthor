@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela      Coluna Tipo/Tamanho                    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDEPARAPRODC5  SEQFAMILIA NUMBER(11,0)                     Sequencial familia            OPERACIONAL                        —
-PCDEPARAPRODC5  SEQPRODUTO NUMBER(11,0)                     Sequencial produto            OPERACIONAL                        —
-PCDEPARAPRODC5     CODPROD  NUMBER(6,0)           Código do produto no Winthor    CHAVE PRIMÁRIA (PK)                        —
-PCDEPARAPRODC5 CODAUXILIAR NUMBER(20,0) Codigo de barras do produto no Winthor    CHAVE PRIMÁRIA (PK)                        —
-PCDEPARAPRODC5       ATIVO  VARCHAR2(1)    Indica se a linha esta ativa ou não            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| SEQFAMILIA | NUMBER(11,0) | Sequencial familia | OPERACIONAL | — |
+| SEQPRODUTO | NUMBER(11,0) | Sequencial produto | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código do produto no Winthor | CHAVE PRIMÁRIA (PK) | — |
+| CODAUXILIAR | NUMBER(20,0) | Codigo de barras do produto no Winthor | CHAVE PRIMÁRIA (PK) | — |
+| ATIVO | VARCHAR2(1) | Indica se a linha esta ativa ou não | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

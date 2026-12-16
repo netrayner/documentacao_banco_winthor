@@ -2,18 +2,19 @@
 
 ### Estrutura de Colunas e Restrições
 
-     Tabela       Coluna Tipo/Tamanho           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBONUSIMPC     NUMBONUS  NUMBER(6,0)               Numero do Bonus    CHAVE PRIMÁRIA (PK)                        —
-PCBONUSIMPC     QTPEDIDO  NUMBER(6,0)          Quantidade do pedido            OPERACIONAL                        —
-PCBONUSIMPC   VALORTOTAL NUMBER(14,2)          Valor Total do Bonus            OPERACIONAL                        —
-PCBONUSIMPC    PESOTOTAL NUMBER(14,2)           Peso Total do Bonus            OPERACIONAL                        —
-PCBONUSIMPC CODFUNCBONUS  NUMBER(8,0)   Funcionario que Fez o Bonus            OPERACIONAL                        —
-PCBONUSIMPC    CODFILIAL  VARCHAR2(2)                        Filial            OPERACIONAL                        —
-PCBONUSIMPC   DTMONTAGEM         DATE              Data da Montagem            OPERACIONAL                        —
-PCBONUSIMPC   OBSERVACAO VARCHAR2(40)           Observação do bonus            OPERACIONAL                        —
-PCBONUSIMPC      EMITIDO  VARCHAR2(1)         Se foi emitido ou não            OPERACIONAL                        —
-PCBONUSIMPC     DTCANCEL         DATE Data do Cancelamento do Bonus            OPERACIONAL                        —
-PCBONUSIMPC      DTFECHA         DATE   Data do Fechamento do Bonus            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMBONUS | NUMBER(6,0) | Numero do Bonus | CHAVE PRIMÁRIA (PK) | — |
+| QTPEDIDO | NUMBER(6,0) | Quantidade do pedido | OPERACIONAL | — |
+| VALORTOTAL | NUMBER(14,2) | Valor Total do Bonus | OPERACIONAL | — |
+| PESOTOTAL | NUMBER(14,2) | Peso Total do Bonus | OPERACIONAL | — |
+| CODFUNCBONUS | NUMBER(8,0) | Funcionario que Fez o Bonus | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Filial | OPERACIONAL | — |
+| DTMONTAGEM | DATE | Data da Montagem | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(40) | Observação do bonus | OPERACIONAL | — |
+| EMITIDO | VARCHAR2(1) | Se foi emitido ou não | OPERACIONAL | — |
+| DTCANCEL | DATE | Data do Cancelamento do Bonus | OPERACIONAL | — |
+| DTFECHA | DATE | Data do Fechamento do Bonus | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

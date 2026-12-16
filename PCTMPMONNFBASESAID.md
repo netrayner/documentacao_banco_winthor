@@ -2,30 +2,31 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela            Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTMPMONNFBASESAID         CODFISCAL  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID     NUMTRANSVENDA NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID           DTSAIDA         DATE                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID      VLDESDOBRADO NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID            VLBASE NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID            VLICMS NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID         VLISENTAS NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID          VLOUTRAS NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID              VLST NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID             VLIPI NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID VLACRESCIMOFUNCEP NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID            VLFECP NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID           ESPECIE  VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID             SERIE  VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID       CODFILIALNF  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID                UF  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID          VLCOFINS NUMBER(16,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID             VLPIS NUMBER(16,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID           VLTOTAL NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID           NUMNOTA NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID         SITTRIBUT  VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID           PERCICM NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCTMPMONNFBASESAID          DTCANCEL         DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| VLDESDOBRADO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLBASE | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLICMS | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLISENTAS | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLOUTRAS | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLST | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLIPI | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLACRESCIMOFUNCEP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFECP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ESPECIE | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SERIE | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLCOFINS | NUMBER(16,2) | Sem descrição | OPERACIONAL | — |
+| VLPIS | NUMBER(16,2) | Sem descrição | OPERACIONAL | — |
+| VLTOTAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERCICM | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

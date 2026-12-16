@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela       Coluna Tipo/Tamanho    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGRUPODADOLGPD CODGRUPODADO  NUMBER(8,0)    Identificador único    CHAVE PRIMÁRIA (PK)                        —
-PCGRUPODADOLGPD        GRUPO  NUMBER(8,0) Identificação do grupo            OPERACIONAL                        —
-PCGRUPODADOLGPD    DESCRICAO VARCHAR2(40)     Descrição do grupo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODGRUPODADO | NUMBER(8,0) | Identificador único | CHAVE PRIMÁRIA (PK) | — |
+| GRUPO | NUMBER(8,0) | Identificação do grupo | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(40) | Descrição do grupo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

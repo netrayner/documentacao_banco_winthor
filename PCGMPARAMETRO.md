@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela Coluna  Tipo/Tamanho    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGMPARAMETRO  CHAVE VARCHAR2(100) Descrição do parametro    CHAVE PRIMÁRIA (PK)                        —
-PCGMPARAMETRO  VALOR  VARCHAR2(10)     Valor do parametro            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CHAVE | VARCHAR2(100) | Descrição do parametro | CHAVE PRIMÁRIA (PK) | — |
+| VALOR | VARCHAR2(10) | Valor do parametro | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

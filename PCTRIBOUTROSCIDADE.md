@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela        Coluna Tipo/Tamanho                              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTRIBOUTROSCIDADE     CODFILIAL  VARCHAR2(2) Código da filial para vínculo com a PCTRIBOUTROS            OPERACIONAL                        —
-PCTRIBOUTROSCIDADE            UF  VARCHAR2(2)          Estado, para vínculo com a PCTRIBOUTROS            OPERACIONAL                        —
-PCTRIBOUTROSCIDADE       PERCISS  NUMBER(4,2)                Percentual de ISS por cidade IBGE            OPERACIONAL                        —
-PCTRIBOUTROSCIDADE CODCIDADEIBGE NUMBER(10,0)                            Código da cidade IBGE            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da filial para vínculo com a PCTRIBOUTROS | OPERACIONAL | — |
+| UF | VARCHAR2(2) | Estado, para vínculo com a PCTRIBOUTROS | OPERACIONAL | — |
+| PERCISS | NUMBER(4,2) | Percentual de ISS por cidade IBGE | OPERACIONAL | — |
+| CODCIDADEIBGE | NUMBER(10,0) | Código da cidade IBGE | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

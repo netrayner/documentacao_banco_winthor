@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela         Coluna Tipo/Tamanho               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCOSMOBILE_ORDEMSERVICO             ID          RAW   O ID da transação do registro..    CHAVE PRIMÁRIA (PK)                        —
-PCOSMOBILE_ORDEMSERVICO         CODIGO  NUMBER(6,0) O código do cliente da trasação..            OPERACIONAL                        —
-PCOSMOBILE_ORDEMSERVICO STATUSOPERACAO  VARCHAR2(8)            O status da trasação..            OPERACIONAL                        —
-PCOSMOBILE_ORDEMSERVICO           DATA         DATE                Data de inclussão.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | RAW | O ID da transação do registro.. | CHAVE PRIMÁRIA (PK) | — |
+| CODIGO | NUMBER(6,0) | O código do cliente da trasação.. | OPERACIONAL | — |
+| STATUSOPERACAO | VARCHAR2(8) | O status da trasação.. | OPERACIONAL | — |
+| DATA | DATE | Data de inclussão. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela        Coluna  Tipo/Tamanho                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFORNECAVALIAI  CODAVALIACAO  NUMBER(10,0)        Indica o código da avaliação.    CHAVE PRIMÁRIA (PK)            PCFORNECAVALIAC
-PCFORNECAVALIAI   CODPERGUNTA   NUMBER(6,0)         Indica o código da pergunta.    CHAVE PRIMÁRIA (PK)                PCPERGUNTAS
-PCFORNECAVALIAI      RESPOSTA   VARCHAR2(1)                   Indica a resposta.            OPERACIONAL                        —
-PCFORNECAVALIAI JUSTIFICATIVA VARCHAR2(255) Indica a justificativa da avaliação.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODAVALIACAO | NUMBER(10,0) | Indica o código da avaliação. | CHAVE PRIMÁRIA (PK) | [PCFORNECAVALIAC](PCFORNECAVALIAC.md) |
+| CODPERGUNTA | NUMBER(6,0) | Indica o código da pergunta. | CHAVE PRIMÁRIA (PK) | [PCPERGUNTAS](PCPERGUNTAS.md) |
+| RESPOSTA | VARCHAR2(1) | Indica a resposta. | OPERACIONAL | — |
+| JUSTIFICATIVA | VARCHAR2(255) | Indica a justificativa da avaliação. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

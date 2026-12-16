@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela    Coluna  Tipo/Tamanho                     Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCQUALIFICACAOASSINANTE    CODIGO   NUMBER(5,0)     Código da qualificação do assinante    CHAVE PRIMÁRIA (PK)                        —
-PCQUALIFICACAOASSINANTE DESCRICAO VARCHAR2(200) Descrição da qualificação do assinante.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(5,0) | Código da qualificação do assinante | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(200) | Descrição da qualificação do assinante. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

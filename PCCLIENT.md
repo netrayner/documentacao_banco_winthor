@@ -2,582 +2,583 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela                        Coluna   Tipo/Tamanho                                                                                                                                                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCLIENT                        CODCLI    NUMBER(6,0)                                                                                                                                                                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCCLIENT                       CLIENTE   VARCHAR2(60)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      ENDERCOB   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     BAIRROCOB   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        TELCOB   VARCHAR2(13)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      MUNICCOB   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        ESTCOB    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        CEPCOB    VARCHAR2(9)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      ENDERENT   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     BAIRROENT   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        TELENT   VARCHAR2(13)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      MUNICENT   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        ESTENT    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        CEPENT    VARCHAR2(9)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        CGCENT   VARCHAR2(18)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                         IEENT   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     DTULTCOMP           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       CODATV1    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      BLOQUEIO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CODUSUR1    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CODUSUR2    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        FAXCLI   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       LIMCRED   NUMBER(12,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                           OBS   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  DTPRIMCOMPRA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CODCLIPRINC    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        CODCOB    VARCHAR2(4)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      DTREGLIM           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 DTVENCLIMCRED           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        DTBLOQ           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    DTCADASTRO           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CODPRACA    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      FANTASIA   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      EMITEDUP    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          OBS2   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                           VIP    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    PONTOREFER   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  HORARIORECEB    VARCHAR2(5)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 PREDIOPROPRIO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    INICIOATIV           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    DTULTALTER           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  TIPOULTALTER    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    OBSCREDITO   VARCHAR2(30)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        TIPOFJ    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   ISENTAJUROS    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       TELENT1   VARCHAR2(13)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                         EMAIL  VARCHAR2(100)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     SENHA_WEB   VARCHAR2(18)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    DTEXCLUSAO           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    FREQVISITA    NUMBER(1,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CODPLPAG    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                PRAZOADICIONAL    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          OBS3   VARCHAR2(60)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          OBS4   VARCHAR2(60)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       PERDESC    NUMBER(6,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        NUMSEQ   NUMBER(10,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      PLPAGNEG    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       PAISENT   VARCHAR2(18)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CAIXAPOSTAL    NUMBER(5,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CEPCXPOSTAL    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             REGJUNTACOMERCIAL   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  MICROEMPRESA    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              DDDINTERNACIONAL    NUMBER(3,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CLASSEVENDA    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CLASSEMC    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      ENDERCOM   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     BAIRROCOM   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      MUNICCOM   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        ESTCOM    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        CEPCOM    VARCHAR2(9)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        TELCOM   VARCHAR2(13)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        FAXCOM   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      SULFRAMA   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CODBARRA   NUMBER(14,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   ICMSANTECIP    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                         CACEX   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   OBSENTREGA1   VARCHAR2(75)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   OBSENTREGA2   VARCHAR2(75)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   OBSENTREGA3   VARCHAR2(75)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      PERDESC2    NUMBER(6,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      PERDESC3    NUMBER(6,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      PERDESC4    NUMBER(6,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      PERDESC5    NUMBER(6,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    PERDESCFIN    NUMBER(4,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    ISENTOICMS    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             PERDESCISENTOICMS    NUMBER(4,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     CODNILSEN    VARCHAR2(4)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                         IMENT   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CODFILIALNF    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                ISENTOTXBOLETO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             NUMTRANSVENDADESC   NUMBER(12,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA1    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA2    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA3    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA4    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA5    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA6    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               DTCAPITALSOCIAL           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 CAPITALSOCIAL   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     NUMBANCO1    NUMBER(3,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   NUMAGENCIA1    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 NUMCCORRENTE1   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     NUMBANCO2    NUMBER(3,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   NUMAGENCIA2    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 NUMCCORRENTE2   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   DTULTVISITA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               CODFUNCCADASTRO    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       EMPFIXA    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  LIMITEAUTORI   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     PERCOMCLI    NUMBER(5,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 NUMSEQROTARCA    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     DIASEMANA   VARCHAR2(10)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   PERBASEVEND    NUMBER(5,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                            RG   VARCHAR2(20)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       ORGAORG   VARCHAR2(10)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   DESCPRODUTO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CODFUNCCAD    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               CODFUNCULTALTER    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     VLESTOQUE   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT        VLMEDIACOMPRAMESFORNEC   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          OBS5   VARCHAR2(60)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT           DTULTCONSULTASERASA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              DTULTCONSULTASCI           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               CONSUMIDORFINAL    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CODCANAL    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               CLASSECOMERCIAL    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    EMITENTECH   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   EMITENTECH2   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  VALORALUGUEL   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       EMPRESA   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     ENDEREMPR   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     MUNICEMPR   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       ESTEMPR    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       TELEMPR   VARCHAR2(13)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                         CARGO   VARCHAR2(30)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    DTADMISSAO           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   RENDAMENSAL   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   NOMECONJUGE   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CPFCONJUGE   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                EMPRESACONJUGE   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  ENDERCONJUGE   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  MUNICCONJUGE   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    ESTCONJUGE    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    TELCONJUGE   VARCHAR2(13)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  CARGOCONJUGE   VARCHAR2(30)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             DTADMISSAOCONJUGE           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT            RENDAMENSALCONJUGE   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                VLOUTRASRENDAS   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 CLIENTEELETRO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 GERENCIAMENTO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     CALCULAST    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               DTULTCONTATOCOB           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT          CODFUNCULTCONTATOCOB    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              DTPROXCONTATOCOB           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             ACEITACHTERCEIROS    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                CLIENTEFONTEST    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     RATINGSCI    VARCHAR2(2)                                                                                                       Indica o rating atual.|Campo do tipo caracter, de tamanho 2.             OPERACIONAL                        —
-PCCLIENT                 OBSTESOURARIA VARCHAR2(4000)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 OBSCALLCENTER VARCHAR2(4000)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   OBSRECEPCAO VARCHAR2(4000)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    LISTAPLPAG   VARCHAR2(20)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     TELCELENT   VARCHAR2(13)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  NUMCONCESSAO   VARCHAR2(12)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   ULTCODPLPAG    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  NUMREGIAOCLI    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    EANENTREGA   NUMBER(14,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   EANCOBRANCA   NUMBER(14,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    QTCHECKOUT    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 FREQDIAVISITA    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          SITE   VARCHAR2(80)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA7    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA8    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CONDVENDA9    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA10    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA11    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA12    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA13    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA14    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   PERCBONIFIC    NUMBER(5,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CODSUFRAMA   VARCHAR2(30)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     CODPLPAG2    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               TIPOCUSTOTRANSF    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                PERACRESTRANSF    NUMBER(4,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   ANALISECRED    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     PLPAGNEG2    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT         CODFUNCULTALTERCLIESP    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              DTULTALTERCLIESP           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  DESTACAFRETE    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                PERCBASEVENDQT    NUMBER(5,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              CODFILIALESTOQUE    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              TIPOCONVERSAOTV4    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  APLICADESCNF    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CODBARRACOB   NUMBER(14,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CODBARRAENT   NUMBER(14,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               USAVLMINVENDABK    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT         UTILIZAIESIMPLIFICADA    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               PRAZOADICIONAL2    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               PRAZOADICIONAL3    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               PRAZOADICIONAL4    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               PRAZOADICIONAL5    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               PRAZOADICIONAL6    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               PRAZOADICIONAL7    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    DTABERTCC1           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    DTABERTCC2           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA20    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             CLIENTEMONITORADO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     NUMALVARA   VARCHAR2(30)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  DTVENCALVARA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   TIPOEMPRESA    VARCHAR2(4)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CGCENTREGA   VARCHAR2(18)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      CODUSUR3    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    PARAIBASIM    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT   DTENQUADRAMENTOMICROEMPRESA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     ALIQICMS1    NUMBER(8,4)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 DTVENCSUFRAMA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  CONTRIBUINTE    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   ORIGEMPRECO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             ACEITAVENDAFRACAO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                CODPLPAGPADRAO    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      EMITEDAE    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA98    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   CONDVENDA99    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     ISENTOIPI    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    OBSERVACAO VARCHAR2(2000)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        DTNASC           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   FILIACAOPAI   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   FILIACAOMAE   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          SEXO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    DTNASCCONJ           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               FILIACAOPAICONJ   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               FILIACAOMAECONJ   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        RGCONJ   VARCHAR2(20)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   ORGAORGCONJ    VARCHAR2(4)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  CODMUNICIPIO   NUMBER(10,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                INCLUINOARQSCI    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 OBSGERENCIAL1   VARCHAR2(80)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 OBSGERENCIAL2   VARCHAR2(80)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 OBSGERENCIAL3   VARCHAR2(80)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    TIPOCLIMED    VARCHAR2(2)                                                                                                                 Indicar tipo cliente, se é hospital, farmácia, etc.            OPERACIONAL                        —
-PCCLIENT               HORAPROXCONTATO    NUMBER(2,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             MINUTOPROXCONTATO    NUMBER(2,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              EXPORTARDADOSIMS    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                COMPLEMENTOENT   VARCHAR2(80)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               RESSARCIMENTOST    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       REPASSE    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT         DTULTCONSULTASINTEGRA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                MEDDTLIBTRIBUT           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT           MEDCODFUNCLIBTRIBUT    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    RATINGSCI1    VARCHAR2(2)                                                                                                    Indica o rating anterior.|Campo do tipo caracter, de tamanho 2.             OPERACIONAL                        —
-PCCLIENT                    RATINGSCI2    VARCHAR2(2)                                                                                       Indica o rating registro mês anterior.|Campo do tipo caracter, de tamanho 2.             OPERACIONAL                        —
-PCCLIENT                 PRAZOVALIDADE    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               DTULTCOMPNESTLE           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              DIRETORIOCLIENTE  VARCHAR2(100)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CODCLIPALM    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 NUMALVARAFUNC   VARCHAR2(30)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              DTVENCALVARAFUNC           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT          DTVENCPRAZOADICIONAL           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CLIENTEDAN    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          IEST   VARCHAR2(15)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                       NUMTARE   VARCHAR2(20)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  CODSTATUSCOB    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      USACROSS    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              VALIDAMAXVENDAPF    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                   DIGAGENCIA2    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              CODCONDICAOVENDA    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT            ROTEIROMASTERFOODS   VARCHAR2(20)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     CODCIDADE    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      ORGAOPUB    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     NUMSEQATU         NUMBER                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          UFRG    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              PRAZOMAXVALIDADE    NUMBER(6,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT          VALIDARMULTIPLOVENDA    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                CLIENTPROTESTO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                           RFC   VARCHAR2(20)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                           IVA    NUMBER(8,4)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                          IEPS    NUMBER(8,4)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        EDOENT    VARCHAR2(3)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        EDOCOB    VARCHAR2(3)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                        EDOCOM    VARCHAR2(3)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      SIGLADEC    VARCHAR2(5)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT   CODFUNCLANCPOTENCIALLIMCRED    NUMBER(8,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT            VLPOTENCIALLIMCRED   NUMBER(14,2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT        DTLANCPOTENCIALLIMCRED           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT         VALIDARCAMPANHABRINDE    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                MOTIVOEXCLUSAO   VARCHAR2(40)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT          USABKCNPJCODCLIPRINC    VARCHAR2(1)                                 Indica se em Boleta Laser (1504) ou Remessas (1501) deverá ser impresso/enviado o CNPJ do cliente principal ou do cliente da venda.            OPERACIONAL                        —
-PCCLIENT                 DTDESBLOQUEIO           DATE                                                          Indica a data em que o cliente foi desbloqueado manualmente, através da rotina 1203 - Extrato do Cliente.             OPERACIONAL                        —
-PCCLIENT           ACEITATROCANEGATIVA    VARCHAR2(1)                                                                                                               Indica se aceita pedido de troca com valor negativo.             OPERACIONAL                        —
-PCCLIENT                      CLIENTE2  VARCHAR2(100)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     MUNICENT2  VARCHAR2(100)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     MUNICCOB2  VARCHAR2(100)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     MUNICCOM2  VARCHAR2(100)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     QTESTRELA    NUMBER(2,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                GRUPORAMOATIVI    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT           DTCLASSIFICAESTRELA           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             DTCLASSIFICAGRUPO           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  INSCESTADUAL   VARCHAR2(20)                                                                                                                                      Código da Inscrição Estadual.             OPERACIONAL                        —
-PCCLIENT               TIPODESCISENCAO    VARCHAR2(1)                         Indica o tipo de isenção de ICMS, que pode ser: N (Não Usar)  C (Por Cliente) ou T (Por Tributação). |Campo do tipo caracter, de tamanho 1.            OPERACIONAL                        —
-PCCLIENT                     SUPRIMIDO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                     CGEENTAUX   VARCHAR2(18)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              ENVIADADOSSERASA    VARCHAR2(1)                                                       Indica se são enviados os dados do cliente para o Serasa, através da rotina 1279 - Geração de Arquivo SERASA.            OPERACIONAL                        —
-PCCLIENT                 BLOQUEIOSEFAZ    VARCHAR2(1)                                                                                                                               Campo de status de bloqueio na SEFAZ.            OPERACIONAL                        —
-PCCLIENT                 DTVALIDASEFAZ           DATE                                                                                             Campo de informação da data e hora de bloqueio ou desbloqueio na SEFAZ.            OPERACIONAL                        —
-PCCLIENT       USAIVAFONTEDIFERENCIADO    VARCHAR2(1)                                                   Indica se o calculo do st fonte para clientes fonte st sera realizado com IVA diferenciado informado por cliente.            OPERACIONAL                        —
-PCCLIENT                      IVAFONTE    NUMBER(8,4)                                                                                                                          Iva diferenciado para calculo de st fonte.            OPERACIONAL                        —
-PCCLIENT                   CODPRACACOB    NUMBER(6,0)                                                                                                                                        Código da praça de cobrança.            OPERACIONAL                        —
-PCCLIENT                CODFORNECFRETE    NUMBER(6,0)                                                                                                                           Indica o código da transportadora padrão.            OPERACIONAL                        —
-PCCLIENT                GEOTIPOPRECOST    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              GEOTIPOEMBALAGEM    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               ORGAOPUBFEDERAL    VARCHAR2(1)                                                                                                                         Indica se o cliente é orgão public federal.            OPERACIONAL                        —
-PCCLIENT                       CODHIST    NUMBER(6,0)                                                                                                                                    Código do histórico de bloqueio.            OPERACIONAL                        —
-PCCLIENT                     CODCOBTV1    VARCHAR2(4)                                                                                                                        Código de cobrança boleto para venda normal.            OPERACIONAL                        —
-PCCLIENT                     CODCOBTV3    VARCHAR2(4)                                                                                                                     Código de cobrança boleto para venda a faturar.            OPERACIONAL                        —
-PCCLIENT                 TIPODOCUMENTO    VARCHAR2(1)                                                                                      indica se para o cliente emite Nota fiscal (N), Cupom fiscal (C) ou Ambos (A).            OPERACIONAL                        —
-PCCLIENT            DTIMPORTINTEGRACAO           DATE                                                                                           Data da última importação do registro na filial de destino da informação.            OPERACIONAL                        —
-PCCLIENT            ISENTODIFALIQUOTAS    VARCHAR2(1)                                                                                                                                    Isento de difereça de alíquotas.            OPERACIONAL                        —
-PCCLIENT                 FRETEDESPACHO    VARCHAR2(1)                                                                                                                                        Frete do cliente CIF ou FOB.            OPERACIONAL                        —
-PCCLIENT                    OBSSUFRAMA   VARCHAR2(80)                                                                                                                                         Observação cliente suframa.            OPERACIONAL                        —
-PCCLIENT                       CODCNAE   VARCHAR2(60)                                                                                                                    Indica o código nacional de atividade econômica. CHAVE ESTRANGEIRA (FK)                     PCCNAE
-PCCLIENT                       VLFRETE   NUMBER(16,3)                                                                                                                                Indica o valor de frete por cliente.            OPERACIONAL                        —
-PCCLIENT                 VLMAXCOBFRETE   NUMBER(12,2)                                                                                                             Indica o valor máximo de pedido para cobrança de frete.            OPERACIONAL                        —
-PCCLIENT                       CODREDE    NUMBER(4,0)                                                                                                                                 Indica o código da rede do cliente.            OPERACIONAL                        —
-PCCLIENT       TIPOCUSTOTRANSF_FILIAIS    VARCHAR2(1)                                                                                                               Indica o tipo de custo de transferência entre Filias.            OPERACIONAL                        —
-PCCLIENT        ATUALIZASALDOCCDESCFIN    VARCHAR2(1)                                                                                                 Indicar se o RCA vai receber débito\crédito no desconto financeiro.            OPERACIONAL                        —
-PCCLIENT                      OBS_ADIC           CLOB                                                                                                                                      Indica a observação adicional.            OPERACIONAL                        —
-PCCLIENT                    LIMCREDCPF   NUMBER(14,2)                                                                                                                   Indica se utiliza limite de crédito por CNPJ/CPF.            OPERACIONAL                        —
-PCCLIENT            BLOQUEIODEFINITIVO    VARCHAR2(1)                                                                                                                            Indica o bloqueio definitivo do cliente.            OPERACIONAL                        —
-PCCLIENT              NUMREGISTROIMUNE   VARCHAR2(20)                                                                                                                                      Número do registro do cliente.            OPERACIONAL                        —
-PCCLIENT                  INVESTIMENTO    VARCHAR2(1)                                                                                                                                Indica se cliente é de investimento.            OPERACIONAL                        —
-PCCLIENT                          FOCO    VARCHAR2(1)                                                                                                                                           Indica se cliente é foco.            OPERACIONAL                        —
-PCCLIENT             FOTOGRAFIASUCESSO    VARCHAR2(1)                                                                                                                          Indica se cliente é fotografia de sucesso.            OPERACIONAL                        —
-PCCLIENT               PDVINVESTIMENTO    VARCHAR2(1)                                                                                                                         Indica se cliente tem PDV com investimento.            OPERACIONAL                        —
-PCCLIENT               CONTAGEMESTOQUE    VARCHAR2(1)                                                                                                                         Indica se cliente deve ter estoque contado.            OPERACIONAL                        —
-PCCLIENT               PARTICIPAFUNCEP    VARCHAR2(1)                                                                                                                            Indica se o cliente participa do FUNCEP.            OPERACIONAL                        —
-PCCLIENT               CODPROFISSIONAL    NUMBER(6,0)                                                                                                                                    Indica o código do profissional.            OPERACIONAL                        —
-PCCLIENT                 ATENDEDOMINGO    VARCHAR2(1)                                                                                                                          Indica se o cliente e atendido no Domingo.            OPERACIONAL                        —
-PCCLIENT                 ATENDESEGUNDA    VARCHAR2(1)                                                                                                                          Indica se o cliente e atendido na Segunda.            OPERACIONAL                        —
-PCCLIENT                   ATENDETERCA    VARCHAR2(1)                                                                                                                            Indica se o cliente e atendido na Terça.            OPERACIONAL                        —
-PCCLIENT                  ATENDEQUARTA    VARCHAR2(1)                                                                                                                           Indica se o cliente e atendido na Quarta.            OPERACIONAL                        —
-PCCLIENT                  ATENDEQUINTA    VARCHAR2(1)                                                                                                                           Indica se o cliente e atendido na Quinta.            OPERACIONAL                        —
-PCCLIENT                   ATENDESEXTA    VARCHAR2(1)                                                                                                                            Indica se o cliente e atendido na Sexta.            OPERACIONAL                        —
-PCCLIENT                  ATENDESABADO    VARCHAR2(1)                                                                                                                           Indica se o cliente e atendido no Sábado.            OPERACIONAL                        —
-PCCLIENT          EMITEPVENDANFSEMDESC    VARCHAR2(1)                                                                                                                        Indica se preço na nota fiscal sem desconto.            OPERACIONAL                        —
-PCCLIENT                     CODCLIWEB   NUMBER(15,0)                                                                                                                                     Indica o código do cliente WEB.            OPERACIONAL                        —
-PCCLIENT              DTULTALTERSRVPRC           DATE                                                                                                                                  Indica a data da ultima alteração.            OPERACIONAL                        —
-PCCLIENT                  USACRECLIFAT    VARCHAR2(1)                                                                                                                             Indica se utiliza o crédito de cliente.            OPERACIONAL                        —
-PCCLIENT            PERCOMFILIALBROKER    NUMBER(8,4)                                                                          Indica o percentual de comissão a ser paga pela indústria para uma filial que seja Broker.            OPERACIONAL                        —
-PCCLIENT                PERFRETEBROKER    NUMBER(8,4)                                                                                   Indica o percentual de frete pago pela indústria para uma filial que seja Broker.            OPERACIONAL                        —
-PCCLIENT                   BLOQVENDAPF    VARCHAR2(1)                                                                                               Indica se as vendas para pessoa física deverão ou não ser permitidas.            OPERACIONAL                        —
-PCCLIENT                    AREALOJAM2    NUMBER(8,0)                                                                                                                                              Indica a area loja M2.            OPERACIONAL                        —
-PCCLIENT        PERMITEALTERCOBRANCACR    VARCHAR2(1)                                                                                Indica se é permitido alterar a cobrança de títulos deste cliente (via rotina 1211).            OPERACIONAL                        —
-PCCLIENT                DTVALIDADECONV           DATE                                                                                                     Indica a data de validade para uso da cobrança CONV nas vendas.            OPERACIONAL                        —
-PCCLIENT              BLOQUEIODATACHEQ    VARCHAR2(1)                                                                                                                     Indica se o cliete foi bloqueado pleo Datacheq.            OPERACIONAL                        —
-PCCLIENT                COMPLEMENTOCOM   VARCHAR2(80)                                                                                                                                     Indica o complemento comercial.            OPERACIONAL                        —
-PCCLIENT                     NUMEROCOM    VARCHAR2(6)                                                                                                                         Indica o número do endereço para comercial.            OPERACIONAL                        —
-PCCLIENT                COMPLEMENTOCOB   VARCHAR2(80)                                                                                                                                   Indica o complemento da cobrança.            OPERACIONAL                        —
-PCCLIENT                     NUMEROENT    VARCHAR2(6)                                                                                                                           Indica o número do endereço para entrega.            OPERACIONAL                        —
-PCCLIENT                     NUMEROCOB    VARCHAR2(6)                                                                                                                          Indica o número do endereço para cobrança.            OPERACIONAL                        —
-PCCLIENT        STATUSCONSULTASINTEGRA    VARCHAR2(1)                                                                                                                               Indica o status da consulta sintegra.            OPERACIONAL                        —
-PCCLIENT          DATACONSULTASINTEGRA           DATE                                                                                                                                 Indica a data da consulta sintegra.            OPERACIONAL                        —
-PCCLIENT                PERMINVALIDADE    NUMBER(7,4)                                                                                                                               Percentual mínimo de validade compra.            OPERACIONAL                        —
-PCCLIENT                    DATACOLETA           DATE                                                                                                                       Data da última coleta de dados GPS realizada.            OPERACIONAL                        —
-PCCLIENT                     LONGITUDE   VARCHAR2(20)                                                                                                                                             Localização geografica.            OPERACIONAL                        —
-PCCLIENT                      LATITUDE   VARCHAR2(20)                                                                                                                                             Localização geografica.            OPERACIONAL                        —
-PCCLIENT              SACADOELETRONICO    VARCHAR2(1)                                                                                                                                                  Sacado eletrônico.            OPERACIONAL                        —
-PCCLIENT        PERCTOLVALIDADEPRODWMS   NUMBER(10,4) Campo para armazenar percentual de tolerância para validade de produto, os valores possíveis são: de 0% a 100%. Campo utilizado apenas quando a filial utiliza WMS.            OPERACIONAL                        —
-PCCLIENT                        ANVISA    VARCHAR2(1)                                                                                                                                 Medicamento controlado pela anvisa.            OPERACIONAL                        —
-PCCLIENT                           SUS    VARCHAR2(1)                                                                                                                                             Sistema único de saude.            OPERACIONAL                        —
-PCCLIENT TIPOCUSTOTRANSF_FILIALVIRTUAL    VARCHAR2(1)                                                                                                                    Tipo do custo para transferência filial virtual.            OPERACIONAL                        —
-PCCLIENT            GERARCREDITODEVCLI    VARCHAR2(1)                                                                                                                                         Gerar Credito de Devolução.            OPERACIONAL                        —
-PCCLIENT                   RETENCAOISS    VARCHAR2(1)                                                                                                                                              Cliente isento de ISS.            OPERACIONAL                        —
-PCCLIENT                  HORACADASTRO           DATE                                                                                                                                                   Hora do Cadastro.            OPERACIONAL                        —
-PCCLIENT                     CODCLIINT   NUMBER(10,0)                                                                                                                                   Receber identificador do cliente.            OPERACIONAL                        —
-PCCLIENT               PRAZOMEDIOPLPAG    NUMBER(4,0)                                                                                                                                    Prazo médio máximo de pagamento.            OPERACIONAL                        —
-PCCLIENT        UTILIZAPRAZOMEDIOPLPAG    VARCHAR2(1)                                                                                                                            Utiliza prazo médio máximo de pagamento.            OPERACIONAL                        —
-PCCLIENT                  NUMALVARASUS   VARCHAR2(30)                                                                                                                                                  Número alvará sus.            OPERACIONAL                        —
-PCCLIENT               DTVENCALVARASUS           DATE                                                                                                                                         Data vencimento alvará sus.            OPERACIONAL                        —
-PCCLIENT                   OBSENTREGA4   VARCHAR2(75)                                                                                                                                       Código de bairro de Cobrança.            OPERACIONAL                        —
-PCCLIENT                  IMPORTADOCRM    VARCHAR2(1)                                                                                                                                  Cliente que foi importado do CRM..            OPERACIONAL                        —
-PCCLIENT               SIMPLESNACIONAL    VARCHAR2(1)                                                                                                                         Informar se o cliente é optante do simples.            OPERACIONAL                        —
-PCCLIENT              BLOQUEIOSEFAZPED    VARCHAR2(1)                                                                                                            Campo para Indentificar Clientes com Pedidos Bloqueados.            OPERACIONAL                        —
-PCCLIENT                          ZONA    NUMBER(4,0)                                                                                                                                 Número da zona de visita do cliente            OPERACIONAL                        —
-PCCLIENT                  CODBAIRROENT    NUMBER(6,0)                                                                                                                                         Código do bairro Comercial.            OPERACIONAL                        —
-PCCLIENT                  CODBAIRROCOM    NUMBER(6,0)                                                                                                                                        Código de bairro de Entrega.            OPERACIONAL                        —
-PCCLIENT                  CODBAIRROCOB    NUMBER(6,0)                                                                                                                                       Código de bairro de Cobrança.            OPERACIONAL                        —
-PCCLIENT           NUMCARTAOFIDELIDADE   VARCHAR2(20)                                                                                                                                           Número cartão fidelidade.            OPERACIONAL                        —
-PCCLIENT                      CNPJCISP    VARCHAR2(8)                                                                                                                                                     CNPJ para CISP.            OPERACIONAL                        —
-PCCLIENT           PISCOFINSCUMULATIVO    VARCHAR2(1)                                                                                                                                               PIS/COFINS Cumulativo            OPERACIONAL                        —
-PCCLIENT              ENVIONFEEMAILCOM    VARCHAR2(1)                                                                                                                                              Envio e-mail comercial            OPERACIONAL                        —
-PCCLIENT                    VLMINIMOST   NUMBER(18,6)                                                                                                                      Valor Mínimo para gerar contas a receber da ST            OPERACIONAL                        —
-PCCLIENT         TIPOTRATAMENTODESCFIN    VARCHAR2(2)                                                                                                                                      Tratamento desconto financeiro            OPERACIONAL                        —
-PCCLIENT           QTDDIASAPLICDESCFIN    NUMBER(4,0)                                                                                                                                                        Qtde de dias            OPERACIONAL                        —
-PCCLIENT                 ACEITASIMILAR    VARCHAR2(1)                                                                                                                                Aceita o envio de produtos similares            OPERACIONAL                        —
-PCCLIENT            DTVENCALVARAANVISA           DATE                                                                                                                                             Dt. venc. Alvará anvisa            OPERACIONAL                        —
-PCCLIENT                     DTVENCCRF           DATE                                                                                                                                                        Dt. Venc CRF            OPERACIONAL                        —
-PCCLIENT               NUMALVARAANVISA   VARCHAR2(20)                                                                                                                                                  Num. Alvará anvisa            OPERACIONAL                        —
-PCCLIENT                        NUMCRF   VARCHAR2(20)                                                                                                                                                            Num. CRF            OPERACIONAL                        —
-PCCLIENT                  GERATITULOST    VARCHAR2(1)                                                                                                                                 Gerar contas à receber sep. para ST            OPERACIONAL                        —
-PCCLIENT                   PRAZOVENCST    NUMBER(3,0)                                                                                                                               Prazo venc. de contas à receber de ST            OPERACIONAL                        —
-PCCLIENT         AGREGARVALORSTDESCFIN    VARCHAR2(1)                                                                                                                                          Desconto financeiro sem st            OPERACIONAL                        —
-PCCLIENT                   ENVIOPDFNFE    VARCHAR2(1)                                                                                                                                           Não enviar DANFE em PDF .            OPERACIONAL                        —
-PCCLIENT                       CODPAIS    NUMBER(6,0)                                                                                                                                                         Código Pais            OPERACIONAL                        —
-PCCLIENT     USADESCFINSEPARADODESCCOM    VARCHAR2(1)                                                                                                               Usa deconto financeiro separado do desconto comercial            OPERACIONAL                        —
-PCCLIENT              UTILIZAPEDCLINFE    VARCHAR2(1)                                                                                                                                       Utiliza Pedido de Cliente NFE            OPERACIONAL                        —
-PCCLIENT                     CODCONTAB   VARCHAR2(12)                                                                                                                   Indica o código da conta contábil para o cliente.            OPERACIONAL                        —
-PCCLIENT             DIRETORIOCONTRATO  VARCHAR2(100)                                                                                                                                    Caminho do diretório do contrato            OPERACIONAL                        —
-PCCLIENT                 DTINIVISTORIA           DATE                                                                                                                            Data de inicio das vistorias de comodato            OPERACIONAL                        —
-PCCLIENT                PERIODVISTORIA    NUMBER(9,0)                                                                                                                             Periodicidade das vistorias de comodato            OPERACIONAL                        —
-PCCLIENT                DTPROXVISTORIA           DATE                                                                                                                                Data da próxima vistoria de comodato            OPERACIONAL                        —
-PCCLIENT                 CODPLPAGETICO    NUMBER(4,0)                                                             Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido            OPERACIONAL                        —
-PCCLIENT              CODPLPAGGENERICO    NUMBER(4,0)                                                          Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos genericos do pedido            OPERACIONAL                        —
-PCCLIENT       UTILIZAPLPAGMEDICAMENTO    VARCHAR2(1)                                                                                          Flag que indica se vai ou não utilizar plano de pagamento para medicamento            OPERACIONAL                        —
-PCCLIENT             PRECOUTILIZADONFE    VARCHAR2(2)                                                                                                                                             Preço Utilizado na NF-e            OPERACIONAL                        —
-PCCLIENT                        NUMCRM   VARCHAR2(10)                                                                                                                             Número do Conselho Regional de Medicina            OPERACIONAL                        —
-PCCLIENT            NUMALVARARETINOICO   VARCHAR2(30)                                                                                                                                    Alvará Retinóico / Numero alvará            OPERACIONAL                        —
-PCCLIENT         DTVENCALVARARETINOICO           DATE                                                                                                                               Alvará Retinóico / Data de Vencimento            OPERACIONAL                        —
-PCCLIENT            USAVENDAEXPORTACAO    VARCHAR2(1)                                                                                                                                      Habilita venda para exportação            OPERACIONAL                        —
-PCCLIENT                    BLOQREMCOB    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    CLIATACADO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                  SENHACONVECF      NVARCHAR2                                                                                                                              Senha para clientes convênio do varejo            OPERACIONAL                        —
-PCCLIENT                ISENCAOSUFRAMA    VARCHAR2(1)                                                                                                                                                     Isenção Suframa            OPERACIONAL                        —
-PCCLIENT                 REGISTROIBAMA   VARCHAR2(30)                                                                                                                                                   Nr Registro IBAMA            OPERACIONAL                        —
-PCCLIENT               DTVALIDADEIBAMA           DATE                                                                                                                                                 Data validade IBAMA            OPERACIONAL                        —
-PCCLIENT               USADESCONTOICMS    VARCHAR2(1)                                                                                                                                                       Desconto ICMS            OPERACIONAL                        —
-PCCLIENT                        CODGLN   NUMBER(13,0)                                                                                                                                                          Código GLN            OPERACIONAL                        —
-PCCLIENT                   TIPOATIVCLI    VARCHAR2(1)                                                                                                                 Este campo é referente ao ramo de atividade do CNAE            OPERACIONAL                        —
-PCCLIENT        CODPLPAGAGRUPAUTOMATIC    NUMBER(4,0)                                                                                                             Código Plano Pagamento Padrão para Agrupamento Agendado            OPERACIONAL                        —
-PCCLIENT            PERIODICIDADEAGRUP    NUMBER(4,0)                                                                                                                               Periodicidade do Agrupamento Agendado            OPERACIONAL                        —
-PCCLIENT              DTULTAGRUPAMENTO           DATE                                                                                                                                 Data do Último Agrupamento Agendado            OPERACIONAL                        —
-PCCLIENT                     TIPOVENDA    VARCHAR2(1)                                                                                                                           Define o tipo de venda "Varejo" "Atacado"            OPERACIONAL                        —
-PCCLIENT                  TAXABOLETONF    VARCHAR2(1)                                                                                                       Cobrar taxa de boleto pelo método de agrup.títulos no financ.            OPERACIONAL                        —
-PCCLIENT                  TURNOENTREGA    VARCHAR2(5)                                                                                                                      Define o turno de entrega do pedido do cliente            OPERACIONAL                        —
-PCCLIENT              NOMEFARMACEUTICO   VARCHAR2(40)                                                                                                                             Campo que define o nome do farmacêutico            OPERACIONAL                        —
-PCCLIENT                NUMALVARAESPEC   VARCHAR2(30)                                                                                                                        Campo que define o número do Alvará Especial            OPERACIONAL                        —
-PCCLIENT           IDINTEGRACAOMYFROTA            RAW                                                                                                                               Identifica a integração com My Frota.            OPERACIONAL                        —
-PCCLIENT            PERDESMAXPONDERADO   NUMBER(18,6)                                                                                                                        Percentual de desconto ponderado do cliente.            OPERACIONAL                        —
-PCCLIENT             EMPRESACONVENIADA    VARCHAR2(1)                                                                                                                                                 Empresa Conveniada.            OPERACIONAL                        —
-PCCLIENT              DIAFECHACONVENIO    NUMBER(2,0)                                                                                                                                      Dia de fechamento do convênio.            OPERACIONAL                        —
-PCCLIENT            QTDIASCARENCIACONV    NUMBER(2,0)                                                                                                                                               Carência do convênio.            OPERACIONAL                        —
-PCCLIENT            DTPROXDESDAGENDADO           DATE                                                                                                                             Data do Proximo Desdobramento Agendado.            OPERACIONAL                        —
-PCCLIENT        APLICREDBASEICMSTRANSP    VARCHAR2(1)                                                                                                                           Aplica Redução na Base ICMS de Transporte            OPERACIONAL                        —
-PCCLIENT            UTILIZACALCULOSTMT    VARCHAR2(1)                                                                                                                                      Usa novo cálculo de ST para MT            OPERACIONAL                        —
-PCCLIENT            TPCOMUNICADOSERASA    VARCHAR2(1)                                                                                                                        Indicativo do Tipo de Comunicado ao Devedor.            OPERACIONAL                        —
-PCCLIENT                SERASAGERENCIE    VARCHAR2(1)                                                                                                       Definir se o cliente esta incluso no sistema Gerencie SERASA.            OPERACIONAL                        —
-PCCLIENT              DTSERASAGERENCIE           DATE                                                                                                   Definir a data de inclusão do cliente no sistema gerencie Serasa.            OPERACIONAL                        —
-PCCLIENT           PRAZOSERASAGERENCIE    NUMBER(3,0)                                                                                                        O prazo de monitoramento feito pelo sistema gerencie Serasa.            OPERACIONAL                        —
-PCCLIENT            DESCONSVALIDASEFAZ    VARCHAR2(1)                                                                                                                  Desconsiderar Validações do cliente junto a sefaz.            OPERACIONAL                        —
-PCCLIENT                 USADEBCREDRCA    VARCHAR2(1)                                                                                                                    Usa débito e crédito de RCA no momento da venda.            OPERACIONAL                        —
-PCCLIENT             ORGAOPUBMUNICIPAL    VARCHAR2(1)                                                                               Define se o cliente é orgão público múnicipal em atendimento a  Lei Federal nº 9.718.            OPERACIONAL                        —
-PCCLIENT                CODBAIRRODELIV    NUMBER(6,0)                                                                                                                                       Rota de entrega para cliente.            OPERACIONAL                        —
-PCCLIENT                  CODCIDADECOM    NUMBER(6,0)                                                                                                                                                         Cidade IBGE            OPERACIONAL                        —
-PCCLIENT                CODPROMOCAOMED    NUMBER(9,0)                                                                                                                                           Cód. Promoção Med. Padrão            OPERACIONAL                        —
-PCCLIENT                DTULTALTER1203           DATE                                                                                                                                    Data da ultima alteração da 1203            OPERACIONAL                        —
-PCCLIENT           CODFUNCULTALTER1203    NUMBER(8,0)                                                                                                       Código do funcionario que realizou a ultima alteração na 1203            OPERACIONAL                        —
-PCCLIENT                        CLICRM    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT         RECEBERBOLETOPOREMAIL    VARCHAR2(1)                                                                                                                                                       BOLETO, EMAIL            OPERACIONAL                        —
-PCCLIENT                    DIAFATURAR    NUMBER(2,0)                                                                                                                                Dia do mês para iniciar faturamento.            OPERACIONAL                        —
-PCCLIENT  NILPLPAGSOBREPOEPLPAGDISTRIB    VARCHAR2(1)                                                                                              Plano de pagamento do cliente sobrepõe Plano pagamento da distribuição            OPERACIONAL                        —
-PCCLIENT      PARTICIPAFARMACIAPOPULAR    VARCHAR2(1)                                                                                                                                          Participa Farmácia Popular            OPERACIONAL                        —
-PCCLIENT           TV10USACUSTOPRODUTO    VARCHAR2(1)                                                                                                                       Utilizar custo p/ TV10 do cadastro do produto            OPERACIONAL                        —
-PCCLIENT                     USASEGURO    VARCHAR2(1)                                                                                                                               Define se o cliente usa seguro ou não            OPERACIONAL                        —
-PCCLIENT                    TIPOSEGURO    VARCHAR2(1)                                                                                                                   Define o tipo de seguro Valor(V) ou Percentual(P)            OPERACIONAL                        —
-PCCLIENT       USAREGIMEESPISENSTFONTE    VARCHAR2(1)                                                                                                                             Possui Regime Especial Isenção ST Fonte            OPERACIONAL                        —
-PCCLIENT                      EMAILCOB  VARCHAR2(100)                                                                                                                                     E-mail utilizado para cobranças            OPERACIONAL                        —
-PCCLIENT                NOTIFICACAOTGI    VARCHAR2(2)                                                                                                                    Tipo notificação do cliente com a integração TGI            OPERACIONAL                        —
-PCCLIENT             VALPESOVARMAPAWMS        CHAR(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT            PERMITEAGRUPAMENTO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT           BLOQUEIOINATIVIDADE    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT           UTILIZATXDIFENTREGA    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               ISENTOTXENTREGA    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT            CODFUNCANALISECRED    NUMBER(8,0)                                                                                                         Matricula do funcionário que solicitou a análise do crédito            OPERACIONAL                        —
-PCCLIENT                        RIOLOG    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               VENDALOCESTRANG    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              IDENTIFICESTRANG   VARCHAR2(20)                                                                                       Campo para cadastro da Documentação de cliente, caso o mesmo seja Estrangeiro            OPERACIONAL                        —
-PCCLIENT            ACIONAMENTOCLIENTE      NVARCHAR2                                                             Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido            OPERACIONAL                        —
-PCCLIENT           DTALTDADOSBANCARIOS           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              DTULTALTERCLASSE           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 MELDTABERTCC1           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 MELDTABERTCC2           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 MELDTABERTCC3           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT             VALIDARLIMBONIFIC    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                TIPOCUSTOMANIF    VARCHAR2(2)                                                                                           Define o tipo de preço que será utilizado para os iens na venda manifesto            OPERACIONAL                        —
-PCCLIENT                  DIALIMITFATU    NUMBER(2,0)                                                                                                                                             Dia Limite para Faturar            OPERACIONAL                        —
-PCCLIENT                    FORCECLIPF    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                    FORCACLIPJ    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                      EMAILNFE VARCHAR2(3500)                                                                                                                                 E-mail para nota fiscal eletronica.            OPERACIONAL                        —
-PCCLIENT                  EMAILNFE_AUX VARCHAR2(3500)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT            SALDOLIMCREDBROKER   NUMBER(18,6)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               VLLIMCREDBROKER   NUMBER(18,6)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT         PERMITIRAGRUPARTITULO    VARCHAR2(1)                                                                                                                                Permitir agurpar titulos do cliente.            OPERACIONAL                        —
-PCCLIENT                       CODCNES   VARCHAR2(10)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               NUMDIASPROTESTO    NUMBER(2,0)                                                                               Campo utilizado para informar a quantidade de dias de protesto na geração da remessa.            OPERACIONAL                        —
-PCCLIENT               TIPODIAUTILROTA    VARCHAR2(1)                                                                                                                                  Tipo dia útil para geração da rota            OPERACIONAL                        —
-PCCLIENT              LIMITECREDSUPPLI   NUMBER(12,2)                                                                                                                                      Limite de credito suppliercard            OPERACIONAL                        —
-PCCLIENT            USACMVDIFERENCIADO    VARCHAR2(1)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT     SITUACAOECOMMERCEUNILEVER    VARCHAR2(3)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT              PAGCHEQUEMORADIA    VARCHAR2(1)                                                                                                             Define se o cliente faz pagamento usando cheque moradia            OPERACIONAL                        —
-PCCLIENT                        USATDE    VARCHAR2(1)                                                                                                                                         Usa TDE no cálculo do Frete            OPERACIONAL                        —
-PCCLIENT             CODROTAINSERVIVEL    NUMBER(6,0)                                                                                                                                          Rota de entrega inservível            OPERACIONAL                        —
-PCCLIENT           PRAZOENTREGACARCACA    NUMBER(3,0)                                                                                                                              Prazo para devolução de Carcaça (dias)            OPERACIONAL                        —
-PCCLIENT              CODUSURECOMMERCE    NUMBER(4,0)                                                                                                                                             RCA e-commerce Unilever            OPERACIONAL                        —
-PCCLIENT                           CRF   VARCHAR2(30)                                                                                                                   CRF suppliercard - Parametrização de faturamento.            OPERACIONAL                        —
-PCCLIENT             QTDIASVENCLIMCRED    NUMBER(4,0)                                                                                                                                      Qtd dias vencto limite crédito            OPERACIONAL                        —
-PCCLIENT             COZINHAINDUSTRIAL    VARCHAR2(1)                                                                                                                            Define se o cliente é cozinha industrial            OPERACIONAL                        —
-PCCLIENT                       CRF_AUX   VARCHAR2(30)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT         AUX_QTDIASVENCLIMCRED    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                 PROXNUMSEQEND    NUMBER(8,0)                                                                                                              Próximo código sequencial de identificação de endereço            OPERACIONAL                        —
-PCCLIENT                DTSYNCPATHFIND           DATE                                                                                                                      Indica a Data de Sincronização com o Path Find            OPERACIONAL                        —
-PCCLIENT         ACEITAPEDMONTPATHFIND    VARCHAR2(1)                                                                                 Indica se o cliente aceita enviar pedido montado para a integração para o Path Find            OPERACIONAL                        —
-PCCLIENT       ACEITAINSERIRPRODUTOAUT    VARCHAR2(1)                                                                                                                  Permite Inserir Item no Pedido de Forma Automática            OPERACIONAL                        —
-PCCLIENT             TV1OBRIGATORIOTV5    VARCHAR2(1)                                                                                                             Define se é obrigatório informar um TV para pedidos TV5            OPERACIONAL                        —
-PCCLIENT                   DIGAGENCIA1    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               DIGAGENCIA1_AUX    VARCHAR2(2)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT    TIPODOCUMENTOENTREGAFUTURA    VARCHAR2(1)                                                                                                                               Tipo de documento para entrega futura            OPERACIONAL                        —
-PCCLIENT                INCIDENCIACPRB    VARCHAR2(1)                                                                                                                                                  Incidencia de CPRB            OPERACIONAL                        —
-PCCLIENT                   PERCREDICMS   NUMBER(18,6)                                                                                                                      Indica o percentual de redução da base de ICMS            OPERACIONAL                        —
-PCCLIENT                    MOTIVOBLOQ           CLOB                                                                                                                            Motivo detalhado do bloqueio do cliente.            OPERACIONAL                        —
-PCCLIENT                PERCFRETEAUTON    NUMBER(6,2)                                                                                                                                                      Frete Autônomo            OPERACIONAL                        —
-PCCLIENT                 CODCLASSE_DMS   VARCHAR2(30)                                                                                                                      Código da classe de viabilidade DMS - Unilever            OPERACIONAL                        —
-PCCLIENT              CLIEXCLUSIVO_DMS    VARCHAR2(5)                                                                                                                                     liente Exclusivo DMS - Unilever            OPERACIONAL                        —
-PCCLIENT                  CODGRUPO_DMS   VARCHAR2(40)                                                                                                                            Código do grupo economico DMS - Unilever            OPERACIONAL                        —
-PCCLIENT                  CODCANAL_DMS   VARCHAR2(50)                                                                                                                                      Código do canal DMS - Unilever            OPERACIONAL                        —
-PCCLIENT            CODSEGMENTACAO_DMS   VARCHAR2(50)                                                                                                                                Código de segmentação DMS - Unilever            OPERACIONAL                        —
-PCCLIENT            CODTIPONEGOCIO_DMS   VARCHAR2(50)                                                                                                                            Código do tipo de negocio DMS - Unilever            OPERACIONAL                        —
-PCCLIENT          ENVIARCADINTEGRA_DMS    VARCHAR2(1)                                                                                                                      Enviar cadastro para integração DMS - Unilever            OPERACIONAL                        —
-PCCLIENT                 CODHOLDIN_DMS   VARCHAR2(20)                                                                                                                                     Código de holdin DMS - Unilever            OPERACIONAL                        —
-PCCLIENT               CODBANDEIRA_DMS   VARCHAR2(20)                                                                                                                                   Código de bandeira DMS - Unilever            OPERACIONAL                        —
-PCCLIENT                FREQVISITA_DMS   VARCHAR2(10)                                                                                                                                 Frequencia de visita DMS - Unilever            OPERACIONAL                        —
-PCCLIENT              CODTIPOVENDA_DMS   VARCHAR2(20)                                                                                                                              Código Do tipo de venda DMS - Unilever            OPERACIONAL                        —
-PCCLIENT               CLIMEIOPTANTESN    VARCHAR2(1)                                                                                                              Indica se o cliente MEI é optante do simples nacional.            OPERACIONAL                        —
-PCCLIENT              POSSUIBENFFISCAL    VARCHAR2(1)                                                                                                                                             Possui BenefÍcio Fiscal            OPERACIONAL                        —
-PCCLIENT       USAREGIMEESPISENREDICMS    VARCHAR2(1)                                                                                                                         Possui Regime Especial Isenção Redução ICMS            OPERACIONAL                        —
-PCCLIENT                    CHECKINAPP           DATE                                                                                                                                             Data do check in no APP            OPERACIONAL                        —
-PCCLIENT                   IDSOFITVIEW   VARCHAR2(10)                                                                                                                             Indica o código do cliente na SofitView            OPERACIONAL                        —
-PCCLIENT           DTULTALTERSOFITVIEW           DATE                                                                                                           Indica a data que o cliente foi integrado com a SofitView            OPERACIONAL                        —
-PCCLIENT           DTEXCLUSAOSOFITVIEW           DATE                                                                                                              Indica a data que o cliente foi inativado na SofitView            OPERACIONAL                        —
-PCCLIENT          RAZAORECEBEDORENDENT   VARCHAR2(60)                                                                                                                                                        Razão Social            OPERACIONAL                        —
-PCCLIENT            CEPRECEBEDORENDENT    NUMBER(8,0)                                                                                                                                                       CEP Recebedor            OPERACIONAL                        —
-PCCLIENT             IERECEBEDORENDENT   NUMBER(14,0)                                                                                                                                                        IE Recebedor            OPERACIONAL                        —
-PCCLIENT           FONERECEBEDORENDENT   NUMBER(14,0)                                                                                                                                                  Telefone Recebedor            OPERACIONAL                        —
-PCCLIENT        CODPAISRECEBEDORENDENT    NUMBER(6,0)                                                                                                                                                         Codigo Pais            OPERACIONAL                        —
-PCCLIENT          EMAILRECEBEDORENDENT   VARCHAR2(60)                                                                                                                                                              E-mail            OPERACIONAL                        —
-PCCLIENT          QTDIASAVENCERPRODUTO    NUMBER(4,0)                                                                                                                                          Dias vencimento do produto            OPERACIONAL                        —
-PCCLIENT              CODCONDCOMERCIAL   VARCHAR2(20)                                                                                                                            Código da Condição Comercial (Indústria)            OPERACIONAL                        —
-PCCLIENT          CODGRUPOCOMERCIALMED    NUMBER(4,0)                                                                                                                                           Codigo do grupo comercial            OPERACIONAL                        —
-PCCLIENT          CODCAMINHOENTREGAMED    NUMBER(4,0)                                                                                                                                        Codigo do caminho de entrega            OPERACIONAL                        —
-PCCLIENT                 CODMOTIVO_DMS    VARCHAR2(3)                                                                                                                     Código de Motivo de encerramento - DMS Unilever            OPERACIONAL                        —
-PCCLIENT                  CODROTINAALT   VARCHAR2(40)                                                                                                                             Código da rotina que alterou o registro            OPERACIONAL                        —
-PCCLIENT            AGREGARIPIBASEICMS    VARCHAR2(1)                                                                                                                                Agregar Valor de IPI na Base de ICMS            OPERACIONAL                        —
-PCCLIENT           CLIENTEMAISNEGOCIOS    VARCHAR2(1)                                                                                                                                               Cliente Mais Negócios            OPERACIONAL                        —
-PCCLIENT  DATAHORACONSULTAMAISNEGOCIOS           DATE                                                                                                                                       Data consulta no Mais Negócio            OPERACIONAL                        —
-PCCLIENT   PERMITEFATURARAPRAZOMAISNEG    VARCHAR2(1)                                                                                                                                 Permite Venda a Prazo Mais Negócios            OPERACIONAL                        —
-PCCLIENT         LIMITELIBERADOMAISNEG   NUMBER(22,6)                                                                                                                                 Limite Liberado Venda Mais Negócios            OPERACIONAL                        —
-PCCLIENT                 STATUSMAISNEG    VARCHAR2(1)                                                                                                                                                Status Mais Negócios            OPERACIONAL                        —
-PCCLIENT               RETECAOIRORGPUB    VARCHAR2(1)                                                                                                         Retenção Imp. Renda ref. desc. fin. Bx.Cr. para Órg.Público            OPERACIONAL                        —
-PCCLIENT               RETECAOCSORGPUB    VARCHAR2(1)                                                                                                       Retenção Cont. Social ref. desc. fin. Bx.Cr. para Órg.Público            OPERACIONAL                        —
-PCCLIENT              RETECAOPISORGPUB    VARCHAR2(1)                                                                                                                Retenção PIS ref. desc. fin. Bx.Cr. para Órg.Público            OPERACIONAL                        —
-PCCLIENT           RETECAOCOFINSORGPUB    VARCHAR2(1)                                                                                                             Retenção COFINS ref. desc. fin. Bx.Cr. para Órg.Público            OPERACIONAL                        —
-PCCLIENT           RETECAOICMSSTORGPUB    VARCHAR2(1)                                                                                                    Retenção ICMS Retido(ST) ref. desc. fin. Bx.Cr. para Órg.Público            OPERACIONAL                        —
-PCCLIENT           RETECAOOUTDEDORGPUB    VARCHAR2(1)                                                                                                    Retenção Outras Deduções ref. desc. fin. Bx.Cr. para Órg.Público            OPERACIONAL                        —
-PCCLIENT                    DTMXSALTER           DATE                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT               FAIXASORTIMENTO   VARCHAR2(50)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT                GERAGRPRETTRIB    VARCHAR2(1)                                                                                                                           Gerar Grupo Retenções de Tributos  no XML            OPERACIONAL                        —
-PCCLIENT          CODGRUPOCLICOMISSMED    NUMBER(6,0)                                                                                                                                       Código Grupo Cliente Comissão            OPERACIONAL                        —
-PCCLIENT            TIPOCUSTOTRANSFTV9    VARCHAR2(2)                                                                                                                      Tipo de Custo de Transferência para Vendas TV9            OPERACIONAL                        —
-PCCLIENT                     DTALTERC5   TIMESTAMP(6)                                                                                                                                                      Data Alteracao            OPERACIONAL                        —
-PCCLIENT               CODTIPOCHAVEPIX    VARCHAR2(2)                                                                                                                             Armazenar o código do tipo da chave PIX            OPERACIONAL                        —
-PCCLIENT                      CHAVEPIX  VARCHAR2(100)                                                                                                                                                 Armazenar chave PIX            OPERACIONAL                        —
-PCCLIENT            CAIXARETORNAVELWMS    VARCHAR2(1)                                                                                                          Informar se o cliente utilizará caixas retornáveis no wms.            OPERACIONAL                        —
-PCCLIENT                  TIPOORGAOPUB    VARCHAR2(2)                                                                                                          Define o tipo de órgão público ao qual o cliente pertence.            OPERACIONAL                        —
-PCCLIENT               PERCREDORGAOPUB   NUMBER(12,4)                                                                                                                         Redução de órgão público para IBS, CBS e IS            OPERACIONAL                        —
-PCCLIENT              RATEARSTPARCELAS    VARCHAR2(1)                                                                                                      Habilita rateio de ST e impostos em parcelas específicas (S/N)            OPERACIONAL                        —
-PCCLIENT              QTDEPARCIMPOSTOS    NUMBER(2,0)                                                                                                                      Quantidade de parcelas para rateio de impostos            OPERACIONAL                        —
-PCCLIENT                    PRAZOVENDA    NUMBER(4,0)                                                                                                                                                                 Sem descrição            OPERACIONAL                        —
-PCCLIENT            OCULTAREMAILXMLNFE    VARCHAR2(1)                                                                                                                        Ocultar email do destinatário, no xml da NFe            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CLIENTE | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| ENDERCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIRROCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| TELCOB | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| MUNICCOB | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTCOB | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEPCOB | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| ENDERENT | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIRROENT | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| TELENT | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| MUNICENT | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTENT | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEPENT | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| CGCENT | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| IEENT | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTULTCOMP | DATE | Sem descrição | OPERACIONAL | — |
+| CODATV1 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSUR1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| FAXCLI | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| LIMCRED | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DTPRIMCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
+| CODCLIPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DTREGLIM | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCLIMCRED | DATE | Sem descrição | OPERACIONAL | — |
+| DTBLOQ | DATE | Sem descrição | OPERACIONAL | — |
+| DTCADASTRO | DATE | Sem descrição | OPERACIONAL | — |
+| CODPRACA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| FANTASIA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| EMITEDUP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PONTOREFER | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| HORARIORECEB | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| PREDIOPROPRIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| INICIOATIV | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOULTALTER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSCREDITO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| TIPOFJ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTAJUROS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TELENT1 | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| SENHA_WEB | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| FREQVISITA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBS3 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| OBS4 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| NUMSEQ | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PLPAGNEG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAISENT | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| CAIXAPOSTAL | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| CEPCXPOSTAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| REGJUNTACOMERCIAL | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| MICROEMPRESA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DDDINTERNACIONAL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENDERCOM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIRROCOM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MUNICCOM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTCOM | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEPCOM | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| TELCOM | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| FAXCOM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| SULFRAMA | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODBARRA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| ICMSANTECIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CACEX | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA1 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA2 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA3 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| PERDESC2 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC3 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC4 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC5 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| ISENTOICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCISENTOICMS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| CODNILSEN | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| IMENT | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ISENTOTXBOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDADESC | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA3 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA4 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA5 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA6 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCAPITALSOCIAL | DATE | Sem descrição | OPERACIONAL | — |
+| CAPITALSOCIAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO1 | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIA1 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCORRENTE1 | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO2 | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIA2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCORRENTE2 | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTULTVISITA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCADASTRO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| EMPFIXA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LIMITEAUTORI | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| PERCOMCLI | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| NUMSEQROTARCA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DIASEMANA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PERBASEVEND | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| RG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ORGAORG | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| DESCPRODUTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCAD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLESTOQUE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLMEDIACOMPRAMESFORNEC | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| OBS5 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| DTULTCONSULTASERASA | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTCONSULTASCI | DATE | Sem descrição | OPERACIONAL | — |
+| CONSUMIDORFINAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCANAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CLASSECOMERCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMITENTECH | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| EMITENTECH2 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VALORALUGUEL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| EMPRESA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ENDEREMPR | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MUNICEMPR | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTEMPR | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TELEMPR | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| CARGO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTADMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| RENDAMENSAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NOMECONJUGE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CPFCONJUGE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| EMPRESACONJUGE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ENDERCONJUGE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MUNICCONJUGE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTCONJUGE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TELCONJUGE | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| CARGOCONJUGE | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTADMISSAOCONJUGE | DATE | Sem descrição | OPERACIONAL | — |
+| RENDAMENSALCONJUGE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASRENDAS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CLIENTEELETRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERENCIAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCULAST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTULTCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTCONTATOCOB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTPROXCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| ACEITACHTERCEIROS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIENTEFONTEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RATINGSCI | VARCHAR2(2) | Indica o rating atual.\|Campo do tipo caracter, de tamanho 2. | OPERACIONAL | — |
+| OBSTESOURARIA | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| OBSCALLCENTER | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| OBSRECEPCAO | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| LISTAPLPAG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| TELCELENT | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| NUMCONCESSAO | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| ULTCODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAOCLI | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EANENTREGA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| EANCOBRANCA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| QTCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| FREQDIAVISITA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| SITE | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA7 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA8 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA9 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA10 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA11 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA12 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA13 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA14 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBONIFIC | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODSUFRAMA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCUSTOTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERACRESTRANSF | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| ANALISECRED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PLPAGNEG2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTERCLIESP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERCLIESP | DATE | Sem descrição | OPERACIONAL | — |
+| DESTACAFRETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBASEVENDQT | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIALESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCONVERSAOTV4 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| APLICADESCNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBARRACOB | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| CODBARRAENT | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| USAVLMINVENDABK | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAIESIMPLIFICADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL7 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTABERTCC1 | DATE | Sem descrição | OPERACIONAL | — |
+| DTABERTCC2 | DATE | Sem descrição | OPERACIONAL | — |
+| CONDVENDA20 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIENTEMONITORADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMALVARA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARA | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOEMPRESA | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CGCENTREGA | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PARAIBASIM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTENQUADRAMENTOMICROEMPRESA | DATE | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DTVENCSUFRAMA | DATE | Sem descrição | OPERACIONAL | — |
+| CONTRIBUINTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ORIGEMPRECO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ACEITAVENDAFRACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGPADRAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EMITEDAE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA98 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA99 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTOIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| DTNASC | DATE | Sem descrição | OPERACIONAL | — |
+| FILIACAOPAI | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| FILIACAOMAE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| SEXO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTNASCCONJ | DATE | Sem descrição | OPERACIONAL | — |
+| FILIACAOPAICONJ | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| FILIACAOMAECONJ | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| RGCONJ | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ORGAORGCONJ | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODMUNICIPIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| INCLUINOARQSCI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSGERENCIAL1 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| OBSGERENCIAL2 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| OBSGERENCIAL3 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| TIPOCLIMED | VARCHAR2(2) | Indicar tipo cliente, se é hospital, farmácia, etc. | OPERACIONAL | — |
+| HORAPROXCONTATO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOPROXCONTATO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| EXPORTARDADOSIMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTOENT | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| RESSARCIMENTOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| REPASSE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTULTCONSULTASINTEGRA | DATE | Sem descrição | OPERACIONAL | — |
+| MEDDTLIBTRIBUT | DATE | Sem descrição | OPERACIONAL | — |
+| MEDCODFUNCLIBTRIBUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| RATINGSCI1 | VARCHAR2(2) | Indica o rating anterior.\|Campo do tipo caracter, de tamanho 2. | OPERACIONAL | — |
+| RATINGSCI2 | VARCHAR2(2) | Indica o rating registro mês anterior.\|Campo do tipo caracter, de tamanho 2. | OPERACIONAL | — |
+| PRAZOVALIDADE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTULTCOMPNESTLE | DATE | Sem descrição | OPERACIONAL | — |
+| DIRETORIOCLIENTE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODCLIPALM | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMALVARAFUNC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARAFUNC | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCPRAZOADICIONAL | DATE | Sem descrição | OPERACIONAL | — |
+| CLIENTEDAN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IEST | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMTARE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODSTATUSCOB | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| USACROSS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALIDAMAXVENDAPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DIGAGENCIA2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCONDICAOVENDA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ROTEIROMASTERFOODS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ORGAOPUB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
+| UFRG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PRAZOMAXVALIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VALIDARMULTIPLOVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIENTPROTESTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RFC | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IEPS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| EDOENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| EDOCOB | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| EDOCOM | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SIGLADEC | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLANCPOTENCIALLIMCRED | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLPOTENCIALLIMCRED | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTLANCPOTENCIALLIMCRED | DATE | Sem descrição | OPERACIONAL | — |
+| VALIDARCAMPANHABRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MOTIVOEXCLUSAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| USABKCNPJCODCLIPRINC | VARCHAR2(1) | Indica se em Boleta Laser (1504) ou Remessas (1501) deverá ser impresso/enviado o CNPJ do cliente principal ou do cliente da venda. | OPERACIONAL | — |
+| DTDESBLOQUEIO | DATE | Indica a data em que o cliente foi desbloqueado manualmente, através da rotina 1203 - Extrato do Cliente. | OPERACIONAL | — |
+| ACEITATROCANEGATIVA | VARCHAR2(1) | Indica se aceita pedido de troca com valor negativo. | OPERACIONAL | — |
+| CLIENTE2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICENT2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICCOB2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICCOM2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| QTESTRELA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| GRUPORAMOATIVI | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTCLASSIFICAESTRELA | DATE | Sem descrição | OPERACIONAL | — |
+| DTCLASSIFICAGRUPO | DATE | Sem descrição | OPERACIONAL | — |
+| INSCESTADUAL | VARCHAR2(20) | Código da Inscrição Estadual. | OPERACIONAL | — |
+| TIPODESCISENCAO | VARCHAR2(1) | Indica o tipo de isenção de ICMS, que pode ser: N (Não Usar)  C (Por Cliente) ou T (Por Tributação). \|Campo do tipo caracter, de tamanho 1. | OPERACIONAL | — |
+| SUPRIMIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CGEENTAUX | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| ENVIADADOSSERASA | VARCHAR2(1) | Indica se são enviados os dados do cliente para o Serasa, através da rotina 1279 - Geração de Arquivo SERASA. | OPERACIONAL | — |
+| BLOQUEIOSEFAZ | VARCHAR2(1) | Campo de status de bloqueio na SEFAZ. | OPERACIONAL | — |
+| DTVALIDASEFAZ | DATE | Campo de informação da data e hora de bloqueio ou desbloqueio na SEFAZ. | OPERACIONAL | — |
+| USAIVAFONTEDIFERENCIADO | VARCHAR2(1) | Indica se o calculo do st fonte para clientes fonte st sera realizado com IVA diferenciado informado por cliente. | OPERACIONAL | — |
+| IVAFONTE | NUMBER(8,4) | Iva diferenciado para calculo de st fonte. | OPERACIONAL | — |
+| CODPRACACOB | NUMBER(6,0) | Código da praça de cobrança. | OPERACIONAL | — |
+| CODFORNECFRETE | NUMBER(6,0) | Indica o código da transportadora padrão. | OPERACIONAL | — |
+| GEOTIPOPRECOST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| GEOTIPOEMBALAGEM | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ORGAOPUBFEDERAL | VARCHAR2(1) | Indica se o cliente é orgão public federal. | OPERACIONAL | — |
+| CODHIST | NUMBER(6,0) | Código do histórico de bloqueio. | OPERACIONAL | — |
+| CODCOBTV1 | VARCHAR2(4) | Código de cobrança boleto para venda normal. | OPERACIONAL | — |
+| CODCOBTV3 | VARCHAR2(4) | Código de cobrança boleto para venda a faturar. | OPERACIONAL | — |
+| TIPODOCUMENTO | VARCHAR2(1) | indica se para o cliente emite Nota fiscal (N), Cupom fiscal (C) ou Ambos (A). | OPERACIONAL | — |
+| DTIMPORTINTEGRACAO | DATE | Data da última importação do registro na filial de destino da informação. | OPERACIONAL | — |
+| ISENTODIFALIQUOTAS | VARCHAR2(1) | Isento de difereça de alíquotas. | OPERACIONAL | — |
+| FRETEDESPACHO | VARCHAR2(1) | Frete do cliente CIF ou FOB. | OPERACIONAL | — |
+| OBSSUFRAMA | VARCHAR2(80) | Observação cliente suframa. | OPERACIONAL | — |
+| CODCNAE | VARCHAR2(60) | Indica o código nacional de atividade econômica. | CHAVE ESTRANGEIRA (FK) | [PCCNAE](PCCNAE.md) |
+| VLFRETE | NUMBER(16,3) | Indica o valor de frete por cliente. | OPERACIONAL | — |
+| VLMAXCOBFRETE | NUMBER(12,2) | Indica o valor máximo de pedido para cobrança de frete. | OPERACIONAL | — |
+| CODREDE | NUMBER(4,0) | Indica o código da rede do cliente. | OPERACIONAL | — |
+| TIPOCUSTOTRANSF_FILIAIS | VARCHAR2(1) | Indica o tipo de custo de transferência entre Filias. | OPERACIONAL | — |
+| ATUALIZASALDOCCDESCFIN | VARCHAR2(1) | Indicar se o RCA vai receber débito\crédito no desconto financeiro. | OPERACIONAL | — |
+| OBS_ADIC | CLOB | Indica a observação adicional. | OPERACIONAL | — |
+| LIMCREDCPF | NUMBER(14,2) | Indica se utiliza limite de crédito por CNPJ/CPF. | OPERACIONAL | — |
+| BLOQUEIODEFINITIVO | VARCHAR2(1) | Indica o bloqueio definitivo do cliente. | OPERACIONAL | — |
+| NUMREGISTROIMUNE | VARCHAR2(20) | Número do registro do cliente. | OPERACIONAL | — |
+| INVESTIMENTO | VARCHAR2(1) | Indica se cliente é de investimento. | OPERACIONAL | — |
+| FOCO | VARCHAR2(1) | Indica se cliente é foco. | OPERACIONAL | — |
+| FOTOGRAFIASUCESSO | VARCHAR2(1) | Indica se cliente é fotografia de sucesso. | OPERACIONAL | — |
+| PDVINVESTIMENTO | VARCHAR2(1) | Indica se cliente tem PDV com investimento. | OPERACIONAL | — |
+| CONTAGEMESTOQUE | VARCHAR2(1) | Indica se cliente deve ter estoque contado. | OPERACIONAL | — |
+| PARTICIPAFUNCEP | VARCHAR2(1) | Indica se o cliente participa do FUNCEP. | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Indica o código do profissional. | OPERACIONAL | — |
+| ATENDEDOMINGO | VARCHAR2(1) | Indica se o cliente e atendido no Domingo. | OPERACIONAL | — |
+| ATENDESEGUNDA | VARCHAR2(1) | Indica se o cliente e atendido na Segunda. | OPERACIONAL | — |
+| ATENDETERCA | VARCHAR2(1) | Indica se o cliente e atendido na Terça. | OPERACIONAL | — |
+| ATENDEQUARTA | VARCHAR2(1) | Indica se o cliente e atendido na Quarta. | OPERACIONAL | — |
+| ATENDEQUINTA | VARCHAR2(1) | Indica se o cliente e atendido na Quinta. | OPERACIONAL | — |
+| ATENDESEXTA | VARCHAR2(1) | Indica se o cliente e atendido na Sexta. | OPERACIONAL | — |
+| ATENDESABADO | VARCHAR2(1) | Indica se o cliente e atendido no Sábado. | OPERACIONAL | — |
+| EMITEPVENDANFSEMDESC | VARCHAR2(1) | Indica se preço na nota fiscal sem desconto. | OPERACIONAL | — |
+| CODCLIWEB | NUMBER(15,0) | Indica o código do cliente WEB. | OPERACIONAL | — |
+| DTULTALTERSRVPRC | DATE | Indica a data da ultima alteração. | OPERACIONAL | — |
+| USACRECLIFAT | VARCHAR2(1) | Indica se utiliza o crédito de cliente. | OPERACIONAL | — |
+| PERCOMFILIALBROKER | NUMBER(8,4) | Indica o percentual de comissão a ser paga pela indústria para uma filial que seja Broker. | OPERACIONAL | — |
+| PERFRETEBROKER | NUMBER(8,4) | Indica o percentual de frete pago pela indústria para uma filial que seja Broker. | OPERACIONAL | — |
+| BLOQVENDAPF | VARCHAR2(1) | Indica se as vendas para pessoa física deverão ou não ser permitidas. | OPERACIONAL | — |
+| AREALOJAM2 | NUMBER(8,0) | Indica a area loja M2. | OPERACIONAL | — |
+| PERMITEALTERCOBRANCACR | VARCHAR2(1) | Indica se é permitido alterar a cobrança de títulos deste cliente (via rotina 1211). | OPERACIONAL | — |
+| DTVALIDADECONV | DATE | Indica a data de validade para uso da cobrança CONV nas vendas. | OPERACIONAL | — |
+| BLOQUEIODATACHEQ | VARCHAR2(1) | Indica se o cliete foi bloqueado pleo Datacheq. | OPERACIONAL | — |
+| COMPLEMENTOCOM | VARCHAR2(80) | Indica o complemento comercial. | OPERACIONAL | — |
+| NUMEROCOM | VARCHAR2(6) | Indica o número do endereço para comercial. | OPERACIONAL | — |
+| COMPLEMENTOCOB | VARCHAR2(80) | Indica o complemento da cobrança. | OPERACIONAL | — |
+| NUMEROENT | VARCHAR2(6) | Indica o número do endereço para entrega. | OPERACIONAL | — |
+| NUMEROCOB | VARCHAR2(6) | Indica o número do endereço para cobrança. | OPERACIONAL | — |
+| STATUSCONSULTASINTEGRA | VARCHAR2(1) | Indica o status da consulta sintegra. | OPERACIONAL | — |
+| DATACONSULTASINTEGRA | DATE | Indica a data da consulta sintegra. | OPERACIONAL | — |
+| PERMINVALIDADE | NUMBER(7,4) | Percentual mínimo de validade compra. | OPERACIONAL | — |
+| DATACOLETA | DATE | Data da última coleta de dados GPS realizada. | OPERACIONAL | — |
+| LONGITUDE | VARCHAR2(20) | Localização geografica. | OPERACIONAL | — |
+| LATITUDE | VARCHAR2(20) | Localização geografica. | OPERACIONAL | — |
+| SACADOELETRONICO | VARCHAR2(1) | Sacado eletrônico. | OPERACIONAL | — |
+| PERCTOLVALIDADEPRODWMS | NUMBER(10,4) | Campo para armazenar percentual de tolerância para validade de produto, os valores possíveis são: de 0% a 100%. Campo utilizado apenas quando a filial utiliza WMS. | OPERACIONAL | — |
+| ANVISA | VARCHAR2(1) | Medicamento controlado pela anvisa. | OPERACIONAL | — |
+| SUS | VARCHAR2(1) | Sistema único de saude. | OPERACIONAL | — |
+| TIPOCUSTOTRANSF_FILIALVIRTUAL | VARCHAR2(1) | Tipo do custo para transferência filial virtual. | OPERACIONAL | — |
+| GERARCREDITODEVCLI | VARCHAR2(1) | Gerar Credito de Devolução. | OPERACIONAL | — |
+| RETENCAOISS | VARCHAR2(1) | Cliente isento de ISS. | OPERACIONAL | — |
+| HORACADASTRO | DATE | Hora do Cadastro. | OPERACIONAL | — |
+| CODCLIINT | NUMBER(10,0) | Receber identificador do cliente. | OPERACIONAL | — |
+| PRAZOMEDIOPLPAG | NUMBER(4,0) | Prazo médio máximo de pagamento. | OPERACIONAL | — |
+| UTILIZAPRAZOMEDIOPLPAG | VARCHAR2(1) | Utiliza prazo médio máximo de pagamento. | OPERACIONAL | — |
+| NUMALVARASUS | VARCHAR2(30) | Número alvará sus. | OPERACIONAL | — |
+| DTVENCALVARASUS | DATE | Data vencimento alvará sus. | OPERACIONAL | — |
+| OBSENTREGA4 | VARCHAR2(75) | Código de bairro de Cobrança. | OPERACIONAL | — |
+| IMPORTADOCRM | VARCHAR2(1) | Cliente que foi importado do CRM.. | OPERACIONAL | — |
+| SIMPLESNACIONAL | VARCHAR2(1) | Informar se o cliente é optante do simples. | OPERACIONAL | — |
+| BLOQUEIOSEFAZPED | VARCHAR2(1) | Campo para Indentificar Clientes com Pedidos Bloqueados. | OPERACIONAL | — |
+| ZONA | NUMBER(4,0) | Número da zona de visita do cliente | OPERACIONAL | — |
+| CODBAIRROENT | NUMBER(6,0) | Código do bairro Comercial. | OPERACIONAL | — |
+| CODBAIRROCOM | NUMBER(6,0) | Código de bairro de Entrega. | OPERACIONAL | — |
+| CODBAIRROCOB | NUMBER(6,0) | Código de bairro de Cobrança. | OPERACIONAL | — |
+| NUMCARTAOFIDELIDADE | VARCHAR2(20) | Número cartão fidelidade. | OPERACIONAL | — |
+| CNPJCISP | VARCHAR2(8) | CNPJ para CISP. | OPERACIONAL | — |
+| PISCOFINSCUMULATIVO | VARCHAR2(1) | PIS/COFINS Cumulativo | OPERACIONAL | — |
+| ENVIONFEEMAILCOM | VARCHAR2(1) | Envio e-mail comercial | OPERACIONAL | — |
+| VLMINIMOST | NUMBER(18,6) | Valor Mínimo para gerar contas a receber da ST | OPERACIONAL | — |
+| TIPOTRATAMENTODESCFIN | VARCHAR2(2) | Tratamento desconto financeiro | OPERACIONAL | — |
+| QTDDIASAPLICDESCFIN | NUMBER(4,0) | Qtde de dias | OPERACIONAL | — |
+| ACEITASIMILAR | VARCHAR2(1) | Aceita o envio de produtos similares | OPERACIONAL | — |
+| DTVENCALVARAANVISA | DATE | Dt. venc. Alvará anvisa | OPERACIONAL | — |
+| DTVENCCRF | DATE | Dt. Venc CRF | OPERACIONAL | — |
+| NUMALVARAANVISA | VARCHAR2(20) | Num. Alvará anvisa | OPERACIONAL | — |
+| NUMCRF | VARCHAR2(20) | Num. CRF | OPERACIONAL | — |
+| GERATITULOST | VARCHAR2(1) | Gerar contas à receber sep. para ST | OPERACIONAL | — |
+| PRAZOVENCST | NUMBER(3,0) | Prazo venc. de contas à receber de ST | OPERACIONAL | — |
+| AGREGARVALORSTDESCFIN | VARCHAR2(1) | Desconto financeiro sem st | OPERACIONAL | — |
+| ENVIOPDFNFE | VARCHAR2(1) | Não enviar DANFE em PDF . | OPERACIONAL | — |
+| CODPAIS | NUMBER(6,0) | Código Pais | OPERACIONAL | — |
+| USADESCFINSEPARADODESCCOM | VARCHAR2(1) | Usa deconto financeiro separado do desconto comercial | OPERACIONAL | — |
+| UTILIZAPEDCLINFE | VARCHAR2(1) | Utiliza Pedido de Cliente NFE | OPERACIONAL | — |
+| CODCONTAB | VARCHAR2(12) | Indica o código da conta contábil para o cliente. | OPERACIONAL | — |
+| DIRETORIOCONTRATO | VARCHAR2(100) | Caminho do diretório do contrato | OPERACIONAL | — |
+| DTINIVISTORIA | DATE | Data de inicio das vistorias de comodato | OPERACIONAL | — |
+| PERIODVISTORIA | NUMBER(9,0) | Periodicidade das vistorias de comodato | OPERACIONAL | — |
+| DTPROXVISTORIA | DATE | Data da próxima vistoria de comodato | OPERACIONAL | — |
+| CODPLPAGETICO | NUMBER(4,0) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido | OPERACIONAL | — |
+| CODPLPAGGENERICO | NUMBER(4,0) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos genericos do pedido | OPERACIONAL | — |
+| UTILIZAPLPAGMEDICAMENTO | VARCHAR2(1) | Flag que indica se vai ou não utilizar plano de pagamento para medicamento | OPERACIONAL | — |
+| PRECOUTILIZADONFE | VARCHAR2(2) | Preço Utilizado na NF-e | OPERACIONAL | — |
+| NUMCRM | VARCHAR2(10) | Número do Conselho Regional de Medicina | OPERACIONAL | — |
+| NUMALVARARETINOICO | VARCHAR2(30) | Alvará Retinóico / Numero alvará | OPERACIONAL | — |
+| DTVENCALVARARETINOICO | DATE | Alvará Retinóico / Data de Vencimento | OPERACIONAL | — |
+| USAVENDAEXPORTACAO | VARCHAR2(1) | Habilita venda para exportação | OPERACIONAL | — |
+| BLOQREMCOB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIATACADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SENHACONVECF | NVARCHAR2 | Senha para clientes convênio do varejo | OPERACIONAL | — |
+| ISENCAOSUFRAMA | VARCHAR2(1) | Isenção Suframa | OPERACIONAL | — |
+| REGISTROIBAMA | VARCHAR2(30) | Nr Registro IBAMA | OPERACIONAL | — |
+| DTVALIDADEIBAMA | DATE | Data validade IBAMA | OPERACIONAL | — |
+| USADESCONTOICMS | VARCHAR2(1) | Desconto ICMS | OPERACIONAL | — |
+| CODGLN | NUMBER(13,0) | Código GLN | OPERACIONAL | — |
+| TIPOATIVCLI | VARCHAR2(1) | Este campo é referente ao ramo de atividade do CNAE | OPERACIONAL | — |
+| CODPLPAGAGRUPAUTOMATIC | NUMBER(4,0) | Código Plano Pagamento Padrão para Agrupamento Agendado | OPERACIONAL | — |
+| PERIODICIDADEAGRUP | NUMBER(4,0) | Periodicidade do Agrupamento Agendado | OPERACIONAL | — |
+| DTULTAGRUPAMENTO | DATE | Data do Último Agrupamento Agendado | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(1) | Define o tipo de venda "Varejo" "Atacado" | OPERACIONAL | — |
+| TAXABOLETONF | VARCHAR2(1) | Cobrar taxa de boleto pelo método de agrup.títulos no financ. | OPERACIONAL | — |
+| TURNOENTREGA | VARCHAR2(5) | Define o turno de entrega do pedido do cliente | OPERACIONAL | — |
+| NOMEFARMACEUTICO | VARCHAR2(40) | Campo que define o nome do farmacêutico | OPERACIONAL | — |
+| NUMALVARAESPEC | VARCHAR2(30) | Campo que define o número do Alvará Especial | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| PERDESMAXPONDERADO | NUMBER(18,6) | Percentual de desconto ponderado do cliente. | OPERACIONAL | — |
+| EMPRESACONVENIADA | VARCHAR2(1) | Empresa Conveniada. | OPERACIONAL | — |
+| DIAFECHACONVENIO | NUMBER(2,0) | Dia de fechamento do convênio. | OPERACIONAL | — |
+| QTDIASCARENCIACONV | NUMBER(2,0) | Carência do convênio. | OPERACIONAL | — |
+| DTPROXDESDAGENDADO | DATE | Data do Proximo Desdobramento Agendado. | OPERACIONAL | — |
+| APLICREDBASEICMSTRANSP | VARCHAR2(1) | Aplica Redução na Base ICMS de Transporte | OPERACIONAL | — |
+| UTILIZACALCULOSTMT | VARCHAR2(1) | Usa novo cálculo de ST para MT | OPERACIONAL | — |
+| TPCOMUNICADOSERASA | VARCHAR2(1) | Indicativo do Tipo de Comunicado ao Devedor. | OPERACIONAL | — |
+| SERASAGERENCIE | VARCHAR2(1) | Definir se o cliente esta incluso no sistema Gerencie SERASA. | OPERACIONAL | — |
+| DTSERASAGERENCIE | DATE | Definir a data de inclusão do cliente no sistema gerencie Serasa. | OPERACIONAL | — |
+| PRAZOSERASAGERENCIE | NUMBER(3,0) | O prazo de monitoramento feito pelo sistema gerencie Serasa. | OPERACIONAL | — |
+| DESCONSVALIDASEFAZ | VARCHAR2(1) | Desconsiderar Validações do cliente junto a sefaz. | OPERACIONAL | — |
+| USADEBCREDRCA | VARCHAR2(1) | Usa débito e crédito de RCA no momento da venda. | OPERACIONAL | — |
+| ORGAOPUBMUNICIPAL | VARCHAR2(1) | Define se o cliente é orgão público múnicipal em atendimento a  Lei Federal nº 9.718. | OPERACIONAL | — |
+| CODBAIRRODELIV | NUMBER(6,0) | Rota de entrega para cliente. | OPERACIONAL | — |
+| CODCIDADECOM | NUMBER(6,0) | Cidade IBGE | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Cód. Promoção Med. Padrão | OPERACIONAL | — |
+| DTULTALTER1203 | DATE | Data da ultima alteração da 1203 | OPERACIONAL | — |
+| CODFUNCULTALTER1203 | NUMBER(8,0) | Código do funcionario que realizou a ultima alteração na 1203 | OPERACIONAL | — |
+| CLICRM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RECEBERBOLETOPOREMAIL | VARCHAR2(1) | BOLETO, EMAIL | OPERACIONAL | — |
+| DIAFATURAR | NUMBER(2,0) | Dia do mês para iniciar faturamento. | OPERACIONAL | — |
+| NILPLPAGSOBREPOEPLPAGDISTRIB | VARCHAR2(1) | Plano de pagamento do cliente sobrepõe Plano pagamento da distribuição | OPERACIONAL | — |
+| PARTICIPAFARMACIAPOPULAR | VARCHAR2(1) | Participa Farmácia Popular | OPERACIONAL | — |
+| TV10USACUSTOPRODUTO | VARCHAR2(1) | Utilizar custo p/ TV10 do cadastro do produto | OPERACIONAL | — |
+| USASEGURO | VARCHAR2(1) | Define se o cliente usa seguro ou não | OPERACIONAL | — |
+| TIPOSEGURO | VARCHAR2(1) | Define o tipo de seguro Valor(V) ou Percentual(P) | OPERACIONAL | — |
+| USAREGIMEESPISENSTFONTE | VARCHAR2(1) | Possui Regime Especial Isenção ST Fonte | OPERACIONAL | — |
+| EMAILCOB | VARCHAR2(100) | E-mail utilizado para cobranças | OPERACIONAL | — |
+| NOTIFICACAOTGI | VARCHAR2(2) | Tipo notificação do cliente com a integração TGI | OPERACIONAL | — |
+| VALPESOVARMAPAWMS | CHAR(1) | Sem descrição | OPERACIONAL | — |
+| PERMITEAGRUPAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIOINATIVIDADE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZATXDIFENTREGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTOTXENTREGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCANALISECRED | NUMBER(8,0) | Matricula do funcionário que solicitou a análise do crédito | OPERACIONAL | — |
+| RIOLOG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VENDALOCESTRANG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IDENTIFICESTRANG | VARCHAR2(20) | Campo para cadastro da Documentação de cliente, caso o mesmo seja Estrangeiro | OPERACIONAL | — |
+| ACIONAMENTOCLIENTE | NVARCHAR2 | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido | OPERACIONAL | — |
+| DTALTDADOSBANCARIOS | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTERCLASSE | DATE | Sem descrição | OPERACIONAL | — |
+| MELDTABERTCC1 | DATE | Sem descrição | OPERACIONAL | — |
+| MELDTABERTCC2 | DATE | Sem descrição | OPERACIONAL | — |
+| MELDTABERTCC3 | DATE | Sem descrição | OPERACIONAL | — |
+| VALIDARLIMBONIFIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCUSTOMANIF | VARCHAR2(2) | Define o tipo de preço que será utilizado para os iens na venda manifesto | OPERACIONAL | — |
+| DIALIMITFATU | NUMBER(2,0) | Dia Limite para Faturar | OPERACIONAL | — |
+| FORCECLIPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FORCACLIPJ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMAILNFE | VARCHAR2(3500) | E-mail para nota fiscal eletronica. | OPERACIONAL | — |
+| EMAILNFE_AUX | VARCHAR2(3500) | Sem descrição | OPERACIONAL | — |
+| SALDOLIMCREDBROKER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLLIMCREDBROKER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERMITIRAGRUPARTITULO | VARCHAR2(1) | Permitir agurpar titulos do cliente. | OPERACIONAL | — |
+| CODCNES | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| NUMDIASPROTESTO | NUMBER(2,0) | Campo utilizado para informar a quantidade de dias de protesto na geração da remessa. | OPERACIONAL | — |
+| TIPODIAUTILROTA | VARCHAR2(1) | Tipo dia útil para geração da rota | OPERACIONAL | — |
+| LIMITECREDSUPPLI | NUMBER(12,2) | Limite de credito suppliercard | OPERACIONAL | — |
+| USACMVDIFERENCIADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITUACAOECOMMERCEUNILEVER | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PAGCHEQUEMORADIA | VARCHAR2(1) | Define se o cliente faz pagamento usando cheque moradia | OPERACIONAL | — |
+| USATDE | VARCHAR2(1) | Usa TDE no cálculo do Frete | OPERACIONAL | — |
+| CODROTAINSERVIVEL | NUMBER(6,0) | Rota de entrega inservível | OPERACIONAL | — |
+| PRAZOENTREGACARCACA | NUMBER(3,0) | Prazo para devolução de Carcaça (dias) | OPERACIONAL | — |
+| CODUSURECOMMERCE | NUMBER(4,0) | RCA e-commerce Unilever | OPERACIONAL | — |
+| CRF | VARCHAR2(30) | CRF suppliercard - Parametrização de faturamento. | OPERACIONAL | — |
+| QTDIASVENCLIMCRED | NUMBER(4,0) | Qtd dias vencto limite crédito | OPERACIONAL | — |
+| COZINHAINDUSTRIAL | VARCHAR2(1) | Define se o cliente é cozinha industrial | OPERACIONAL | — |
+| CRF_AUX | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| AUX_QTDIASVENCLIMCRED | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PROXNUMSEQEND | NUMBER(8,0) | Próximo código sequencial de identificação de endereço | OPERACIONAL | — |
+| DTSYNCPATHFIND | DATE | Indica a Data de Sincronização com o Path Find | OPERACIONAL | — |
+| ACEITAPEDMONTPATHFIND | VARCHAR2(1) | Indica se o cliente aceita enviar pedido montado para a integração para o Path Find | OPERACIONAL | — |
+| ACEITAINSERIRPRODUTOAUT | VARCHAR2(1) | Permite Inserir Item no Pedido de Forma Automática | OPERACIONAL | — |
+| TV1OBRIGATORIOTV5 | VARCHAR2(1) | Define se é obrigatório informar um TV para pedidos TV5 | OPERACIONAL | — |
+| DIGAGENCIA1 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DIGAGENCIA1_AUX | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPODOCUMENTOENTREGAFUTURA | VARCHAR2(1) | Tipo de documento para entrega futura | OPERACIONAL | — |
+| INCIDENCIACPRB | VARCHAR2(1) | Incidencia de CPRB | OPERACIONAL | — |
+| PERCREDICMS | NUMBER(18,6) | Indica o percentual de redução da base de ICMS | OPERACIONAL | — |
+| MOTIVOBLOQ | CLOB | Motivo detalhado do bloqueio do cliente. | OPERACIONAL | — |
+| PERCFRETEAUTON | NUMBER(6,2) | Frete Autônomo | OPERACIONAL | — |
+| CODCLASSE_DMS | VARCHAR2(30) | Código da classe de viabilidade DMS - Unilever | OPERACIONAL | — |
+| CLIEXCLUSIVO_DMS | VARCHAR2(5) | liente Exclusivo DMS - Unilever | OPERACIONAL | — |
+| CODGRUPO_DMS | VARCHAR2(40) | Código do grupo economico DMS - Unilever | OPERACIONAL | — |
+| CODCANAL_DMS | VARCHAR2(50) | Código do canal DMS - Unilever | OPERACIONAL | — |
+| CODSEGMENTACAO_DMS | VARCHAR2(50) | Código de segmentação DMS - Unilever | OPERACIONAL | — |
+| CODTIPONEGOCIO_DMS | VARCHAR2(50) | Código do tipo de negocio DMS - Unilever | OPERACIONAL | — |
+| ENVIARCADINTEGRA_DMS | VARCHAR2(1) | Enviar cadastro para integração DMS - Unilever | OPERACIONAL | — |
+| CODHOLDIN_DMS | VARCHAR2(20) | Código de holdin DMS - Unilever | OPERACIONAL | — |
+| CODBANDEIRA_DMS | VARCHAR2(20) | Código de bandeira DMS - Unilever | OPERACIONAL | — |
+| FREQVISITA_DMS | VARCHAR2(10) | Frequencia de visita DMS - Unilever | OPERACIONAL | — |
+| CODTIPOVENDA_DMS | VARCHAR2(20) | Código Do tipo de venda DMS - Unilever | OPERACIONAL | — |
+| CLIMEIOPTANTESN | VARCHAR2(1) | Indica se o cliente MEI é optante do simples nacional. | OPERACIONAL | — |
+| POSSUIBENFFISCAL | VARCHAR2(1) | Possui BenefÍcio Fiscal | OPERACIONAL | — |
+| USAREGIMEESPISENREDICMS | VARCHAR2(1) | Possui Regime Especial Isenção Redução ICMS | OPERACIONAL | — |
+| CHECKINAPP | DATE | Data do check in no APP | OPERACIONAL | — |
+| IDSOFITVIEW | VARCHAR2(10) | Indica o código do cliente na SofitView | OPERACIONAL | — |
+| DTULTALTERSOFITVIEW | DATE | Indica a data que o cliente foi integrado com a SofitView | OPERACIONAL | — |
+| DTEXCLUSAOSOFITVIEW | DATE | Indica a data que o cliente foi inativado na SofitView | OPERACIONAL | — |
+| RAZAORECEBEDORENDENT | VARCHAR2(60) | Razão Social | OPERACIONAL | — |
+| CEPRECEBEDORENDENT | NUMBER(8,0) | CEP Recebedor | OPERACIONAL | — |
+| IERECEBEDORENDENT | NUMBER(14,0) | IE Recebedor | OPERACIONAL | — |
+| FONERECEBEDORENDENT | NUMBER(14,0) | Telefone Recebedor | OPERACIONAL | — |
+| CODPAISRECEBEDORENDENT | NUMBER(6,0) | Codigo Pais | OPERACIONAL | — |
+| EMAILRECEBEDORENDENT | VARCHAR2(60) | E-mail | OPERACIONAL | — |
+| QTDIASAVENCERPRODUTO | NUMBER(4,0) | Dias vencimento do produto | OPERACIONAL | — |
+| CODCONDCOMERCIAL | VARCHAR2(20) | Código da Condição Comercial (Indústria) | OPERACIONAL | — |
+| CODGRUPOCOMERCIALMED | NUMBER(4,0) | Codigo do grupo comercial | OPERACIONAL | — |
+| CODCAMINHOENTREGAMED | NUMBER(4,0) | Codigo do caminho de entrega | OPERACIONAL | — |
+| CODMOTIVO_DMS | VARCHAR2(3) | Código de Motivo de encerramento - DMS Unilever | OPERACIONAL | — |
+| CODROTINAALT | VARCHAR2(40) | Código da rotina que alterou o registro | OPERACIONAL | — |
+| AGREGARIPIBASEICMS | VARCHAR2(1) | Agregar Valor de IPI na Base de ICMS | OPERACIONAL | — |
+| CLIENTEMAISNEGOCIOS | VARCHAR2(1) | Cliente Mais Negócios | OPERACIONAL | — |
+| DATAHORACONSULTAMAISNEGOCIOS | DATE | Data consulta no Mais Negócio | OPERACIONAL | — |
+| PERMITEFATURARAPRAZOMAISNEG | VARCHAR2(1) | Permite Venda a Prazo Mais Negócios | OPERACIONAL | — |
+| LIMITELIBERADOMAISNEG | NUMBER(22,6) | Limite Liberado Venda Mais Negócios | OPERACIONAL | — |
+| STATUSMAISNEG | VARCHAR2(1) | Status Mais Negócios | OPERACIONAL | — |
+| RETECAOIRORGPUB | VARCHAR2(1) | Retenção Imp. Renda ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOCSORGPUB | VARCHAR2(1) | Retenção Cont. Social ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOPISORGPUB | VARCHAR2(1) | Retenção PIS ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOCOFINSORGPUB | VARCHAR2(1) | Retenção COFINS ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOICMSSTORGPUB | VARCHAR2(1) | Retenção ICMS Retido(ST) ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOOUTDEDORGPUB | VARCHAR2(1) | Retenção Outras Deduções ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| FAIXASORTIMENTO | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| GERAGRPRETTRIB | VARCHAR2(1) | Gerar Grupo Retenções de Tributos  no XML | OPERACIONAL | — |
+| CODGRUPOCLICOMISSMED | NUMBER(6,0) | Código Grupo Cliente Comissão | OPERACIONAL | — |
+| TIPOCUSTOTRANSFTV9 | VARCHAR2(2) | Tipo de Custo de Transferência para Vendas TV9 | OPERACIONAL | — |
+| DTALTERC5 | TIMESTAMP(6) | Data Alteracao | OPERACIONAL | — |
+| CODTIPOCHAVEPIX | VARCHAR2(2) | Armazenar o código do tipo da chave PIX | OPERACIONAL | — |
+| CHAVEPIX | VARCHAR2(100) | Armazenar chave PIX | OPERACIONAL | — |
+| CAIXARETORNAVELWMS | VARCHAR2(1) | Informar se o cliente utilizará caixas retornáveis no wms. | OPERACIONAL | — |
+| TIPOORGAOPUB | VARCHAR2(2) | Define o tipo de órgão público ao qual o cliente pertence. | OPERACIONAL | — |
+| PERCREDORGAOPUB | NUMBER(12,4) | Redução de órgão público para IBS, CBS e IS | OPERACIONAL | — |
+| RATEARSTPARCELAS | VARCHAR2(1) | Habilita rateio de ST e impostos em parcelas específicas (S/N) | OPERACIONAL | — |
+| QTDEPARCIMPOSTOS | NUMBER(2,0) | Quantidade de parcelas para rateio de impostos | OPERACIONAL | — |
+| PRAZOVENDA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OCULTAREMAILXMLNFE | VARCHAR2(1) | Ocultar email do destinatário, no xml da NFe | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

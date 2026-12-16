@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela          Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLAYOUTCOBPOS CODLAYOUTMAGREG         NUMBER       Codigo layout    CHAVE PRIMÁRIA (PK)             PCLAYOUTCOBREG
-PCLAYOUTCOBPOS          POSINI         NUMBER     Posição inicial    CHAVE PRIMÁRIA (PK)                        —
-PCLAYOUTCOBPOS          POSFIM         NUMBER       Posição final            OPERACIONAL                        —
-PCLAYOUTCOBPOS       DESCRICAO VARCHAR2(1000)           Descrição            OPERACIONAL                        —
-PCLAYOUTCOBPOS            FIXO    VARCHAR2(1)               Fixo?            OPERACIONAL                        —
-PCLAYOUTCOBPOS        CONTEUDO  VARCHAR2(200)            Conteudo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODLAYOUTMAGREG | NUMBER | Codigo layout | CHAVE PRIMÁRIA (PK) | [PCLAYOUTCOBREG](PCLAYOUTCOBREG.md) |
+| POSINI | NUMBER | Posição inicial | CHAVE PRIMÁRIA (PK) | — |
+| POSFIM | NUMBER | Posição final | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(1000) | Descrição | OPERACIONAL | — |
+| FIXO | VARCHAR2(1) | Fixo? | OPERACIONAL | — |
+| CONTEUDO | VARCHAR2(200) | Conteudo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

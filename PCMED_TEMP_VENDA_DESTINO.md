@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-                  Tabela      Coluna Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMED_TEMP_VENDA_DESTINO CODFILIAL_D  VARCHAR2(2)         Código da Filial Destino            OPERACIONAL                        —
-PCMED_TEMP_VENDA_DESTINO   CODPROD_D  NUMBER(6,0)        Código do Produto Destino            OPERACIONAL                        —
-PCMED_TEMP_VENDA_DESTINO   QTVENDA_D NUMBER(20,6) Qtde. Venda na Filial de Destino            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL_D | VARCHAR2(2) | Código da Filial Destino | OPERACIONAL | — |
+| CODPROD_D | NUMBER(6,0) | Código do Produto Destino | OPERACIONAL | — |
+| QTVENDA_D | NUMBER(20,6) | Qtde. Venda na Filial de Destino | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

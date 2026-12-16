@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela    Coluna Tipo/Tamanho                                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCORDEMIMPRESSAONF    CODDOC  NUMBER(8,0) Código do documento informado na PCFILIAL.CODDOCNF.    CHAVE PRIMÁRIA (PK)                        —
-PCORDEMIMPRESSAONF     SECAO  VARCHAR2(2)                                     Indica a seção.    CHAVE PRIMÁRIA (PK)                        —
-PCORDEMIMPRESSAONF DESCRICAO VARCHAR2(60)                                 Indica a descrição.            OPERACIONAL                        —
-PCORDEMIMPRESSAONF     ORDEM  NUMBER(3,0)               Ordem em que será impresso no DANF-e.    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODDOC | NUMBER(8,0) | Código do documento informado na PCFILIAL.CODDOCNF. | CHAVE PRIMÁRIA (PK) | — |
+| SECAO | VARCHAR2(2) | Indica a seção. | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(60) | Indica a descrição. | OPERACIONAL | — |
+| ORDEM | NUMBER(3,0) | Ordem em que será impresso no DANF-e. | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

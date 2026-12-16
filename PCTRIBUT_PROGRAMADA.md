@@ -2,569 +2,570 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela                         Coluna   Tipo/Tamanho                                                             Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTRIBUT_PROGRAMADA                             ID         NUMBER                                                                             Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCTRIBUT_PROGRAMADA                 DATAPROGRAMADA           DATE                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                       APLICADA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  DATAAPLICACAO           DATE                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                          CODST    NUMBER(4,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                            IVA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      ALIQICMS1    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      ALIQICMS2    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                         IVATAB    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   ALIQICMS1TAB    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   ALIQICMS2TAB    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      PERDESTAB    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   PERDESCCUSTO    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                          PAUTA   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                       PAUTATAB   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      SITTRIBUT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                       INDICEST    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                         CODICM    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      CODICMTAB    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    PERCBASERED    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                       MENSAGEM   VARCHAR2(40)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODICMANTECIPADO    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                            OBS  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   CALCBCICMSNF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      CODFISCAL    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 CODFISCALINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   CODICMTRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                SITTRIBUTTRANSF    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   CALCSTTRANSF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      IVATRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    PAUTATRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                ALIQICMS1TRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                ALIQICMS2TRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                       CODICMPF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                CODICMPRODRURAL   NUMBER(10,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODICMCONSUMIDOR    NUMBER(8,2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                PERACRESCISMOPF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                         CODECF    VARCHAR2(4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    CODFISCALPF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODFISCALINTERPF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                CODFISCALDEVCLI    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALDEVCLIINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                CODFISCALTRANSF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALTRANSFINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODFISCALBONIFIC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALBONIFICINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALDEVCLIBONIFIC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALDEVCLIBONIFICINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALDEVCLIPRONTAENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  CODFISCALDEVCLIPRONTAENTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             CODFISCALPRONTAENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALPRONTAENTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                       IVAFONTE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 ALIQICMS1FONTE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 ALIQICMS2FONTE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                          OBSPF  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CALCBASEREDICMSTRANSF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 PERDESCSUFRAMA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             SITTRIBUTTRANSFENT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERBASEREDTRANSFENT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             CODFISCALINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALINTERNASCPF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALDEVCLIINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALTRANSFINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALBONIFICINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALDEVCLIBONINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALDEVCLIPROENTINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALPRONTAENTINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    SITTRIBUTPF    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERDESCICMISENCAO    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                CODFUNCULTALTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     DTULTALTER           DATE                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALVENDACONSIG   NUMBER(10,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALVENDACONSIGINTER   NUMBER(10,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  CODFISCALVENDACONSIGINTERNASC   NUMBER(10,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      OBSTRANSF  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALVENDAENTFUT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALVENDAENTFUTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALSIMPENTFUT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALSIMPENTFUTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALMERCCONSIG    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALMERCCONSIGINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALMERCCONSIGINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          PERCBASEREDCONSUMIDOR    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                           OBS2  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                         OBSPF2  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 PERBASEREDNRPA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  SITTRIBUTNRPA    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     CODICMNRPA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  CODICMTABNRPA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               PERACRESCIMONRPA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             CODFISCALDEVTRANSF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALDEVTRANSFINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           UTILIZAPERCBASEREDPF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          USAREDBASEICMSFONTEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           APLICAACRESCPJISENTA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                TIPOCALCULOGNRE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             TIPOCALCULOGNRETAB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  PERCBASEREDST    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PERCBASEREDSTFONTE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCBASEREDSTTRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALVENDAPRONTAENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALVENDAPRONTAENTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                        ALIQISS    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALDEVMERCCONSIG    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALDEVMERCCONSIGINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 PERDESCREPASSE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    CODICMTABPF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CODFISCALISENTOST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALISENTOSTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALISENTOSTINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              SITTRIBUTISENTOST    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCACRESCBASEPFEST    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALDEVISENTOST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALDEVISENTOSTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  CODFISCALDEVISENTOSTINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             USAPERCBASEREDHOSP    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            USAPERCBASEREDFARMA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              USAPERCBASEREDOPF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              USAPERCBASEREDOPE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              USAPERCBASEREDOPM    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            USAPERCBASEREDASSOC    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             USAPERCBASEREDDIST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERDESCPISSUFRAMA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           USAPERCBASEREDMEDICO    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      NUMSEQATU         NUMBER                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             CODFISCALTRANSFENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALTRANSFENTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           USAVALORULTENTBASEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 CODFISCALTROCA    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALTROCAINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALTROCAINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODFISCALSRESTSR    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                CODFISCALSRINTE    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 CODFISCALSREXT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    ALIQSTSAIDA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  ALIQSTSAIDAPF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     PERCIVAMEX    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   MENSAGEMNRPA  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCBASECALCREPASSE   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCBASEREDTRANFSAID    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          DESCICMSREDUZBASEICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                PERCAGREGADORST    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   PERPAUTAICMS   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERPAUTAICMSINTER   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCBASEREDADICIONAL   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      PERCBASEREDADICIONALINTER   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           USACFOPBNFPARABRINDE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PERDESCCUSTOTRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PAGTONOMEDOCLIENTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          USAVALORULTENTBASEST2    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 OBSTRIBUT_GNRE   VARCHAR2(80)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             MOSTRARPVENDASEMST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               PERCDIFALIQUOTAS    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     OBSSUFRAMA   VARCHAR2(80)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODFISCALTRANSFF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALTRANSFFINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALTRANSFFINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALDEVTRANSFENTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALDEVTRANSFENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CALCULARICMSSITTRIBUT060    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             CODFISCALBROKERENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALBROKERSAID    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALBROKERDEVENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALBROKERDEVSAID    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                CODFISCALCONSIG    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALCONSIGINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALCONSIGINTERNAC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PERACRESCIMOFUNCEP    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERACRESCIMOCUSTO    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   CODFISCALTV9    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CODFISCALINTERTV9    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALINTERNASCTV9    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    PERCDESCPIS   NUMBER(12,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 PERCDESCCOFINS   NUMBER(12,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PAGTONOMEDOREMETENTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCDIFALIQUOTASTAB    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALTRANSFSAIDAEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALTRANSFSAIDAINT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 PERACRESCIMOPF    NUMBER(6,2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCACRESCBASEPFINT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCICMSCOMPLEMENTAR    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     PERCACREPFVLACIMAPERMITIDO    NUMBER(6,2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          ALIQUOTAICMSENTTRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALTRIANGULAR    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALTRIANGULARINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALTRIANGULARINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                OBS_INFORMATIVO VARCHAR2(2000)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   CODECFFUNCEP    VARCHAR2(4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  VLPAUTASEMIVA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   PERCIVAPAUTA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 USAPAUTASEMIVA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      MENSAGEM2  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        PERCREDPVENDASIMPLESNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     OBSSIMPLES  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALTRIANGULARPF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALTRIANGULARINTERPF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALTRIANGULARINTERNASCPF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERDIFEREIMENTOICMS    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   SITTRIBUTTV7    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            USABASEICMSREDUZIDA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALDEVCLIPFINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALDEVCLIPFINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   USAPMCBASEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CODFISCALDEVCLIPF    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    REDUZBASEICMDECRETOMARANHAO    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         PAGTONOMEDESTTRANSFTAB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PAGTONOMEDESTTRANSF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        PAGTONOMEREMETTRANSFTAB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PAGTONOMEREMETTRANSF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       TIPOCALCULOGNRETRANSFTAB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          TIPOCALCULOGNRETRANSF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     ASSINATURA  VARCHAR2(255)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALSAIDBENEFEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALSAIDBENEFINTEREST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALSAIDBENEFINTERNAC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALENTBENEFICEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALENTBENEFICINTEREST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALENTBENEFINTERNAC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALCONTAORDEM    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALCONTAORDEMINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALCONTAORDEMSIMPENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALCONTAORDEMSIMPENTINTE    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     ZERARBASEICMSORGPUBSUFRAMA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            UTILIZAPARCADICFECP    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   ALIQICMSFECP    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              ISENTAICMSBONIFIC    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   SITTRIBUTTV8    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               SITTRIBUTBONIFIC    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALENVCOMODATOEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALENVCOMODATOINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALDEVCOMODATOEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALDEVCOMODATOINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                CODICMTABTRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   SITTRIBUTECF    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              ISENCAOSTORGAOPUB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALVENISEORGAOPUBEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALVENISEORGAOPUBINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALDEVISEORGAOPUBEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALDEVISEORGAOPUBINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           SITTRIBUTISEORGAOPUB    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                OBSISEORGAOPUB1  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                OBSISEORGAOPUB2  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALSUFRAMAINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               USAISENCAOICMSVP    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    ALIQICMSTV9    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               SITTRIBUTSUFRAMA    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODFISCALSUFRAMA    NUMBER(6,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     CODECFNRPA    VARCHAR2(4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     USAALIQICMSSIMPLESNACIONAL    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        ALIQICMSSIMPLESNACIONAL    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          ALIQSTSIMPLESNACIONAL    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          APLICAREDICMSSEMIPIBA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            VLPAUTAICMSINTEREST    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             SITTRIBUTPAUTAICMS    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CODFISCALINTER_MC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   CODFISCAL_MC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   SITTRIBUT_MC    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   ALIQICMS2_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   ALIQICMS1_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                       PAUTA_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                         IVA_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 PERCBASERED_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               PERCBASEREDST_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      CODICM_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            AGREGARIPICALCULOST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           SITTRIBUTPAUTAICMSPF    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALSAIDDEVTRANSFVIRINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALSAIDDEVTRANSFVIR    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALSAIDTRANSFVIRINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALSAIDTRANSFVIR    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  CODFISCALENTDEVTRANSFVIRINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALENTDEVTRANSFVIR    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALENTTRANSFVIRINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALENTTRANSFVIR    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            MOSTRARPVENDASEMIPI    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERBASEREDSIMPLESNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALENTTRFFILRET    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALSAIDTRFFILRET    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALENTTRFFILRETINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALSAIDTRFFILRETINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALENTDEVTRFFILRET    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALSAIDDEVTRFFILRET    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCENTDEVTRFFILRETINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCSAIDDEVTRFFILRETINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            SITTRIBUTSIMPLESNAC    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODICMSIMPLESNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   UTILIZAPERCBASEREDVENCONSIGN    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    CODPRODGNRE    NUMBER(6,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   PERCTRIBUTOS    NUMBER(4,2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            ISENCAOICMSORGAOPUB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              SITTRIBUTORGAOPUB    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         USAVLULTENTMEDIOBASEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   PERCBASESTRJ    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     PAUTAFONTE   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                ISENTNUMEMPENHO    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 CODECFREDUZIDO    VARCHAR2(4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     GERACODFISCALSAIDTRANSFVIR    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  GERACODFISCALSAIDDEVTRANSFVIR    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      GERACODFISCALENTTRANSFVIR    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   GERACODFISCALENTDEVTRANSFVIR    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      GERACODFISCALENTTRFFILRET    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     GERACODFISCENTDEVTRFFILRET    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     GERACODFISCALSAIDTRFFILRET    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    GERACODFISCSAIDDEVTRFFILRET    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               PRODTRANSFTRIBRJ    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             COMPARARPAUTACOMST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               DTINICIOVIGENCIA           DATE                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  DTFIMVIGENCIA           DATE                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PERCACRESICMSPF_PI    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              BNFNAOCALCULAICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                SITTRIBUTBNFTV1    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         ALTERAFATORAJUSTEIVASN    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               SITTRIBSTFONTEPF    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               SITTRIBSTFONTEPJ    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALSTFONTEEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALSTFONTEINTEREST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALSTFONTEINTERNAC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODFISCALESTORNO    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALESTORNOSAIDAINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      USAVALORULTENTBASESTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                USAVALORSTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         USAVALORULTENTBASEICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    USAVALORULTENTBASEICMSFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             UTILIZANATOPSRTV20    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               AGREGASUFRAMAST2    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           AGREGAICMSISENCAOST2    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             AGREGAPISCOFINSST2    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALSIMPLESNACEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALSIMPLESNACNAC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        PERDIFERIMENTOCMSTRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALSRVASILHAME    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALSRVASILHAMEINTERES    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           SITTRIBUTSRVASILHAME    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           GERARICMSLIVROFISCAL    VARCHAR2(2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                        CODCEST    VARCHAR2(7)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                         PERISS    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERDIFERENCIALTRANSF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 RIOLOGISENTOST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   SITTRIBUTTV9    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    TV9ISENTOST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               SITTRIBUTPRIORIT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 FIGURAPARTILHA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               ISENTAICMSUFDEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               PERCPISRETORGPUB   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCCOFINSRETORGPUB   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERCIRPJRETORGPUB   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERCCSLLRETORGPUB   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        CODFISCALSRENVIODEPFECH    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISSRENVIODEPFECHINTERES    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISSRRETORNODEPFECH    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  CODFISSRRETORNODEPFECHINTERES    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             SITTRIBENVIODEPFEC    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           SITTRIBRETORNODEPFEC    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             AGREGAPISCOFINSST1    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           AGREGAICMSISENCAOST1    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                GREGASUFRAMAST1    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               AGREGASUFRAMAST1    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  AGREGADESCST1    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODICMTABPFBONIF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 CODICMTABBONIF    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  CODFISCALSERV    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                SITTRIBUTTRIANG    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALTRANSFDEPFECHEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALTRANSFDEPFECHINTEREST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        UTILIZARSTFONTEPRECIFIC    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             IVAFONTESIMPLESNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       ALIQICMS1FONTESIMPLESNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       ALIQICMS2FONTESIMPLESNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   PERCBASEREDSTFONTESIMPLESNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PAUTAFONTESIMPLESNAC   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   ESC_PRCPESORATEIOPVENDACESTA    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  IVATRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            ALIQICMS1TRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            ALIQICMS2TRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                PAUTATRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        PERCBASEREDSTTRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               CODICMTRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            SITTRIBUTTRANSFVIRT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        SITTRIBUTTRANSVFVIRTENT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       PERDIFERENCIALTRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        PERBASEREDTRANSFVIRTENT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       PERCBASEREDTRANFVIRTSAID    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          APLICAACRESPFJURIDICA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALISENTOSTRAMO    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALISENTOSTRAMOINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          SITTRIBUTISENTOSTRAMO    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CALCULAFECPCLIMEI    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFIGVENDATRIANGULAR    NUMBER(4,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         ACRESCALIQDESTICMSPART    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CONSIDERARCONTRIBICMSPART    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CODICMTABSIMPNASC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERACRESCISMOSIMPNAC   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCSUFRAMAISENTICMSINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CALCULARFECPISENTOIE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CALCBASEICMSMEDIAENT    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             CALCPARTISENTOICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                USAALIQDESTPART    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  MEINAOCALCDIF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   SITTRIBUTMEI    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          CODFISCALISENTOSTCONT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALISENTOSTCONTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALISENTOSTCONTINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            CODFISCALCONSUFINAL    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       CODFISCALCONSUFINALINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALCONSUFINALINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CALCULARFUNCEPISENTOIE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCPISRETORGPUBEST   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         PERCCOFINSRETORGPUBEST   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCIRPJRETORGPUBEST   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCCSLLRETORGPUBEST   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCPISRETORGPUBMUN   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         PERCCOFINSRETORGPUBMUN   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCIRPJRETORGPUBMUN   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCCSLLRETORGPUBMUN   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PERICMTRANSVIRTENT   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                IDENTIFICARTRIB  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    CALCULASTMT    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             SITTRIBUTCONSFINAL    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          AGREGARICMSNOVLTRANSF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    SITTRIBUTTRANSFVIRREGESPSAI    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    SITTRIBUTTRANSFVIRREGESPENT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        SITTRIBUTTRANSFVIROPSAI    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        SITTRIBUTTRANSFVIROPENT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        SITTRIBUTTRANSFVIRSNSAI    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        SITTRIBUTTRANSFVIRSNENT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALTRANSFVIROPSAIEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALTRANSFVIROPENTEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALTRANSFVIRSNSAIEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALTRANSFVIRSNENTEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALTRANSFVIROPSAIINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALTRANSFVIROPENTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALTRANSFVIRSNSAIINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALTRANSFVIRSNENTINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            SITTRIBUTMERCCONSIG    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERCACRESCBENFFIS   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        USAREGIMEESPISENREDICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            NAOPERSISTEIVAPCMOV    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALDEVCONTAORDEM    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   CODFISCALDEVCONTORDINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  GRUPONFTRIBUT    NUMBER(1,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CODICMTABINTERNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 CODICMINTERNAC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODICMTABISENCAOICMS    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       SITTRIBUTSIMPNACDEVFILNF    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           PERCBASEREDST2TRANSF   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       PERCBASEREDST2TRANSFVIRT   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    CODICMDIFER   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             INDICECOMPBASESTMT   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               PERCREDBCSTCLISN   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              APLICAMVABASEICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             INDICECOMPBASESTMG   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              CALCMEDIAPONDSTMG    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  GERAICMSLIVROFISCALTRANSFVIRT    VARCHAR2(2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              SITTRIBUTTV7ORDEM    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              SITTRIBUTTV8ORDEM    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            UTILIZAMOTORCALCULO    VARCHAR2(2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  FORMULAPVENDA  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            FORMULAPVENDATRANSF  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        FORMULAPVENDATRANSFVIRT  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         PERDIFEREIMENTOICMSTV9    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               SITTRIBUTBNFTV14    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          BNFNAOCALCULAICMSTV14    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              FORMULAFUNCEPICMS  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 VLPAUTAICMSEST    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      FORMULAFUNCEPTRANSFRETIRA  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        FORMULAFUNCEPTRANSFVIRT  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                ALIQICMSEFETIVO   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PERCREDICMSEFETIVO   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              FORUMAICMSEFETIVO  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             FORMULAICMSEFETIVO  VARCHAR2(100)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   SNNAOCALCDIF    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             PRODRURALCALCDIFER    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    SITTRIBUTPRODRURALCALCDIFER    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            SITTRIBUTBONIFICINT    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           ISENTAICMSBONIFICINT    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     FORMULACMV  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   ISENTAICMSPARTUFDESTORGAOPUB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   ZERARPERCBASEREDSTFONTEDANFE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALDEVCONTAORDEMINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    PERDIFERIMENTOCMSTRANSFVIRT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALVENDAEXPINDIRETA    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALVENDAEXPINDIRETAINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      SITTRIBUTVENDAEXPINDIRETA    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  SITTRIBUTOPERLOGISTICOENTRADA    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    SITTRIBUTOPERLOGISTICOSAIDA    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         ISENTAICMSSITTRIBUT041    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         USAFORMULAPVENDAFILRET    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         CODFISCALTRANSFVENDENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    CODFISCALINTERTRANSFVENDENT    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           DESTACICMSSTANTERIOR    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  CODFISCALFILRETDEPTERCENTRADA    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA CODFISCALFILRETDEPTERCENTRADAI    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  NAOCALCULAFUNCEPAJUSTEESTOQUE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       USARMEDULTENTBASICMSNFSR    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            SOMARVALORDIFBCICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         SITTRIBUTSEMIMPOSTO_MC    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   COMPARARBASEICMSMEDULTENTMES    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    REPLICADESONERACAOCOMERCIAL    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         PERDIFEREIMENTOICMS_MC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  DESTACDESCICMISENCAOCOMERCIAL    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  USAPMPFBASEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      USARABAPERDAICMSPEDAVARIA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   USARABAPERDASTFONTEPEDAVARIA    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      ISENCAOSTFONTEBONIFICACAO    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              PERTETOREDBASEPMC    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              USAREDUCAOBASEPMC    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      USAREDICMNORMVENDASTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             CODCONFIGFUNCEPMED    NUMBER(4,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         SITTRIBREDPFHOSPORGPUB    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   USACARGAMINIMADEFERIMSTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   PERCARGAMINIMADEFERIMSTFONTE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  SITTRIBUTTV20    VARCHAR2(3)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      USAREPASSEBCRSAIDASTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    PERCREDUTORCAT49BASESTFONTE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     USAREDUTORCAT49BASESTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                 PAUTAFONTETV10   NUMBER(18,6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         PERCBASEREDSTFONTETV10    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             ALIQICMS1FONTETV10    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             ALIQICMS2FONTETV10    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   IVAFONTETV10    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         USAREGRADIFSTFONTETV10    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA UTILIZAPERCBASEREDPFHOSPORGPUB    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA   PERCREGSIMPLCARGATRIBSTFONTE    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       REGSIMPLCARGATRIBSTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          PERDESCCUSTOTRANSFTV9    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           REGIMEESPISENSTFONTE    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            USARAJUSTEPRECOCMED    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            PERCAJUSTEPRECOCMED    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               USAPTABELABASEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           APLICADESCISENCAOMED    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                   USABCRULTENT    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              DESTACASTVLOUTROS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          APLICARDIFVALORFUNCEP    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         USAVLSTMAIORPERCMINPMC    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         PERVLSTMAIORPERCMINPMC    NUMBER(8,2)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      DTALTERC5   TIMESTAMP(6)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           CODFISCALESTNFEVENDA    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALESTNFEVENDAINTER    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA  CODFISCALESTNFEVENDAINTERNASC    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA      CODFISCALDEVCLISUFRAMAEST    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA     CODFISCALDEVCLISUFRAMAINTE    NUMBER(8,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA    DESVINCULARFECPSTFUNCEPICMS    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              UTILIZAICMTABFLEX    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  FORMULAICMTAB  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                  CODCOLECAOVAR    NUMBER(4,0)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     FORMULAFCP  VARCHAR2(200)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA        UTILIZARCUSTOCONTBASEST    VARCHAR2(1)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           FATORAJUSTECUSTOCONT    NUMBER(8,4)                                                                             Sem descrição            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA         TIPOAPLICREPASSETRIBUT    VARCHAR2(2)                                                    Tipo de Aplicação do Repasse            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             SITTRIBUTTV1CONSIG    VARCHAR2(3)      CST utilizado para vendas originalizadas a partir de vendas de consignação            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA       SITTRIBUTDEVSIMBOLCONSIG    VARCHAR2(3) Código da Situação Tributária para devolução simbólica de mercadoria consignada            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                      FORMULAST  VARCHAR2(200)                                    Indica a formula do ST do produto para venda            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                     FORMULAIPI  VARCHAR2(200)                                   Indica a formula do IPI do produto para venda            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                    FORMULAFECP  VARCHAR2(200)                                  Indica a formula do FECP do produto para venda            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA                FORMULASTTRANSF  VARCHAR2(200)                            Indica a formula do ST do produto para Transferencia            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA               FORMULAIPITRANSF  VARCHAR2(200)                           Indica a fórmula do IPI do produto para transferência            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA              FORMULAFECPTRANSF  VARCHAR2(200)                          Indica a fórmula do FECP do produto para transferência            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA            FORMULASTTRANSFVIRT  VARCHAR2(200)                    Indica a fórmula do st do produto para transferência virtual            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA           FORMULAIPITRANSFVIRT  VARCHAR2(200)                   Indica a fórmula do IPI do produto para transferência virtual            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA          FORMULAFECPTRANSFVIRT  VARCHAR2(200)                Indica a fórmula do FECP do produto para transferência virtual\t            OPERACIONAL                        —
-PCTRIBUT_PROGRAMADA             SITTRIBUTDEVCONSIG    VARCHAR2(3)                               CST utilizado para devolução simbólica consignada            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DATAPROGRAMADA | DATE | Sem descrição | OPERACIONAL | — |
+| APLICADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DATAAPLICACAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODST | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IVATAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1TAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2TAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESCCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PAUTATAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| INDICEST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASERED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| MENSAGEM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODICMANTECIPADO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CALCBCICMSNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODICMTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CALCSTTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IVATRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTATRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1TRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2TRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMPRODRURAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| CODICMCONSUMIDOR | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERACRESCISMOPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODECF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLI | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBONIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBONIFICINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIBONIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIBONIFICINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| IVAFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1FONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2FONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBSPF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CALCBASEREDICMSTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCSUFRAMA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERBASEREDTRANSFENT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERNASCPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBONIFICINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIBONINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPROENTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPRONTAENTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTPF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERDESCICMISENCAO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDACONSIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDACONSIGINTER | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDACONSIGINTERNASC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| OBSTRANSF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAENTFUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAENTFUTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSIMPENTFUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSIMPENTFUTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALMERCCONSIG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALMERCCONSIGINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALMERCCONSIGINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDCONSUMIDOR | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| OBSPF2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PERBASEREDNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTNRPA | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODICMNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTABNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMONRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVTRANSF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVTRANSFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPERCBASEREDPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAREDBASEICMSFONTEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APLICAACRESCPJISENTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCULOGNRE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCULOGNRETAB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ALIQISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVMERCCONSIG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVMERCCONSIGINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCREPASSE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTABPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTISENTOST | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERCACRESCBASEPFEST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISENTOST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISENTOSTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISENTOSTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDHOSP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDFARMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDOPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDOPE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDOPM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDASSOC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDDIST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCPISSUFRAMA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDMEDICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USAVALORULTENTBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTROCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTROCAINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTROCAINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSRESTSR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSRINTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSREXT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ALIQSTSAIDA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQSTSAIDAPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCIVAMEX | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| MENSAGEMNRPA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PERCBASECALCREPASSE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDTRANFSAID | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DESCICMSREDUZBASEICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCAGREGADORST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERPAUTAICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERPAUTAICMSINTER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDADICIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDADICIONALINTER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| USACFOPBNFPARABRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCCUSTOTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAGTONOMEDOCLIENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAVALORULTENTBASEST2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSTRIBUT_GNRE | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| MOSTRARPVENDASEMST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCDIFALIQUOTAS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBSSUFRAMA | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFFINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVTRANSFENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVTRANSFENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CALCULARICMSSITTRIBUT060 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBROKERENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBROKERSAID | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBROKERDEVENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBROKERDEVSAID | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSIG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSIGINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSIGINTERNAC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOFUNCEP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTV9 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERTV9 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERNASCTV9 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCDESCPIS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESCCOFINS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PAGTONOMEDOREMETENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCDIFALIQUOTASTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFSAIDAEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFSAIDAINT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOPF | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERCACRESCBASEPFINT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCICMSCOMPLEMENTAR | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCACREPFVLACIMAPERMITIDO | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| ALIQUOTAICMSENTTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRIANGULAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| OBS_INFORMATIVO | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| CODECFFUNCEP | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VLPAUTASEMIVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCIVAPAUTA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| USAPAUTASEMIVA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MENSAGEM2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| PERCREDPVENDASIMPLESNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBSSIMPLES | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRIANGULARPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTERPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTERNASCPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERDIFEREIMENTOICMS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTV7 | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| USABASEICMSREDUZIDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPFINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USAPMCBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| REDUZBASEICMDECRETOMARANHAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAGTONOMEDESTTRANSFTAB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAGTONOMEDESTTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAGTONOMEREMETTRANSFTAB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAGTONOMEREMETTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCULOGNRETRANSFTAB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCULOGNRETRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(255) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDBENEFEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDBENEFINTEREST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDBENEFINTERNAC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTBENEFICEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTBENEFICINTEREST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTBENEFINTERNAC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONTAORDEM | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONTAORDEMINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONTAORDEMSIMPENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONTAORDEMSIMPENTINTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ZERARBASEICMSORGPUBSUFRAMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPARCADICFECP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSFECP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ISENTAICMSBONIFIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTV8 | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTBONIFIC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENVCOMODATOEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENVCOMODATOINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCOMODATOEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCOMODATOINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODICMTABTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTECF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ISENCAOSTORGAOPUB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENISEORGAOPUBEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENISEORGAOPUBINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISEORGAOPUBEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISEORGAOPUBINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTISEORGAOPUB | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| OBSISEORGAOPUB1 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| OBSISEORGAOPUB2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSUFRAMAINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USAISENCAOICMSVP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSTV9 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTSUFRAMA | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSUFRAMA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODECFNRPA | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| USAALIQICMSSIMPLESNACIONAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSSIMPLESNACIONAL | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQSTSIMPLESNACIONAL | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| APLICAREDICMSSEMIPIBA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAICMSINTEREST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTPAUTAICMS | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTER_MC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCAL_MC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT_MC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTA_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IVA_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASERED_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICM_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| AGREGARIPICALCULOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTPAUTAICMSPF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDDEVTRANSFVIRINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDDEVTRANSFVIR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDTRANSFVIRINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDTRANSFVIR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTDEVTRANSFVIRINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTDEVTRANSFVIR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTTRANSFVIRINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTTRANSFVIR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| MOSTRARPVENDASEMIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERBASEREDSIMPLESNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTTRFFILRET | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDTRFFILRET | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTTRFFILRETINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDTRFFILRETINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTDEVTRFFILRET | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSAIDDEVTRFFILRET | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCENTDEVTRFFILRETINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCSAIDDEVTRFFILRETINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTSIMPLESNAC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODICMSIMPLESNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPERCBASEREDVENCONSIGN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPRODGNRE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCTRIBUTOS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| ISENCAOICMSORGAOPUB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTORGAOPUB | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| USAVLULTENTMEDIOBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBASESTRJ | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTAFONTE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ISENTNUMEMPENHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODECFREDUZIDO | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCALSAIDTRANSFVIR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCALSAIDDEVTRANSFVIR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCALENTTRANSFVIR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCALENTDEVTRANSFVIR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCALENTTRFFILRET | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCENTDEVTRFFILRET | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCALSAIDTRFFILRET | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERACODFISCSAIDDEVTRFFILRET | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRODTRANSFTRIBRJ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COMPARARPAUTACOMST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTINICIOVIGENCIA | DATE | Sem descrição | OPERACIONAL | — |
+| DTFIMVIGENCIA | DATE | Sem descrição | OPERACIONAL | — |
+| PERCACRESICMSPF_PI | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| BNFNAOCALCULAICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTBNFTV1 | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ALTERAFATORAJUSTEIVASN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBSTFONTEPF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBSTFONTEPJ | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSTFONTEEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSTFONTEINTEREST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSTFONTEINTERNAC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALESTORNO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALESTORNOSAIDAINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USAVALORULTENTBASESTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAVALORSTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAVALORULTENTBASEICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAVALORULTENTBASEICMSFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZANATOPSRTV20 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGASUFRAMAST2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGAICMSISENCAOST2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGAPISCOFINSST2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSIMPLESNACEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSIMPLESNACNAC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERDIFERIMENTOCMSTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSRVASILHAME | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSRVASILHAMEINTERES | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTSRVASILHAME | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| GERARICMSLIVROFISCAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODCEST | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
+| PERISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDIFERENCIALTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| RIOLOGISENTOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTV9 | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| TV9ISENTOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTPRIORIT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| FIGURAPARTILHA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTAICMSUFDEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCPISRETORGPUB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCOFINSRETORGPUB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIRPJRETORGPUB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCSLLRETORGPUB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSRENVIODEPFECH | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISSRENVIODEPFECHINTERES | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISSRRETORNODEPFECH | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISSRRETORNODEPFECHINTERES | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBENVIODEPFEC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBRETORNODEPFEC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| AGREGAPISCOFINSST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGAICMSISENCAOST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GREGASUFRAMAST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGASUFRAMAST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGADESCST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODICMTABPFBONIF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTABBONIF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSERV | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRIANG | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFDEPFECHEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFDEPFECHINTEREST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZARSTFONTEPRECIFIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IVAFONTESIMPLESNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1FONTESIMPLESNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2FONTESIMPLESNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTFONTESIMPLESNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTAFONTESIMPLESNAC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ESC_PRCPESORATEIOPVENDACESTA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IVATRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1TRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2TRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTATRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTTRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSVFVIRTENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERDIFERENCIALTRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERBASEREDTRANSFVIRTENT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDTRANFVIRTSAID | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| APLICAACRESPFJURIDICA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTRAMO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTRAMOINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTISENTOSTRAMO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CALCULAFECPCLIMEI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFIGVENDATRIANGULAR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ACRESCALIQDESTICMSPART | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSIDERARCONTRIBICMSPART | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODICMTABSIMPNASC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERACRESCISMOSIMPNAC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODFISCSUFRAMAISENTICMSINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CALCULARFECPISENTOIE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCBASEICMSMEDIAENT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCPARTISENTOICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAALIQDESTPART | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MEINAOCALCDIF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTMEI | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTCONT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTCONTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTCONTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSUFINAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSUFINALINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSUFINALINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CALCULARFUNCEPISENTOIE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCPISRETORGPUBEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCOFINSRETORGPUBEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIRPJRETORGPUBEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCSLLRETORGPUBEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCPISRETORGPUBMUN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCOFINSRETORGPUBMUN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIRPJRETORGPUBMUN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCSLLRETORGPUBMUN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERICMTRANSVIRTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| IDENTIFICARTRIB | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| CALCULASTMT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTCONSFINAL | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| AGREGARICMSNOVLTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRREGESPSAI | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRREGESPENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIROPSAI | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIROPENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRSNSAI | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRSNENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPSAIEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPENTEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNSAIEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNENTEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPSAIINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNSAIINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTMERCCONSIG | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERCACRESCBENFFIS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| USAREGIMEESPISENREDICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NAOPERSISTEIVAPCMOV | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCONTAORDEM | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCONTORDINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| GRUPONFTRIBUT | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODICMTABINTERNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMINTERNAC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTABISENCAOICMS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTSIMPNACDEVFILNF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST2TRANSF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST2TRANSFVIRT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODICMDIFER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| INDICECOMPBASESTMT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCREDBCSTCLISN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| APLICAMVABASEICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| INDICECOMPBASESTMG | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CALCMEDIAPONDSTMG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERAICMSLIVROFISCALTRANSFVIRT | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTV7ORDEM | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTV8ORDEM | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| UTILIZAMOTORCALCULO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| FORMULAPVENDA | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| FORMULAPVENDATRANSF | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| FORMULAPVENDATRANSFVIRT | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| PERDIFEREIMENTOICMSTV9 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTBNFTV14 | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| BNFNAOCALCULAICMSTV14 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FORMULAFUNCEPICMS | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAICMSEST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| FORMULAFUNCEPTRANSFRETIRA | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| FORMULAFUNCEPTRANSFVIRT | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSEFETIVO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCREDICMSEFETIVO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| FORUMAICMSEFETIVO | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| FORMULAICMSEFETIVO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| SNNAOCALCDIF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRODRURALCALCDIFER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTPRODRURALCALCDIFER | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTBONIFICINT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ISENTAICMSBONIFICINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FORMULACMV | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| ISENTAICMSPARTUFDESTORGAOPUB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ZERARPERCBASEREDSTFONTEDANFE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCONTAORDEMINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERDIFERIMENTOCMSTRANSFVIRT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAEXPINDIRETA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAEXPINDIRETAINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTVENDAEXPINDIRETA | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTOPERLOGISTICOENTRADA | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTOPERLOGISTICOSAIDA | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ISENTAICMSSITTRIBUT041 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAFORMULAPVENDAFILRET | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFVENDENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERTRANSFVENDENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DESTACICMSSTANTERIOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALFILRETDEPTERCENTRADA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALFILRETDEPTERCENTRADAI | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NAOCALCULAFUNCEPAJUSTEESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USARMEDULTENTBASICMSNFSR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SOMARVALORDIFBCICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTSEMIMPOSTO_MC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| COMPARARBASEICMSMEDULTENTMES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| REPLICADESONERACAOCOMERCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDIFEREIMENTOICMS_MC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DESTACDESCICMISENCAOCOMERCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPMPFBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USARABAPERDAICMSPEDAVARIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USARABAPERDASTFONTEPEDAVARIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENCAOSTFONTEBONIFICACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERTETOREDBASEPMC | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| USAREDUCAOBASEPMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAREDICMNORMVENDASTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCONFIGFUNCEPMED | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBREDPFHOSPORGPUB | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| USACARGAMINIMADEFERIMSTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCARGAMINIMADEFERIMSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTV20 | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| USAREPASSEBCRSAIDASTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCREDUTORCAT49BASESTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| USAREDUTORCAT49BASESTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAUTAFONTETV10 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTFONTETV10 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1FONTETV10 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2FONTETV10 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IVAFONTETV10 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| USAREGRADIFSTFONTETV10 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPERCBASEREDPFHOSPORGPUB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCREGSIMPLCARGATRIBSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| REGSIMPLCARGATRIBSTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCCUSTOTRANSFTV9 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| REGIMEESPISENSTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USARAJUSTEPRECOCMED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCAJUSTEPRECOCMED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| USAPTABELABASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APLICADESCISENCAOMED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USABCRULTENT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DESTACASTVLOUTROS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APLICARDIFVALORFUNCEP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAVLSTMAIORPERCMINPMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERVLSTMAIORPERCMINPMC | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| DTALTERC5 | TIMESTAMP(6) | Sem descrição | OPERACIONAL | — |
+| CODFISCALESTNFEVENDA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALESTNFEVENDAINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALESTNFEVENDAINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLISUFRAMAEST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLISUFRAMAINTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DESVINCULARFECPSTFUNCEPICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAICMTABFLEX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FORMULAICMTAB | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| CODCOLECAOVAR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| FORMULAFCP | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| UTILIZARCUSTOCONTBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FATORAJUSTECUSTOCONT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TIPOAPLICREPASSETRIBUT | VARCHAR2(2) | Tipo de Aplicação do Repasse | OPERACIONAL | — |
+| SITTRIBUTTV1CONSIG | VARCHAR2(3) | CST utilizado para vendas originalizadas a partir de vendas de consignação | OPERACIONAL | — |
+| SITTRIBUTDEVSIMBOLCONSIG | VARCHAR2(3) | Código da Situação Tributária para devolução simbólica de mercadoria consignada | OPERACIONAL | — |
+| FORMULAST | VARCHAR2(200) | Indica a formula do ST do produto para venda | OPERACIONAL | — |
+| FORMULAIPI | VARCHAR2(200) | Indica a formula do IPI do produto para venda | OPERACIONAL | — |
+| FORMULAFECP | VARCHAR2(200) | Indica a formula do FECP do produto para venda | OPERACIONAL | — |
+| FORMULASTTRANSF | VARCHAR2(200) | Indica a formula do ST do produto para Transferencia | OPERACIONAL | — |
+| FORMULAIPITRANSF | VARCHAR2(200) | Indica a fórmula do IPI do produto para transferência | OPERACIONAL | — |
+| FORMULAFECPTRANSF | VARCHAR2(200) | Indica a fórmula do FECP do produto para transferência | OPERACIONAL | — |
+| FORMULASTTRANSFVIRT | VARCHAR2(200) | Indica a fórmula do st do produto para transferência virtual | OPERACIONAL | — |
+| FORMULAIPITRANSFVIRT | VARCHAR2(200) | Indica a fórmula do IPI do produto para transferência virtual | OPERACIONAL | — |
+| FORMULAFECPTRANSFVIRT | VARCHAR2(200) | Indica a fórmula do FECP do produto para transferência virtual\t | OPERACIONAL | — |
+| SITTRIBUTDEVCONSIG | VARCHAR2(3) | CST utilizado para devolução simbólica consignada | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

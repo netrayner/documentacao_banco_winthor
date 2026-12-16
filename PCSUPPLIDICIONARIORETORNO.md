@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-                   Tabela    Coluna  Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCSUPPLIDICIONARIORETORNO    CODIGO   VARCHAR2(3)             Código do dicionário            OPERACIONAL                        —
-PCSUPPLIDICIONARIORETORNO DESCRICAO VARCHAR2(255) Descrição da mensagem de retorno            OPERACIONAL                        —
-PCSUPPLIDICIONARIORETORNO        ID  NUMBER(22,0)                  Chave da tabela    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | VARCHAR2(3) | Código do dicionário | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(255) | Descrição da mensagem de retorno | OPERACIONAL | — |
+| ID | NUMBER(22,0) | Chave da tabela | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

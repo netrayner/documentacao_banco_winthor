@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-                  Tabela             Coluna   Tipo/Tamanho                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDOCFISCAL_CONFIGURACAO   CONFIGURACAO_KEY  VARCHAR2(100) Chave do parâmetro de configuração    CHAVE PRIMÁRIA (PK)                        —
-PCDOCFISCAL_CONFIGURACAO CONFIGURACAO_VALUE VARCHAR2(2000) Valor do parâmetro de configuração            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CONFIGURACAO_KEY | VARCHAR2(100) | Chave do parâmetro de configuração | CHAVE PRIMÁRIA (PK) | — |
+| CONFIGURACAO_VALUE | VARCHAR2(2000) | Valor do parâmetro de configuração | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

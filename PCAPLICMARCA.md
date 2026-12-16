@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela    Coluna Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCAPLICMARCA   IDMARCA NUMBER(10,0) Indica o identificador da marca.    CHAVE PRIMÁRIA (PK)                        —
-PCAPLICMARCA DESCRICAO VARCHAR2(20)      Indica a descrição da marca            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| IDMARCA | NUMBER(10,0) | Indica o identificador da marca. | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(20) | Indica a descrição da marca | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

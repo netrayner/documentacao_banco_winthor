@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela           Coluna Tipo/Tamanho         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCONDVENDAFILIAL CODCONDICAOVENDA  NUMBER(6,0) Código da condição de venda    CHAVE PRIMÁRIA (PK)                        —
-PCCONDVENDAFILIAL        CODFILIAL  VARCHAR2(2)            Código da Filial    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCONDICAOVENDA | NUMBER(6,0) | Código da condição de venda | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIAL | VARCHAR2(2) | Código da Filial | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

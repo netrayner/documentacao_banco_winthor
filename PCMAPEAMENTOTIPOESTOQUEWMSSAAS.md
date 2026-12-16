@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-                        Tabela              Coluna Tipo/Tamanho                    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMAPEAMENTOTIPOESTOQUEWMSSAAS           CODFILIAL  VARCHAR2(2)                       Código da filial            OPERACIONAL                        —
-PCMAPEAMENTOTIPOESTOQUEWMSSAAS         TIPOESTOQUE VARCHAR2(50)            Tipo de estoque do WMS Saas            OPERACIONAL                        —
-PCMAPEAMENTOTIPOESTOQUEWMSSAAS ATIVIDADE_VINCULADA VARCHAR2(50) Atividade vinculada ao Tipo de estoque            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | — |
+| TIPOESTOQUE | VARCHAR2(50) | Tipo de estoque do WMS Saas | OPERACIONAL | — |
+| ATIVIDADE_VINCULADA | VARCHAR2(50) | Atividade vinculada ao Tipo de estoque | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

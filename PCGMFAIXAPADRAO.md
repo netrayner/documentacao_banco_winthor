@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela       Coluna  Tipo/Tamanho                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGMFAIXAPADRAO       CODIGO  NUMBER(10,0)              Código da faixa padrão    CHAVE PRIMÁRIA (PK)                        —
-PCGMFAIXAPADRAO    DESCRICAO VARCHAR2(200)           Descrição da faixa padrão            OPERACIONAL                        —
-PCGMFAIXAPADRAO    CODPERFIL  NUMBER(10,0)    Código do perfil da faixa padrão CHAVE ESTRANGEIRA (FK)                 PCGMPERFIL
-PCGMFAIXAPADRAO CODINDICADOR  NUMBER(10,0) Código do indicador da faixa padrão CHAVE ESTRANGEIRA (FK)                 PCGMPERFIL
-PCGMFAIXAPADRAO DATAEXCLUSAO          DATE                    Data da exclusão            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(10,0) | Código da faixa padrão | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(200) | Descrição da faixa padrão | OPERACIONAL | — |
+| CODPERFIL | NUMBER(10,0) | Código do perfil da faixa padrão | CHAVE ESTRANGEIRA (FK) | [PCGMPERFIL](PCGMPERFIL.md) |
+| CODINDICADOR | NUMBER(10,0) | Código do indicador da faixa padrão | CHAVE ESTRANGEIRA (FK) | [PCGMPERFIL](PCGMPERFIL.md) |
+| DATAEXCLUSAO | DATE | Data da exclusão | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

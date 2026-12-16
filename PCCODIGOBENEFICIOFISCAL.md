@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela          Coluna  Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCODIGOBENEFICIOFISCAL CODIGOBENEFICIO  VARCHAR2(10) Referente ao Código do Benefício            OPERACIONAL                        —
-PCCODIGOBENEFICIOFISCAL              UF   VARCHAR2(2)      Referente a UF do Benefício            OPERACIONAL                        —
-PCCODIGOBENEFICIOFISCAL       DESCRICAO VARCHAR2(200) Descrição do código do Benefício            OPERACIONAL                        —
-PCCODIGOBENEFICIOFISCAL    TIPOCREDPRES   VARCHAR2(2)           Tipo Crédito Presumido            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGOBENEFICIO | VARCHAR2(10) | Referente ao Código do Benefício | OPERACIONAL | — |
+| UF | VARCHAR2(2) | Referente a UF do Benefício | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(200) | Descrição do código do Benefício | OPERACIONAL | — |
+| TIPOCREDPRES | VARCHAR2(2) | Tipo Crédito Presumido | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

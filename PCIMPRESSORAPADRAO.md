@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela            Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCIMPRESSORAPADRAO        CODUSUARIO   NUMBER(8,0)   Codigo do usuario            OPERACIONAL                        —
-PCIMPRESSORAPADRAO CAMINHOIMPRESSORA VARCHAR2(300)          Impressora            OPERACIONAL                        —
-PCIMPRESSORAPADRAO         CODFILIAL   VARCHAR2(2)    Codigo da filial            OPERACIONAL                        —
-PCIMPRESSORAPADRAO      DATACADASTRO          DATE    Data do cadastro            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODUSUARIO | NUMBER(8,0) | Codigo do usuario | OPERACIONAL | — |
+| CAMINHOIMPRESSORA | VARCHAR2(300) | Impressora | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Codigo da filial | OPERACIONAL | — |
+| DATACADASTRO | DATE | Data do cadastro | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

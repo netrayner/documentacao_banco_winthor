@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela    Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCUSUARIOSLOGADOS1737 MATRICULA  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCUSUARIOSLOGADOS1737 CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| MATRICULA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

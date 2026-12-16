@@ -2,154 +2,155 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela                         Coluna   Tipo/Tamanho                                                                                                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCARREG                         NUMCAR    NUMBER(8,0)                                                                                                                                  Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCCARREG                        DTSAIDA           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                   CODMOTORISTA    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     CODVEICULO    NUMBER(4,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        TOTPESO   NUMBER(10,2)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      TOTVOLUME   NUMBER(18,6)                                                                                                           Descricao coluna TOTVOLUME            OPERACIONAL                        —
-PCCARREG                        VLTOTAL   NUMBER(14,2)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        DTFECHA           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        DESTINO   VARCHAR2(20)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       NUMNOTAS   NUMBER(10,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       CODCAIXA    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                         PERCOM    NUMBER(6,2)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                         NUMENT    NUMBER(4,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                         NUMCID    NUMBER(4,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       PREVCHEG           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      DTRETORNO           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        CODCONF    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      DT_CANCEL           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        DATAMON           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     CODFUNCMON    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       DATAMAPA           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                    CODFUNCMAPA    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                    NUMVIASMAPA    NUMBER(2,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        DTCAIXA           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                          DTFAT           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     CODFUNCFAT    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  CODFUNCCANCEL    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       DATACONF           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        QTITENS    NUMBER(6,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       OBSFATUR  VARCHAR2(255)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      TIPOCARGA    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      KMINICIAL   NUMBER(12,2)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        KMFINAL   NUMBER(12,2)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                 DTSAIDAVEICULO           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                   CODROTAPRINC    NUMBER(4,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     NUMDIARIAS    NUMBER(4,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                    CODFUNCAJUD    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                   PAGCOMMOTMIN    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                 VLVALERETENCAO   NUMBER(12,2)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      HORAFECHA    NUMBER(2,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                    MINUTOFECHA    NUMBER(2,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       NUMCAROL    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                    CONHECFRETE    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  NUMCAROPERLOG    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG               DTFECHACOMISSMOT           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  QTCOMBUSTIVEL   NUMBER(18,6)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  BALCAOBAIXADO    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     OBSDESTINO   VARCHAR2(80)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        VLFRETE   NUMBER(16,2)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     ABASTECIDO    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  MAPAGERADOWMS    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                   CONHECGERADO    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG               MAPAGERADOWMSPAL    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                        HORAMON    NUMBER(2,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      MINUTOMON    NUMBER(2,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                       QTCAIXAS    NUMBER(4,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                      NUMCARWMS    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  VLCOMBUSTIVEL    NUMBER(8,4)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG               DTINICIOCHECKOUT           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  DTFIMCHECKOUT           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                   DATAHORAMAPA           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                CARGASECUNDARIA    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                  NUMLANCDIARIA   NUMBER(10,0) Número do Lançamento gerado pela 1449 na geração de Diárias de Viagens e Despesas Ajudante para não permitir o lançamento novamente.            OPERACIONAL                        —
-PCCARREG                   NUMCARBROKER    NUMBER(8,0)                         Número de um carregamento Broker que será impresso junto com o mapa de separação de um carregamento normal.             OPERACIONAL                        —
-PCCARREG                     PERCOMTERC    NUMBER(6,2)                                        Percentual de comissão, por faixa, aplicado no cálculo da comissão para o motorista freteiro.            OPERACIONAL                        —
-PCCARREG                     PERCOMAJUD    NUMBER(6,2)                                                  Percentual de comissão, por faixa, aplicado no cálculo da comissão para o ajudante.            OPERACIONAL                        —
-PCCARREG                   TIPOCOMISSAO    VARCHAR2(2)                             Identifica se as faixas informadas foram por Valor do Carregamento ou Peso do Carregamento ("P" ou "V").            OPERACIONAL                        —
-PCCARREG                       VLDIARIA   NUMBER(18,6)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                 VLDESPAJUDANTE   NUMBER(18,6)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                          LACRE   VARCHAR2(40)                                                                    Descrição do Lacre. Usado no WMS, na integração WinThor X ALCIS.             OPERACIONAL                        —
-PCCARREG                 GEOVOLUMETOTAL    NUMBER(8,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     FROTA_PESO    NUMBER(5,0)                                                                                         Dados de Frota: quantidade de peso do frete.            OPERACIONAL                        —
-PCCARREG                    DATACONFFIM           DATE                                                                                 Indica a data de fim de conferência do carregamento.            OPERACIONAL                        —
-PCCARREG                  DTINICIALPEND           DATE                                                                                Indica a data de inicio da pendência do carregamento.            OPERACIONAL                        —
-PCCARREG                    DTFINALPEND           DATE                                                                                   Indica a data de fim da pendência do carregamento.            OPERACIONAL                        —
-PCCARREG                       SEGURADA    VARCHAR2(1)                                                                                                 Indica se o carregamento e segurado.            OPERACIONAL                        —
-PCCARREG                 CODFILIALSAIDA    VARCHAR2(2)                                                                                      Indica o código da filial de saída do veículo .            OPERACIONAL                        —
-PCCARREG         CODFUNCMAPACARAGRUPADO    NUMBER(8,0)                                                        Indica o código funcionario do mapa de separação dos carregamentos agrupados.            OPERACIONAL                        —
-PCCARREG        DATAHORAMAPACARAGRUPADO           DATE                                                                   Indica o emissão do mapa de separação dos carregamentos agrupados.            OPERACIONAL                        —
-PCCARREG                 NUMCARAGRUPADO    NUMBER(8,0)                                                                                            Indica o número do carregamento agrupado.            OPERACIONAL                        —
-PCCARREG             NUMVIASCARAGRUPADO    NUMBER(2,0)                                                                                    Indica o número de vias do carregamento agrupado.            OPERACIONAL                        —
-PCCARREG        CODMOTORISTACARAGRUPADO    NUMBER(8,0)                                                                                  Indica o código motorista do carregamento agrupado.            OPERACIONAL                        —
-PCCARREG           CODVEICULCARAGRUPADO    NUMBER(4,0)                                                                                    Indica o código veículo do carregamento agrupado.            OPERACIONAL                        —
-PCCARREG                DATACARAGRUPADO           DATE                                                                                              Indica a data do carregamento agrupado.            OPERACIONAL                        —
-PCCARREG                  TRANSFERENCIA    VARCHAR2(1)                                                                                                      Indica carga com transferência.            OPERACIONAL                        —
-PCCARREG      LANCTOCPAGARFECHCOMISS414    VARCHAR2(1)                                                                        Indica lançamento de Contas a Pagar no Fech. Comissão na 414.            OPERACIONAL                        —
-PCCARREG            DTFECHACOMMOTTRANSB           DATE                                                                                      Indica a data de fechamento comissão motorista.            OPERACIONAL                        —
-PCCARREG           DTFECHACOMAJUDTRANSB           DATE                                                                                       Indica a data de fechamento comissão ajudante.            OPERACIONAL                        —
-PCCARREG                 DTFECHACOMAJUD           DATE                                                                                       Indica a data de fechamento comissão ajudante.            OPERACIONAL                        —
-PCCARREG               CODMOTTRANSBORDO    NUMBER(8,0)                                                                                             Indica o código do motorista transbordo.            OPERACIONAL                        —
-PCCARREG              CODAJUDTRANSBORDO    NUMBER(8,0)                                                                                               Indica o código do motorista ajudante.            OPERACIONAL                        —
-PCCARREG                OBSDESTINOAGRUP  VARCHAR2(200)                                                                                            Observações destino das cargas agrupadas.            OPERACIONAL                        —
-PCCARREG                   DESTINOAGRUP  VARCHAR2(100)                                                                                                        Destino das cargas agrupadas.            OPERACIONAL                        —
-PCCARREG                      OBSACERTO  VARCHAR2(500)                                                                           Observações sobre o acerto do carregamento, na rotina 402.            OPERACIONAL                        —
-PCCARREG                PERCFRETERETIDO    NUMBER(8,4)                                                                                                          Percentual de frete retido.            OPERACIONAL                        —
-PCCARREG                         VLFIXO   NUMBER(12,2)                                                                                                                 Vl. fixo de entrega.            OPERACIONAL                        —
-PCCARREG                          VLPED   NUMBER(12,2)                                                                                                           Vl. de entrega por pedido.            OPERACIONAL                        —
-PCCARREG                        PERGRIS    NUMBER(8,4)                                                                                                     Percentual Gris do carregamento.            OPERACIONAL                        —
-PCCARREG                        VALORKG   NUMBER(18,6)                                                                                               Valor do frete do carregamento por kg.            OPERACIONAL                        —
-PCCARREG                    CODFUNCCONF    NUMBER(8,0)                                                                                                                  Cód. Do conferente.            OPERACIONAL                        —
-PCCARREG     LANCARDESPDESCFINAUTOMATIC    VARCHAR2(1)                                                                                                           Lança desconto automático.            OPERACIONAL                        —
-PCCARREG                CODFUNCSAIDACAR    NUMBER(8,0)                                                                                                   Cód. Func. Que deu saida na carga.            OPERACIONAL                        —
-PCCARREG              CODFUNCRETORNOCAR    NUMBER(8,0)                                                                                                  Cód. Func. Que deu retorno da carga            OPERACIONAL                        —
-PCCARREG                     SEGUNDOMON    NUMBER(2,0)                                                                                     Segundo em que a montagem da carga foi realizada            OPERACIONAL                        —
-PCCARREG                   DTEXPORTACAO           DATE                                                                             Data de exportação dos dados enviados à integradora WMW.            OPERACIONAL                        —
-PCCARREG                  OBSEXPORTACAO   VARCHAR2(20)                                                                                      Observação vindo do retorno da integradora WMW.            OPERACIONAL                        —
-PCCARREG                   CODFUNCAJUD2    NUMBER(8,0)                                                                                                                     Segundo ajudante            OPERACIONAL                        —
-PCCARREG                   CODFUNCAJUD3    NUMBER(8,0)                                                                                                                    Terceiro ajudante            OPERACIONAL                        —
-PCCARREG                    CODVEICULO1    NUMBER(4,0)                                                                                                                            Veículo 1            OPERACIONAL                        —
-PCCARREG                    CODVEICULO2    NUMBER(4,0)                                                                                                                            Veículo 2            OPERACIONAL                        —
-PCCARREG                    NUMONUCARGA    VARCHAR2(4)                                                                                                                     Número ONU / U N            OPERACIONAL                        —
-PCCARREG            NOMEAPROPRIADOCARGA  VARCHAR2(150)                                                                                                      Nome apropriado para transporte            OPERACIONAL                        —
-PCCARREG                   DIVISAOCARGA   VARCHAR2(40)                                                                                                          Classe ou Subclasse/divisão            OPERACIONAL                        —
-PCCARREG                  GRUPOEMBCARGA    VARCHAR2(6)                                                                                                                   Grupo de Embalagem            OPERACIONAL                        —
-PCCARREG              QTDTOTALPRODCARGA   VARCHAR2(60)                                                                                                         Quantidade Total por produto            OPERACIONAL                        —
-PCCARREG                PONTOFUGORCARGA    VARCHAR2(6)                                                                                                                       Ponto de Fugor            OPERACIONAL                        —
-PCCARREG                  SEGUNDOSFECHA    NUMBER(2,0)                                                                                             Segundos do encerramento do carregamento            OPERACIONAL                        —
-PCCARREG            IDINTEGRACAOMYFROTA            RAW                                                                                                Identifica a integração com My Frota.            OPERACIONAL                        —
-PCCARREG                 CODTIPOVEICULO    NUMBER(3,0)                                                                                                            Código do tipo do veículo CHAVE ESTRANGEIRA (FK)              PCTIPOVEICULO
-PCCARREG               CODPERFILVEICULO    NUMBER(3,0)                                                                                                          Código do perfil do veículo CHAVE ESTRANGEIRA (FK)            PCPERFILVEICULO
-PCCARREG    TIPOCALCULOCOMISSAOFRETISTA    VARCHAR2(1)                                                                                                            Tipo Calc. Comissão Fret.            OPERACIONAL                        —
-PCCARREG CODFUNTIPOCALCCOMISSAOFRETISTA    NUMBER(8,0)                                                                                                 Cod. Fun. Tipo. Calc. Comissão Fret.            OPERACIONAL                        —
-PCCARREG              LIBERA_RETAGUARDA    VARCHAR2(1)                                                                                             Parametro para liberar ou não retaguarda            OPERACIONAL                        —
-PCCARREG              CODFUNCLIBEROURET    NUMBER(8,0)                                                                                                 Funcionario que liberou a retaguarda            OPERACIONAL                        —
-PCCARREG                 DATALIBEROURET           DATE                                                                                                          Data que liberou retaguarda            OPERACIONAL                        —
-PCCARREG         NUMCARMANIFCONCLUIDOFV    VARCHAR2(1)                                                                                         Carregamento TV 13 concluido força de vendas            OPERACIONAL                        —
-PCCARREG                   CODFUNCFECHA    NUMBER(8,0)                                                                                                  Código do funcionário do fechamento            OPERACIONAL                        —
-PCCARREG                       OBSFRETE VARCHAR2(4000)                                                                                                          Observação de frete veículo            OPERACIONAL                        —
-PCCARREG                LANCIMPPRIMPARC    VARCHAR2(1)                                                                               LANÇAR IMPOSTOS EM X PRIMEIRAS PARCELAS NO FATURAMENTO            OPERACIONAL                        —
-PCCARREG                        NUMONDA   NUMBER(18,6)                                                                                                              Indica o número da onda            OPERACIONAL                        —
-PCCARREG                       ORDEMSEP    NUMBER(4,0)                                                                                                   Ordem de separação do carregamento            OPERACIONAL                        —
-PCCARREG                      ORDEMCONF    NUMBER(4,0)                                                                                                 Ordem de conferência do carregamento            OPERACIONAL                        —
-PCCARREG                    IDSOFITVIEW   VARCHAR2(10)                                                                                               Indica o código da viagem na SofitView            OPERACIONAL                        —
-PCCARREG             ULTIMASITUACAOCFAT  VARCHAR2(100)                                                                                            Última Situação da Central de Faturamento            OPERACIONAL                        —
-PCCARREG         DATAULTIMASITUACAOCFAT           DATE                                                                                              Data Situação da Central de Faturamento            OPERACIONAL                        —
-PCCARREG                     PRIORIDADE    NUMBER(3,0)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                         CODBOX    NUMBER(4,0)                                                                               Número do Box conforme finalização da separação no WMS            OPERACIONAL                        —
-PCCARREG                  MAPAPORCARREG    VARCHAR2(1)                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG                     DTULTALTER           DATE                                                                                                 Data e hora de alteração do registro            OPERACIONAL                        —
-PCCARREG            DTULTALTERSOFITVIEW           DATE                                                                                             Data e hora da última alteração da sofit            OPERACIONAL                        —
-PCCARREG                     DTMXSALTER           DATE                                                                                                                                  Sem descrição            OPERACIONAL                        —
-PCCARREG         IDEXTERNOCOLETAENTREGA   VARCHAR2(40)                                                                                                                  Index de integração            OPERACIONAL                        —
-PCCARREG          SITUACAOCOLETAENTREGA   VARCHAR2(40)                                                                                                              SITUACAO COLETA ENTREGA            OPERACIONAL                        —
-PCCARREG           DTENTGACOLETAENTREGA           DATE                                                                                                      Data Entrada GA Coleta Entrega             OPERACIONAL                        —
-PCCARREG         DTULTALTOCOLETAENTREGA           DATE                                                                                                     Data Ultima Alto Coleta Eentrega            OPERACIONAL                        —
-PCCARREG       TIPOEXPEDICAOCESTABASICA    VARCHAR2(2)                                             Indica o tipo de expedição utilizado no início do fluxo que deve ser utilizado até o fim            OPERACIONAL                        —
-PCCARREG                         CODCOB    VARCHAR2(4)                                                                         Define qual a cobrança foi utilizada no faturamento da carga            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMCAR | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODVEICULO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TOTPESO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| TOTVOLUME | NUMBER(18,6) | Descricao coluna TOTVOLUME | OPERACIONAL | — |
+| VLTOTAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTFECHA | DATE | Sem descrição | OPERACIONAL | — |
+| DESTINO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMNOTAS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| NUMENT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCID | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PREVCHEG | DATE | Sem descrição | OPERACIONAL | — |
+| DTRETORNO | DATE | Sem descrição | OPERACIONAL | — |
+| CODCONF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DT_CANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| DATAMON | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCMON | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAMAPA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCMAPA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASMAPA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DTCAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| DTFAT | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCFAT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCANCEL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATACONF | DATE | Sem descrição | OPERACIONAL | — |
+| QTITENS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| OBSFATUR | VARCHAR2(255) | Sem descrição | OPERACIONAL | — |
+| TIPOCARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| KMINICIAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| KMFINAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTSAIDAVEICULO | DATE | Sem descrição | OPERACIONAL | — |
+| CODROTAPRINC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIARIAS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCAJUD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PAGCOMMOTMIN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLVALERETENCAO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| HORAFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMCAROL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CONHECFRETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCAROPERLOG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTFECHACOMISSMOT | DATE | Sem descrição | OPERACIONAL | — |
+| QTCOMBUSTIVEL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BALCAOBAIXADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSDESTINO | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(16,2) | Sem descrição | OPERACIONAL | — |
+| ABASTECIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MAPAGERADOWMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONHECGERADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MAPAGERADOWMSPAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| HORAMON | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOMON | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| QTCAIXAS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARWMS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLCOMBUSTIVEL | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DTINICIOCHECKOUT | DATE | Sem descrição | OPERACIONAL | — |
+| DTFIMCHECKOUT | DATE | Sem descrição | OPERACIONAL | — |
+| DATAHORAMAPA | DATE | Sem descrição | OPERACIONAL | — |
+| CARGASECUNDARIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMLANCDIARIA | NUMBER(10,0) | Número do Lançamento gerado pela 1449 na geração de Diárias de Viagens e Despesas Ajudante para não permitir o lançamento novamente. | OPERACIONAL | — |
+| NUMCARBROKER | NUMBER(8,0) | Número de um carregamento Broker que será impresso junto com o mapa de separação de um carregamento normal. | OPERACIONAL | — |
+| PERCOMTERC | NUMBER(6,2) | Percentual de comissão, por faixa, aplicado no cálculo da comissão para o motorista freteiro. | OPERACIONAL | — |
+| PERCOMAJUD | NUMBER(6,2) | Percentual de comissão, por faixa, aplicado no cálculo da comissão para o ajudante. | OPERACIONAL | — |
+| TIPOCOMISSAO | VARCHAR2(2) | Identifica se as faixas informadas foram por Valor do Carregamento ou Peso do Carregamento ("P" ou "V"). | OPERACIONAL | — |
+| VLDIARIA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESPAJUDANTE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| LACRE | VARCHAR2(40) | Descrição do Lacre. Usado no WMS, na integração WinThor X ALCIS. | OPERACIONAL | — |
+| GEOVOLUMETOTAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| FROTA_PESO | NUMBER(5,0) | Dados de Frota: quantidade de peso do frete. | OPERACIONAL | — |
+| DATACONFFIM | DATE | Indica a data de fim de conferência do carregamento. | OPERACIONAL | — |
+| DTINICIALPEND | DATE | Indica a data de inicio da pendência do carregamento. | OPERACIONAL | — |
+| DTFINALPEND | DATE | Indica a data de fim da pendência do carregamento. | OPERACIONAL | — |
+| SEGURADA | VARCHAR2(1) | Indica se o carregamento e segurado. | OPERACIONAL | — |
+| CODFILIALSAIDA | VARCHAR2(2) | Indica o código da filial de saída do veículo . | OPERACIONAL | — |
+| CODFUNCMAPACARAGRUPADO | NUMBER(8,0) | Indica o código funcionario do mapa de separação dos carregamentos agrupados. | OPERACIONAL | — |
+| DATAHORAMAPACARAGRUPADO | DATE | Indica o emissão do mapa de separação dos carregamentos agrupados. | OPERACIONAL | — |
+| NUMCARAGRUPADO | NUMBER(8,0) | Indica o número do carregamento agrupado. | OPERACIONAL | — |
+| NUMVIASCARAGRUPADO | NUMBER(2,0) | Indica o número de vias do carregamento agrupado. | OPERACIONAL | — |
+| CODMOTORISTACARAGRUPADO | NUMBER(8,0) | Indica o código motorista do carregamento agrupado. | OPERACIONAL | — |
+| CODVEICULCARAGRUPADO | NUMBER(4,0) | Indica o código veículo do carregamento agrupado. | OPERACIONAL | — |
+| DATACARAGRUPADO | DATE | Indica a data do carregamento agrupado. | OPERACIONAL | — |
+| TRANSFERENCIA | VARCHAR2(1) | Indica carga com transferência. | OPERACIONAL | — |
+| LANCTOCPAGARFECHCOMISS414 | VARCHAR2(1) | Indica lançamento de Contas a Pagar no Fech. Comissão na 414. | OPERACIONAL | — |
+| DTFECHACOMMOTTRANSB | DATE | Indica a data de fechamento comissão motorista. | OPERACIONAL | — |
+| DTFECHACOMAJUDTRANSB | DATE | Indica a data de fechamento comissão ajudante. | OPERACIONAL | — |
+| DTFECHACOMAJUD | DATE | Indica a data de fechamento comissão ajudante. | OPERACIONAL | — |
+| CODMOTTRANSBORDO | NUMBER(8,0) | Indica o código do motorista transbordo. | OPERACIONAL | — |
+| CODAJUDTRANSBORDO | NUMBER(8,0) | Indica o código do motorista ajudante. | OPERACIONAL | — |
+| OBSDESTINOAGRUP | VARCHAR2(200) | Observações destino das cargas agrupadas. | OPERACIONAL | — |
+| DESTINOAGRUP | VARCHAR2(100) | Destino das cargas agrupadas. | OPERACIONAL | — |
+| OBSACERTO | VARCHAR2(500) | Observações sobre o acerto do carregamento, na rotina 402. | OPERACIONAL | — |
+| PERCFRETERETIDO | NUMBER(8,4) | Percentual de frete retido. | OPERACIONAL | — |
+| VLFIXO | NUMBER(12,2) | Vl. fixo de entrega. | OPERACIONAL | — |
+| VLPED | NUMBER(12,2) | Vl. de entrega por pedido. | OPERACIONAL | — |
+| PERGRIS | NUMBER(8,4) | Percentual Gris do carregamento. | OPERACIONAL | — |
+| VALORKG | NUMBER(18,6) | Valor do frete do carregamento por kg. | OPERACIONAL | — |
+| CODFUNCCONF | NUMBER(8,0) | Cód. Do conferente. | OPERACIONAL | — |
+| LANCARDESPDESCFINAUTOMATIC | VARCHAR2(1) | Lança desconto automático. | OPERACIONAL | — |
+| CODFUNCSAIDACAR | NUMBER(8,0) | Cód. Func. Que deu saida na carga. | OPERACIONAL | — |
+| CODFUNCRETORNOCAR | NUMBER(8,0) | Cód. Func. Que deu retorno da carga | OPERACIONAL | — |
+| SEGUNDOMON | NUMBER(2,0) | Segundo em que a montagem da carga foi realizada | OPERACIONAL | — |
+| DTEXPORTACAO | DATE | Data de exportação dos dados enviados à integradora WMW. | OPERACIONAL | — |
+| OBSEXPORTACAO | VARCHAR2(20) | Observação vindo do retorno da integradora WMW. | OPERACIONAL | — |
+| CODFUNCAJUD2 | NUMBER(8,0) | Segundo ajudante | OPERACIONAL | — |
+| CODFUNCAJUD3 | NUMBER(8,0) | Terceiro ajudante | OPERACIONAL | — |
+| CODVEICULO1 | NUMBER(4,0) | Veículo 1 | OPERACIONAL | — |
+| CODVEICULO2 | NUMBER(4,0) | Veículo 2 | OPERACIONAL | — |
+| NUMONUCARGA | VARCHAR2(4) | Número ONU / U N | OPERACIONAL | — |
+| NOMEAPROPRIADOCARGA | VARCHAR2(150) | Nome apropriado para transporte | OPERACIONAL | — |
+| DIVISAOCARGA | VARCHAR2(40) | Classe ou Subclasse/divisão | OPERACIONAL | — |
+| GRUPOEMBCARGA | VARCHAR2(6) | Grupo de Embalagem | OPERACIONAL | — |
+| QTDTOTALPRODCARGA | VARCHAR2(60) | Quantidade Total por produto | OPERACIONAL | — |
+| PONTOFUGORCARGA | VARCHAR2(6) | Ponto de Fugor | OPERACIONAL | — |
+| SEGUNDOSFECHA | NUMBER(2,0) | Segundos do encerramento do carregamento | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| CODTIPOVEICULO | NUMBER(3,0) | Código do tipo do veículo | CHAVE ESTRANGEIRA (FK) | [PCTIPOVEICULO](PCTIPOVEICULO.md) |
+| CODPERFILVEICULO | NUMBER(3,0) | Código do perfil do veículo | CHAVE ESTRANGEIRA (FK) | [PCPERFILVEICULO](PCPERFILVEICULO.md) |
+| TIPOCALCULOCOMISSAOFRETISTA | VARCHAR2(1) | Tipo Calc. Comissão Fret. | OPERACIONAL | — |
+| CODFUNTIPOCALCCOMISSAOFRETISTA | NUMBER(8,0) | Cod. Fun. Tipo. Calc. Comissão Fret. | OPERACIONAL | — |
+| LIBERA_RETAGUARDA | VARCHAR2(1) | Parametro para liberar ou não retaguarda | OPERACIONAL | — |
+| CODFUNCLIBEROURET | NUMBER(8,0) | Funcionario que liberou a retaguarda | OPERACIONAL | — |
+| DATALIBEROURET | DATE | Data que liberou retaguarda | OPERACIONAL | — |
+| NUMCARMANIFCONCLUIDOFV | VARCHAR2(1) | Carregamento TV 13 concluido força de vendas | OPERACIONAL | — |
+| CODFUNCFECHA | NUMBER(8,0) | Código do funcionário do fechamento | OPERACIONAL | — |
+| OBSFRETE | VARCHAR2(4000) | Observação de frete veículo | OPERACIONAL | — |
+| LANCIMPPRIMPARC | VARCHAR2(1) | LANÇAR IMPOSTOS EM X PRIMEIRAS PARCELAS NO FATURAMENTO | OPERACIONAL | — |
+| NUMONDA | NUMBER(18,6) | Indica o número da onda | OPERACIONAL | — |
+| ORDEMSEP | NUMBER(4,0) | Ordem de separação do carregamento | OPERACIONAL | — |
+| ORDEMCONF | NUMBER(4,0) | Ordem de conferência do carregamento | OPERACIONAL | — |
+| IDSOFITVIEW | VARCHAR2(10) | Indica o código da viagem na SofitView | OPERACIONAL | — |
+| ULTIMASITUACAOCFAT | VARCHAR2(100) | Última Situação da Central de Faturamento | OPERACIONAL | — |
+| DATAULTIMASITUACAOCFAT | DATE | Data Situação da Central de Faturamento | OPERACIONAL | — |
+| PRIORIDADE | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODBOX | NUMBER(4,0) | Número do Box conforme finalização da separação no WMS | OPERACIONAL | — |
+| MAPAPORCARREG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Data e hora de alteração do registro | OPERACIONAL | — |
+| DTULTALTERSOFITVIEW | DATE | Data e hora da última alteração da sofit | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| IDEXTERNOCOLETAENTREGA | VARCHAR2(40) | Index de integração | OPERACIONAL | — |
+| SITUACAOCOLETAENTREGA | VARCHAR2(40) | SITUACAO COLETA ENTREGA | OPERACIONAL | — |
+| DTENTGACOLETAENTREGA | DATE | Data Entrada GA Coleta Entrega | OPERACIONAL | — |
+| DTULTALTOCOLETAENTREGA | DATE | Data Ultima Alto Coleta Eentrega | OPERACIONAL | — |
+| TIPOEXPEDICAOCESTABASICA | VARCHAR2(2) | Indica o tipo de expedição utilizado no início do fluxo que deve ser utilizado até o fim | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Define qual a cobrança foi utilizada no faturamento da carga | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

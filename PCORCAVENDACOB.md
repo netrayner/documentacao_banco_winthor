@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela     Coluna Tipo/Tamanho          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCORCAVENDACOB    NUMORCA NUMBER(10,0) Número de orçamento de venda            OPERACIONAL                        —
-PCORCAVENDACOB     CODCOB  VARCHAR2(4)           Código de cobrança            OPERACIONAL                        —
-PCORCAVENDACOB VLCOBRANCA NUMBER(19,6)           Valor do orçamento            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMORCA | NUMBER(10,0) | Número de orçamento de venda | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Código de cobrança | OPERACIONAL | — |
+| VLCOBRANCA | NUMBER(19,6) | Valor do orçamento | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

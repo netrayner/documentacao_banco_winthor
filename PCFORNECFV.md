@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela           Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFORNECFV        CODFORNFV  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNECFV        DESCRICAO VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNECFV      DELIMITADOR  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNECFV     DIGSEPARADOR  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNECFV   QTDIGUSURPASTA  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNECFV QTDIGUSURARQUIVO  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFORNFV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DELIMITADOR | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DIGSEPARADOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTDIGUSURPASTA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QTDIGUSURARQUIVO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

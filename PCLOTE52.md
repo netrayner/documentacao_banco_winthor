@@ -2,93 +2,94 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela             Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOTE52            CODPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52                 QT  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52           QTRESERV  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        DTULTMOVSAI          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        DTULTMOVENT          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         DTVALIDADE          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          CODFUNCRM   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52     DATAFABRICACAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52            NUMLOTE  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        QTBLOQUEADA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         NUMLOTEFAB  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52      NUMLOTEFORNEC  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         FABRICANTE  VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52               OBS1  VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52               OBS2  VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          EMBALAGEM   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52            UMIDADE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52           IMPUREZA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52              LAUDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        NUMTRANSENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52      IDENTIFICACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52           LAUDOFAB   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52            ANALISE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52     NUMCERTIFICADO  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        DTLIBERACAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         OBSANALISE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          CODFUNCCQ   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52  NUMTRANSENTDEVCLI  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52  OBSBLOQUEIOMANUAL VARCHAR2(150)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          CODFILIAL   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        OBSBLOQUEIO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        DTBLOQUEIO1          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        DTBLOQUEIO2          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52           PERCTEOR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52       DTINSPVISUAL          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          QTINDENIZ  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          DTPREVLIB          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        FATORPUREZA   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52       DTAREANALISE          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52           CODBARRA   VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         NUMNOTAENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52  MOTIVOBLOQESTOQUE  VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         DTEXCLUSAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52    CODFUNCEXCLUSAO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        PRECOCOMPRA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52      NUMNEGOCIACAO  NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        TXCONVERSAO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52    DATACONCILIACAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52 CODFUNCCONCILIACAO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52    PAGTOANTECIPADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52    NUMTRANSENTORIG  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         VLCALORICO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52           PROTEINA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52            LIPIDEO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52     UMIDADEANALISE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52              COL95 VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          SALMONELA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52   BOLORESLEVEDURAS VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        ESTFAUREAUS VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52             MOFADO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         TOTDEFEITO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52      PESQPATOGENOS VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        ANALISEDESC VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          VOLPESMED VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52                 PH VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          DENSIDADE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         DOSEAMENTO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52     CONTMICROBIANA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52   AN_IDENTIFICACAO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        AN_IMPUREZA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52       FRIABILIDADE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52      DESINTEGRACAO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         DISSOLUCAO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52       UNIFORMIDADE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52     PROXNUMSEQLOTE   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         NUMREVISAO   NUMBER(6,4)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52            DTLAUDO          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        QTINDUSTRIA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52             CAGREG  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52       CODAGREGACAO  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52      IDENTIFICADOR  NUMBER(16,0)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52              QTEST  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52          QTEST_AUX  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52        QTCROSSDOCK  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52    QTTEMPINDUSTRIA  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCLOTE52         DTMXSALTER          DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QT | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTRESERV | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| DTULTMOVSAI | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTMOVENT | DATE | Sem descrição | OPERACIONAL | — |
+| DTVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCRM | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAFABRICACAO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| QTBLOQUEADA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| NUMLOTEFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMLOTEFORNEC | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| FABRICANTE | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| OBS1 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| EMBALAGEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UMIDADE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPUREZA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LAUDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| IDENTIFICACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LAUDOFAB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ANALISE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCERTIFICADO | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTLIBERACAO | DATE | Sem descrição | OPERACIONAL | — |
+| OBSANALISE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCQ | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTDEVCLI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| OBSBLOQUEIOMANUAL | VARCHAR2(150) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| OBSBLOQUEIO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DTBLOQUEIO1 | DATE | Sem descrição | OPERACIONAL | — |
+| DTBLOQUEIO2 | DATE | Sem descrição | OPERACIONAL | — |
+| PERCTEOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTINSPVISUAL | DATE | Sem descrição | OPERACIONAL | — |
+| QTINDENIZ | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| DTPREVLIB | DATE | Sem descrição | OPERACIONAL | — |
+| FATORPUREZA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| DTAREANALISE | DATE | Sem descrição | OPERACIONAL | — |
+| CODBARRA | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| NUMNOTAENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| MOTIVOBLOQESTOQUE | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCEXCLUSAO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PRECOCOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| TXCONVERSAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DATACONCILIACAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONCILIACAO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PAGTOANTECIPADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTORIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLCALORICO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PROTEINA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| LIPIDEO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| UMIDADEANALISE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| COL95 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| SALMONELA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| BOLORESLEVEDURAS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ESTFAUREAUS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MOFADO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| TOTDEFEITO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PESQPATOGENOS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ANALISEDESC | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| VOLPESMED | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PH | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DENSIDADE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DOSEAMENTO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CONTMICROBIANA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| AN_IDENTIFICACAO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| AN_IMPUREZA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| FRIABILIDADE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DESINTEGRACAO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DISSOLUCAO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| UNIFORMIDADE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PROXNUMSEQLOTE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMREVISAO | NUMBER(6,4) | Sem descrição | OPERACIONAL | — |
+| DTLAUDO | DATE | Sem descrição | OPERACIONAL | — |
+| QTINDUSTRIA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| CAGREG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODAGREGACAO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| IDENTIFICADOR | NUMBER(16,0) | Sem descrição | OPERACIONAL | — |
+| QTEST | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTEST_AUX | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTCROSSDOCK | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTTEMPINDUSTRIA | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

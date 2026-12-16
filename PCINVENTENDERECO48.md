@@ -2,26 +2,27 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela         Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINVENTENDERECO48      NUMINVENT  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48      CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48           DATA         DATE                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48        CODFUNC  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48    CODENDERECO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48  DTATUALIZACAO         DATE                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48         VERSAO    NVARCHAR2                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48       INVENTOS  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48       BLOQUEIO  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48           TIPO  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48  VALIDAESTOQUE  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48     DIGITACEGA  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48 TODOSENDERECOS  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48             RF  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48     ATUALIZADO  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48       CODPARAM NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48         STATUS  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48  CODFUNCCANCEL  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTENDERECO48       DTCANCEL         DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMINVENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODENDERECO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTATUALIZACAO | DATE | Sem descrição | OPERACIONAL | — |
+| VERSAO | NVARCHAR2 | Sem descrição | OPERACIONAL | — |
+| INVENTOS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALIDAESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DIGITACEGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TODOSENDERECOS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| RF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATUALIZADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPARAM | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCANCEL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,116 +2,117 @@
 
 ### Estrutura de Colunas e Restrições
 
- Tabela                         Coluna   Tipo/Tamanho                                                                                                                                                                       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBANCO                       CODBANCO    NUMBER(4,0)                                                                                                                                                                                       Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCBANCO                           NOME   VARCHAR2(30)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                       NUMBANCO    NUMBER(4,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                        AGENCIA    VARCHAR2(6)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                          CONTA   VARCHAR2(15)                                                                                                                                                                    Descricao coluna CONTA            OPERACIONAL                        —
-PCBANCO                      PROXNUMCH    NUMBER(6,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                    CODCONTABIL   NUMBER(12,0)                                                                                                                                                              Descricao coluna CODCONTABIL            OPERACIONAL                        —
-PCBANCO                 PROXNUMREMESSA    NUMBER(7,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                      TIPOCXBCO    VARCHAR2(1)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                PROXNOSSONUMBCO   NUMBER(15,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                    NUMCARTEIRA    VARCHAR2(2)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                    NUMCONVENIO   NUMBER(10,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                        FLUXOCX    VARCHAR2(1)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO              CONTAPAGMAGNETICO   VARCHAR2(10)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                      CODFILIAL    VARCHAR2(2)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                   NUMCARTEIRA3    VARCHAR2(3)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                PROXNUMCUSTODIA    NUMBER(6,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                       FAIXAINI   NUMBER(15,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                       FAIXAFIM   NUMBER(15,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                        TIPOCOB    VARCHAR2(2)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                       VARIACAO    NUMBER(3,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                        NOMERTM    VARCHAR2(4)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                 AGENCIAENTREGA    VARCHAR2(6)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO            NUMCONVENIOCUSTODIA   NUMBER(10,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                   PROXNUMPAGTO   NUMBER(10,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                 NUMSEQCUSTODIA    NUMBER(5,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO              CODCLIENTENOBANCO   VARCHAR2(20)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                 CODCONTABILDNI   NUMBER(12,0)                                                                                                                                                           Descricao coluna CODCONTABILDNI            OPERACIONAL                        —
-PCBANCO                CODCONTABILCOBS   NUMBER(12,0)                                                                                                                                                          Descricao coluna CODCONTABILCOBS            OPERACIONAL                        —
-PCBANCO                CODCONTABILCHDV   NUMBER(12,0)                                                                                                                                                          Descricao coluna CODCONTABILCHDV            OPERACIONAL                        —
-PCBANCO                    GERARBOLETO    VARCHAR2(1)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO          AGENCIACORRESPONDENTE   VARCHAR2(10)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                  NUMCOLSVENDOR    NUMBER(6,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                NUMDIASPROTESTO    VARCHAR2(2)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO             NOSSONUMBCOPREIMPR   NUMBER(30,0)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                     ANOREMESSA    NUMBER(4,0)                                                                                                                               Campo para controle do ano de envio de remessa, utilizado.             OPERACIONAL                        —
-PCBANCO         BAIXATITULONAOACERTADO    VARCHAR2(1)                                                                                                                    Indica se baixará, via cobrança magnética, título ainda não acertado.             OPERACIONAL                        —
-PCBANCO              BAIXAJUROSMENORCM    VARCHAR2(1)                                                                                                                Indica que baixará, via cobrança magnética, título pago com juros a menor.            OPERACIONAL                        —
-PCBANCO           NAOBAIXAJUROSMENORCM    VARCHAR2(1)                                                                                                           Indica que não baixará, via cobrança magnética, título pago com juros a menor.             OPERACIONAL                        —
-PCBANCO          BAIXATITULOSDESCFINCM    VARCHAR2(1)                                                                                                                    Indica que baixará, via cobrança magnética, título pago com desconto.             OPERACIONAL                        —
-PCBANCO               VLTARIFABANCARIA    NUMBER(8,2)                                                                                                                                             Valor da tarifa bancária individual do banco.            OPERACIONAL                        —
-PCBANCO      USATARIFABANCARIAPORBANCO    VARCHAR2(1) [S] = Indica que o valor da tarifa bancária é individual para cada banco, parametrizado na rotina 524. [N] = Indica que o valor da tarifa bancário é único, parametrizado na rotina 132.             OPERACIONAL                        —
-PCBANCO                     CODCEDENTE   VARCHAR2(20)                                                                                                  Código do Cedente na emissão do Boleto Bancário. |Campo do tipo caracter, de tamanho 20.            OPERACIONAL                        —
-PCBANCO           NUMCODLAYOUTCUSTODIA    NUMBER(5,0)                                                                                                                                  Indica o código do layout da custódia usado pelo banco.             OPERACIONAL                        —
-PCBANCO                     CGCREMESSA   VARCHAR2(14)                                                                                                                                       Indica o CGC do cliente usado na remessa ao banco.             OPERACIONAL                        —
-PCBANCO             PROXNOSSONUMBCOECF   NUMBER(10,0)                                                   Numerador de nosso número de banco usado para as vendas ECF (PCAUX2075) na emissão de boleto bancário se usado servidor intermediário.             OPERACIONAL                        —
-PCBANCO                INCDUPJUROSDESD    VARCHAR2(1)                                                                          Parâmetro utilizada para o processo de não geração de títulos para o valor do juros pagos pelo cliente a menor.             OPERACIONAL                        —
-PCBANCO                 VALORGERAJUROS    NUMBER(6,2)                                                                              Determinar o valor máximo do juros que não será cobrado do cliente, quando o parâmetro INCDUPJUROSDESD ="S".            OPERACIONAL                        —
-PCBANCO                NOMEPREFREMESSA   VARCHAR2(10)                                                                                                                                                               Prefixo do arquivo remessa.            OPERACIONAL                        —
-PCBANCO          GERARCRECEBERCARTORIO    VARCHAR2(1)                                                                                                                                      Indica que gera contas a receber de custas cartório.            OPERACIONAL                        —
-PCBANCO              QTHORASMAXFECHACX    NUMBER(6,0)                                                                                                                             Indica a quantidade máxima de horas para fechamento de caixa.            OPERACIONAL                        —
-PCBANCO         UTILIZAFECHAMENTOCAIXA    VARCHAR2(1)                                                                                                                                                    Indica se utiliza fechamento de caixa.            OPERACIONAL                        —
-PCBANCO                      PERCMULTA    NUMBER(5,2)                                                                                                           Indica o percentual de multa a ser cobrado para operações de boletos agrupados.            OPERACIONAL                        —
-PCBANCO                    USABANCOSEC    VARCHAR2(1)                                                                                                                Campo utilizado para informar se a filial utiliza ou não banco secundário.            OPERACIONAL                        —
-PCBANCO                    CODBANCOSEC    NUMBER(4,0)                                                                                                               Campo utilizado para informar o banco secundário para impressão de boletas.            OPERACIONAL                        —
-PCBANCO                ACEITAPGTOMENOR    VARCHAR2(1)                                                                                                                                                  Indica se será aceito pagamento a menor.            OPERACIONAL                        —
-PCBANCO           GERARCREDCLIPAGMAIOR    VARCHAR2(1)                                                                                                                                                          Indica se gera credito cliente.             OPERACIONAL                        —
-PCBANCO        BAIXARSEMINFORMARFILIAL    VARCHAR2(1)                                                                                                Indica se para cobrança não registrada será possível baixar sem informar código da filial.            OPERACIONAL                        —
-PCBANCO      ACEITADEPOSITOVERBAFORNEC    VARCHAR2(1)                                                                                                                                            Indica se aceita deposito verba de fornecedor.            OPERACIONAL                        —
-PCBANCO                        POSICAO    VARCHAR2(2)                                                                                                                                              Indica banco aberto ou fechado para o caixa.            OPERACIONAL                        —
-PCBANCO                         VAREJO    VARCHAR2(1)                                                                                                                                              Indica se este banco é para o varejo ou não.            OPERACIONAL                        —
-PCBANCO                   CODFUNCCAIXA    NUMBER(6,0)                                                                                                                                                 Indica o código funcionário caixa aberto.            OPERACIONAL                        —
-PCBANCO                     DTABERTURA           DATE                                                                                                                                                          Indica a data abertura do caixa.            OPERACIONAL                        —
-PCBANCO              VALORMINENVIOPROT    NUMBER(6,2)                                                                                                                                    Indica o valor mínimo do título para envio à protesto.            OPERACIONAL                        —
-PCBANCO                 NUMCONVENIOCEF   VARCHAR2(20)                                                                                                              Indica o número do convênio para os clientes que utilizam o banco CEF - 240.            OPERACIONAL                        —
-PCBANCO               BLOQCREDCLIBAIXA    VARCHAR2(1)                                                                                                                                            Bloquear os créditos gerados pela rotina 1502.            OPERACIONAL                        —
-PCBANCO                  CODCONTDESPBC   NUMBER(10,0)                                                                                                                                      Código de conta para lançamento de despesa bancária.            OPERACIONAL                        —
-PCBANCO                    CODLAYOUTCM    NUMBER(8,0)                                                                                                                                             Código layout para utilização na rotina 1521.            OPERACIONAL                        —
-PCBANCO                       CODBACEN   VARCHAR2(20)                                                                                                                                                           Código da instituição bancária.            OPERACIONAL                        —
-PCBANCO           GERARRECEITAPAGMAIOR    VARCHAR2(1)                                                                                                                                                           Código da instituição bancária.            OPERACIONAL                        —
-PCBANCO                    DESCTARBANC    VARCHAR2(1)                                                                                                              Desconsiderar a tarifa bancária para baixa de títulos pagos até o vencimento            OPERACIONAL                        —
-PCBANCO          BAIXATITCOMDIFVALORES    VARCHAR2(1)                                                                                                                      Baixa títulos com diferenção de valores entre o arquivo e a PCPREST.            OPERACIONAL                        —
-PCBANCO            VLRMAXBAIXATITPAGAR   NUMBER(14,2)                                                                                                                                            Valor máximo para pagamento de contas a pagar.            OPERACIONAL                        —
-PCBANCO    GERADOISDVBANCOSAFRACORRESP    VARCHAR2(1)                                                                                                                                                            Gera 2 DVs para o Banco Safra.            OPERACIONAL                        —
-PCBANCO           CODEVENTOINTFOLHADEB    VARCHAR2(6)                                                                                                                                                    Código evento integração folha crédito            OPERACIONAL                        —
-PCBANCO          CODEVENTOINTFOLHACRED    VARCHAR2(6)                                                                                                                                                     Código evento integração folha débito            OPERACIONAL                        —
-PCBANCO          TIPOVALORPAGOBANRISUL    NUMBER(1,0)                                                                                                                                         Tipo da composição do valor pago para o Banrisul.            OPERACIONAL                        —
-PCBANCO                     GERAXMLNFE    VARCHAR2(1)                                                                                                                                                                            Gerar xml nfe.            OPERACIONAL                        —
-PCBANCO                   GERARCNAB444    VARCHAR2(1)                                                                                                                                                     Gerar aquivo remessa com 444 posições            OPERACIONAL                        —
-PCBANCO                 UTILIZABAIXACC    VARCHAR2(1)                                                                                                                                                        Se utiliza baixa de cartão ou não.            OPERACIONAL                        —
-PCBANCO                PERCDESCONTODIA    NUMBER(6,2)                                                                                                                              Percentual de desconto por dia de adiantamento de pagamento.            OPERACIONAL                        —
-PCBANCO               NUMCONVENIOPAGTO   VARCHAR2(20)                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO                   BANCORETORNO    NUMBER(4,0)                                                                                                                                                                          Banco de retorno            OPERACIONAL                        —
-PCBANCO  NAOBAIXAAPOSVENCSEMVALORMULTA    VARCHAR2(1)                                                                                                                         Não permitir baixa de título após o vencimento sem valor de multa            OPERACIONAL                        —
-PCBANCO                 CODLAYOUTCPREM         NUMBER                                                                                                                                                            Código layout cobrança remessa CHAVE ESTRANGEIRA (FK)                PCLAYOUTCOB
-PCBANCO                 CODLAYOUTCPRET         NUMBER                                                                                                                                                            Código layout cobrança retorno CHAVE ESTRANGEIRA (FK)                PCLAYOUTCOB
-PCBANCO   GERARNOSSONUMEROBASA7DIGITOS    VARCHAR2(1)                                                                                                                                                   Gerar nosso número Banco Basa 7 dígitos            OPERACIONAL                        —
-PCBANCO             NUMDIASBAIXATITULO    NUMBER(3,0)                                                                                                                Quantidade de dias para baixa de título (utilizado somente pelo banco 104)            OPERACIONAL                        —
-PCBANCO NOSSONUMBCO17DIGCOBCEFSIGCBREG    VARCHAR2(1)                                                                                                                       Nosso numero banco com 17 digitos para cobrança CEF SIGC registrada            OPERACIONAL                        —
-PCBANCO                  SOMADESPVPAGO    VARCHAR2(1)                                                                                                                                                  Somar despesas de cobrança ao valor pago            OPERACIONAL                        —
-PCBANCO               VALIDACODBANCOCM    VARCHAR2(1)                                                                                                                             Validar o código do banco na baixa dos títulos na rotina 1502            OPERACIONAL                        —
-PCBANCO    BAIXATITDESCONSIDERANDODESC    VARCHAR2(1)                                                                                                                             Desconsiderar desconto quando o título for pago integralmente            OPERACIONAL                        —
-PCBANCO                   VLRMAXIMODOC   NUMBER(18,6)                                                                                                                                                  Valor Máximo para transação entre bancos            OPERACIONAL                        —
-PCBANCO              CODLAYOUTCODBARRA   NUMBER(10,0)                                                                                                                                                               Código do Layout de boleto. CHAVE ESTRANGEIRA (FK)             PCLAYOUTBOLETO
-PCBANCO             CODLAYOUTRETORNOCR   NUMBER(10,0)                                                                                                                   Codigo do layout de geração do Arquivo de Retorno da Rotina 1531 e 1532            OPERACIONAL                        —
-PCBANCO           CONSIDERADESPCOBBANC    VARCHAR2(1)                                                                                                   Considerar despesa de cobrança bancária do arquivo de retorno no valor devido do título            OPERACIONAL                        —
-PCBANCO               CODPLANOCONTABIL   VARCHAR2(50)                                                                                                                                                       Código de plano de contas contábeis            OPERACIONAL                        —
-PCBANCO             EXTENSAOARQREMESSA   VARCHAR2(10)                                                                                                                                                     Extensão do arquivo de remessa gerado            OPERACIONAL                        —
-PCBANCO             CODCOBCESSAOACEITA    VARCHAR2(4)                                                                                                                                          Código da cobrança cessão de crédito a terceiros            OPERACIONAL                        —
-PCBANCO                    TXANOCESSAO   NUMBER(20,8)                                                                                                                                                            Taxa por ano cessão de crédito            OPERACIONAL                        —
-PCBANCO                CODLAYOUT600REM    NUMBER(4,0)                                                                                                                                                   Código layout cobrança remessa CNAB 600            OPERACIONAL                        —
-PCBANCO                     DTMXSALTER           DATE                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
-PCBANCO  USATARIFABANCARIABANCOBOLEPIX    VARCHAR2(1)                                                                                                          Define se a tarifa do boleto híbrido será específica por banco (S) ou geral (N).            OPERACIONAL                        —
-PCBANCO        VLTARIFABANCARIABOLEPIX    NUMBER(8,2)                                                                                                                               Valor da tarifa para todos os bancos, se não for por banco.            OPERACIONAL                        —
-PCBANCO              BAIXAMULTAMENORCM    VARCHAR2(1)                                                                                                                Indica que baixará, via cobrança magnética, título pago com multa a menor.            OPERACIONAL                        —
-PCBANCO          TRUNCACASACALCJURODIA    VARCHAR2(1)                                                                                                                                           Trunca em duas casas o cálculo dos juros diário            OPERACIONAL                        —
-PCBANCO                    NUMOPERACAO    NUMBER(7,0)                                                                                                                               Número da operação, usado no código de barras do banco ASA.            OPERACIONAL                        —
-PCBANCO                  CODCREDENCIAL    NUMBER(4,0)                                                                                                                                             Código da credencial de acesso a API do banco CHAVE ESTRANGEIRA (FK)               PCCREDENCIAL
-PCBANCO          CAMINHOARQUIVOREMESSA VARCHAR2(1000)                                                                                                         Caminho para gravação do arquivo txt de pagamentos que não são integrados por API            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODBANCO | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| NOME | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| AGENCIA | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| CONTA | VARCHAR2(15) | Descricao coluna CONTA | OPERACIONAL | — |
+| PROXNUMCH | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTABIL | NUMBER(12,0) | Descricao coluna CODCONTABIL | OPERACIONAL | — |
+| PROXNUMREMESSA | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCXBCO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PROXNOSSONUMBCO | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARTEIRA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMCONVENIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| FLUXOCX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONTAPAGMAGNETICO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMCARTEIRA3 | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PROXNUMCUSTODIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| FAIXAINI | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| FAIXAFIM | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCOB | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VARIACAO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NOMERTM | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| AGENCIAENTREGA | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| NUMCONVENIOCUSTODIA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PROXNUMPAGTO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQCUSTODIA | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| CODCLIENTENOBANCO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODCONTABILDNI | NUMBER(12,0) | Descricao coluna CODCONTABILDNI | OPERACIONAL | — |
+| CODCONTABILCOBS | NUMBER(12,0) | Descricao coluna CODCONTABILCOBS | OPERACIONAL | — |
+| CODCONTABILCHDV | NUMBER(12,0) | Descricao coluna CODCONTABILCHDV | OPERACIONAL | — |
+| GERARBOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGENCIACORRESPONDENTE | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| NUMCOLSVENDOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIASPROTESTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NOSSONUMBCOPREIMPR | NUMBER(30,0) | Sem descrição | OPERACIONAL | — |
+| ANOREMESSA | NUMBER(4,0) | Campo para controle do ano de envio de remessa, utilizado. | OPERACIONAL | — |
+| BAIXATITULONAOACERTADO | VARCHAR2(1) | Indica se baixará, via cobrança magnética, título ainda não acertado. | OPERACIONAL | — |
+| BAIXAJUROSMENORCM | VARCHAR2(1) | Indica que baixará, via cobrança magnética, título pago com juros a menor. | OPERACIONAL | — |
+| NAOBAIXAJUROSMENORCM | VARCHAR2(1) | Indica que não baixará, via cobrança magnética, título pago com juros a menor. | OPERACIONAL | — |
+| BAIXATITULOSDESCFINCM | VARCHAR2(1) | Indica que baixará, via cobrança magnética, título pago com desconto. | OPERACIONAL | — |
+| VLTARIFABANCARIA | NUMBER(8,2) | Valor da tarifa bancária individual do banco. | OPERACIONAL | — |
+| USATARIFABANCARIAPORBANCO | VARCHAR2(1) | [S] = Indica que o valor da tarifa bancária é individual para cada banco, parametrizado na rotina 524. [N] = Indica que o valor da tarifa bancário é único, parametrizado na rotina 132. | OPERACIONAL | — |
+| CODCEDENTE | VARCHAR2(20) | Código do Cedente na emissão do Boleto Bancário. \|Campo do tipo caracter, de tamanho 20. | OPERACIONAL | — |
+| NUMCODLAYOUTCUSTODIA | NUMBER(5,0) | Indica o código do layout da custódia usado pelo banco. | OPERACIONAL | — |
+| CGCREMESSA | VARCHAR2(14) | Indica o CGC do cliente usado na remessa ao banco. | OPERACIONAL | — |
+| PROXNOSSONUMBCOECF | NUMBER(10,0) | Numerador de nosso número de banco usado para as vendas ECF (PCAUX2075) na emissão de boleto bancário se usado servidor intermediário. | OPERACIONAL | — |
+| INCDUPJUROSDESD | VARCHAR2(1) | Parâmetro utilizada para o processo de não geração de títulos para o valor do juros pagos pelo cliente a menor. | OPERACIONAL | — |
+| VALORGERAJUROS | NUMBER(6,2) | Determinar o valor máximo do juros que não será cobrado do cliente, quando o parâmetro INCDUPJUROSDESD ="S". | OPERACIONAL | — |
+| NOMEPREFREMESSA | VARCHAR2(10) | Prefixo do arquivo remessa. | OPERACIONAL | — |
+| GERARCRECEBERCARTORIO | VARCHAR2(1) | Indica que gera contas a receber de custas cartório. | OPERACIONAL | — |
+| QTHORASMAXFECHACX | NUMBER(6,0) | Indica a quantidade máxima de horas para fechamento de caixa. | OPERACIONAL | — |
+| UTILIZAFECHAMENTOCAIXA | VARCHAR2(1) | Indica se utiliza fechamento de caixa. | OPERACIONAL | — |
+| PERCMULTA | NUMBER(5,2) | Indica o percentual de multa a ser cobrado para operações de boletos agrupados. | OPERACIONAL | — |
+| USABANCOSEC | VARCHAR2(1) | Campo utilizado para informar se a filial utiliza ou não banco secundário. | OPERACIONAL | — |
+| CODBANCOSEC | NUMBER(4,0) | Campo utilizado para informar o banco secundário para impressão de boletas. | OPERACIONAL | — |
+| ACEITAPGTOMENOR | VARCHAR2(1) | Indica se será aceito pagamento a menor. | OPERACIONAL | — |
+| GERARCREDCLIPAGMAIOR | VARCHAR2(1) | Indica se gera credito cliente. | OPERACIONAL | — |
+| BAIXARSEMINFORMARFILIAL | VARCHAR2(1) | Indica se para cobrança não registrada será possível baixar sem informar código da filial. | OPERACIONAL | — |
+| ACEITADEPOSITOVERBAFORNEC | VARCHAR2(1) | Indica se aceita deposito verba de fornecedor. | OPERACIONAL | — |
+| POSICAO | VARCHAR2(2) | Indica banco aberto ou fechado para o caixa. | OPERACIONAL | — |
+| VAREJO | VARCHAR2(1) | Indica se este banco é para o varejo ou não. | OPERACIONAL | — |
+| CODFUNCCAIXA | NUMBER(6,0) | Indica o código funcionário caixa aberto. | OPERACIONAL | — |
+| DTABERTURA | DATE | Indica a data abertura do caixa. | OPERACIONAL | — |
+| VALORMINENVIOPROT | NUMBER(6,2) | Indica o valor mínimo do título para envio à protesto. | OPERACIONAL | — |
+| NUMCONVENIOCEF | VARCHAR2(20) | Indica o número do convênio para os clientes que utilizam o banco CEF - 240. | OPERACIONAL | — |
+| BLOQCREDCLIBAIXA | VARCHAR2(1) | Bloquear os créditos gerados pela rotina 1502. | OPERACIONAL | — |
+| CODCONTDESPBC | NUMBER(10,0) | Código de conta para lançamento de despesa bancária. | OPERACIONAL | — |
+| CODLAYOUTCM | NUMBER(8,0) | Código layout para utilização na rotina 1521. | OPERACIONAL | — |
+| CODBACEN | VARCHAR2(20) | Código da instituição bancária. | OPERACIONAL | — |
+| GERARRECEITAPAGMAIOR | VARCHAR2(1) | Código da instituição bancária. | OPERACIONAL | — |
+| DESCTARBANC | VARCHAR2(1) | Desconsiderar a tarifa bancária para baixa de títulos pagos até o vencimento | OPERACIONAL | — |
+| BAIXATITCOMDIFVALORES | VARCHAR2(1) | Baixa títulos com diferenção de valores entre o arquivo e a PCPREST. | OPERACIONAL | — |
+| VLRMAXBAIXATITPAGAR | NUMBER(14,2) | Valor máximo para pagamento de contas a pagar. | OPERACIONAL | — |
+| GERADOISDVBANCOSAFRACORRESP | VARCHAR2(1) | Gera 2 DVs para o Banco Safra. | OPERACIONAL | — |
+| CODEVENTOINTFOLHADEB | VARCHAR2(6) | Código evento integração folha crédito | OPERACIONAL | — |
+| CODEVENTOINTFOLHACRED | VARCHAR2(6) | Código evento integração folha débito | OPERACIONAL | — |
+| TIPOVALORPAGOBANRISUL | NUMBER(1,0) | Tipo da composição do valor pago para o Banrisul. | OPERACIONAL | — |
+| GERAXMLNFE | VARCHAR2(1) | Gerar xml nfe. | OPERACIONAL | — |
+| GERARCNAB444 | VARCHAR2(1) | Gerar aquivo remessa com 444 posições | OPERACIONAL | — |
+| UTILIZABAIXACC | VARCHAR2(1) | Se utiliza baixa de cartão ou não. | OPERACIONAL | — |
+| PERCDESCONTODIA | NUMBER(6,2) | Percentual de desconto por dia de adiantamento de pagamento. | OPERACIONAL | — |
+| NUMCONVENIOPAGTO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| BANCORETORNO | NUMBER(4,0) | Banco de retorno | OPERACIONAL | — |
+| NAOBAIXAAPOSVENCSEMVALORMULTA | VARCHAR2(1) | Não permitir baixa de título após o vencimento sem valor de multa | OPERACIONAL | — |
+| CODLAYOUTCPREM | NUMBER | Código layout cobrança remessa | CHAVE ESTRANGEIRA (FK) | [PCLAYOUTCOB](PCLAYOUTCOB.md) |
+| CODLAYOUTCPRET | NUMBER | Código layout cobrança retorno | CHAVE ESTRANGEIRA (FK) | [PCLAYOUTCOB](PCLAYOUTCOB.md) |
+| GERARNOSSONUMEROBASA7DIGITOS | VARCHAR2(1) | Gerar nosso número Banco Basa 7 dígitos | OPERACIONAL | — |
+| NUMDIASBAIXATITULO | NUMBER(3,0) | Quantidade de dias para baixa de título (utilizado somente pelo banco 104) | OPERACIONAL | — |
+| NOSSONUMBCO17DIGCOBCEFSIGCBREG | VARCHAR2(1) | Nosso numero banco com 17 digitos para cobrança CEF SIGC registrada | OPERACIONAL | — |
+| SOMADESPVPAGO | VARCHAR2(1) | Somar despesas de cobrança ao valor pago | OPERACIONAL | — |
+| VALIDACODBANCOCM | VARCHAR2(1) | Validar o código do banco na baixa dos títulos na rotina 1502 | OPERACIONAL | — |
+| BAIXATITDESCONSIDERANDODESC | VARCHAR2(1) | Desconsiderar desconto quando o título for pago integralmente | OPERACIONAL | — |
+| VLRMAXIMODOC | NUMBER(18,6) | Valor Máximo para transação entre bancos | OPERACIONAL | — |
+| CODLAYOUTCODBARRA | NUMBER(10,0) | Código do Layout de boleto. | CHAVE ESTRANGEIRA (FK) | [PCLAYOUTBOLETO](PCLAYOUTBOLETO.md) |
+| CODLAYOUTRETORNOCR | NUMBER(10,0) | Codigo do layout de geração do Arquivo de Retorno da Rotina 1531 e 1532 | OPERACIONAL | — |
+| CONSIDERADESPCOBBANC | VARCHAR2(1) | Considerar despesa de cobrança bancária do arquivo de retorno no valor devido do título | OPERACIONAL | — |
+| CODPLANOCONTABIL | VARCHAR2(50) | Código de plano de contas contábeis | OPERACIONAL | — |
+| EXTENSAOARQREMESSA | VARCHAR2(10) | Extensão do arquivo de remessa gerado | OPERACIONAL | — |
+| CODCOBCESSAOACEITA | VARCHAR2(4) | Código da cobrança cessão de crédito a terceiros | OPERACIONAL | — |
+| TXANOCESSAO | NUMBER(20,8) | Taxa por ano cessão de crédito | OPERACIONAL | — |
+| CODLAYOUT600REM | NUMBER(4,0) | Código layout cobrança remessa CNAB 600 | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| USATARIFABANCARIABANCOBOLEPIX | VARCHAR2(1) | Define se a tarifa do boleto híbrido será específica por banco (S) ou geral (N). | OPERACIONAL | — |
+| VLTARIFABANCARIABOLEPIX | NUMBER(8,2) | Valor da tarifa para todos os bancos, se não for por banco. | OPERACIONAL | — |
+| BAIXAMULTAMENORCM | VARCHAR2(1) | Indica que baixará, via cobrança magnética, título pago com multa a menor. | OPERACIONAL | — |
+| TRUNCACASACALCJURODIA | VARCHAR2(1) | Trunca em duas casas o cálculo dos juros diário | OPERACIONAL | — |
+| NUMOPERACAO | NUMBER(7,0) | Número da operação, usado no código de barras do banco ASA. | OPERACIONAL | — |
+| CODCREDENCIAL | NUMBER(4,0) | Código da credencial de acesso a API do banco | CHAVE ESTRANGEIRA (FK) | [PCCREDENCIAL](PCCREDENCIAL.md) |
+| CAMINHOARQUIVOREMESSA | VARCHAR2(1000) | Caminho para gravação do arquivo txt de pagamentos que não são integrados por API | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

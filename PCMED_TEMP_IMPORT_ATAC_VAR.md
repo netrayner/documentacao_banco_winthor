@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                    Tabela           Coluna Tipo/Tamanho      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMED_TEMP_IMPORT_ATAC_VAR        CODPROD_O  NUMBER(6,0)    Código Produto Origem            OPERACIONAL                        —
-PCMED_TEMP_IMPORT_ATAC_VAR      CODFILIAL_D  VARCHAR2(2)    Código Filial Destino            OPERACIONAL                        —
-PCMED_TEMP_IMPORT_ATAC_VAR        CODPROD_D  NUMBER(6,0)   Código Produto Destino            OPERACIONAL                        —
-PCMED_TEMP_IMPORT_ATAC_VAR QTD_TRANSFERIR_D NUMBER(22,6) Qtde. Transferir Destino            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPROD_O | NUMBER(6,0) | Código Produto Origem | OPERACIONAL | — |
+| CODFILIAL_D | VARCHAR2(2) | Código Filial Destino | OPERACIONAL | — |
+| CODPROD_D | NUMBER(6,0) | Código Produto Destino | OPERACIONAL | — |
+| QTD_TRANSFERIR_D | NUMBER(22,6) | Qtde. Transferir Destino | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

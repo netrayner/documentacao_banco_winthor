@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela    Coluna Tipo/Tamanho               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLISTAFALTAI  NUMLISTA  NUMBER(6,0)        Numero da lista de compras    CHAVE PRIMÁRIA (PK)              PCLISTAFALTAC
-PCLISTAFALTAI CODFILIAL  VARCHAR2(2)                  Código da filial    CHAVE PRIMÁRIA (PK)                        —
-PCLISTAFALTAI   CODPROD  NUMBER(6,0)                 Código do produto    CHAVE PRIMÁRIA (PK)                        —
-PCLISTAFALTAI    NUMPED NUMBER(10,0)                  Número do pedido            OPERACIONAL                        —
-PCLISTAFALTAI    NUMSEQ  NUMBER(6,0) Número da sequencia de lançamento            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMLISTA | NUMBER(6,0) | Numero da lista de compras | CHAVE PRIMÁRIA (PK) | [PCLISTAFALTAC](PCLISTAFALTAC.md) |
+| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | — |
+| CODPROD | NUMBER(6,0) | Código do produto | CHAVE PRIMÁRIA (PK) | — |
+| NUMPED | NUMBER(10,0) | Número do pedido | OPERACIONAL | — |
+| NUMSEQ | NUMBER(6,0) | Número da sequencia de lançamento | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

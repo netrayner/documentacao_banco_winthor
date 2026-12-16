@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela      Coluna Tipo/Tamanho  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCARDAPIO CODCARDAPIO  NUMBER(6,0)      Codigo Cardapio    CHAVE PRIMÁRIA (PK)                        —
-PCCARDAPIO   DESCRICAO VARCHAR2(60) Descição do Cardapio            OPERACIONAL                        —
-PCCARDAPIO   CODFILIAL  VARCHAR2(2)        Codigo Filial CHAVE ESTRANGEIRA (FK)                   PCFILIAL
-PCCARDAPIO       ATIVO  VARCHAR2(1)                Ativo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCARDAPIO | NUMBER(6,0) | Codigo Cardapio | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(60) | Descição do Cardapio | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Codigo Filial | CHAVE ESTRANGEIRA (FK) | [PCFILIAL](PCFILIAL.md) |
+| ATIVO | VARCHAR2(1) | Ativo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

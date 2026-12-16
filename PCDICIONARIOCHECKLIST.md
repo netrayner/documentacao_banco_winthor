@@ -2,17 +2,18 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela        Coluna  Tipo/Tamanho                                          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDICIONARIOCHECKLIST  CODCHECKLIST   NUMBER(6,0)                                          Código do checklist    CHAVE PRIMÁRIA (PK)                        —
-PCDICIONARIOCHECKLIST    NOMEOBJETO VARCHAR2(100)                         Nome da tabela relacionada ao rótulo    CHAVE PRIMÁRIA (PK)                        —
-PCDICIONARIOCHECKLIST     SEQUENCIA   NUMBER(6,0)                           Sequência de execução do checklist            OPERACIONAL                        —
-PCDICIONARIOCHECKLIST        TITULO VARCHAR2(150)                                          Título do checklist            OPERACIONAL                        —
-PCDICIONARIOCHECKLIST  CODROTINACAD   NUMBER(4,0) Código da rotina de necessário para complementar o checklist            OPERACIONAL                        —
-PCDICIONARIOCHECKLIST PROCESSAMENTO   VARCHAR2(1)                   Informar se o checklist e de processamento            OPERACIONAL                        —
-PCDICIONARIOCHECKLIST         ATIVO   VARCHAR2(1)                           Informar se o checklist esta ativo            OPERACIONAL                        —
-PCDICIONARIOCHECKLIST  SQLVALIDACAO          CLOB                                          Script de validação            OPERACIONAL                        —
-PCDICIONARIOCHECKLIST    SQLGERACAO          CLOB                              Script de geração de informação            OPERACIONAL                        —
-PCDICIONARIOCHECKLIST    DTCADASTRO          DATE                                Data de cadastro do checklist            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCHECKLIST | NUMBER(6,0) | Código do checklist | CHAVE PRIMÁRIA (PK) | — |
+| NOMEOBJETO | VARCHAR2(100) | Nome da tabela relacionada ao rótulo | CHAVE PRIMÁRIA (PK) | — |
+| SEQUENCIA | NUMBER(6,0) | Sequência de execução do checklist | OPERACIONAL | — |
+| TITULO | VARCHAR2(150) | Título do checklist | OPERACIONAL | — |
+| CODROTINACAD | NUMBER(4,0) | Código da rotina de necessário para complementar o checklist | OPERACIONAL | — |
+| PROCESSAMENTO | VARCHAR2(1) | Informar se o checklist e de processamento | OPERACIONAL | — |
+| ATIVO | VARCHAR2(1) | Informar se o checklist esta ativo | OPERACIONAL | — |
+| SQLVALIDACAO | CLOB | Script de validação | OPERACIONAL | — |
+| SQLGERACAO | CLOB | Script de geração de informação | OPERACIONAL | — |
+| DTCADASTRO | DATE | Data de cadastro do checklist | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

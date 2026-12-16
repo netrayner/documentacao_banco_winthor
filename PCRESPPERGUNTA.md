@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela               Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCRESPPERGUNTA          CODPESQUISA  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCRESPPERGUNTA             PERGUNTA  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCRESPPERGUNTA      CODRESPPERGUNTA  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCRESPPERGUNTA                TEXTO VARCHAR2(32)                 Sem descrição            OPERACIONAL                        —
-PCRESPPERGUNTA            ENCADEADA  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCRESPPERGUNTA CODPERGUNTAENCADEADA  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPESQUISA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERGUNTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODRESPPERGUNTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TEXTO | VARCHAR2(32) | Sem descrição | OPERACIONAL | — |
+| ENCADEADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPERGUNTAENCADEADA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

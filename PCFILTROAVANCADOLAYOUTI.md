@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela    Coluna Tipo/Tamanho    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFILTROAVANCADOLAYOUTI CODLAYOUT  NUMBER(4,0)       Código do Layout    CHAVE PRIMÁRIA (PK)                        —
-PCFILTROAVANCADOLAYOUTI CODCONFIG  NUMBER(4,0) Código da configuração    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODLAYOUT | NUMBER(4,0) | Código do Layout | CHAVE PRIMÁRIA (PK) | — |
+| CODCONFIG | NUMBER(4,0) | Código da configuração | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

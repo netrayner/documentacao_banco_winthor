@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela      Coluna  Tipo/Tamanho          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCWTASNAPSHOTSTATE  SNAPSHOTID  NUMBER(12,0) Identificador da Atualização CHAVE ESTRANGEIRA (FK)              PCWTASNAPSHOT
-PCWTASNAPSHOTSTATE        NOME  VARCHAR2(40)               Nome do Pacote            OPERACIONAL                        —
-PCWTASNAPSHOTSTATE      VERSAO  VARCHAR2(20)             Versão do Pacote            OPERACIONAL                        —
-PCWTASNAPSHOTSTATE REPOSITORIO VARCHAR2(255)        Repositório do Pacote            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| SNAPSHOTID | NUMBER(12,0) | Identificador da Atualização | CHAVE ESTRANGEIRA (FK) | [PCWTASNAPSHOT](PCWTASNAPSHOT.md) |
+| NOME | VARCHAR2(40) | Nome do Pacote | OPERACIONAL | — |
+| VERSAO | VARCHAR2(20) | Versão do Pacote | OPERACIONAL | — |
+| REPOSITORIO | VARCHAR2(255) | Repositório do Pacote | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

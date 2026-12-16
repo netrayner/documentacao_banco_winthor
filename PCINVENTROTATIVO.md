@@ -2,28 +2,29 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela           Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINVENTROTATIVO         DEPOSITO  NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO              RUA  NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO           PREDIO  NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO            NIVEL  NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO             APTO  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO             DATA         DATE                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO              QT1 NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO              QT2 NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO              QT3 NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO        NUMINVENT  NUMBER(8,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCINVENTROTATIVO        CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO         CODPROD1  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO         CODPROD2  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO         CODPROD3  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO CODFUNCDIGITADOR  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO  CODFUNCCONTADOR  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO           DTVAL1         DATE                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO           DTVAL2         DATE                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO           DTVAL3         DATE                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO          CODPROD  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCINVENTROTATIVO           NUMSEQ  NUMBER(6,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DEPOSITO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| RUA | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| PREDIO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NIVEL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| APTO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| QT1 | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| QT2 | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| QT3 | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| NUMINVENT | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODPROD1 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD3 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCDIGITADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONTADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTVAL1 | DATE | Sem descrição | OPERACIONAL | — |
+| DTVAL2 | DATE | Sem descrição | OPERACIONAL | — |
+| DTVAL3 | DATE | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQ | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

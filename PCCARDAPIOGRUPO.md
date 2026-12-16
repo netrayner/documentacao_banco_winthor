@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela    Coluna Tipo/Tamanho   Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCARDAPIOGRUPO  CODGRUPO  NUMBER(6,0)          Codigo Grupo    CHAVE PRIMÁRIA (PK)                        —
-PCCARDAPIOGRUPO DESCRICAO VARCHAR2(60)     Descição do Grupo            OPERACIONAL                        —
-PCCARDAPIOGRUPO       COR VARCHAR2(15)          Cor do Grupo            OPERACIONAL                        —
-PCCARDAPIOGRUPO     ORDEM  NUMBER(4,0) Ordem de apresentacao            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODGRUPO | NUMBER(6,0) | Codigo Grupo | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(60) | Descição do Grupo | OPERACIONAL | — |
+| COR | VARCHAR2(15) | Cor do Grupo | OPERACIONAL | — |
+| ORDEM | NUMBER(4,0) | Ordem de apresentacao | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

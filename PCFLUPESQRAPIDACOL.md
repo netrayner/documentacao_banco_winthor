@@ -2,15 +2,16 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela              Coluna  Tipo/Tamanho                             Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFLUPESQRAPIDACOL       CODPESQRAPIDA  VARCHAR2(25)                              Código da pesquisa    CHAVE PRIMÁRIA (PK)            PCFLUPESQRAPIDA
-PCFLUPESQRAPIDACOL                NOME VARCHAR2(130)                                  Nome da coluna    CHAVE PRIMÁRIA (PK)                        —
-PCFLUPESQRAPIDACOL               LABEL VARCHAR2(130)                 Tag/classificador para a coluna            OPERACIONAL                        —
-PCFLUPESQRAPIDACOL         ALINHAMENTO   VARCHAR2(7)                     Tipo de alinhamento na tela            OPERACIONAL                        —
-PCFLUPESQRAPIDACOL           ORDENAVEL   VARCHAR2(5) Indica se o campo pode ser usado para ordenação            OPERACIONAL                        —
-PCFLUPESQRAPIDACOL           ESCONDIDO   VARCHAR2(5)                   Indica se o campo é invisível            OPERACIONAL                        —
-PCFLUPESQRAPIDACOL   COMPRIMENTO_MEDIO   NUMBER(5,0)         Comprimento para slots de tamanho médio            OPERACIONAL                        —
-PCFLUPESQRAPIDACOL COMPRIMENTO_PEQUENO   NUMBER(5,0)       Comprimento para slots de tamanho pequeno            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPESQRAPIDA | VARCHAR2(25) | Código da pesquisa | CHAVE PRIMÁRIA (PK) | [PCFLUPESQRAPIDA](PCFLUPESQRAPIDA.md) |
+| NOME | VARCHAR2(130) | Nome da coluna | CHAVE PRIMÁRIA (PK) | — |
+| LABEL | VARCHAR2(130) | Tag/classificador para a coluna | OPERACIONAL | — |
+| ALINHAMENTO | VARCHAR2(7) | Tipo de alinhamento na tela | OPERACIONAL | — |
+| ORDENAVEL | VARCHAR2(5) | Indica se o campo pode ser usado para ordenação | OPERACIONAL | — |
+| ESCONDIDO | VARCHAR2(5) | Indica se o campo é invisível | OPERACIONAL | — |
+| COMPRIMENTO_MEDIO | NUMBER(5,0) | Comprimento para slots de tamanho médio | OPERACIONAL | — |
+| COMPRIMENTO_PEQUENO | NUMBER(5,0) | Comprimento para slots de tamanho pequeno | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

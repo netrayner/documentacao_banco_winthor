@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela    Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFILIALCTEESTADO    CODCTE NUMBER(10,0)       Código do CTE    CHAVE PRIMÁRIA (PK)                        —
-PCFILIALCTEESTADO    NUMCTE NUMBER(10,0)  Próximo número CTE            OPERACIONAL                        —
-PCFILIALCTEESTADO  SERIECTE  VARCHAR2(3)           Série CTE            OPERACIONAL                        —
-PCFILIALCTEESTADO CODFILIAL  VARCHAR2(2)    Código da filial CHAVE ESTRANGEIRA (FK)                   PCFILIAL
-PCFILIALCTEESTADO        UF  VARCHAR2(2)       Estado da CTE CHAVE ESTRANGEIRA (FK)                   PCESTADO
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCTE | NUMBER(10,0) | Código do CTE | CHAVE PRIMÁRIA (PK) | — |
+| NUMCTE | NUMBER(10,0) | Próximo número CTE | OPERACIONAL | — |
+| SERIECTE | VARCHAR2(3) | Série CTE | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE ESTRANGEIRA (FK) | [PCFILIAL](PCFILIAL.md) |
+| UF | VARCHAR2(2) | Estado da CTE | CHAVE ESTRANGEIRA (FK) | [PCESTADO](PCESTADO.md) |
 
 ---
 *Documentação gerada automaticamente.*

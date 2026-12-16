@@ -2,16 +2,17 @@
 
 ### Estrutura de Colunas e Restrições
 
- Tabela    Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGFV      DATA          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGFV    NUMPED  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGFV NUMPEDRCA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGFV NUMPEDCLI  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCLOGFV    STATUS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGFV    MOTIVO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOGFV   ARQUIVO  VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCLOGFV    CODCLI   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGFV NUMPEDWEB  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDRCA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDCLI | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MOTIVO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ARQUIVO | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDWEB | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

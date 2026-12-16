@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela    Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCIAP_ORIGMERCTRIB    CODIGO   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCCIAP_ORIGMERCTRIB DESCRICAO VARCHAR2(250)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(250) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

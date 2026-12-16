@@ -2,17 +2,18 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela            Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGSINTEGRA       DATAGERACAO         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA        DATAINICIO         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA           DATAFIM         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA              HORA  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA            MINUTO  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA         CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA    CODFUNCGERACAO  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA VALIDACAO_GERACAO  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA           QTERROS  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGSINTEGRA    QTADVERTENCIAS  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DATAGERACAO | DATE | Sem descrição | OPERACIONAL | — |
+| DATAINICIO | DATE | Sem descrição | OPERACIONAL | — |
+| DATAFIM | DATE | Sem descrição | OPERACIONAL | — |
+| HORA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCGERACAO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VALIDACAO_GERACAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| QTERROS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| QTADVERTENCIAS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

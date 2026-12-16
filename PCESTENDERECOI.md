@@ -2,18 +2,19 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela       Coluna Tipo/Tamanho               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCESTENDERECOI    CODROTINA  NUMBER(6,0)                  Código da rotina            OPERACIONAL                        —
-PCESTENDERECOI       CODUMA NUMBER(16,0)                     Código U.M.A.            OPERACIONAL                        —
-PCESTENDERECOI    DTENTRADA         DATE                   Data de entrada            OPERACIONAL                        —
-PCESTENDERECOI      CODPROD NUMBER(16,0)                 Código do produto    CHAVE PRIMÁRIA (PK)                        —
-PCESTENDERECOI  CODENDERECO NUMBER(16,0)                Código do endereço    CHAVE PRIMÁRIA (PK)                        —
-PCESTENDERECOI      NUMLOTE VARCHAR2(20)                    Número do lote    CHAVE PRIMÁRIA (PK)                        —
-PCESTENDERECOI        DTVAL         DATE                  Data de validade    CHAVE PRIMÁRIA (PK)                        —
-PCESTENDERECOI           QT NUMBER(20,8)                        Quantidade            OPERACIONAL                        —
-PCESTENDERECOI CODROTINAALT  NUMBER(6,0)     Código da rotina de alteração            OPERACIONAL                        —
-PCESTENDERECOI        DTALT         DATE                 Data de alteração            OPERACIONAL                        —
-PCESTENDERECOI   CODFUNCALT  NUMBER(8,0) Código do funcionário que alterou            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODROTINA | NUMBER(6,0) | Código da rotina | OPERACIONAL | — |
+| CODUMA | NUMBER(16,0) | Código U.M.A. | OPERACIONAL | — |
+| DTENTRADA | DATE | Data de entrada | OPERACIONAL | — |
+| CODPROD | NUMBER(16,0) | Código do produto | CHAVE PRIMÁRIA (PK) | — |
+| CODENDERECO | NUMBER(16,0) | Código do endereço | CHAVE PRIMÁRIA (PK) | — |
+| NUMLOTE | VARCHAR2(20) | Número do lote | CHAVE PRIMÁRIA (PK) | — |
+| DTVAL | DATE | Data de validade | CHAVE PRIMÁRIA (PK) | — |
+| QT | NUMBER(20,8) | Quantidade | OPERACIONAL | — |
+| CODROTINAALT | NUMBER(6,0) | Código da rotina de alteração | OPERACIONAL | — |
+| DTALT | DATE | Data de alteração | OPERACIONAL | — |
+| CODFUNCALT | NUMBER(8,0) | Código do funcionário que alterou | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

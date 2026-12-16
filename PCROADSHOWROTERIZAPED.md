@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela         Coluna Tipo/Tamanho                            Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCROADSHOWROTERIZAPED     IDROMANEIO NUMBER(10,0) Identificador do Romaneio Gerado para RoadShow            OPERACIONAL                        —
-PCROADSHOWROTERIZAPED         NUMPED NUMBER(10,0)                    Número do Pedido Reterizado            OPERACIONAL                        —
-PCROADSHOWROTERIZAPED NUMPEDROADSHOW VARCHAR2(20)           Número do Pedido + Código do Cliente            OPERACIONAL                        —
-PCROADSHOWROTERIZAPED        POSICAO  VARCHAR2(1)               Posição do Pedido na Roterização            OPERACIONAL                        —
-PCROADSHOWROTERIZAPED          DTMOV         DATE                           Data da Movimentação            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| IDROMANEIO | NUMBER(10,0) | Identificador do Romaneio Gerado para RoadShow | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Número do Pedido Reterizado | OPERACIONAL | — |
+| NUMPEDROADSHOW | VARCHAR2(20) | Número do Pedido + Código do Cliente | OPERACIONAL | — |
+| POSICAO | VARCHAR2(1) | Posição do Pedido na Roterização | OPERACIONAL | — |
+| DTMOV | DATE | Data da Movimentação | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela            Coluna Tipo/Tamanho                    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDEPARATRIBUTACAOC5        SEQCENARIO NUMBER(11,0)          Campo sequencial dos cenarios    CHAVE PRIMÁRIA (PK)                        —
-PCDEPARATRIBUTACAOC5 CODIGO_TRIBUTACAO NUMBER(10,0) Código referente a tabela PCTRIBUTACAO    CHAVE PRIMÁRIA (PK)                        —
-PCDEPARATRIBUTACAOC5      TIPO_IMPOSTO  VARCHAR2(3)          Tipo do imposto CBS,IBS ou IS            OPERACIONAL                        —
-PCDEPARATRIBUTACAOC5             ATIVO  VARCHAR2(1)    Indica se a linha esta ativa ou não            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| SEQCENARIO | NUMBER(11,0) | Campo sequencial dos cenarios | CHAVE PRIMÁRIA (PK) | — |
+| CODIGO_TRIBUTACAO | NUMBER(10,0) | Código referente a tabela PCTRIBUTACAO | CHAVE PRIMÁRIA (PK) | — |
+| TIPO_IMPOSTO | VARCHAR2(3) | Tipo do imposto CBS,IBS ou IS | OPERACIONAL | — |
+| ATIVO | VARCHAR2(1) | Indica se a linha esta ativa ou não | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

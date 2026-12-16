@@ -2,199 +2,200 @@
 
 ### Estrutura de Colunas e Restrições
 
- Tabela                      Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEST52                   CODFILIAL   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCEST52                     CODPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                       QTEST  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52                      ESTMIN  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    DTULTENT          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                  DTULTSAIDA          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                   QTVENDMES  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTVENDMES1  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTVENDMES2  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTVENDMES3  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTPERDADIA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTPERDAMES  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   VLVENDMES  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   QTVENDDIA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   VLVENDDIA  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    QTPEDIDA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52              VLCUSTODIAREAL  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52              VLCUSTOMESREAL  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLCUSTODIAFIN  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLCUSTOMESFIN  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    QTESTANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   PCUSTOANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    QTRESERV  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    QTULTENT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 CUSTOULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    QTESTGER  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    QTENTDIA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    QTENTMES  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLVENDDIAREAL  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLVENDMESREAL  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   CUSTOCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTBLOQUEADA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  FIMESTOQUE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   QTINDENIZ  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTULTINVENT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52              QTVENDAPERDIDA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   CUSTOREAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    CUSTOFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    CUSTOREP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 VALORULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                QTBLOQTRANSF  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTPENDENTE  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                QTVENDSEMANA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52               QTVENDSEMANA1  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52               QTVENDSEMANA2  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52               QTVENDSEMANA3  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   QTGIRODIA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52           PERCEVOLUCAOVENDA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52                VLVENDMESANT  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52            VLCUSTOMESFINANT  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52           VLCUSTOMESREALANT  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52               NUMNOTAULTENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52               PCOMPRAULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  VLSTULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                      MODULO   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                         RUA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                        APTO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 DTULTINVENT          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                  CUSTODOLAR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52              CUSTOULTENTMED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52              VALORULTENTMED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTRESERVMED  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                QTREQUISICAO  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52              CUSTOREALSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52              DTULTPEDCOMPRA          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52           CUSTOULTPEDCOMPRA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52              CUSTOULTENTFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52               DTULTDESDOBRA          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                    CORREDOR   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                      QTLOJA  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52                     BASEBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                       STBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52          CUSTOPROXIMACOMPRA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52           NUMTRANSENTULTENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52              CUSTOULTENTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52           MOTIVOBLOQESTOQUE  VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    CODDEVOL   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTDEVOLMES  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTDEVOLMES1  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTDEVOLMES2  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTDEVOLMES3  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                      ESTMAX  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52           VLULTENTCONTSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52              CUSTOULTENTLIQ  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                CUSTOREALLIQ  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    MODULOCX   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                       RUACX   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                      APTOCX   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    DTULTFAT          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                VLULTPCOMPRA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    ESTIDEAL  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52            DTULTALTERSRVPRC          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                DTPRIMCOMPRA          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                CUSTONFSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52              BASEICMSULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52             CUSTOULTENTCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QTTRANSITO  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLSTULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52           VLSTGUIAULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52             CUSTONFSEMSTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52   CUSTONFSEMSTGUIAULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                IVAULTENTTAB   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52          ALIQICMS1ULTENTTAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52          ALIQICMS2ULTENTTAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52         REDBASEIVAULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52 PERCICMSFRETEFOBSTULTENTTAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52      VLFRETECONHECULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52    PERCALIQEXTGUIAULTENTTAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52              VLSTGUIAULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52      CUSTONFSEMSTGUIAULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   IVAULTENT   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52             ALIQICMS1ULTENT  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52             ALIQICMS2ULTENT  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52            REDBASEIVAULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52    PERCICMSFRETEFOBSTULTENT  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52         VLFRETECONHECULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52       PERCALIQEXTGUIAULTENT  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52           BASEICMSULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52             DTALTERACAO1107          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52             DTEMISSAOULTENT          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                  ROTINALANC  VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCEST52           PERCMVAORIGULTENT  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52              PERCMVAORIGTAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  ASSINATURA VARCHAR2(255)                 Sem descrição            OPERACIONAL                        —
-PCEST52          QTESTORNOPRODUZDIA  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52          QTESTORNOPRODUZMES  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52              QTPRODUZIDADIA  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52              QTPRODUZIDAMES  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 CUSTOFORNEC  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52             QTGIROCURVATURA  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52          QTGIROCURVATURAANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCEST52                QTFRENTELOJA  NUMBER(22,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                      NUMFCI  VARCHAR2(36)                 Sem descrição            OPERACIONAL                        —
-PCEST52             VLPARCELAIMPFCI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52          PERCCONTEUDOIMPFCI   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52             VLIMPORTACAOFCI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52            CUSTOFORNECSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52     CUSTOPROXIMACOMPRASEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52               CUSTOFINSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52         CUSTOULTENTFINSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52            CUSTOULTENTSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52      CUSTOULTPEDCOMPRASEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52               BASEIPIULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 VLIPIULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52               PERCIPIULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52              QTTRANSITOTV13  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52                     CODCEST   VARCHAR2(7)                 Sem descrição            OPERACIONAL                        —
-PCEST52               IDENTIFICADOR  NUMBER(16,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52         TEMESTOQUEECOMMERCE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTINDUSTRIA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52          VLFCPICMSULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52            VLFCPSTULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52        VLBASEFCPSTULTENTTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                VLBCFCPSTRET  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 PERFCPSTRET  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  VLFCPSTRET  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52             PERCREDBASEEFET   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  VLBASEEFET  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                PERCICMSEFET   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  VLICMSEFET  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52            NUMTRANSULTENTET  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52            NUMTRANSULTENTED  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   ALIQICMS1  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52            NUMTRANSULTENTST  NUMBER(16,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  ESTBONIFIC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   VLICMSBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 BASEICMSBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                   TIPOCURVA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCEST52                       CURVA VARCHAR2(250)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    SUBCURVA VARCHAR2(250)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  FREQUENCIA VARCHAR2(250)                 Sem descrição            OPERACIONAL                        —
-PCEST52        NUMTRANSENTULTENTBNF  NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCEST52                VLVENDMESMED  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLVENDMESMED3  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLVENDMESMED2  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52               VLVENDMESMED1  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 QTCROSSDOCK  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52         QTESTOQUEEMTERCEIRO  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52         QTESTOQUEDETERCEIRO  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52              QTTRANSITOTV10  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCEST52              DTHORAULTSAIDA          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52            DTHORAULTALTDISP          DATE                 Sem descrição            OPERACIONAL                        —
-PCEST52                  QBCMONORET NUMBER(21,10)                 Sem descrição            OPERACIONAL                        —
-PCEST52                ADREMICMSRET   NUMBER(7,4)                 Sem descrição            OPERACIONAL                        —
-PCEST52                VICMSMONORET NUMBER(23,10)                 Sem descrição            OPERACIONAL                        —
-PCEST52           CUSTOULTENTFISCAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                 CUSTOFISCAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52         VLIPISUSPENSOULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52          VLIISUSPENSOULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                  PLIQULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCEST52                      NUMERO   NUMBER(9,2)                 Sem descrição            OPERACIONAL                        —
-PCEST52                    NUMEROCX   NUMBER(9,2)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QTEST | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| ESTMIN | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| DTULTENT | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| QTVENDMES | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDMES1 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDMES2 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDMES3 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTPERDADIA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTPERDAMES | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLVENDMES | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| QTVENDDIA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLVENDDIA | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| QTPEDIDA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLCUSTODIAREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOMESREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTODIAFIN | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOMESFIN | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| QTESTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| PCUSTOANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTRESERV | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTULTENT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTESTGER | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTENTDIA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTENTMES | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLVENDDIAREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLVENDMESREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CUSTOCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTBLOQUEADA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| FIMESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTINDENIZ | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| QTULTINVENT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDAPERDIDA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CUSTOREAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTBLOQTRANSF | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTPENDENTE | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDSEMANA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDSEMANA1 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDSEMANA2 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTVENDSEMANA3 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTGIRODIA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| PERCEVOLUCAOVENDA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLVENDMESANT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOMESFINANT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOMESREALANT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NUMNOTAULTENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PCOMPRAULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLSTULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| MODULO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| RUA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| APTO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTULTINVENT | DATE | Sem descrição | OPERACIONAL | — |
+| CUSTODOLAR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTRESERVMED | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTREQUISICAO | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTULTPEDCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
+| CUSTOULTPEDCOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTULTDESDOBRA | DATE | Sem descrição | OPERACIONAL | — |
+| CORREDOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QTLOJA | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| BASEBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOPROXIMACOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTULTENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| MOTIVOBLOQESTOQUE | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| CODDEVOL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QTDEVOLMES | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTDEVOLMES1 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTDEVOLMES2 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTDEVOLMES3 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| ESTMAX | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLULTENTCONTSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTLIQ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALLIQ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| MODULOCX | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| RUACX | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| APTOCX | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTULTFAT | DATE | Sem descrição | OPERACIONAL | — |
+| VLULTPCOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ESTIDEAL | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERSRVPRC | DATE | Sem descrição | OPERACIONAL | — |
+| DTPRIMCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
+| CUSTONFSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICMSULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTTRANSITO | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| VLSTULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLSTGUIAULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTONFSEMSTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTONFSEMSTGUIAULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| IVAULTENTTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1ULTENTTAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2ULTENTTAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| REDBASEIVAULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICMSFRETEFOBSTULTENTTAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLFRETECONHECULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXTGUIAULTENTTAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLSTGUIAULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTONFSEMSTGUIAULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| IVAULTENT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1ULTENT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2ULTENT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| REDBASEIVAULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICMSFRETEFOBSTULTENT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLFRETECONHECULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXTGUIAULTENT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| BASEICMSULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTALTERACAO1107 | DATE | Sem descrição | OPERACIONAL | — |
+| DTEMISSAOULTENT | DATE | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| PERCMVAORIGULTENT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCMVAORIGTAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(255) | Sem descrição | OPERACIONAL | — |
+| QTESTORNOPRODUZDIA | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTESTORNOPRODUZMES | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTPRODUZIDADIA | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTPRODUZIDAMES | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| CUSTOFORNEC | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| QTGIROCURVATURA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTGIROCURVATURAANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTFRENTELOJA | NUMBER(22,6) | Sem descrição | OPERACIONAL | — |
+| NUMFCI | VARCHAR2(36) | Sem descrição | OPERACIONAL | — |
+| VLPARCELAIMPFCI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCONTEUDOIMPFCI | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| VLIMPORTACAOFCI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOFORNECSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOPROXIMACOMPRASEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOFINSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFINSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTPEDCOMPRASEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEIPIULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPIULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIPIULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTTRANSITOTV13 | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| CODCEST | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
+| IDENTIFICADOR | NUMBER(16,0) | Sem descrição | OPERACIONAL | — |
+| TEMESTOQUEECOMMERCE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTINDUSTRIA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| VLFCPICMSULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFCPSTULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLBASEFCPSTULTENTTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLBCFCPSTRET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERFCPSTRET | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLFCPSTRET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCREDBASEEFET | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLBASEEFET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICMSEFET | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLICMSEFET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSULTENTET | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSULTENTED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSULTENTST | NUMBER(16,0) | Sem descrição | OPERACIONAL | — |
+| ESTBONIFIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOCURVA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CURVA | VARCHAR2(250) | Sem descrição | OPERACIONAL | — |
+| SUBCURVA | VARCHAR2(250) | Sem descrição | OPERACIONAL | — |
+| FREQUENCIA | VARCHAR2(250) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTULTENTBNF | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| VLVENDMESMED | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLVENDMESMED3 | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLVENDMESMED2 | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLVENDMESMED1 | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| QTCROSSDOCK | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTESTOQUEEMTERCEIRO | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTESTOQUEDETERCEIRO | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTTRANSITOTV10 | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| DTHORAULTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| DTHORAULTALTDISP | DATE | Sem descrição | OPERACIONAL | — |
+| QBCMONORET | NUMBER(21,10) | Sem descrição | OPERACIONAL | — |
+| ADREMICMSRET | NUMBER(7,4) | Sem descrição | OPERACIONAL | — |
+| VICMSMONORET | NUMBER(23,10) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFISCAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOFISCAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPISUSPENSOULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIISUSPENSOULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PLIQULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMERO | NUMBER(9,2) | Sem descrição | OPERACIONAL | — |
+| NUMEROCX | NUMBER(9,2) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

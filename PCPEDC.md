@@ -2,528 +2,529 @@
 
 ### Estrutura de Colunas e Restrições
 
-Tabela                       Coluna   Tipo/Tamanho                                                                                                                                     Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPEDC                       NUMPED   NUMBER(10,0)                                                                                                                                                     Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCPEDC                         DATA           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      VLTOTAL   NUMBER(16,3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       CODCLI    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      CODUSUR    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    DTENTREGA           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     VLTABELA   NUMBER(16,3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    CODFILIAL    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   VLDESCONTO   NUMBER(16,3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    TIPOVENDA    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                          OBS   VARCHAR2(25)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  VLCUSTOREAL   NUMBER(14,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   VLCUSTOFIN   NUMBER(14,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      VLFRETE   NUMBER(16,3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 VLOUTRASDESP   NUMBER(16,3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      TOTPESO   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    TOTVOLUME   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     CODPRACA    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     NUMITENS    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  CODEMITENTE    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     DTCANCEL           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      POSICAO    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      VLATEND   NUMBER(16,3)                                                                                                                               Valor atendido do pedido.            OPERACIONAL                        —
-PCPEDC                     OPERACAO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       NUMCAR    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       CODCOB    VARCHAR2(4)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                         HORA    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       MINUTO    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMSEQENTREGA   NUMBER(20,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 CUSTOENTREGA   NUMBER(14,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                CODSUPERVISOR    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     CAMPANHA    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMPEDCLI   VARCHAR2(15)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    CONDVENDA    NUMBER(5,0)                                                                                                                            Indica a condição de venda.             OPERACIONAL                        —
-PCPEDC                    PERCVENDA    NUMBER(5,2)                                                                                                                 Indica o percentual do pedido atendido.            OPERACIONAL                        —
-PCPEDC                         OBS1   VARCHAR2(50)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                         OBS2   VARCHAR2(50)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      PERDESC   NUMBER(18,6)                                                                                                        Indica o percentual desconto negociado na venda.            OPERACIONAL                        —
-PCPEDC                    NEGOCIADO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     CODPLPAG    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                CODFUNCCANCEL    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMTRANSVENDA   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     MONTANDO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMPEDRCA   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                FRETEDESPACHO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              FRETEREDESPACHO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               CODFORNECFRETE    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    TIPOCARGA    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO1    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO2    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO3    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO4    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO5    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO6    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO7    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO8    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       PRAZO9    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      PRAZO10    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      PRAZO11    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      PRAZO12    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   PRAZOMEDIO    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  OBSENTREGA1   VARCHAR2(75)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  OBSENTREGA2   VARCHAR2(75)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  OBSENTREGA3   VARCHAR2(75)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      CODEPTO    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                TIPOEMBALAGEM    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     DTLIBERA           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 CODMOTORISTA    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  CODFILIALNF    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   DTNFTRANSF           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  NUMNFTRANSF   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     NUMCUPOM   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     SERIEECF    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               CODMOTBLOQUEIO    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 CODMOTCANCEL    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     TIPOOPER    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   CODDISTRIB    VARCHAR2(4)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               NUMVIASMAPASEP    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMVOLUME    NUMBER(8,0)                                                                                                                                        Número do volume            OPERACIONAL                        —
-PCPEDC                   NUMSEQENTR    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    CODFUNCCX    NUMBER(8,0)                                                                                                                 Código do funcionario caixa(Check-out).            OPERACIONAL                        —
-PCPEDC                     NUMCAIXA    NUMBER(4,0)                                                                                                                            Número do caixa (check-out).            OPERACIONAL                        —
-PCPEDC                      NUMNOTA   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   VLCUSTOREP   NUMBER(14,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  VLCUSTOCONT   NUMBER(14,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    VLDESCNEG   NUMBER(12,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                PERCDESCCANAL    NUMBER(8,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  PERCDESCABC    NUMBER(8,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  PERCDESCCLI    NUMBER(8,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  PERCDESCNEG    NUMBER(8,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 NUMNOTAMANIF   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   SERIEMANIF    VARCHAR2(3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    ORIGEMPED    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             CODFORNECVDIRETO    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              CODFUNCEXPARQOL    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 DATAEXPARQOL           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               NUMSEQMONTAGEM    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    EXPORTADO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 ESPECIEMANIF    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   EANENTREGA   NUMBER(14,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  EANCOBRANCA   NUMBER(14,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  CODFUNCCONF    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  CODCONTRATO    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 NUMPEDENTFUT   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                        DTFAT           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                CODFUNCLIBERA    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMVIASPEDIDO    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      HORAFAT    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    MINUTOFAT    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMPEDTV3   NUMBER(10,0)                                                                                                          Número do pedido de venda broker terceirizado.            OPERACIONAL                        —
-PCPEDC                 NUMPEDORIGEM   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             CODFUNCEMBALADOR    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMNOTACONSIG   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               PEDIDOEMBALADO    VARCHAR2(8)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMSERIEEQUIP   VARCHAR2(30)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      NUMORCA   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  NUMCARMANIF    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     CODUSUR2    NUMBER(6,0)                                                                                                               Indica o código do primeiro profissional.            OPERACIONAL                        —
-PCPEDC                     CODUSUR3    NUMBER(6,0)                                                                                                                Indica o código do segundo profissional.            OPERACIONAL                        —
-PCPEDC               HORAINICIALSEP    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             MINUTOINICIALSEP    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 HORAFINALSEP    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               MINUTOFINALSEP    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                        DTWMS           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      DTVENC1           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      DTVENC2           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      DTVENC3           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   NUMEMPENHO   VARCHAR2(20)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  NUMPROCESSO   VARCHAR2(20)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              NUMFONTERECURSO   VARCHAR2(10)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             CODFUNCCALCFRETE    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  DTCALCFRETE           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    VLFRETENF   NUMBER(12,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               PRAZOADICIONAL    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   HORALIBERA    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 MINUTOLIBERA    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC            CODCLICONSIGNACAO    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  BAIXAESTCLI    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               CODSUPERVISOR2    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               CODSUPERVISOR3    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  NUMTRANSWMS   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  TIPOCFOPTV4    VARCHAR2(2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               PRAZOPONDERADO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                DTEMISSAOMAPA           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              HORAEMISSAOMAPA    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC            MINUTOEMISSAOMAPA    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                DATAPROTOCOLO           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                HORAPROTOCOLO    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              MINUTOPROTOCOLO    NUMBER(2,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             CODFUNCPROTOCOLO    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMSEQCORREIO    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC           NUMCONTRATOCORREIO    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    VLBONIFIC   NUMBER(16,3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMORDEMCARGA    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  OBSFRETENF1   VARCHAR2(75)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  OBSFRETENF2   VARCHAR2(75)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  OBSFRETENF3   VARCHAR2(75)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              ALIQICMSFRETENF    NUMBER(5,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              BASEICMSFRETENF   NUMBER(12,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                VLICMSFRETENF   NUMBER(12,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC            DTINICIALCHECKOUT           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              DTFINALCHECKOUT           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC           CODFUNCEMISSAOMAPA    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   DTVALIDADE           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                     CODCLINF    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   NUMPEDVALE   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   DATAPEDCLI           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC            DTABERTURAPEDPALM           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC          DTFECHAMENTOPEDPALM           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMCARAUX    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             NUMNOTATRANSFDEP   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             CODCONDICAOVENDA    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 TOTVLDESCFIN   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 TOTVLDESCCOM   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 TOTVLBONIFIC   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                TOTVLDESCFLEX   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               TOTVLREDCOMISS   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 IMPORTACUPOM    NUMBER(1,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              DTAGENDAENTREGA           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                 EANCOMPRADOR   NUMBER(14,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              EANLOCALENTREGA   NUMBER(14,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMPEDECF   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMPEDBNF   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC            TOTVLREDCOMISSSUP   NUMBER(18,6)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             CONFERINDOPEDIDO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               CODATENDIMENTO    NUMBER(7,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC       TRIBUTAPORREGIAOFILIAL    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              RESTRICAOTRANSP    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   NUMSEQROTA   NUMBER(10,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    IMPORTADO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  DTEXPORTADO           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  DTIMPORTADO           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMCARFAB    NUMBER(8,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMTABELA   VARCHAR2(20)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC           CODESTABELECIMENTO    VARCHAR2(3)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                       BROKER    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                PRONTAENTREGA    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                MOTIVOPOSICAO   VARCHAR2(60)                                                                                                                   Indica o motivo da posição do pedido.            OPERACIONAL                        —
-PCPEDC               NUMCAIXAFISCAL    NUMBER(4,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC           CONCILIAIMPORTACAO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC              PAGTOANTECIPADO    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   PERDESCFIN   NUMBER(12,6)             Percentual de desconto financeiro informado no pedido, somente será preenchido, caso o parâmetro "Utiliza Saldo C.Corrente como Desc.Fin."             OPERACIONAL                        —
-PCPEDC              CODCLIRECEBEDOR    NUMBER(6,0) Indica o cliente recebedor da mercadoria em pedidos feitos para redes de clientes. Pedido, NF e CR ficarão no nome do cliente do pedido PCPEDC.CODCLI.             OPERACIONAL                        —
-PCPEDC                    NUMREGIAO    NUMBER(4,0)                                                                                                                       Região de preço usada no pedido.             OPERACIONAL                        —
-PCPEDC              CODPROFISSIONAL    NUMBER(6,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NUMORCAFILIAL   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             TIPOFORMULARIONF    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    NUMPEDWEB   NUMBER(15,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             RESERVARITENSTV7    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                  NUMPREVENDA   NUMBER(10,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   CODVEICULO   VARCHAR2(12)                                                                                        Código do Veículo. Usado no WMS, na integração WinThor X ALCIS.             OPERACIONAL                        —
-PCPEDC                       NUMECF   NUMBER(10,0)                                                 Código do Veículo. Usado no WMS, na integração WinThor X ALCIS. |Campo do tipo caracter, de tamanho 12.            OPERACIONAL                        —
-PCPEDC                       GERACP    VARCHAR2(1)                                                                                  Indica se o pedido de transferencia de mercadoria gera contas a pagar.            OPERACIONAL                        —
-PCPEDC           IMPORTADOSERVPRINC    VARCHAR2(1)                                             Indica se pedido TV10 irá gerar Contas a Pagar. |Campo do tipo caracter, de tamanho 1, com valor padrão "N             OPERACIONAL                        —
-PCPEDC        DTIMPORTACAOSERVPRINC           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC          DTEXPORTACAOSERVINT           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC             EXPORTADOSERVINT    VARCHAR2(1)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                NOMEARQUIVOFV  VARCHAR2(100)                                                                                         Usado para auxiliar na busca de pedidos referentes ao arquivo.             OPERACIONAL                        —
-PCPEDC          PERCCOMPROFISSIONAL    NUMBER(8,4)                                                                              Indica o percentual de comissao do profissional cadastrado na rotina 340.             OPERACIONAL                        —
-PCPEDC                 DTINICIALSEP           DATE                                                                              Data/hora inicial para controle de produtividade de separação de pedidos.             OPERACIONAL                        —
-PCPEDC                   DTFINALSEP           DATE                                                                                Data/hora final para controle de produtividade de separação de pedidos.             OPERACIONAL                        —
-PCPEDC                 TIPORETIRADA    VARCHAR2(1)                                                                                     Indica o Tipo de Retirada deste Orçamento/Pedida, Retira, Entrega.             OPERACIONAL                        —
-PCPEDC              GEONUMLICITACAO    VARCHAR2(7)                                              Indica o Tipo de Retirada deste Orçamento/Pedida, Retira, Entrega. |Campo do tipo caracter, de tamanho 1.             OPERACIONAL                        —
-PCPEDC                 NUMORCAPRINC   NUMBER(10,0)                                                                                                                 Indica o número de orçamento principal.            OPERACIONAL                        —
-PCPEDC                    CODENDENT    NUMBER(6,0)                                                                                                                    Indica o código endereço de entrega.            OPERACIONAL                        —
-PCPEDC           USACFOPVENDANATV10    VARCHAR2(1)                                                                                                                  Utiliza CFOP de venda na transferência            OPERACIONAL                        —
-PCPEDC         GERARDADOSNFPAULISTA    VARCHAR2(1)                                                  Opção para identificar ou não o cliente que está realizando venda no processo da nota fiscal paulista.            OPERACIONAL                        —
-PCPEDC                    CODMOTIVO    NUMBER(6,0)                                                                                                        Indica o código do motivo do bloqueio do pedido.            OPERACIONAL                        —
-PCPEDC               BLOQUEIOEDICAO    VARCHAR2(1)                                                        Campo para controlar status de edição do pedido, se bloqueado ("S") ele não poderá ser alterado.            OPERACIONAL                        —
-PCPEDC                 DTEXPORTACAO           DATE                                                                           Campo para gravar a data, hora e minutos que o pedido de venda foi exportado.            OPERACIONAL                        —
-PCPEDC                  NUMSEQENVIO    NUMBER(8,0)                                                                                          Campo para gravar o número de seqüência dos arquivos enviado..            OPERACIONAL                        —
-PCPEDC               NUMSEQRETORNO1    NUMBER(6,0)                                                    Campo para indicar que o pedido foi processado e gravado o numero de retornado do WMS de integração.            OPERACIONAL                        —
-PCPEDC               NUMSEQRETORNO2    NUMBER(6,0)                                                    Campo para indicar que o pedido foi processado e gravado o numero de retornado do WMS de integração.            OPERACIONAL                        —
-PCPEDC             USAINTEGRACAOWMS    VARCHAR2(1)                             Campo para indicar se a filial do pedido trabalha com integração WMS, se sim ele será marcado para tratamento diferenciado.            OPERACIONAL                        —
-PCPEDC             CODFUNCEXPINTWMS    NUMBER(8,0)                                                                   Campo para indicar código do funcionário que exportou arquivos para a Integração WMS.            OPERACIONAL                        —
-PCPEDC             CODFUNCIMPINTWMS    NUMBER(8,0)                                                                   Campo para indicar código do funcionário que importou arquivos para a Integração WMS.            OPERACIONAL                        —
-PCPEDC                 DTIMPORTACAO           DATE                                    Campo para gravar a data, hora e minutos que foi importado e processado os arquivos de retorno dos pedidos de venda.            OPERACIONAL                        —
-PCPEDC          CODFORNECREDESPACHO    NUMBER(6,0)                                                                                                           Indica o código transportadora de redespacho.            OPERACIONAL                        —
-PCPEDC                NUMLOTEINTWMS    NUMBER(9,0)                                                                                        Campo para gravar o código do lote de retorno da integração WMS.            OPERACIONAL                        —
-PCPEDC          RESTRICAOTRANSPORTE    VARCHAR2(1)                                                                                                   Indica o pedido de venda com restrição de transporte.            OPERACIONAL                        —
-PCPEDC             DTCHEGADACLIENTE           DATE                                                                                                                            Data/hora chegada do cliente            OPERACIONAL                        —
-PCPEDC               VENDAASSISTIDA    VARCHAR2(1)                                                                                                       Data/hora chegada do cliente|Campo do tipo data.             OPERACIONAL                        —
-PCPEDC                DTINICIALPEND           DATE                                                                                                   Indica a data de inicio da pendência do carregamento.            OPERACIONAL                        —
-PCPEDC                  DTFINALPEND           DATE                                                                                                      Indica a data de fim da pendência do carregamento.            OPERACIONAL                        —
-PCPEDC                   TOTPESOLIQ   NUMBER(18,6)                                                                                                      Indica o peso total líquido de um pedido de venda.            OPERACIONAL                        —
-PCPEDC               VENDAASSISTIVA    VARCHAR2(1)                                                                                                                  Indica o pedido é de venda assistida.             OPERACIONAL                        —
-PCPEDC                 VERSAOROTINA   VARCHAR2(40)                                                                    Indica a versão da rotina de venda corrente.|Campo do tipo caracter, de tamanho 40.             OPERACIONAL                        —
-PCPEDC                 PEDDUPLICADO    VARCHAR2(1)                                                                                                                       Indica se o pedido foi duplicado.            OPERACIONAL                        —
-PCPEDC        TIPOPRIORIDADEENTREGA    VARCHAR2(1)                                                                                                                         Indica a prioridade de entrega.            OPERACIONAL                        —
-PCPEDC           TOTPESOLIQAGRUPADO   NUMBER(18,6)                                                                                                                   Indica o peso total liquido agrupado.            OPERACIONAL                        —
-PCPEDC              TOTPESOAGRUPADO   NUMBER(18,6)                                                                 Campo receberá o somatório dos pesos (TOTPESO) dos pedidos selecionados na rotina 1406.            OPERACIONAL                        —
-PCPEDC            TOTVOLUMEAGRUPADO   NUMBER(18,6)                                                                                                                      Indica o total do volume agrupado.            OPERACIONAL                        —
-PCPEDC            NUMPEDORIGEMFRETE   NUMBER(10,0)                                                                                                              Indica o numero origem do pedido de frete.            OPERACIONAL                        —
-PCPEDC            LOCALIZACAOPEDIDO  VARCHAR2(100)                                                                                                                         Indica a localização do pedido.            OPERACIONAL                        —
-PCPEDC                     SUBSERIE    VARCHAR2(2)                                                                                                                       Indica a subserie da nota fiscal.            OPERACIONAL                        —
-PCPEDC                    PERCFRETE    NUMBER(8,4)                                                                                                                 Indica o percentual de frete do pedido.            OPERACIONAL                        —
-PCPEDC                       BRINDE    VARCHAR2(1)                                                                                                               Indica se pedido bonificado é de brindes.            OPERACIONAL                        —
-PCPEDC                   USACREDRCA    VARCHAR2(1)                                                                                                                            Log de PCCONSUM. USACREDRCA.            OPERACIONAL                        —
-PCPEDC                USADEBCREDRCA    VARCHAR2(1)                                                                                                                          Log de PCUSUARI.USADEBCREDRCA.            OPERACIONAL                        —
-PCPEDC         BONIFICALTDEBCREDRCA    VARCHAR2(1)                                                                                                                   Log de PCCONSUM.BONIFICALTDEBCREDRCA.            OPERACIONAL                        —
-PCPEDC           TROCAALTDEBCREDRCA    VARCHAR2(1)                                                                                                                     Log de PCCONSUM.TROCAALTDEBCREDRCA.            OPERACIONAL                        —
-PCPEDC          BROKERALTDEBCREDRCA    VARCHAR2(1)                                                                                                                     Log de PCCONSUM.BROKERALTDEBCREDRCA            OPERACIONAL                        —
-PCPEDC             CRMALTDEBCREDRCA    VARCHAR2(1)                                                                                                                       Log de PCCONSUM.CRMALTDEBCREDRCA.            OPERACIONAL                        —
-PCPEDC                 TIPOMOVCCRCA    VARCHAR2(2)                                                                                                           Tipo de movimentação de contacorrente de RCA.            OPERACIONAL                        —
-PCPEDC            NUMVOLUMEAGRUPADO    NUMBER(4,0)                                                    Campo receberá o somatório do número do volumes (NUMVOLUME) dos pedidos selecionados na rotina 1406.            OPERACIONAL                        —
-PCPEDC                ESPECIEVOLUME  VARCHAR2(100)                                                                                                            Indica a especie dos volumes da nota fiscal.            OPERACIONAL                        —
-PCPEDC                  MARCAVOLUME  VARCHAR2(100)                                                                                                             Indica a marca dos produtos da nota fiscal.            OPERACIONAL                        —
-PCPEDC               DTCONFGARANTIA           DATE                                                                                                                Indica a data conferência para garantia.            OPERACIONAL                        —
-PCPEDC          CODFUNCCONFGARANTIA    NUMBER(8,0)                                                                            Indica o código do funcionário conferência do pedido para termo de garantia.            OPERACIONAL                        —
-PCPEDC                    NUMPEDTV1   NUMBER(10,0)                                                                                                   Indica o número do pedido que originou a bonificação.            OPERACIONAL                        —
-PCPEDC                      RECARGA    VARCHAR2(1)                                                                                                                               Indica pedido de recarga.            OPERACIONAL                        —
-PCPEDC            CODAUTORIZACAOTEF    NUMBER(6,0)                                                                                                                     Indica o código da autorização TEF.            OPERACIONAL                        —
-PCPEDC                       NSUTEF   VARCHAR2(15)                                                                                                                    Indica o número de transação no TEF.            OPERACIONAL                        —
-PCPEDC                 CODADMCARTAO    VARCHAR2(6)                                                                                                                                        CÓD. ADM. CARTÃO            OPERACIONAL                        —
-PCPEDC                    CODTRANSP    NUMBER(6,0)                                                                                                                      Indica o código da transportadora.            OPERACIONAL                        —
-PCPEDC           CODIGOSAZONALIDADE    NUMBER(6,0)                                                                                                                        Indica o código da sazonalidade.            OPERACIONAL                        —
-PCPEDC                       ROTINA   VARCHAR2(40)                                                                                                                                Indica o nome da rotina.            OPERACIONAL                        —
-PCPEDC                     CODUSUR4    NUMBER(6,0)                                                                                                               Indica o código do terceiro profissional.            OPERACIONAL                        —
-PCPEDC              CODPRACADESTINO    NUMBER(4,0)                                                                                                           Indica o código da praça do local da entrega.            OPERACIONAL                        —
-PCPEDC       GERARCONTROLEDEENTREGA    VARCHAR2(1)                                                                                                                               Gera controle de entrega.            OPERACIONAL                        —
-PCPEDC               NUMCARANTERIOR    NUMBER(8,0)                                                                                                               Indica o numero do carregamento anterior.            OPERACIONAL                        —
-PCPEDC USASALDOCONTACORRENTEDESCFIN    VARCHAR2(1)                                                                                           Usa saldo de conta corrente associado ao desconto financeiro.            OPERACIONAL                        —
-PCPEDC       BLOQUEIOSALDOCCDESCFIN    VARCHAR2(1)                                                                                               Bloqueio por saldo insuficiente na conta corrente do RCA.            OPERACIONAL                        —
-PCPEDC                   CODFUNCSEP    NUMBER(8,0)                                                                                                        Indica o código funcionário separador do pedido.            OPERACIONAL                        —
-PCPEDC                      NUMPESO   NUMBER(18,6)                                                                                                    Indica o peso total da carga informado pelo usuário.            OPERACIONAL                        —
-PCPEDC                 PROTOCOLONFP   VARCHAR2(20)                                                                                                            Indica o número do protocolo de recebimento.            OPERACIONAL                        —
-PCPEDC                   CODMOTIVO2    NUMBER(6,0)                                                                                                                           Código de motivo de bloqueio.            OPERACIONAL                        —
-PCPEDC               BLOQFINANCEIRO    VARCHAR2(1)                                                                                                                                    Bloqueio financeiro.            OPERACIONAL                        —
-PCPEDC                BLOQCOMERCIAL    VARCHAR2(1)                                                                                                                                     Bloqueio comercial.            OPERACIONAL                        —
-PCPEDC                    VLENTRADA   NUMBER(16,3)                                                                                                                                       Valor da entrada.            OPERACIONAL                        —
-PCPEDC              NUMVIASETIQUETA    NUMBER(2,0)                                                                                                          Numero de vias da emissão etiquetas do pedido.            OPERACIONAL                        —
-PCPEDC              VENDATRIANGULAR    VARCHAR2(1)                                                                                                                                       Venda Triangular.            OPERACIONAL                        —
-PCPEDC                    CODVISITA   NUMBER(10,0)                                                                                                                                       Código da visita.            OPERACIONAL                        —
-PCPEDC                  INTEGRADORA    NUMBER(6,0)                                                                                                                Recebe o código da integradora de dados.            OPERACIONAL                        —
-PCPEDC                 VALORDESCFIN   NUMBER(18,3)                                                                                                                           Valor do desconto financeiro.            OPERACIONAL                        —
-PCPEDC                TIPODOCUMENTO    VARCHAR2(1)                                                                                                                 Tipo do documento para impressão da NF.            OPERACIONAL                        —
-PCPEDC                VLFRETERETIDO   NUMBER(14,2)                                                                                                                                  Valor de frete retido.            OPERACIONAL                        —
-PCPEDC              VLSTFRETERETIDO   NUMBER(14,2)                                                                                                                               Valor ST de frete retido.            OPERACIONAL                        —
-PCPEDC              PERCFRETERETIDO    NUMBER(8,4)                                                                                                                             Percentual de frete retido.            OPERACIONAL                        —
-PCPEDC            PERCSTFRETERETIDO    NUMBER(8,4)                                                                                                                       Percentual de ST do frete retido.            OPERACIONAL                        —
-PCPEDC              PRAZOMEDIOPLPAG    NUMBER(4,0)                                                                                                                       Percentual de ST do frete retido.            OPERACIONAL                        —
-PCPEDC                    DTLIBERA2           DATE                                                                                        Data de liberação pedido ref. segundo motivo do pedido bloqueio.            OPERACIONAL                        —
-PCPEDC               CODFUNCLIBERA2    NUMBER(8,0)                                                                                 Código funcionário liberou pedido ref. segundo motivo pedido bloqueado.            OPERACIONAL                        —
-PCPEDC                UFDESEMBARACO    VARCHAR2(2)                                                                                                                       Unidade da federação de embarque.            OPERACIONAL                        —
-PCPEDC             LOCALDESEMBARACO   VARCHAR2(30)                                                                                                                                 Observação de embarque.            OPERACIONAL                        —
-PCPEDC             CUSTOBONIFICACAO    VARCHAR2(1)                                                                                                                               Custo da bonificação TV5.            OPERACIONAL                        —
-PCPEDC             CODFORNECBONIFIC    NUMBER(6,0)                                                                                                                Código do Fornecedor da Bonificação TV5.            OPERACIONAL                        —
-PCPEDC                       CODBNF    NUMBER(4,0)                                                                                                                      Código do tipo de bonificação TV5.            OPERACIONAL                        —
-PCPEDC                  OBSENTREGA4   VARCHAR2(75)                                                                                                                      Número do lançamento do SoftMóvel.            OPERACIONAL                        —
-PCPEDC          PERCSALDORESERVARCA    NUMBER(5,2)                                                                                                         Percentual de Reserva da Conta-Corrente do RCA.            OPERACIONAL                        —
-PCPEDC                 PLACAVEICULO   VARCHAR2(10)                                                                                                                            Placa do Veiculo Transporte.            OPERACIONAL                        —
-PCPEDC                  SOFTNUMLANC   VARCHAR2(20)                                                                                                                      Número do lançamento do SoftMóvel.            OPERACIONAL                        —
-PCPEDC               CFOPBNFDEGUSTA    NUMBER(8,0)                                                                                                                         CFOP de bonificação degustação.            OPERACIONAL                        —
-PCPEDC                FORNECENTREGA    VARCHAR2(1)                                                                             Campo que grava o pedido do cliente como venda com entrega pelo fornecedor.            OPERACIONAL                        —
-PCPEDC                   ROTINALANC   VARCHAR2(48)                                                                                                                            Rotina que gravou o registro            OPERACIONAL                        —
-PCPEDC             ROTINALANCULTALT   VARCHAR2(48)                                                                                                                            Rotina que gravou o registro            OPERACIONAL                        —
-PCPEDC            RESERVAESTOQUETV7    VARCHAR2(1)                                                                                                                         Reserva estoque na venda tipo 7            OPERACIONAL                        —
-PCPEDC              DTEXPORTACAOWMS           DATE                                                                                                                              Data  e hora de exportação            OPERACIONAL                        —
-PCPEDC              DTIMPORTACAOWMS           DATE                                                                                                                              Data  e hora de importação            OPERACIONAL                        —
-PCPEDC               CODFUNCLIBDESC    NUMBER(8,0)                                                                                                                                     Cód.Liberação Desc.            OPERACIONAL                        —
-PCPEDC                   PERDESCLIB   NUMBER(18,6)                                                                                                                                    Perc. Desc. Liberado            OPERACIONAL                        —
-PCPEDC                  DTLIMITEFAT           DATE                                                                                                                           Data Limite para Faturamento.            OPERACIONAL                        —
-PCPEDC           NUMTRANSACAOTRANSF   NUMBER(10,0)                                                                                                                   Número de transação de transferência.            OPERACIONAL                        —
-PCPEDC                       NUMCCF    NUMBER(8,0)                                                                                                                               Contador de Cupom Fiscal.            OPERACIONAL                        —
-PCPEDC                  DATAEMPENHO           DATE                                                                                                                                        Data de Empenho.            OPERACIONAL                        —
-PCPEDC          CODUNIDADEEXECUTORA   VARCHAR2(20)                                                                                                                            Código da unidade executora.            OPERACIONAL                        —
-PCPEDC                   CONTAORDEM    VARCHAR2(1)                                                                                                         Indica que a venda TV7 é do tipo conta e ordem.            OPERACIONAL                        —
-PCPEDC                          LOG VARCHAR2(4000)                                                                                                                              Log do Bloqueio do Pedido.            OPERACIONAL                        —
-PCPEDC                         LOG1 VARCHAR2(4000)                                                                                                               Complemento do Log do Bloqueio do Pedido.            OPERACIONAL                        —
-PCPEDC                         LOG2 VARCHAR2(4000)                                                                                                               Complemento do Log do Bloqueio do Pedido.            OPERACIONAL                        —
-PCPEDC                         LOG3 VARCHAR2(4000)                                                                                                               Complemento do Log do Bloqueio do Pedido.            OPERACIONAL                        —
-PCPEDC                         LOG4 VARCHAR2(4000)                                                                                                               Complemento do Log do Bloqueio do Pedido.            OPERACIONAL                        —
-PCPEDC                  CODPOSTAGEM   VARCHAR2(15)                                                                                                                 Código de postagem de correspondências.            OPERACIONAL                        —
-PCPEDC      DTINICIODIGITACAOPEDIDO           DATE                                                                                                                            Data início Digitação Pedido            OPERACIONAL                        —
-PCPEDC         DTFIMDIGITACAOPEDIDO           DATE                                                                                                                               Data Fim Digitação Pedido            OPERACIONAL                        —
-PCPEDC                       TIPOFV    VARCHAR2(2)                                                                                                                                 Tipo de Força de Vendas            OPERACIONAL                        —
-PCPEDC             MOTORISTAVEICULO   VARCHAR2(40)                                                                                                                                    Motorista do veículo            OPERACIONAL                        —
-PCPEDC                    UFVEICULO    VARCHAR2(2)                                                                                                                                              Uf Veículo            OPERACIONAL                        —
-PCPEDC               ALTAPOSMAPASEP    VARCHAR2(1)                                                                                                               Alteração Após Emissão do Mapa Separação.            OPERACIONAL                        —
-PCPEDC                CODPLPAGETICO    NUMBER(4,0)                                                Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido.            OPERACIONAL                        —
-PCPEDC             CODPLPAGGENERICO    NUMBER(4,0)                                              Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos genericos do pedido            OPERACIONAL                        —
-PCPEDC                    CODCLITV8    NUMBER(6,0)                                                                                                                         Código do cliente pedido tipo 8            OPERACIONAL                        —
-PCPEDC              VENDAEXPORTACAO    VARCHAR2(1)                                                                                                                                     Venda de exportação            OPERACIONAL                        —
-PCPEDC                 PEDIDOAVARIA    VARCHAR2(1)                                                                                                                                        Pedido de Avaria            OPERACIONAL                        —
-PCPEDC                IDAGRUPAMENTO    VARCHAR2(1)                                                                                                                            Identificação de Agrupamento            OPERACIONAL                        —
-PCPEDC                     NUMLISTA    NUMBER(6,0)                                                                                                                             Número da Lista de Presente            OPERACIONAL                        —
-PCPEDC                 DEVSIMBOLICA    VARCHAR2(1)                                                                   Esse atributo serve para identificar se a operação, é uma devolução simbólica ou não.            OPERACIONAL                        —
-PCPEDC         CODAUTORIZACAOTEFWEB  VARCHAR2(128)                                                                                                               CÓdigo de Autorização para compra via web            OPERACIONAL                        —
-PCPEDC             VLDESCABATIMENTO   NUMBER(18,6)                                                                                                              Valor do desconto referente ao abatimento.            OPERACIONAL                        —
-PCPEDC                  AGRUPAMENTO    VARCHAR2(1)                                                                                                                                             Agrupamento            OPERACIONAL                        —
-PCPEDC                 TURNOENTREGA    VARCHAR2(5)                                                                                                                                        Turno de Entrega            OPERACIONAL                        —
-PCPEDC            NUMTRANSVENDATV13   NUMBER(10,0)                                                                                                             Número de transação da nota fiscal tipo 13.            OPERACIONAL                        —
-PCPEDC                PERDESCAVISTA   NUMBER(18,6)                                                                                                                          Percentual de desconta à vista            OPERACIONAL                        —
-PCPEDC                  PLPAGAVISTA    VARCHAR2(1)                                                                                                                              Plano de pagamento à vista            OPERACIONAL                        —
-PCPEDC               NUMPEDAGRUPADO   NUMBER(10,0)                                                                                                                            Numero do agrupamento pedido            OPERACIONAL                        —
-PCPEDC           NUMVIASPEDAGRUPADO    NUMBER(2,0)                                                                                                                            Vias do mapa pedido agrupado            OPERACIONAL                        —
-PCPEDC                 NUMPEDVANXML   VARCHAR2(20)                                                                                                             Num. Pedido VAN para gravar no XML da NF-e.            OPERACIONAL                        —
-PCPEDC                 CODENDENTCLI    NUMBER(6,0)                                                                                                               Código de Endereço de entrega do cliente.            OPERACIONAL                        —
-PCPEDC                  TIPOEMISSAO    VARCHAR2(1)                                                                                                                                         Tipo de emissão            OPERACIONAL                        —
-PCPEDC             CONTINGENCIATV14    VARCHAR2(1)                                                                                                                                     Indica contingência            OPERACIONAL                        —
-PCPEDC                     CHAVENFE   VARCHAR2(45)                                                                                                                                               Chave NFE            OPERACIONAL                        —
-PCPEDC                   NUMPEDTV14   NUMBER(10,0)                                                                                                       Número do pedido original que gerou a bonificação            OPERACIONAL                        —
-PCPEDC                ENVIADOCOMPRA    VARCHAR2(1)                                                                                                Verificar se pedido já foi enviado para setor de compras            OPERACIONAL                        —
-PCPEDC                 ENVIADOVENDA    VARCHAR2(1)                                                                                                 Verificar se pedido já foi enviado para setor de vendas            OPERACIONAL                        —
-PCPEDC     JUSTIFICATIVACONTIGENCIA  VARCHAR2(256)                                                                                     Informa para a Sefaz o motivo da não emissão da NFE em modo normal.            OPERACIONAL                        —
-PCPEDC    DTAHORAENTRADACONTIGENCIA           DATE                                                                                     Data que o força de vendas precisou emitir a DANFE em contingência.            OPERACIONAL                        —
-PCPEDC                   VLTRIBUTOS   NUMBER(14,2)                                                                                                                         Somatório dos tributos do item.            OPERACIONAL                        —
-PCPEDC                   CARTAODOTZ   VARCHAR2(18)                                                                                Número do CPF ou CNPJ do cliente ou Número do cartão de fidelidade DOTZ.            OPERACIONAL                        —
-PCPEDC                  HORAEMISSAO    VARCHAR2(8)                                                                                                                          Hora do faturamento do pedido.            OPERACIONAL                        —
-PCPEDC     UTILIZAVENDAPOREMBALAGEM    VARCHAR2(1)                                                                                                                            Utiliza Venda por Embalagem.            OPERACIONAL                        —
-PCPEDC               CONSUMIUNUMNFE    VARCHAR2(1)                                                                          Flag que indica se mantem ou não a numeração original do número da Nota Fiscal            OPERACIONAL                        —
-PCPEDC              VLDESCONTOCUPOM   NUMBER(16,2)                                                                                                                    Desconto que será aplicado no cupom.            OPERACIONAL                        —
-PCPEDC             NSUSOCIOTORCEDOR   VARCHAR2(15)                                                                                                                               Número de Transação Sitef            OPERACIONAL                        —
-PCPEDC          VLDESCSOCIOTORCEDOR   NUMBER(18,2)                                                                                                                                 Desconto Sócio Torcedor            OPERACIONAL                        —
-PCPEDC               IDTIPOPRESENCA    VARCHAR2(2)                                                                        Indica o tipo de presença do comprador no estabelecimento no momento da operação            OPERACIONAL                        —
-PCPEDC                     LATITUDE   VARCHAR2(20)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                    LONGITUDE   VARCHAR2(20)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               PRECISAOLATLNG    NUMBER(8,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC               CODPROMOCAOMED    NUMBER(9,0)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                   VLSUBTOTAL   NUMBER(18,2)                                                                                                                             Valor do subtotal dos itens            OPERACIONAL                        —
-PCPEDC                    NUMREGEXP   NUMBER(12,0)                                                                                                                       Número do Registro de Exportação             OPERACIONAL                        —
-PCPEDC                  NUMCHAVEEXP   VARCHAR2(44)                                                                                               Número da Chave de Acesso da Nfe recebida para exportação            OPERACIONAL                        —
-PCPEDC                  NUMDRAWBACK   NUMBER(11,0)                                                                                                                   Número do ato concessório do Drawback            OPERACIONAL                        —
-PCPEDC                   CODCONTATO    NUMBER(6,0)                                                                                                                    Código do contato no pedido de venda            OPERACIONAL                        —
-PCPEDC            LIBERA_RETAGUARDA    VARCHAR2(1)                                                                                                                Parametro para liberar ou não retaguarda            OPERACIONAL                        —
-PCPEDC            CODFUNCLIBEROURET    NUMBER(8,0)                                                                                                                    Funcionario que liberou a retaguarda            OPERACIONAL                        —
-PCPEDC               DATALIBEROURET           DATE                                                                                                                             Data que liberou retaguarda            OPERACIONAL                        —
-PCPEDC          CODMOEDAESTRANGEIRA    NUMBER(6,0)                                                                                                   Guarda código da moeda estrageira no momento da venda            OPERACIONAL                        —
-PCPEDC          VLRMOEDAESTRANGEIRA   NUMBER(18,2)                                                                                                Guarda valor da conversão do real para moeda extrangeira            OPERACIONAL                        —
-PCPEDC            TAXACASOMOEDAREAL    NUMBER(8,6)                                                                                                                Taxa caso a moeda escolhida seja o real.            OPERACIONAL                        —
-PCPEDC                 AMBIENTENFCE    VARCHAR2(1)                                                                                                                              Produção(P) Homologação(H)            OPERACIONAL                        —
-PCPEDC            VERSAOFATURAMENTO   VARCHAR2(40)                                                                                                         Versão do servidor de faturamento autosserviço.            OPERACIONAL                        —
-PCPEDC                   DOCEMISSAO    VARCHAR2(2)                                                                                                                  Tipo de documento de emissão da venda.            OPERACIONAL                        —
-PCPEDC                   QRCODENFCE  VARCHAR2(400)                                                                                                                                       Link QrCode NFCe.            OPERACIONAL                        —
-PCPEDC                    CHAVENFCE   VARCHAR2(50)                                                                                                                                              Chave NFCe            OPERACIONAL                        —
-PCPEDC                     CODFRETE   NUMBER(10,0)                                                                                                                                         CÓDIGO DO FRETE            OPERACIONAL                        —
-PCPEDC                  COLUNAFRETE    NUMBER(2,0)                                                                                                                                         COLUNA DO FRETE            OPERACIONAL                        —
-PCPEDC                NUMFORMULARIO   NUMBER(10,0)                                                                                                                     Número do formulário da nota fiscal            OPERACIONAL                        —
-PCPEDC                      NUMSELO   VARCHAR2(20)                                                                                                                                 Número do Selo da Sefaz            OPERACIONAL                        —
-PCPEDC  CODMOEDAESTRANGEIRAORIGINAL    NUMBER(6,0)                                                                                      Código da moeda estrangeira usado originalmente no pedido de venda            OPERACIONAL                        —
-PCPEDC          PEDIDOPAGOECOMMERCE    VARCHAR2(1)                                                                                                                             Pedido pago pelo e-commerce            OPERACIONAL                        —
-PCPEDC                  NUMCIRURGIA   NUMBER(10,0)                                                                                                                                         Número Cirurgia            OPERACIONAL                        —
-PCPEDC           NUMFECHAMENTOMOVCX   NUMBER(10,0)                                                                                                                    Numero do fechamento da movimentacao            OPERACIONAL                        —
-PCPEDC                DTMOVIMENTOCX           DATE                                                                                                                          Data da movimentacao do caixa.            OPERACIONAL                        —
-PCPEDC                   CODBANCOCM    NUMBER(4,0)                                                                                                                                  Código do banco da CM.            OPERACIONAL                        —
-PCPEDC                VENDANFSERIED    VARCHAR2(1)                                                                                                                                        Venda NF Serie D            OPERACIONAL                        —
-PCPEDC            EMITIRCUPOMFISCAL    VARCHAR2(1)                                                                                                                                     Emitir Cupom Fiscal            OPERACIONAL                        —
-PCPEDC                  NUMSERIESAT   VARCHAR2(13)                                                                                                                         Número de série equipamento SAT            OPERACIONAL                        —
-PCPEDC           DATAHORAEMISSAOSAT           DATE                                                                                                                            Data Hora Aprovação da venda            OPERACIONAL                        —
-PCPEDC                     CHAVESAT  VARCHAR2(400)                                                                                                                                Chave de acesso da venda            OPERACIONAL                        —
-PCPEDC                    QRCODESAT VARCHAR2(4000)                                                                                                                                   Código Consulta venda            OPERACIONAL                        —
-PCPEDC                 NUMSESSAOSAT   NUMBER(10,0)                                                                                                                               Número de sessão da venda            OPERACIONAL                        —
-PCPEDC                  CODSEFAZSAT   NUMBER(10,0)                                                                                                                          Código retorno mensagens sefaz            OPERACIONAL                        —
-PCPEDC                CODRETORNOSAT   NUMBER(10,0)                                                                                                                              Codigo retorno envio venda            OPERACIONAL                        —
-PCPEDC                PROTOCOLONFCE   VARCHAR2(50)                                                                                                                                  Protocolo venda NFC-e.            OPERACIONAL                        —
-PCPEDC                  COLETAFRETE    VARCHAR2(1)                                                                                                        Definir se o cliente retirou ou não a mercadoria            OPERACIONAL                        —
-PCPEDC                VLFRETETRANSP   NUMBER(18,6)                                                                                                    Define valor do frete calculado para transportadora.            OPERACIONAL                        —
-PCPEDC            VLFRETEEMPENTREGA   NUMBER(18,6)                                                                                                Define valor do frete calculado para empresa de entrega.            OPERACIONAL                        —
-PCPEDC                      OBSNFCE VARCHAR2(4000)                                                                                                                Texto da informações complementares NFCe            OPERACIONAL                        —
-PCPEDC              VLTOTALCOMTROCO   NUMBER(16,3)                                                                                                                                   Valor total com troco            OPERACIONAL                        —
-PCPEDC              VENDALOCESTRANG    VARCHAR2(1)                                                                                               Indicador se venda é venda local para cliente estrangeiro            OPERACIONAL                        —
-PCPEDC               TRANSPORTADORA   VARCHAR2(60)                                                                                                                                  Nome da transportadora            OPERACIONAL                        —
-PCPEDC                     CGCFRETE   VARCHAR2(18)                                                                                                                                  CNPJ da transportadora            OPERACIONAL                        —
-PCPEDC                      IEFRETE   VARCHAR2(15)                                                                                                                    Inscrição estadual da transpostadora            OPERACIONAL                        —
-PCPEDC                      UFFRETE    VARCHAR2(2)                                                                                                                                Estado da transportadora            OPERACIONAL                        —
-PCPEDC                  SITUACAOSAT    VARCHAR2(2)                                                                                                                                       Situação da Venda            OPERACIONAL                        —
-PCPEDC                 CODSTATUSSAT   NUMBER(10,0)                                                                                                                                         Status da venda            OPERACIONAL                        —
-PCPEDC            MELDATAEMISSAOPED           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC          VILDTSEPARACOMPLFIM           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC          VILDTSEPARACOMPLINI           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC            USACREDRCATIPOBNF    VARCHAR2(1)                                                               Define se o tipo de bonificação selecionado irá movimentar ou não a conta corrente do RCA            OPERACIONAL                        —
-PCPEDC                  UIDREGISTRO   NUMBER(10,0)                                                                                                                      Id único do registro de assinatura            OPERACIONAL                        —
-PCPEDC                   IDPARCEIRO   VARCHAR2(15)                                                                                                                Id do parceiro da assinatura do registro            OPERACIONAL                        —
-PCPEDC                   ASSINATURA  VARCHAR2(100)                                                                                                                                  Assinatura do registro            OPERACIONAL                        —
-PCPEDC                    NUMCOLETA   VARCHAR2(20)                                                                       Indica o número da coleta transportadora.|Campo do tipo caracter, de tamanho 10.             OPERACIONAL                        —
-PCPEDC                   EXPORTACRM   NUMBER(10,0)                                                                                                                              Controle de exportação CRM            OPERACIONAL                        —
-PCPEDC                DATAEXPEDICAO           DATE                                                                                                                             DATA DE EXPEDIÇÃO DO PEDIDO            OPERACIONAL                        —
-PCPEDC                  DATARETORNO           DATE                                                                                                                                  DATA DE RETORNO PEDIDO            OPERACIONAL                        —
-PCPEDC                    DATASAIDA           DATE                                                                                                                              DATA DE SAIDA PARA ENTREGA            OPERACIONAL                        —
-PCPEDC          TRIBVENDATRIANGULAR    VARCHAR2(1)                                        Indica se o pedido de venda foi gerado utilizando a opção de venda triangular antes da inserção do primeiro item            OPERACIONAL                        —
-PCPEDC                        NUMOS    NUMBER(6,0)                                                                                                                              Numero da ordem de serviço            OPERACIONAL                        —
-PCPEDC              VLOPERACAOFRETE   NUMBER(14,2)                                                                                                                                       Valor da Operação            OPERACIONAL                        —
-PCPEDC                VLBASESTFRETE   NUMBER(14,2)                                                                                                                                Base de cálculo ST frete            OPERACIONAL                        —
-PCPEDC                VLICMSSTFRETE   NUMBER(14,2)                                                                                                                                  Valor do ICMS/ST Frete            OPERACIONAL                        —
-PCPEDC            PERCENTUALSTFRETE   NUMBER(14,2)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                      CODDISP    NUMBER(5,0)                                                                                                                               CODIGO DE ROTA DISPONIVEL            OPERACIONAL                        —
-PCPEDC              VENDALOCALCLIEX    VARCHAR2(1)                                                                                                                            Venda Local para estrangeiro            OPERACIONAL                        —
-PCPEDC          MULTIPLICADORDUPLIC   NUMBER(18,6)                                                                                                                   Multiplicador da duplicação de pedido            OPERACIONAL                        —
-PCPEDC          COPIAIDENTICAPEDDUP    VARCHAR2(1)                                                                                          Define se o pedido é um uma cópia idêntica do pedido duplicado            OPERACIONAL                        —
-PCPEDC                      VLTXENT   NUMBER(18,6)                                                                                                                                Valor da taxa de entrega            OPERACIONAL                        —
-PCPEDC                    CODEDITAL    NUMBER(9,0)                                                                                                                                           Código Edital            OPERACIONAL                        —
-PCPEDC                   CONDFINANC    VARCHAR2(9)                                                                                                                 Condição de financiamento suppliercard.            OPERACIONAL                        —
-PCPEDC                  PLANOSUPPLI    NUMBER(2,0)                                                                                                           Plano de quantidade de parcelas suppliercard.            OPERACIONAL                        —
-PCPEDC             PAGCHEQUEMORADIA    VARCHAR2(1)                                                                                                 Define se o cliente faz pagamento usando cheque moradia            OPERACIONAL                        —
-PCPEDC                   QTPARCELAS    NUMBER(3,0)                                                                                                                                           QTDE PARCELAS            OPERACIONAL                        —
-PCPEDC                          NSU   VARCHAR2(15)                                                                                                                                                  NSUTEF            OPERACIONAL                        —
-PCPEDC               CODAUTORIZACAO   NUMBER(20,0)                                                                                                                                         AUTORIZAÇÃO TEF            OPERACIONAL                        —
-PCPEDC              TIPOOPERACAOTEF    VARCHAR2(4)                                                                                                                                       TIPO OPERAÇÃO TEF            OPERACIONAL                        —
-PCPEDC               CODBANDEIRATEF    VARCHAR2(5)                                                                                                                                       CÓD. BANDEIRA TEF            OPERACIONAL                        —
-PCPEDC                    NUMPRECAR    NUMBER(8,0)                                                                                                                                     Número do pré-carga            OPERACIONAL                        —
-PCPEDC                      CODBREX    NUMBER(6,0)                                                                                                                            Código da campanha de brinde            OPERACIONAL                        —
-PCPEDC            VLFRETEOUTRASDESP   NUMBER(14,2)                                                                                                    Valor fixo da Taxa de Frete que será impresso na NF.            OPERACIONAL                        —
-PCPEDC          STATUSPEDIDOCIASHOP   VARCHAR2(50)                                                                                                                       Status do pedido totvs e-commerce            OPERACIONAL                        —
-PCPEDC               DERRUBADACARGA    VARCHAR2(1)                                                                                          Indica se o pedido é oriundo de uma derrubada de carga da 1332            OPERACIONAL                        —
-PCPEDC                     MENSAGEM VARCHAR2(3000)                                                                                                  Lista de mensagem do pedido a ser exibido na impressão            OPERACIONAL                        —
-PCPEDC                     ORDEMSEP    NUMBER(4,0)                                                                                                                            Ordem de separação do pedido            OPERACIONAL                        —
-PCPEDC                    ORDEMCONF    NUMBER(4,0)                                                                                                                          Ordem de conferência do pedido            OPERACIONAL                        —
-PCPEDC     PAGAMENTOAPROVADOCIASHOP    VARCHAR2(1)                                                                                                          Status de pagamento do pedido totvs e-commerce            OPERACIONAL                        —
-PCPEDC                  CODPLPAGANT    NUMBER(4,0)                                                                                   Indica qual o plano de pagamento anterior caso o mesmo seja alterado.            OPERACIONAL                        —
-PCPEDC           RECALPRECOALTPLPAG    VARCHAR2(1)                                                                            Indica se o preço foi recalculado na alteração do plano de pagamento na 336.            OPERACIONAL                        —
-PCPEDC            TIPOCONTACORRENTE    VARCHAR2(1)                                                                                          Tipo de conta corrente movimentada: RCA, Supervisor ou Gerente            OPERACIONAL                        —
-PCPEDC         MATERIALDECONSTRUCAO    VARCHAR2(1)                                                                                                        Identifica se o pedido foi feito pelo modulo 041            OPERACIONAL                        —
-PCPEDC               NUMPEDMKTPLACE  VARCHAR2(150)                                                                                                          Indentificador do pedido vindo do market place            OPERACIONAL                        —
-PCPEDC                   CODGERENTE    NUMBER(4,0)                                                                                                                         Código do gerente do supervisor            OPERACIONAL                        —
-PCPEDC                   VLVERBACMV   NUMBER(18,6)                                                                                                                Valor verba fornecedor para redução CMV.            OPERACIONAL                        —
-PCPEDC                VLVERBACMVCLI   NUMBER(18,6)           Indica o valor da verba CMV calculado a partir do % de verba e aplicado sobre o preço de venda do produto. Este valor será adicionado ao CMV.            OPERACIONAL                        —
-PCPEDC    DATAEFETIVAENTREGACIASHOP           DATE                                                                                                          Data efetiva de entredo do pedido pelo Ciashop            OPERACIONAL                        —
-PCPEDC        SITUACAOPROCESSAMENTO    VARCHAR2(1)                                                                                                                     Situação de Processamento do Pedido            OPERACIONAL                        —
-PCPEDC              TIPOCALCVLATEND    VARCHAR2(1)                                                                                  Indica se o o VLATEND foi calculado truncando ou arredondando o PVENDA            OPERACIONAL                        —
-PCPEDC       CODFUNCLIBERADTENTREGA    NUMBER(8,0)                                                                                                         FUNCIONÁRIO QUE LIBEROU DATA DE ENTREGA DO ITEM            OPERACIONAL                        —
-PCPEDC              USACORTECIASHOP    VARCHAR2(1)                                                                                                                                    Usa Corte no CiaShop            OPERACIONAL                        —
-PCPEDC            INDICADORDESCONTO    VARCHAR2(1)                                                                                                                         Indicador de desconto do PAFECF            OPERACIONAL                        —
-PCPEDC           INDICADORACRESCIMO    VARCHAR2(1)                                                                                                                        Indicador de acréscimo do PAFECF            OPERACIONAL                        —
-PCPEDC   PERMITEPRODSEMDISTRIBUICAO    VARCHAR2(1)                                                           Indica se for permitida a venda de produtos que não possuam distribuição vinculada para o RCA            OPERACIONAL                        —
-PCPEDC                 IDREMESSAWEB   NUMBER(22,0)                                                                                                       id da remessa web quando pedido for multi remessa            OPERACIONAL                        —
-PCPEDC                SISTEMALEGADO    VARCHAR2(1)                                                                                                                                          Sistema Legado            OPERACIONAL                        —
-PCPEDC             NUMVIASMAPASEPRI    NUMBER(2,0)                                                                                                   Numero de vias do Mapa de separação retirada imediata            OPERACIONAL                        —
-PCPEDC           ULTIMASITUACAOCFAT  VARCHAR2(100)                                                                                                               Última Situação da Central de Faturamento            OPERACIONAL                        —
-PCPEDC       DATAULTIMASITUACAOCFAT           DATE                                                                                                                 Data Situação da Central de Faturamento            OPERACIONAL                        —
-PCPEDC         NUMTRANSENTCROSSDOCK   NUMBER(10,0)                                                                                                               Número Trans. Entrada Pedido Crossdocking            OPERACIONAL                        —
-PCPEDC        NUMTRANSENTORIGCONSIG   NUMBER(10,0)                                                                                           Numero transação entrada da origem da devolução do consignado            OPERACIONAL                        —
-PCPEDC          NUMTRANSENTORIGTV10   NUMBER(10,0)                                                                                               Número da Transação de Entrada de Origem da Transferencia            OPERACIONAL                        —
-PCPEDC          VLJUROSPARCELAMENTO   NUMBER(18,2)                                                                                                   Valor de juros referente ao parcelamento do pagamento            OPERACIONAL                        —
-PCPEDC                     QTPALETE   NUMBER(10,0)                                                                                              Campo utilizado para gravar quantidade de Palete do pedido            OPERACIONAL                        —
-PCPEDC                TOTPESOPALETE   NUMBER(12,6)                                                                                                  Campo utilizado para gravar o peso do Palete do pedido            OPERACIONAL                        —
-PCPEDC        DATAHORAPROCESSAMENTO           DATE                                                                                                                          Data Hora Processamento Pedido            OPERACIONAL                        —
-PCPEDC                   NUMPEDHUBE   VARCHAR2(50)                                                                                                         Número do pedido realizado via hube ou conector            OPERACIONAL                        —
-PCPEDC                        DTNSU           DATE                                                                                                    DATA DO NÚMERO SEQUENCIAL ÚNICO DO CARTÃO DE CRÉDITO            OPERACIONAL                        —
-PCPEDC                     NUMFICHA    NUMBER(8,0)                                                                                Número da ficha (comanda) do pedido (processo do módulo Mat. Construção)            OPERACIONAL                        —
-PCPEDC            DESCINTERMEDIADOR   VARCHAR2(60)                                                                                                               Razão Social do marketplace ou e-commerce            OPERACIONAL                        —
-PCPEDC            CNPJINTERMEDIADOR   VARCHAR2(20)                                                                                                                       CNPJ do marketplace ou e-commerce            OPERACIONAL                        —
-PCPEDC         OPERVENDAEXPINDIRETA    VARCHAR2(1)                                                                                                         Indica que é uma venda para exportação indireta            OPERACIONAL                        —
-PCPEDC            DTINITRANSACAODIG           DATE                                                                                                        Data de inicio da transação do pagamento digital            OPERACIONAL                        —
-PCPEDC       DTITERACAOTRANSACAODIG           DATE                                                                                                     Data de iteração da transação do pagamento digital.            OPERACIONAL                        —
-PCPEDC           STATUSTRANSACAODIG   VARCHAR2(25)                                                                                                               Status da transação do pagamento digital.            OPERACIONAL                        —
-PCPEDC            JSONTPD_PAGAMENTO           BLOB                                                                                                                     JSON do retorno do pagamento do TPD            OPERACIONAL                        —
-PCPEDC                DESFEZKITCANC    VARCHAR2(1)                                                                                                      Flag que indica se foi desfeito o kit/cesta/tinta.            OPERACIONAL                        —
-PCPEDC             BLOQUEIOSUPPLIER    VARCHAR2(1)                                                                                                                         Bloqueio do cliente na Supplier            OPERACIONAL                        —
-PCPEDC                   DTMXSALTER           DATE                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC                         VLST   NUMBER(20,4)                                                                                                                                                     Sem descrição            OPERACIONAL                        —
-PCPEDC     DESTACARICMSDEVSIMBOLICA    VARCHAR2(1)                                                                                          Define se irá destacar ICMS nos pedidos de devolução simbólica            OPERACIONAL                        —
-PCPEDC     CODIGORASTREIOFRETEVENDA VARCHAR2(2000)                                                                                                             Código de rastreio do frete para uma venda.            OPERACIONAL                        —
-PCPEDC             ORIGEMINTEGRACAO   VARCHAR2(50)                                     Campo destinado a informar a origem da integração, em caso de pedidos oriundos de integrações feitas com o WinThor.            OPERACIONAL                        —
-PCPEDC                NUMPEDBNFTV14   NUMBER(10,0)                                                                                      Número do pedido de bonificação gerado no força de vendas no TV14.            OPERACIONAL                        —
-PCPEDC     TIPOEXPEDICAOCESTABASICA    VARCHAR2(2)                                                                Indica o tipo de expedição utilizado no início do fluxo que deve ser utilizado até o fim            OPERACIONAL                        —
-PCPEDC           CODAUTORIZACAOTEF1   VARCHAR2(20)                                     Mesmo conteúdo da CODAUTORIZACAOTEF, só que do tipo VARCHAR, para guardar retornos de cód. autorização alfanumérica            OPERACIONAL                        —
-PCPEDC                   GERANDOWMS    VARCHAR2(1)                                                                                                            Informa se o registro está em geração de WMS            OPERACIONAL                        —
-PCPEDC          BLOQUEIOFATURAMENTO    VARCHAR2(1)                                                                               Bloqueio do Faturamento, quando S não deverá permitir gerar a Nota Fiscal            OPERACIONAL                        —
-PCPEDC     PERMITEFATURARCOMWMSPEND    VARCHAR2(1)                                                                                   Coluna que defini se permite ou não faturar o pedido com WMS Pendente            OPERACIONAL                        —
-PCPEDC                  CODOBSVENDA    NUMBER(6,0)                                                                                                              Codigo de observacao da venda - PCOBSVENDA            OPERACIONAL                        —
-PCPEDC     FATURAMENTOCONFIRMADOWMS    VARCHAR2(1)                                                                             Indica se o WMS Saas já recebeu o numero da nota fiscal do pedido faturado.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMPED | NUMBER(10,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| VLTOTAL | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTENTREGA | DATE | Sem descrição | OPERACIONAL | — |
+| VLTABELA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLDESCONTO | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOREAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOFIN | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESP | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| TOTPESO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVOLUME | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODPRACA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMITENS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODEMITENTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| POSICAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLATEND | NUMBER(16,3) | Valor atendido do pedido. | OPERACIONAL | — |
+| OPERACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| HORA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQENTREGA | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOENTREGA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CAMPANHA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMPEDCLI | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA | NUMBER(5,0) | Indica a condição de venda. | OPERACIONAL | — |
+| PERCVENDA | NUMBER(5,2) | Indica o percentual do pedido atendido. | OPERACIONAL | — |
+| OBS1 | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(18,6) | Indica o percentual desconto negociado na venda. | OPERACIONAL | — |
+| NEGOCIADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCANCEL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| MONTANDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPEDRCA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| FRETEDESPACHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FRETEREDESPACHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORNECFRETE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRAZO1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO7 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO8 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO9 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO10 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO11 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO12 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA1 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA2 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA3 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOEMBALAGEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTLIBERA | DATE | Sem descrição | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTNFTRANSF | DATE | Sem descrição | OPERACIONAL | — |
+| NUMNFTRANSF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMCUPOM | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| SERIEECF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODMOTBLOQUEIO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODMOTCANCEL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOOPER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| NUMVIASMAPASEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMVOLUME | NUMBER(8,0) | Número do volume | OPERACIONAL | — |
+| NUMSEQENTR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCX | NUMBER(8,0) | Código do funcionario caixa(Check-out). | OPERACIONAL | — |
+| NUMCAIXA | NUMBER(4,0) | Número do caixa (check-out). | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOREP | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOCONT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLDESCNEG | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCCANAL | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCABC | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCCLI | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCNEG | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| NUMNOTAMANIF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| SERIEMANIF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ORIGEMPED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORNECVDIRETO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCEXPARQOL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAEXPARQOL | DATE | Sem descrição | OPERACIONAL | — |
+| NUMSEQMONTAGEM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EXPORTADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ESPECIEMANIF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| EANENTREGA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| EANCOBRANCA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTRATO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDENTFUT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTFAT | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBERA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASPEDIDO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| HORAFAT | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFAT | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDTV3 | NUMBER(10,0) | Número do pedido de venda broker terceirizado. | OPERACIONAL | — |
+| NUMPEDORIGEM | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCEMBALADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTACONSIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PEDIDOEMBALADO | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| NUMSERIEEQUIP | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMORCA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARMANIF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(6,0) | Indica o código do primeiro profissional. | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(6,0) | Indica o código do segundo profissional. | OPERACIONAL | — |
+| HORAINICIALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOINICIALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| HORAFINALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFINALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DTWMS | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENC1 | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENC2 | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENC3 | DATE | Sem descrição | OPERACIONAL | — |
+| NUMEMPENHO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMPROCESSO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMFONTERECURSO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCALCFRETE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCALCFRETE | DATE | Sem descrição | OPERACIONAL | — |
+| VLFRETENF | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| HORALIBERA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOLIBERA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODCLICONSIGNACAO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| BAIXAESTCLI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSWMS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCFOPTV4 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PRAZOPONDERADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAOMAPA | DATE | Sem descrição | OPERACIONAL | — |
+| HORAEMISSAOMAPA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOEMISSAOMAPA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DATAPROTOCOLO | DATE | Sem descrição | OPERACIONAL | — |
+| HORAPROTOCOLO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOPROTOCOLO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCPROTOCOLO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQCORREIO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCONTRATOCORREIO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| NUMORDEMCARGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBSFRETENF1 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSFRETENF2 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSFRETENF3 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSFRETENF | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| BASEICMSFRETENF | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLICMSFRETENF | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTINICIALCHECKOUT | DATE | Sem descrição | OPERACIONAL | — |
+| DTFINALCHECKOUT | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCEMISSAOMAPA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| CODCLINF | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDVALE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATAPEDCLI | DATE | Sem descrição | OPERACIONAL | — |
+| DTABERTURAPEDPALM | DATE | Sem descrição | OPERACIONAL | — |
+| DTFECHAMENTOPEDPALM | DATE | Sem descrição | OPERACIONAL | — |
+| NUMCARAUX | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTATRANSFDEP | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCONDICAOVENDA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TOTVLDESCFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLDESCCOM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| IMPORTACUPOM | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DTAGENDAENTREGA | DATE | Sem descrição | OPERACIONAL | — |
+| EANCOMPRADOR | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| EANLOCALENTREGA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDBNF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| TOTVLREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CONFERINDOPEDIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODATENDIMENTO | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| TRIBUTAPORREGIAOFILIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RESTRICAOTRANSP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSEQROTA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| IMPORTADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTADO | DATE | Sem descrição | OPERACIONAL | — |
+| DTIMPORTADO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMCARFAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTABELA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODESTABELECIMENTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| BROKER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRONTAENTREGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MOTIVOPOSICAO | VARCHAR2(60) | Indica o motivo da posição do pedido. | OPERACIONAL | — |
+| NUMCAIXAFISCAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CONCILIAIMPORTACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAGTOANTECIPADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(12,6) | Percentual de desconto financeiro informado no pedido, somente será preenchido, caso o parâmetro "Utiliza Saldo C.Corrente como Desc.Fin." | OPERACIONAL | — |
+| CODCLIRECEBEDOR | NUMBER(6,0) | Indica o cliente recebedor da mercadoria em pedidos feitos para redes de clientes. Pedido, NF e CR ficarão no nome do cliente do pedido PCPEDC.CODCLI. | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Região de preço usada no pedido. | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMORCAFILIAL | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| TIPOFORMULARIONF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPEDWEB | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| RESERVARITENSTV7 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPREVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODVEICULO | VARCHAR2(12) | Código do Veículo. Usado no WMS, na integração WinThor X ALCIS. | OPERACIONAL | — |
+| NUMECF | NUMBER(10,0) | Código do Veículo. Usado no WMS, na integração WinThor X ALCIS. \|Campo do tipo caracter, de tamanho 12. | OPERACIONAL | — |
+| GERACP | VARCHAR2(1) | Indica se o pedido de transferencia de mercadoria gera contas a pagar. | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Indica se pedido TV10 irá gerar Contas a Pagar. \|Campo do tipo caracter, de tamanho 1, com valor padrão "N | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NOMEARQUIVOFV | VARCHAR2(100) | Usado para auxiliar na busca de pedidos referentes ao arquivo. | OPERACIONAL | — |
+| PERCCOMPROFISSIONAL | NUMBER(8,4) | Indica o percentual de comissao do profissional cadastrado na rotina 340. | OPERACIONAL | — |
+| DTINICIALSEP | DATE | Data/hora inicial para controle de produtividade de separação de pedidos. | OPERACIONAL | — |
+| DTFINALSEP | DATE | Data/hora final para controle de produtividade de separação de pedidos. | OPERACIONAL | — |
+| TIPORETIRADA | VARCHAR2(1) | Indica o Tipo de Retirada deste Orçamento/Pedida, Retira, Entrega. | OPERACIONAL | — |
+| GEONUMLICITACAO | VARCHAR2(7) | Indica o Tipo de Retirada deste Orçamento/Pedida, Retira, Entrega. \|Campo do tipo caracter, de tamanho 1. | OPERACIONAL | — |
+| NUMORCAPRINC | NUMBER(10,0) | Indica o número de orçamento principal. | OPERACIONAL | — |
+| CODENDENT | NUMBER(6,0) | Indica o código endereço de entrega. | OPERACIONAL | — |
+| USACFOPVENDANATV10 | VARCHAR2(1) | Utiliza CFOP de venda na transferência | OPERACIONAL | — |
+| GERARDADOSNFPAULISTA | VARCHAR2(1) | Opção para identificar ou não o cliente que está realizando venda no processo da nota fiscal paulista. | OPERACIONAL | — |
+| CODMOTIVO | NUMBER(6,0) | Indica o código do motivo do bloqueio do pedido. | OPERACIONAL | — |
+| BLOQUEIOEDICAO | VARCHAR2(1) | Campo para controlar status de edição do pedido, se bloqueado ("S") ele não poderá ser alterado. | OPERACIONAL | — |
+| DTEXPORTACAO | DATE | Campo para gravar a data, hora e minutos que o pedido de venda foi exportado. | OPERACIONAL | — |
+| NUMSEQENVIO | NUMBER(8,0) | Campo para gravar o número de seqüência dos arquivos enviado.. | OPERACIONAL | — |
+| NUMSEQRETORNO1 | NUMBER(6,0) | Campo para indicar que o pedido foi processado e gravado o numero de retornado do WMS de integração. | OPERACIONAL | — |
+| NUMSEQRETORNO2 | NUMBER(6,0) | Campo para indicar que o pedido foi processado e gravado o numero de retornado do WMS de integração. | OPERACIONAL | — |
+| USAINTEGRACAOWMS | VARCHAR2(1) | Campo para indicar se a filial do pedido trabalha com integração WMS, se sim ele será marcado para tratamento diferenciado. | OPERACIONAL | — |
+| CODFUNCEXPINTWMS | NUMBER(8,0) | Campo para indicar código do funcionário que exportou arquivos para a Integração WMS. | OPERACIONAL | — |
+| CODFUNCIMPINTWMS | NUMBER(8,0) | Campo para indicar código do funcionário que importou arquivos para a Integração WMS. | OPERACIONAL | — |
+| DTIMPORTACAO | DATE | Campo para gravar a data, hora e minutos que foi importado e processado os arquivos de retorno dos pedidos de venda. | OPERACIONAL | — |
+| CODFORNECREDESPACHO | NUMBER(6,0) | Indica o código transportadora de redespacho. | OPERACIONAL | — |
+| NUMLOTEINTWMS | NUMBER(9,0) | Campo para gravar o código do lote de retorno da integração WMS. | OPERACIONAL | — |
+| RESTRICAOTRANSPORTE | VARCHAR2(1) | Indica o pedido de venda com restrição de transporte. | OPERACIONAL | — |
+| DTCHEGADACLIENTE | DATE | Data/hora chegada do cliente | OPERACIONAL | — |
+| VENDAASSISTIDA | VARCHAR2(1) | Data/hora chegada do cliente\|Campo do tipo data. | OPERACIONAL | — |
+| DTINICIALPEND | DATE | Indica a data de inicio da pendência do carregamento. | OPERACIONAL | — |
+| DTFINALPEND | DATE | Indica a data de fim da pendência do carregamento. | OPERACIONAL | — |
+| TOTPESOLIQ | NUMBER(18,6) | Indica o peso total líquido de um pedido de venda. | OPERACIONAL | — |
+| VENDAASSISTIVA | VARCHAR2(1) | Indica o pedido é de venda assistida. | OPERACIONAL | — |
+| VERSAOROTINA | VARCHAR2(40) | Indica a versão da rotina de venda corrente.\|Campo do tipo caracter, de tamanho 40. | OPERACIONAL | — |
+| PEDDUPLICADO | VARCHAR2(1) | Indica se o pedido foi duplicado. | OPERACIONAL | — |
+| TIPOPRIORIDADEENTREGA | VARCHAR2(1) | Indica a prioridade de entrega. | OPERACIONAL | — |
+| TOTPESOLIQAGRUPADO | NUMBER(18,6) | Indica o peso total liquido agrupado. | OPERACIONAL | — |
+| TOTPESOAGRUPADO | NUMBER(18,6) | Campo receberá o somatório dos pesos (TOTPESO) dos pedidos selecionados na rotina 1406. | OPERACIONAL | — |
+| TOTVOLUMEAGRUPADO | NUMBER(18,6) | Indica o total do volume agrupado. | OPERACIONAL | — |
+| NUMPEDORIGEMFRETE | NUMBER(10,0) | Indica o numero origem do pedido de frete. | OPERACIONAL | — |
+| LOCALIZACAOPEDIDO | VARCHAR2(100) | Indica a localização do pedido. | OPERACIONAL | — |
+| SUBSERIE | VARCHAR2(2) | Indica a subserie da nota fiscal. | OPERACIONAL | — |
+| PERCFRETE | NUMBER(8,4) | Indica o percentual de frete do pedido. | OPERACIONAL | — |
+| BRINDE | VARCHAR2(1) | Indica se pedido bonificado é de brindes. | OPERACIONAL | — |
+| USACREDRCA | VARCHAR2(1) | Log de PCCONSUM. USACREDRCA. | OPERACIONAL | — |
+| USADEBCREDRCA | VARCHAR2(1) | Log de PCUSUARI.USADEBCREDRCA. | OPERACIONAL | — |
+| BONIFICALTDEBCREDRCA | VARCHAR2(1) | Log de PCCONSUM.BONIFICALTDEBCREDRCA. | OPERACIONAL | — |
+| TROCAALTDEBCREDRCA | VARCHAR2(1) | Log de PCCONSUM.TROCAALTDEBCREDRCA. | OPERACIONAL | — |
+| BROKERALTDEBCREDRCA | VARCHAR2(1) | Log de PCCONSUM.BROKERALTDEBCREDRCA | OPERACIONAL | — |
+| CRMALTDEBCREDRCA | VARCHAR2(1) | Log de PCCONSUM.CRMALTDEBCREDRCA. | OPERACIONAL | — |
+| TIPOMOVCCRCA | VARCHAR2(2) | Tipo de movimentação de contacorrente de RCA. | OPERACIONAL | — |
+| NUMVOLUMEAGRUPADO | NUMBER(4,0) | Campo receberá o somatório do número do volumes (NUMVOLUME) dos pedidos selecionados na rotina 1406. | OPERACIONAL | — |
+| ESPECIEVOLUME | VARCHAR2(100) | Indica a especie dos volumes da nota fiscal. | OPERACIONAL | — |
+| MARCAVOLUME | VARCHAR2(100) | Indica a marca dos produtos da nota fiscal. | OPERACIONAL | — |
+| DTCONFGARANTIA | DATE | Indica a data conferência para garantia. | OPERACIONAL | — |
+| CODFUNCCONFGARANTIA | NUMBER(8,0) | Indica o código do funcionário conferência do pedido para termo de garantia. | OPERACIONAL | — |
+| NUMPEDTV1 | NUMBER(10,0) | Indica o número do pedido que originou a bonificação. | OPERACIONAL | — |
+| RECARGA | VARCHAR2(1) | Indica pedido de recarga. | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(6,0) | Indica o código da autorização TEF. | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(15) | Indica o número de transação no TEF. | OPERACIONAL | — |
+| CODADMCARTAO | VARCHAR2(6) | CÓD. ADM. CARTÃO | OPERACIONAL | — |
+| CODTRANSP | NUMBER(6,0) | Indica o código da transportadora. | OPERACIONAL | — |
+| CODIGOSAZONALIDADE | NUMBER(6,0) | Indica o código da sazonalidade. | OPERACIONAL | — |
+| ROTINA | VARCHAR2(40) | Indica o nome da rotina. | OPERACIONAL | — |
+| CODUSUR4 | NUMBER(6,0) | Indica o código do terceiro profissional. | OPERACIONAL | — |
+| CODPRACADESTINO | NUMBER(4,0) | Indica o código da praça do local da entrega. | OPERACIONAL | — |
+| GERARCONTROLEDEENTREGA | VARCHAR2(1) | Gera controle de entrega. | OPERACIONAL | — |
+| NUMCARANTERIOR | NUMBER(8,0) | Indica o numero do carregamento anterior. | OPERACIONAL | — |
+| USASALDOCONTACORRENTEDESCFIN | VARCHAR2(1) | Usa saldo de conta corrente associado ao desconto financeiro. | OPERACIONAL | — |
+| BLOQUEIOSALDOCCDESCFIN | VARCHAR2(1) | Bloqueio por saldo insuficiente na conta corrente do RCA. | OPERACIONAL | — |
+| CODFUNCSEP | NUMBER(8,0) | Indica o código funcionário separador do pedido. | OPERACIONAL | — |
+| NUMPESO | NUMBER(18,6) | Indica o peso total da carga informado pelo usuário. | OPERACIONAL | — |
+| PROTOCOLONFP | VARCHAR2(20) | Indica o número do protocolo de recebimento. | OPERACIONAL | — |
+| CODMOTIVO2 | NUMBER(6,0) | Código de motivo de bloqueio. | OPERACIONAL | — |
+| BLOQFINANCEIRO | VARCHAR2(1) | Bloqueio financeiro. | OPERACIONAL | — |
+| BLOQCOMERCIAL | VARCHAR2(1) | Bloqueio comercial. | OPERACIONAL | — |
+| VLENTRADA | NUMBER(16,3) | Valor da entrada. | OPERACIONAL | — |
+| NUMVIASETIQUETA | NUMBER(2,0) | Numero de vias da emissão etiquetas do pedido. | OPERACIONAL | — |
+| VENDATRIANGULAR | VARCHAR2(1) | Venda Triangular. | OPERACIONAL | — |
+| CODVISITA | NUMBER(10,0) | Código da visita. | OPERACIONAL | — |
+| INTEGRADORA | NUMBER(6,0) | Recebe o código da integradora de dados. | OPERACIONAL | — |
+| VALORDESCFIN | NUMBER(18,3) | Valor do desconto financeiro. | OPERACIONAL | — |
+| TIPODOCUMENTO | VARCHAR2(1) | Tipo do documento para impressão da NF. | OPERACIONAL | — |
+| VLFRETERETIDO | NUMBER(14,2) | Valor de frete retido. | OPERACIONAL | — |
+| VLSTFRETERETIDO | NUMBER(14,2) | Valor ST de frete retido. | OPERACIONAL | — |
+| PERCFRETERETIDO | NUMBER(8,4) | Percentual de frete retido. | OPERACIONAL | — |
+| PERCSTFRETERETIDO | NUMBER(8,4) | Percentual de ST do frete retido. | OPERACIONAL | — |
+| PRAZOMEDIOPLPAG | NUMBER(4,0) | Percentual de ST do frete retido. | OPERACIONAL | — |
+| DTLIBERA2 | DATE | Data de liberação pedido ref. segundo motivo do pedido bloqueio. | OPERACIONAL | — |
+| CODFUNCLIBERA2 | NUMBER(8,0) | Código funcionário liberou pedido ref. segundo motivo pedido bloqueado. | OPERACIONAL | — |
+| UFDESEMBARACO | VARCHAR2(2) | Unidade da federação de embarque. | OPERACIONAL | — |
+| LOCALDESEMBARACO | VARCHAR2(30) | Observação de embarque. | OPERACIONAL | — |
+| CUSTOBONIFICACAO | VARCHAR2(1) | Custo da bonificação TV5. | OPERACIONAL | — |
+| CODFORNECBONIFIC | NUMBER(6,0) | Código do Fornecedor da Bonificação TV5. | OPERACIONAL | — |
+| CODBNF | NUMBER(4,0) | Código do tipo de bonificação TV5. | OPERACIONAL | — |
+| OBSENTREGA4 | VARCHAR2(75) | Número do lançamento do SoftMóvel. | OPERACIONAL | — |
+| PERCSALDORESERVARCA | NUMBER(5,2) | Percentual de Reserva da Conta-Corrente do RCA. | OPERACIONAL | — |
+| PLACAVEICULO | VARCHAR2(10) | Placa do Veiculo Transporte. | OPERACIONAL | — |
+| SOFTNUMLANC | VARCHAR2(20) | Número do lançamento do SoftMóvel. | OPERACIONAL | — |
+| CFOPBNFDEGUSTA | NUMBER(8,0) | CFOP de bonificação degustação. | OPERACIONAL | — |
+| FORNECENTREGA | VARCHAR2(1) | Campo que grava o pedido do cliente como venda com entrega pelo fornecedor. | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(48) | Rotina que gravou o registro | OPERACIONAL | — |
+| ROTINALANCULTALT | VARCHAR2(48) | Rotina que gravou o registro | OPERACIONAL | — |
+| RESERVAESTOQUETV7 | VARCHAR2(1) | Reserva estoque na venda tipo 7 | OPERACIONAL | — |
+| DTEXPORTACAOWMS | DATE | Data  e hora de exportação | OPERACIONAL | — |
+| DTIMPORTACAOWMS | DATE | Data  e hora de importação | OPERACIONAL | — |
+| CODFUNCLIBDESC | NUMBER(8,0) | Cód.Liberação Desc. | OPERACIONAL | — |
+| PERDESCLIB | NUMBER(18,6) | Perc. Desc. Liberado | OPERACIONAL | — |
+| DTLIMITEFAT | DATE | Data Limite para Faturamento. | OPERACIONAL | — |
+| NUMTRANSACAOTRANSF | NUMBER(10,0) | Número de transação de transferência. | OPERACIONAL | — |
+| NUMCCF | NUMBER(8,0) | Contador de Cupom Fiscal. | OPERACIONAL | — |
+| DATAEMPENHO | DATE | Data de Empenho. | OPERACIONAL | — |
+| CODUNIDADEEXECUTORA | VARCHAR2(20) | Código da unidade executora. | OPERACIONAL | — |
+| CONTAORDEM | VARCHAR2(1) | Indica que a venda TV7 é do tipo conta e ordem. | OPERACIONAL | — |
+| LOG | VARCHAR2(4000) | Log do Bloqueio do Pedido. | OPERACIONAL | — |
+| LOG1 | VARCHAR2(4000) | Complemento do Log do Bloqueio do Pedido. | OPERACIONAL | — |
+| LOG2 | VARCHAR2(4000) | Complemento do Log do Bloqueio do Pedido. | OPERACIONAL | — |
+| LOG3 | VARCHAR2(4000) | Complemento do Log do Bloqueio do Pedido. | OPERACIONAL | — |
+| LOG4 | VARCHAR2(4000) | Complemento do Log do Bloqueio do Pedido. | OPERACIONAL | — |
+| CODPOSTAGEM | VARCHAR2(15) | Código de postagem de correspondências. | OPERACIONAL | — |
+| DTINICIODIGITACAOPEDIDO | DATE | Data início Digitação Pedido | OPERACIONAL | — |
+| DTFIMDIGITACAOPEDIDO | DATE | Data Fim Digitação Pedido | OPERACIONAL | — |
+| TIPOFV | VARCHAR2(2) | Tipo de Força de Vendas | OPERACIONAL | — |
+| MOTORISTAVEICULO | VARCHAR2(40) | Motorista do veículo | OPERACIONAL | — |
+| UFVEICULO | VARCHAR2(2) | Uf Veículo | OPERACIONAL | — |
+| ALTAPOSMAPASEP | VARCHAR2(1) | Alteração Após Emissão do Mapa Separação. | OPERACIONAL | — |
+| CODPLPAGETICO | NUMBER(4,0) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido. | OPERACIONAL | — |
+| CODPLPAGGENERICO | NUMBER(4,0) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos genericos do pedido | OPERACIONAL | — |
+| CODCLITV8 | NUMBER(6,0) | Código do cliente pedido tipo 8 | OPERACIONAL | — |
+| VENDAEXPORTACAO | VARCHAR2(1) | Venda de exportação | OPERACIONAL | — |
+| PEDIDOAVARIA | VARCHAR2(1) | Pedido de Avaria | OPERACIONAL | — |
+| IDAGRUPAMENTO | VARCHAR2(1) | Identificação de Agrupamento | OPERACIONAL | — |
+| NUMLISTA | NUMBER(6,0) | Número da Lista de Presente | OPERACIONAL | — |
+| DEVSIMBOLICA | VARCHAR2(1) | Esse atributo serve para identificar se a operação, é uma devolução simbólica ou não. | OPERACIONAL | — |
+| CODAUTORIZACAOTEFWEB | VARCHAR2(128) | CÓdigo de Autorização para compra via web | OPERACIONAL | — |
+| VLDESCABATIMENTO | NUMBER(18,6) | Valor do desconto referente ao abatimento. | OPERACIONAL | — |
+| AGRUPAMENTO | VARCHAR2(1) | Agrupamento | OPERACIONAL | — |
+| TURNOENTREGA | VARCHAR2(5) | Turno de Entrega | OPERACIONAL | — |
+| NUMTRANSVENDATV13 | NUMBER(10,0) | Número de transação da nota fiscal tipo 13. | OPERACIONAL | — |
+| PERDESCAVISTA | NUMBER(18,6) | Percentual de desconta à vista | OPERACIONAL | — |
+| PLPAGAVISTA | VARCHAR2(1) | Plano de pagamento à vista | OPERACIONAL | — |
+| NUMPEDAGRUPADO | NUMBER(10,0) | Numero do agrupamento pedido | OPERACIONAL | — |
+| NUMVIASPEDAGRUPADO | NUMBER(2,0) | Vias do mapa pedido agrupado | OPERACIONAL | — |
+| NUMPEDVANXML | VARCHAR2(20) | Num. Pedido VAN para gravar no XML da NF-e. | OPERACIONAL | — |
+| CODENDENTCLI | NUMBER(6,0) | Código de Endereço de entrega do cliente. | OPERACIONAL | — |
+| TIPOEMISSAO | VARCHAR2(1) | Tipo de emissão | OPERACIONAL | — |
+| CONTINGENCIATV14 | VARCHAR2(1) | Indica contingência | OPERACIONAL | — |
+| CHAVENFE | VARCHAR2(45) | Chave NFE | OPERACIONAL | — |
+| NUMPEDTV14 | NUMBER(10,0) | Número do pedido original que gerou a bonificação | OPERACIONAL | — |
+| ENVIADOCOMPRA | VARCHAR2(1) | Verificar se pedido já foi enviado para setor de compras | OPERACIONAL | — |
+| ENVIADOVENDA | VARCHAR2(1) | Verificar se pedido já foi enviado para setor de vendas | OPERACIONAL | — |
+| JUSTIFICATIVACONTIGENCIA | VARCHAR2(256) | Informa para a Sefaz o motivo da não emissão da NFE em modo normal. | OPERACIONAL | — |
+| DTAHORAENTRADACONTIGENCIA | DATE | Data que o força de vendas precisou emitir a DANFE em contingência. | OPERACIONAL | — |
+| VLTRIBUTOS | NUMBER(14,2) | Somatório dos tributos do item. | OPERACIONAL | — |
+| CARTAODOTZ | VARCHAR2(18) | Número do CPF ou CNPJ do cliente ou Número do cartão de fidelidade DOTZ. | OPERACIONAL | — |
+| HORAEMISSAO | VARCHAR2(8) | Hora do faturamento do pedido. | OPERACIONAL | — |
+| UTILIZAVENDAPOREMBALAGEM | VARCHAR2(1) | Utiliza Venda por Embalagem. | OPERACIONAL | — |
+| CONSUMIUNUMNFE | VARCHAR2(1) | Flag que indica se mantem ou não a numeração original do número da Nota Fiscal | OPERACIONAL | — |
+| VLDESCONTOCUPOM | NUMBER(16,2) | Desconto que será aplicado no cupom. | OPERACIONAL | — |
+| NSUSOCIOTORCEDOR | VARCHAR2(15) | Número de Transação Sitef | OPERACIONAL | — |
+| VLDESCSOCIOTORCEDOR | NUMBER(18,2) | Desconto Sócio Torcedor | OPERACIONAL | — |
+| IDTIPOPRESENCA | VARCHAR2(2) | Indica o tipo de presença do comprador no estabelecimento no momento da operação | OPERACIONAL | — |
+| LATITUDE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| LONGITUDE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| PRECISAOLATLNG | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| VLSUBTOTAL | NUMBER(18,2) | Valor do subtotal dos itens | OPERACIONAL | — |
+| NUMREGEXP | NUMBER(12,0) | Número do Registro de Exportação | OPERACIONAL | — |
+| NUMCHAVEEXP | VARCHAR2(44) | Número da Chave de Acesso da Nfe recebida para exportação | OPERACIONAL | — |
+| NUMDRAWBACK | NUMBER(11,0) | Número do ato concessório do Drawback | OPERACIONAL | — |
+| CODCONTATO | NUMBER(6,0) | Código do contato no pedido de venda | OPERACIONAL | — |
+| LIBERA_RETAGUARDA | VARCHAR2(1) | Parametro para liberar ou não retaguarda | OPERACIONAL | — |
+| CODFUNCLIBEROURET | NUMBER(8,0) | Funcionario que liberou a retaguarda | OPERACIONAL | — |
+| DATALIBEROURET | DATE | Data que liberou retaguarda | OPERACIONAL | — |
+| CODMOEDAESTRANGEIRA | NUMBER(6,0) | Guarda código da moeda estrageira no momento da venda | OPERACIONAL | — |
+| VLRMOEDAESTRANGEIRA | NUMBER(18,2) | Guarda valor da conversão do real para moeda extrangeira | OPERACIONAL | — |
+| TAXACASOMOEDAREAL | NUMBER(8,6) | Taxa caso a moeda escolhida seja o real. | OPERACIONAL | — |
+| AMBIENTENFCE | VARCHAR2(1) | Produção(P) Homologação(H) | OPERACIONAL | — |
+| VERSAOFATURAMENTO | VARCHAR2(40) | Versão do servidor de faturamento autosserviço. | OPERACIONAL | — |
+| DOCEMISSAO | VARCHAR2(2) | Tipo de documento de emissão da venda. | OPERACIONAL | — |
+| QRCODENFCE | VARCHAR2(400) | Link QrCode NFCe. | OPERACIONAL | — |
+| CHAVENFCE | VARCHAR2(50) | Chave NFCe | OPERACIONAL | — |
+| CODFRETE | NUMBER(10,0) | CÓDIGO DO FRETE | OPERACIONAL | — |
+| COLUNAFRETE | NUMBER(2,0) | COLUNA DO FRETE | OPERACIONAL | — |
+| NUMFORMULARIO | NUMBER(10,0) | Número do formulário da nota fiscal | OPERACIONAL | — |
+| NUMSELO | VARCHAR2(20) | Número do Selo da Sefaz | OPERACIONAL | — |
+| CODMOEDAESTRANGEIRAORIGINAL | NUMBER(6,0) | Código da moeda estrangeira usado originalmente no pedido de venda | OPERACIONAL | — |
+| PEDIDOPAGOECOMMERCE | VARCHAR2(1) | Pedido pago pelo e-commerce | OPERACIONAL | — |
+| NUMCIRURGIA | NUMBER(10,0) | Número Cirurgia | OPERACIONAL | — |
+| NUMFECHAMENTOMOVCX | NUMBER(10,0) | Numero do fechamento da movimentacao | OPERACIONAL | — |
+| DTMOVIMENTOCX | DATE | Data da movimentacao do caixa. | OPERACIONAL | — |
+| CODBANCOCM | NUMBER(4,0) | Código do banco da CM. | OPERACIONAL | — |
+| VENDANFSERIED | VARCHAR2(1) | Venda NF Serie D | OPERACIONAL | — |
+| EMITIRCUPOMFISCAL | VARCHAR2(1) | Emitir Cupom Fiscal | OPERACIONAL | — |
+| NUMSERIESAT | VARCHAR2(13) | Número de série equipamento SAT | OPERACIONAL | — |
+| DATAHORAEMISSAOSAT | DATE | Data Hora Aprovação da venda | OPERACIONAL | — |
+| CHAVESAT | VARCHAR2(400) | Chave de acesso da venda | OPERACIONAL | — |
+| QRCODESAT | VARCHAR2(4000) | Código Consulta venda | OPERACIONAL | — |
+| NUMSESSAOSAT | NUMBER(10,0) | Número de sessão da venda | OPERACIONAL | — |
+| CODSEFAZSAT | NUMBER(10,0) | Código retorno mensagens sefaz | OPERACIONAL | — |
+| CODRETORNOSAT | NUMBER(10,0) | Codigo retorno envio venda | OPERACIONAL | — |
+| PROTOCOLONFCE | VARCHAR2(50) | Protocolo venda NFC-e. | OPERACIONAL | — |
+| COLETAFRETE | VARCHAR2(1) | Definir se o cliente retirou ou não a mercadoria | OPERACIONAL | — |
+| VLFRETETRANSP | NUMBER(18,6) | Define valor do frete calculado para transportadora. | OPERACIONAL | — |
+| VLFRETEEMPENTREGA | NUMBER(18,6) | Define valor do frete calculado para empresa de entrega. | OPERACIONAL | — |
+| OBSNFCE | VARCHAR2(4000) | Texto da informações complementares NFCe | OPERACIONAL | — |
+| VLTOTALCOMTROCO | NUMBER(16,3) | Valor total com troco | OPERACIONAL | — |
+| VENDALOCESTRANG | VARCHAR2(1) | Indicador se venda é venda local para cliente estrangeiro | OPERACIONAL | — |
+| TRANSPORTADORA | VARCHAR2(60) | Nome da transportadora | OPERACIONAL | — |
+| CGCFRETE | VARCHAR2(18) | CNPJ da transportadora | OPERACIONAL | — |
+| IEFRETE | VARCHAR2(15) | Inscrição estadual da transpostadora | OPERACIONAL | — |
+| UFFRETE | VARCHAR2(2) | Estado da transportadora | OPERACIONAL | — |
+| SITUACAOSAT | VARCHAR2(2) | Situação da Venda | OPERACIONAL | — |
+| CODSTATUSSAT | NUMBER(10,0) | Status da venda | OPERACIONAL | — |
+| MELDATAEMISSAOPED | DATE | Sem descrição | OPERACIONAL | — |
+| VILDTSEPARACOMPLFIM | DATE | Sem descrição | OPERACIONAL | — |
+| VILDTSEPARACOMPLINI | DATE | Sem descrição | OPERACIONAL | — |
+| USACREDRCATIPOBNF | VARCHAR2(1) | Define se o tipo de bonificação selecionado irá movimentar ou não a conta corrente do RCA | OPERACIONAL | — |
+| UIDREGISTRO | NUMBER(10,0) | Id único do registro de assinatura | OPERACIONAL | — |
+| IDPARCEIRO | VARCHAR2(15) | Id do parceiro da assinatura do registro | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(100) | Assinatura do registro | OPERACIONAL | — |
+| NUMCOLETA | VARCHAR2(20) | Indica o número da coleta transportadora.\|Campo do tipo caracter, de tamanho 10. | OPERACIONAL | — |
+| EXPORTACRM | NUMBER(10,0) | Controle de exportação CRM | OPERACIONAL | — |
+| DATAEXPEDICAO | DATE | DATA DE EXPEDIÇÃO DO PEDIDO | OPERACIONAL | — |
+| DATARETORNO | DATE | DATA DE RETORNO PEDIDO | OPERACIONAL | — |
+| DATASAIDA | DATE | DATA DE SAIDA PARA ENTREGA | OPERACIONAL | — |
+| TRIBVENDATRIANGULAR | VARCHAR2(1) | Indica se o pedido de venda foi gerado utilizando a opção de venda triangular antes da inserção do primeiro item | OPERACIONAL | — |
+| NUMOS | NUMBER(6,0) | Numero da ordem de serviço | OPERACIONAL | — |
+| VLOPERACAOFRETE | NUMBER(14,2) | Valor da Operação | OPERACIONAL | — |
+| VLBASESTFRETE | NUMBER(14,2) | Base de cálculo ST frete | OPERACIONAL | — |
+| VLICMSSTFRETE | NUMBER(14,2) | Valor do ICMS/ST Frete | OPERACIONAL | — |
+| PERCENTUALSTFRETE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CODDISP | NUMBER(5,0) | CODIGO DE ROTA DISPONIVEL | OPERACIONAL | — |
+| VENDALOCALCLIEX | VARCHAR2(1) | Venda Local para estrangeiro | OPERACIONAL | — |
+| MULTIPLICADORDUPLIC | NUMBER(18,6) | Multiplicador da duplicação de pedido | OPERACIONAL | — |
+| COPIAIDENTICAPEDDUP | VARCHAR2(1) | Define se o pedido é um uma cópia idêntica do pedido duplicado | OPERACIONAL | — |
+| VLTXENT | NUMBER(18,6) | Valor da taxa de entrega | OPERACIONAL | — |
+| CODEDITAL | NUMBER(9,0) | Código Edital | OPERACIONAL | — |
+| CONDFINANC | VARCHAR2(9) | Condição de financiamento suppliercard. | OPERACIONAL | — |
+| PLANOSUPPLI | NUMBER(2,0) | Plano de quantidade de parcelas suppliercard. | OPERACIONAL | — |
+| PAGCHEQUEMORADIA | VARCHAR2(1) | Define se o cliente faz pagamento usando cheque moradia | OPERACIONAL | — |
+| QTPARCELAS | NUMBER(3,0) | QTDE PARCELAS | OPERACIONAL | — |
+| NSU | VARCHAR2(15) | NSUTEF | OPERACIONAL | — |
+| CODAUTORIZACAO | NUMBER(20,0) | AUTORIZAÇÃO TEF | OPERACIONAL | — |
+| TIPOOPERACAOTEF | VARCHAR2(4) | TIPO OPERAÇÃO TEF | OPERACIONAL | — |
+| CODBANDEIRATEF | VARCHAR2(5) | CÓD. BANDEIRA TEF | OPERACIONAL | — |
+| NUMPRECAR | NUMBER(8,0) | Número do pré-carga | OPERACIONAL | — |
+| CODBREX | NUMBER(6,0) | Código da campanha de brinde | OPERACIONAL | — |
+| VLFRETEOUTRASDESP | NUMBER(14,2) | Valor fixo da Taxa de Frete que será impresso na NF. | OPERACIONAL | — |
+| STATUSPEDIDOCIASHOP | VARCHAR2(50) | Status do pedido totvs e-commerce | OPERACIONAL | — |
+| DERRUBADACARGA | VARCHAR2(1) | Indica se o pedido é oriundo de uma derrubada de carga da 1332 | OPERACIONAL | — |
+| MENSAGEM | VARCHAR2(3000) | Lista de mensagem do pedido a ser exibido na impressão | OPERACIONAL | — |
+| ORDEMSEP | NUMBER(4,0) | Ordem de separação do pedido | OPERACIONAL | — |
+| ORDEMCONF | NUMBER(4,0) | Ordem de conferência do pedido | OPERACIONAL | — |
+| PAGAMENTOAPROVADOCIASHOP | VARCHAR2(1) | Status de pagamento do pedido totvs e-commerce | OPERACIONAL | — |
+| CODPLPAGANT | NUMBER(4,0) | Indica qual o plano de pagamento anterior caso o mesmo seja alterado. | OPERACIONAL | — |
+| RECALPRECOALTPLPAG | VARCHAR2(1) | Indica se o preço foi recalculado na alteração do plano de pagamento na 336. | OPERACIONAL | — |
+| TIPOCONTACORRENTE | VARCHAR2(1) | Tipo de conta corrente movimentada: RCA, Supervisor ou Gerente | OPERACIONAL | — |
+| MATERIALDECONSTRUCAO | VARCHAR2(1) | Identifica se o pedido foi feito pelo modulo 041 | OPERACIONAL | — |
+| NUMPEDMKTPLACE | VARCHAR2(150) | Indentificador do pedido vindo do market place | OPERACIONAL | — |
+| CODGERENTE | NUMBER(4,0) | Código do gerente do supervisor | OPERACIONAL | — |
+| VLVERBACMV | NUMBER(18,6) | Valor verba fornecedor para redução CMV. | OPERACIONAL | — |
+| VLVERBACMVCLI | NUMBER(18,6) | Indica o valor da verba CMV calculado a partir do % de verba e aplicado sobre o preço de venda do produto. Este valor será adicionado ao CMV. | OPERACIONAL | — |
+| DATAEFETIVAENTREGACIASHOP | DATE | Data efetiva de entredo do pedido pelo Ciashop | OPERACIONAL | — |
+| SITUACAOPROCESSAMENTO | VARCHAR2(1) | Situação de Processamento do Pedido | OPERACIONAL | — |
+| TIPOCALCVLATEND | VARCHAR2(1) | Indica se o o VLATEND foi calculado truncando ou arredondando o PVENDA | OPERACIONAL | — |
+| CODFUNCLIBERADTENTREGA | NUMBER(8,0) | FUNCIONÁRIO QUE LIBEROU DATA DE ENTREGA DO ITEM | OPERACIONAL | — |
+| USACORTECIASHOP | VARCHAR2(1) | Usa Corte no CiaShop | OPERACIONAL | — |
+| INDICADORDESCONTO | VARCHAR2(1) | Indicador de desconto do PAFECF | OPERACIONAL | — |
+| INDICADORACRESCIMO | VARCHAR2(1) | Indicador de acréscimo do PAFECF | OPERACIONAL | — |
+| PERMITEPRODSEMDISTRIBUICAO | VARCHAR2(1) | Indica se for permitida a venda de produtos que não possuam distribuição vinculada para o RCA | OPERACIONAL | — |
+| IDREMESSAWEB | NUMBER(22,0) | id da remessa web quando pedido for multi remessa | OPERACIONAL | — |
+| SISTEMALEGADO | VARCHAR2(1) | Sistema Legado | OPERACIONAL | — |
+| NUMVIASMAPASEPRI | NUMBER(2,0) | Numero de vias do Mapa de separação retirada imediata | OPERACIONAL | — |
+| ULTIMASITUACAOCFAT | VARCHAR2(100) | Última Situação da Central de Faturamento | OPERACIONAL | — |
+| DATAULTIMASITUACAOCFAT | DATE | Data Situação da Central de Faturamento | OPERACIONAL | — |
+| NUMTRANSENTCROSSDOCK | NUMBER(10,0) | Número Trans. Entrada Pedido Crossdocking | OPERACIONAL | — |
+| NUMTRANSENTORIGCONSIG | NUMBER(10,0) | Numero transação entrada da origem da devolução do consignado | OPERACIONAL | — |
+| NUMTRANSENTORIGTV10 | NUMBER(10,0) | Número da Transação de Entrada de Origem da Transferencia | OPERACIONAL | — |
+| VLJUROSPARCELAMENTO | NUMBER(18,2) | Valor de juros referente ao parcelamento do pagamento | OPERACIONAL | — |
+| QTPALETE | NUMBER(10,0) | Campo utilizado para gravar quantidade de Palete do pedido | OPERACIONAL | — |
+| TOTPESOPALETE | NUMBER(12,6) | Campo utilizado para gravar o peso do Palete do pedido | OPERACIONAL | — |
+| DATAHORAPROCESSAMENTO | DATE | Data Hora Processamento Pedido | OPERACIONAL | — |
+| NUMPEDHUBE | VARCHAR2(50) | Número do pedido realizado via hube ou conector | OPERACIONAL | — |
+| DTNSU | DATE | DATA DO NÚMERO SEQUENCIAL ÚNICO DO CARTÃO DE CRÉDITO | OPERACIONAL | — |
+| NUMFICHA | NUMBER(8,0) | Número da ficha (comanda) do pedido (processo do módulo Mat. Construção) | OPERACIONAL | — |
+| DESCINTERMEDIADOR | VARCHAR2(60) | Razão Social do marketplace ou e-commerce | OPERACIONAL | — |
+| CNPJINTERMEDIADOR | VARCHAR2(20) | CNPJ do marketplace ou e-commerce | OPERACIONAL | — |
+| OPERVENDAEXPINDIRETA | VARCHAR2(1) | Indica que é uma venda para exportação indireta | OPERACIONAL | — |
+| DTINITRANSACAODIG | DATE | Data de inicio da transação do pagamento digital | OPERACIONAL | — |
+| DTITERACAOTRANSACAODIG | DATE | Data de iteração da transação do pagamento digital. | OPERACIONAL | — |
+| STATUSTRANSACAODIG | VARCHAR2(25) | Status da transação do pagamento digital. | OPERACIONAL | — |
+| JSONTPD_PAGAMENTO | BLOB | JSON do retorno do pagamento do TPD | OPERACIONAL | — |
+| DESFEZKITCANC | VARCHAR2(1) | Flag que indica se foi desfeito o kit/cesta/tinta. | OPERACIONAL | — |
+| BLOQUEIOSUPPLIER | VARCHAR2(1) | Bloqueio do cliente na Supplier | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| VLST | NUMBER(20,4) | Sem descrição | OPERACIONAL | — |
+| DESTACARICMSDEVSIMBOLICA | VARCHAR2(1) | Define se irá destacar ICMS nos pedidos de devolução simbólica | OPERACIONAL | — |
+| CODIGORASTREIOFRETEVENDA | VARCHAR2(2000) | Código de rastreio do frete para uma venda. | OPERACIONAL | — |
+| ORIGEMINTEGRACAO | VARCHAR2(50) | Campo destinado a informar a origem da integração, em caso de pedidos oriundos de integrações feitas com o WinThor. | OPERACIONAL | — |
+| NUMPEDBNFTV14 | NUMBER(10,0) | Número do pedido de bonificação gerado no força de vendas no TV14. | OPERACIONAL | — |
+| TIPOEXPEDICAOCESTABASICA | VARCHAR2(2) | Indica o tipo de expedição utilizado no início do fluxo que deve ser utilizado até o fim | OPERACIONAL | — |
+| CODAUTORIZACAOTEF1 | VARCHAR2(20) | Mesmo conteúdo da CODAUTORIZACAOTEF, só que do tipo VARCHAR, para guardar retornos de cód. autorização alfanumérica | OPERACIONAL | — |
+| GERANDOWMS | VARCHAR2(1) | Informa se o registro está em geração de WMS | OPERACIONAL | — |
+| BLOQUEIOFATURAMENTO | VARCHAR2(1) | Bloqueio do Faturamento, quando S não deverá permitir gerar a Nota Fiscal | OPERACIONAL | — |
+| PERMITEFATURARCOMWMSPEND | VARCHAR2(1) | Coluna que defini se permite ou não faturar o pedido com WMS Pendente | OPERACIONAL | — |
+| CODOBSVENDA | NUMBER(6,0) | Codigo de observacao da venda - PCOBSVENDA | OPERACIONAL | — |
+| FATURAMENTOCONFIRMADOWMS | VARCHAR2(1) | Indica se o WMS Saas já recebeu o numero da nota fiscal do pedido faturado. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

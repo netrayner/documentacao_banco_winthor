@@ -2,35 +2,36 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela             Coluna  Tipo/Tamanho                                                                                                                                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINT_ENVIO_FATURAMENTO      CODIGOINTERNO  VARCHAR2(20)                                                                                                                                                Número da Nota Fiscal            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO          NUMPEDIDO  VARCHAR2(20)                                                                                                                                                     Número do Pedido            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO   CNPJ_DEPOSITANTE  VARCHAR2(20)                                                                                                                                                     CNPJ Depositante            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO      CNPJ_EMITENTE  VARCHAR2(20)                                                                                                                     Saída=CNPJ Depositante / Entrada=CNPJ Fornecedor            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO          SEQUENCIA  VARCHAR2(20)                                                                                                                                                 Série da Nota Fiscal            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO               TIPO   VARCHAR2(1)                                                                                                                                              Entrada = E / Saida = S            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO           SITUACAO   VARCHAR2(1)                                                                                                                                                   Estornar, Cancelar            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO             ORIGEM   VARCHAR2(1)                                                                                                                                            Origem Wms ou Corporativo            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO MOTIVOCANCELAMENTO VARCHAR2(100)                                                                                                                                       Motivo do Estorno/Cancelamento            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO            CAMPO_C   VARCHAR2(1)                                                                                                                                               Cancelado (sim ou não)            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO        IDMOVIMENTO  NUMBER(12,0)                                                                                                                         Número da OR nas Entradas/ Saídas IDRomaneio            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO  IDENFICADORPEDIDO  VARCHAR2(12)                                                                                                                                   Identificador do Pedido do Packing            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO             NPALET  VARCHAR2(40)                                                                                                                                        Numero dos Paletes na Entrega            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO        SEQ_ENTREGA  NUMBER(20,0)                                                                                                                                                 Seqüência da Entrega            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO      PAGINAGEOMAPA  VARCHAR2(10)                                                                                                                                  Setor do Cliente ou Rota do Cliente            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO      DESCRROMANEIO  VARCHAR2(80)                                                                                                                                   Descrição do Romaneio de Separação            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO              PLACA  VARCHAR2(10)                                                                                                                                                     Placa do Veículo            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO          MOTORISTA  VARCHAR2(80)                                                                                                                                                 Motorista do Veículo            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO     CNPJ_MOTORISTA  VARCHAR2(20)                                                                                                                                                       CNPJ Motorista            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO        DATAEMISSAO          DATE                                                                                                                                               Data Emissão do Pedido            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO         QTDEVOLUME  NUMBER(12,0)                                                                                                                                       Qtde de volumes da nota fiscal            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO    TOTALPESOVOLUME  NUMBER(12,0)                                                                                                                             Total do peso dos volumes da nota fiscal            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO TOTALCUBAGEMVOLUME  NUMBER(12,0)                                                                                                         Total da cubagem dos volumes da nota fiscal (metros cúbicos)            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO          CNPJ_DEST  VARCHAR2(20)                                                                                                                                                    CNPJ Destinatario            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO               DATA  VARCHAR2(20)                                                                                                                                Data e Hora de Envio para Faturamento            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO             STATUS   VARCHAR2(1) Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração.            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO         OBSERVACAO VARCHAR2(500)                                                                                                       Observação a ser gravada quando a integração resultar em erro.            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTO      IDENTIFICADOR  VARCHAR2(60)                                                                                                                                    Identificador interno do registro            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGOINTERNO | VARCHAR2(20) | Número da Nota Fiscal | OPERACIONAL | — |
+| NUMPEDIDO | VARCHAR2(20) | Número do Pedido | OPERACIONAL | — |
+| CNPJ_DEPOSITANTE | VARCHAR2(20) | CNPJ Depositante | OPERACIONAL | — |
+| CNPJ_EMITENTE | VARCHAR2(20) | Saída=CNPJ Depositante / Entrada=CNPJ Fornecedor | OPERACIONAL | — |
+| SEQUENCIA | VARCHAR2(20) | Série da Nota Fiscal | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Entrada = E / Saida = S | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Estornar, Cancelar | OPERACIONAL | — |
+| ORIGEM | VARCHAR2(1) | Origem Wms ou Corporativo | OPERACIONAL | — |
+| MOTIVOCANCELAMENTO | VARCHAR2(100) | Motivo do Estorno/Cancelamento | OPERACIONAL | — |
+| CAMPO_C | VARCHAR2(1) | Cancelado (sim ou não) | OPERACIONAL | — |
+| IDMOVIMENTO | NUMBER(12,0) | Número da OR nas Entradas/ Saídas IDRomaneio | OPERACIONAL | — |
+| IDENFICADORPEDIDO | VARCHAR2(12) | Identificador do Pedido do Packing | OPERACIONAL | — |
+| NPALET | VARCHAR2(40) | Numero dos Paletes na Entrega | OPERACIONAL | — |
+| SEQ_ENTREGA | NUMBER(20,0) | Seqüência da Entrega | OPERACIONAL | — |
+| PAGINAGEOMAPA | VARCHAR2(10) | Setor do Cliente ou Rota do Cliente | OPERACIONAL | — |
+| DESCRROMANEIO | VARCHAR2(80) | Descrição do Romaneio de Separação | OPERACIONAL | — |
+| PLACA | VARCHAR2(10) | Placa do Veículo | OPERACIONAL | — |
+| MOTORISTA | VARCHAR2(80) | Motorista do Veículo | OPERACIONAL | — |
+| CNPJ_MOTORISTA | VARCHAR2(20) | CNPJ Motorista | OPERACIONAL | — |
+| DATAEMISSAO | DATE | Data Emissão do Pedido | OPERACIONAL | — |
+| QTDEVOLUME | NUMBER(12,0) | Qtde de volumes da nota fiscal | OPERACIONAL | — |
+| TOTALPESOVOLUME | NUMBER(12,0) | Total do peso dos volumes da nota fiscal | OPERACIONAL | — |
+| TOTALCUBAGEMVOLUME | NUMBER(12,0) | Total da cubagem dos volumes da nota fiscal (metros cúbicos) | OPERACIONAL | — |
+| CNPJ_DEST | VARCHAR2(20) | CNPJ Destinatario | OPERACIONAL | — |
+| DATA | VARCHAR2(20) | Data e Hora de Envio para Faturamento | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração. | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(500) | Observação a ser gravada quando a integração resultar em erro. | OPERACIONAL | — |
+| IDENTIFICADOR | VARCHAR2(60) | Identificador interno do registro | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

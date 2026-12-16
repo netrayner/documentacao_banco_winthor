@@ -2,38 +2,55 @@
 
 Todas as mudanças relevantes deste repositório são registradas aqui, em ordem cronológica inversa.
 
-## [Não lançado]
+## [Próximos passos]
+
+- Preencher gradualmente as colunas marcadas como `Sem descrição` nas tabelas principais (`PCPEDC`, `PCPEDI`, `PCPRODUT`, `PCEST`, `PCCLIENT`, `PCPREST`, `PCNFSAID`).
+- Preencher `winthor_version` e `extraction_routine` em `schema_metadata.json` na próxima extração direta do Oracle via `scripts/build_dictionary.py`.
+
+## 2026-12-16
+
+### Alterado
+
+- **Tabelas convertidas para Markdown real:** todos os **2.505** arquivos `PC*.md` (total de **52.188** colunas) foram convertidos de texto em largura fixa para tabelas Markdown (`| Coluna | Tipo | Descrição | Restrição | FK |`), escapando caracteres `|` nas descrições, adicionando links clicáveis entre tabelas na coluna `FK` e preservando seções manuais (como `TIPOMERC` em `PCPRODUT.md`).
+- **Consolidado canônico e redução de tamanho:** `llms-full.txt` foi regenerado a partir das tabelas Markdown (redução de 10,9 MB / 149.476 linhas para **4,62 MB / 77.289 linhas**), passando a ser a única fonte consolidada.
+- **`_INDICE_GERAL.md`:** regenerado em LF com cabeçalho de metadados e contagem exata de tabelas e colunas.
+- **`scripts/normalize_dictionary.py`:** atualizado para converter tabelas de largura fixa em Markdown de forma idempotente, além de limpar `NaN` e normalizar LF.
 
 ### Adicionado
 
-- `LICENSE` (MIT) — o repositório não tinha nenhuma licença; sem ela, tecnicamente não era open source.
-- `CONTRIBUTING.md` — como contribuir, com foco em corrigir descrições de colunas.
-- `scripts/normalize_dictionary.py` — script para trocar o marcador `NaN` por `Sem descrição` (descrição) ou `—` (sem tabela relacionada) e normalizar quebras de linha (CRLF → LF) nos arquivos de tabela.
-- Seção "Limitações conhecidas" no `README.md`, documentando os `NaN`, as tabelas em largura fixa e o arquivo duplicado `llms-full.txt` / `DICIONARIO_WINTHOR_COMPLETO.md`.
-- Seção "Como usar como contexto em IAs" com exemplo para Grok / Grok Build.
+- **`schema_metadata.json`:** registro estruturado de metadados da extração (`winthor_version`, `extracted_at`, `extraction_routine`, `last_build_at` e contagens automáticas).
+- **`scripts/build_dictionary.py`:** script para registrar metadados via CLI, regenerar `llms-full.txt` e `_INDICE_GERAL.md`, e validar integridade do repositório (`--check`).
+
+### Removido
+
+- **`DICIONARIO_WINTHOR_COMPLETO.md`:** removido por duplicidade com `llms-full.txt`.
 
 ### Corrigido
 
-- Links quebrados no `README.md`: `PCPEDCOMP.md`, `PCITEMCOMP.md` e `PCNFENTI.md` não existiam. O módulo de Compras agora aponta para `PCPEDCOMPRAOPERLOGCAB.md` e `PCNFENT.md`, que existem.
-- Exemplo de prompt do README citava `PCUSUR.md`, que não existe. Trocado por `PCSUPERV.md`.
-- Números do README: `llms-full.txt` tem 149.476 linhas (não "mais de 74.000") e o repositório tem 2.505 tabelas e ~51.175 colunas.
-- `ai.txt`: corrigido o mesmo número de linhas (149.476).
-
-### Próximos passos (não feito nesta leva)
-
-- Rodar `scripts/normalize_dictionary.py` em todos os arquivos de tabela e commitar o resultado (são 2.496 arquivos com `NaN`).
-- Converter as tabelas de largura fixa para tabelas Markdown de verdade (`| Coluna | Tipo | Descrição | Restrição | FK |`), para renderizar bem no GitHub.
-- Remover um dos dois arquivos duplicados (`llms-full.txt` ou `DICIONARIO_WINTHOR_COMPLETO.md`) e manter só um como fonte canônica.
-- Registrar a versão do WinThor e a data da extração a cada regeneração do dicionário.
+- **`llms.txt`:** corrigidos 7 links quebrados (`PCUSUR.md` → `PCUSUARI.md`, `PCCANOPED.md` → `PCMOTCANCPED.md`, `PCPEDCOMP.md` → `PCPEDIDO.md`, `PCITEMCOMP.md` → `PCITEM.md`, `PCNFENTI.md` → referência a `PCMOV.md` / `PCNFENTXML.md`, `PCINVENTI.md` → `PCINVENTITENS.md`, `PCFISCAL.md` → `PCCONTROLELIVROFISCAL.md`).
+- **`README.md`, `ai.txt` e `CONTRIBUTING.md`:** removidas referências desatualizadas aos `NaN` pendentes e à duplicata `DICIONARIO_WINTHOR_COMPLETO.md`, e atualizadas contagens (52.188 colunas, 77.289 linhas em `llms-full.txt`) e instruções de build/validação.
 
 ## 2026-12-06
 
-- Corrigidos os marcadores `NaN` em todos os arquivos de tabela: 215.109 marcadores trocados em 2.507 arquivos — `Sem descrição` no lugar da descrição ausente e `—` na coluna de tabela relacionada (sem FK). Nenhum arquivo do repositório contém mais `NaN`.
-- Corrigido o script `scripts/normalize_dictionary.py`: os arquivos originais usam `\r\r\n` como quebra de linha (uma primeira versão do script dobrava as linhas em branco) e algumas tabelas têm espaço à esquerda do nome da tabela.
+### Corrigido
+
+- Removidos os marcadores `NaN` em todos os arquivos de tabela e consolidados: 215.109 marcadores trocados em 2.507 arquivos (`Sem descrição` no lugar da descrição ausente e `—` na coluna de tabela relacionada sem FK).
+- Corrigido o script `scripts/normalize_dictionary.py` para tratar quebras `\r\r\n` e espaços à esquerda do nome da tabela.
+
+## 2026-12-05
+
+### Adicionado
+
+- `LICENSE` (MIT), `CONTRIBUTING.md`, `CHANGELOG.md` e `scripts/normalize_dictionary.py`.
+- Seções "Limitações conhecidas" e "Como usar como contexto em IAs" no `README.md`.
+
+### Corrigido
+
+- Links quebrados e contagens no `README.md` e `ai.txt`.
 
 ## 2026-10-07
 
-- Última atualização do conteúdo do dicionário antes desta leva de melhorias (último push no GitHub).
+- Documentação da tabela de referência `TIPOMERC` (rotina 203) e regra de sincronização de `tipo_merc` em `PCPRODUT.md`.
 
 ## 2026-08-10
 

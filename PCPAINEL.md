@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela        Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPAINEL CODIGO_PORTAL VARCHAR2(45)      Código Portal.    CHAVE PRIMÁRIA (PK)                   PCPORTAL
-PCPAINEL CODIGO_PAINEL VARCHAR2(45)   Código do Painel.            OPERACIONAL                        —
-PCPAINEL     MATRICULA  NUMBER(8,0)          Matricula.    CHAVE PRIMÁRIA (PK)                   PCPORTAL
-PCPAINEL     ID_WIDGET       NUMBER          Id_widget.    CHAVE PRIMÁRIA (PK)                   PCWIDGET
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO_PORTAL | VARCHAR2(45) | Código Portal. | CHAVE PRIMÁRIA (PK) | [PCPORTAL](PCPORTAL.md) |
+| CODIGO_PAINEL | VARCHAR2(45) | Código do Painel. | OPERACIONAL | — |
+| MATRICULA | NUMBER(8,0) | Matricula. | CHAVE PRIMÁRIA (PK) | [PCPORTAL](PCPORTAL.md) |
+| ID_WIDGET | NUMBER | Id_widget. | CHAVE PRIMÁRIA (PK) | [PCWIDGET](PCWIDGET.md) |
 
 ---
 *Documentação gerada automaticamente.*

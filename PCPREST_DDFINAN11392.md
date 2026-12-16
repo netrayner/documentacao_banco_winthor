@@ -2,294 +2,295 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela                     Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPREST_DDFINAN11392                     CODCLI    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                      PREST    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     DUPLIC   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                      VALOR   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     DTVENC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     CODCOB    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                      VPAGO   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     TXPERM   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                      DTPAG           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  DTEMISSAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   OPERACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     DTDESC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    PERDESC    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  CODFILIAL    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     STATUS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    CODUSUR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  VALORDESC   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 DTULTALTER           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     BOLETO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   NUMBANCO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 NUMAGENCIA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  NUMCHEQUE    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   DTLANCCH           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    DTBAIXA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODBAIXA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     NUMCAR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     DTDESD           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    DTFECHA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                NOSSONUMBCO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                        OBS  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     ALINEA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   NUMTRANS    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    VLDEVOL   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    DTDEVOL           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTLANCPRORROG           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 DTVENCORIG           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              CODSUPERVISOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODBANCO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODCOBBANCO    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    DTCXMOT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                       TIPO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   LINHADIG   VARCHAR2(65)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODBARRA   VARCHAR2(44)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   DTBORDER           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              NUMTRANSVENDA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               CODFUNCCXMOT    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               CODFUNCFECHA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  VALORORIG   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 CODCOBORIG    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    CODEPTO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                       OBS2  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             NUMTRANSVENDOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                TXVENDORCLI   NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   DTVENDOR           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                TXVENDORBCO   NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTFECHAVENDOR           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     PERCOM    NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                VALORLIQCOM   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 VLTXBOLETO   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                TIPOPRORROG    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    DTSAIDA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODFILIALNF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               NOSSONUMBCO2   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               CODMOTORISTA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODFUNCVALE    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODHISTVALE    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                TIPOESTORNO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  DTESTORNO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           CODBANCOCUSTODIA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 DTCUSTODIA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                NUMCUSTODIA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTPAGCOMISSAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                      DVCOB    NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            CODFUNCULTALTER    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTREGCARTEIRA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          NUMTRANSENTDEVCLI   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     NUMPED   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 DTINCLUSAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 CODFUNCINC    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODFUNCDESD    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               DTULTESTORNO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CODFUNCESTORNO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               CODFUNCDESD1    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CONTRATOVENDOR   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                DTREMVENDOR           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODFUNCVEND    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           NUMCONTACORRENTE   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   HORADESD    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 MINUTODESD    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  HORAFECHA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                MINUTOFECHA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CGCCPFCH   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODUSUR2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                NUMCHECKOUT    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            CODFUNCCHECKOUT    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             COMPENSACAOBCO    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            NUMLOTECUSTODIA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  DVAGENCIA    NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    DVCONTA    NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   DVCHEQUE    NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODUSUR3    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    ROTDESD    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    PERCOM2    NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    PERCOM3    NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CODBANCOVENDOR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               TIPOPORTADOR    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODPORTADOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              CODOCORRBAIXA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    DIGITAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 NUMBORDERO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  DTBORDERO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CODFUNCBORDERO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  OBSFINANC  VARCHAR2(200)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 VLTXVENDOR   NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    VLTXIOF   NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            NUMDIASCARENCIA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392       NUMDIASPRAZOPROTESTO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 CODBANCOCM    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  PERCOMSUP    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             VALORLIQCOMSUP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           VLCONTRATOVENDOR   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           VLCUSTODOCVENDOR   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   DTCANCEL           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CARTORIO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODBLOCO    NUMBER(7,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODCOBRADOR    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  NUMRECIBO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         CODESTABELECIMENTO    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             NUMCAIXAFISCAL    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              NUMNEGOCIACAO   NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              VALORDESCORIG   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     NSUTEF   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 DTVENCVALE           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392       GERACAORAZAOAUXILIAR    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                     NUMECF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392        DTEXPORTACAOSERVINT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           EXPORTADOSERVINT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         IMPORTADOSERVPRINC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392      DTIMPORTACAOSERVPRINC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   AGRUPADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               CODADMCARTAO    VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   PRESTTEF    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            PARCELAMENTOTEF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          CODUSURPGCOMISSAO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTEMISSAOORIG           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               ORIGEMBOLETO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            TIPOOPERACAOTEF    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CODBANDEIRATEF    VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392        BLOQDESDEMITENTEDIF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          CODAUTORIZACAOTEF   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  NUMCARTAO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           NUMLOTECARTAOTEF   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            BAIXACONCILIADA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              CODFUNCCONCIL    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   DTCONCIL           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               DTCONCILVENC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          CODFUNCCONCILVENC    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               SOMATXBOLETO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             PERMITEESTORNO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               VALORESTORNO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          CODEMITENTEPEDIDO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           DTDESCONTOTITBCO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392        DATAHORAMINUTOBAIXA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          DTPAGCOMISSAOPROF           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  DTCRIACAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CHEQUETERCEIRO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                HORAESTORNO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              MINUTOESTORNO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           DTINCLUSAOMANUAL           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                DTBAIXACRED           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              QTPARCELASPOS    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  CODCOBPOS    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392      DTLIBERACAOFECHAMENTO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  CODBARRA2   VARCHAR2(44)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODBANCOCM2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  LINHADIG2   VARCHAR2(65)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             DTVENCANTERIOR           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          CODAGENTECOBRANCA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                DTDEFAGENTE           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            DTPROCESSAMENTO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 NUMREMESSA    NUMBER(7,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                NOMEARQUIVO VARCHAR2(2000)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CODBCOCUSTODIA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                OBSCUSTODIA  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               DTDESCONTADO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            DTABERTURACONTA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 CODUSURANT    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CODFUNCPRORROG    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               HOBPERCOMSUP    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               HOBPERCOMMOT    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODUSUR4    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    PERCOM4    NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             DTPAGCOMISSAO2           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             DTPAGCOMISSAO3           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             DTPAGCOMISSAO4           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              CODBANCOBAIXA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             NUMCARANTERIOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            CODPROFISSIONAL    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              NUMSEQRETORNO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 ARQRETORNO   VARCHAR2(25)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   IDTITULO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                      IDCOB    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTENVIOSERASA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         DTLIBERACAOENTREGA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392    CODFUNCLIBERACAOENTREGA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   DADOSECF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 ROTINALANC    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   PROTESTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTCXMOTHHMMSS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           VLRDESPBANCARIAS   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           VLRDESPCARTORAIS   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          VLRIMPRENDAORGPUB   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392        VLRCONTSOCIALORGPUB   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               VLRPISORGPUB   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            VLRCOFINSORGPUB   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           VLRICMSRETORGPUB   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392    VLROUTRASDEDUCOESORGPUB   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392        VLTXIOFCOMPLEMENTAR   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392       VLRTOTDESPESASEJUROS   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CNPJCISP    VARCHAR2(8)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           DTRETIRADASERASA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            NUMTRANSVENDAST   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                NUMTRANSENT   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            VLROUTROSACRESC   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             RESPONSAVELPAG    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                NUMASSOCDNI   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            DTASSOCIADNICLI           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              CODFUNCDNICLI   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  EQUIPLANC   VARCHAR2(64)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           ROTINALANCULTALT   VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   FUNCLANC   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  STATUSSCI    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 ENVIADOQIS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               CODSTATUSCOB    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             TXPERMPREVISTO   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392      DTRECEBIMENTOPREVISTO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             TXPERMPREVREAL   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  OBSTITULO VARCHAR2(1000)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392      HISTORIGDESDOBRAMENTO VARCHAR2(1000)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    CODCRED    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               NUMCARTAOCRM   VARCHAR2(19)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    NSUHOST   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         NUMFECHAMENTOMOVCX   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTMOVIMENTOCX           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           CODAUTORICREDTEF   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                NUMSERIESAT   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              DTTRANSACAOCC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                DTIMPRESSAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               CODFILIALREC    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                   CODCLICC    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             TIPOVENDORDESC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             CORRESPONDENTE    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  ROTINAPAG  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                ROTINAFECHA  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 ROTINADESD  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392          CNPJCREDENCCARTAO   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  NUMRESUMO   VARCHAR2(22)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                        PDV    VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         CODBAIXACARTAOREDE   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               ROTINAINSERT  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  CODEDITAL    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 VALORMULTA   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            NUMPROTOCOLOCHQ   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                       HASH   VARCHAR2(32)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 VERSAOHASH   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                CODCOBSEFAZ    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             BANDEIRACARTAO    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         RAZAOCREDENCCARTAO   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                IDPAGAMENTO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           IDPAGAMENTOLOCAL   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  SERIALPOS   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392               IDRESPFISCAL   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                    VLTROCO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         PASTAARQUIVOBOLETO VARCHAR2(2000)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                      NUMOS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                  PERCOMLIQ    NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392           CREDPAGCOMISSMED    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392             TIPOOPEREDITAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392     DATACONSOLIDACAOPREFAT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                 TIPOCORBAN    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392                VALORENTFUT   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392 PROCESSADORTRANSPAGDIGITAL   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392         NUMTRANSPAGDIGITAL   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              NSUPAGDIGITAL   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392            CARTEIRADIGITAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392        NOMECARTEIRADIGITAL   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPREST_DDFINAN11392              ARQUIVOSERASA VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PREST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DUPLIC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VPAGO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| TXPERM | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTPAG | DATE | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| OPERACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTDESC | DATE | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VALORDESC | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTLANCCH | DATE | Sem descrição | OPERACIONAL | — |
+| DTBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| CODBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDESD | DATE | Sem descrição | OPERACIONAL | — |
+| DTFECHA | DATE | Sem descrição | OPERACIONAL | — |
+| NOSSONUMBCO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ALINEA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLDEVOL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTDEVOL | DATE | Sem descrição | OPERACIONAL | — |
+| DTLANCPRORROG | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCORIG | DATE | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBBANCO | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DTCXMOT | DATE | Sem descrição | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LINHADIG | VARCHAR2(65) | Sem descrição | OPERACIONAL | — |
+| CODBARRA | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| DTBORDER | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCXMOT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCFECHA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VALORORIG | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODCOBORIG | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| TXVENDORCLI | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| DTVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| TXVENDORBCO | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| DTFECHAVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| VALORLIQCOM | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLTXBOLETO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| TIPOPRORROG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NOSSONUMBCO2 | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCVALE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODHISTVALE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOESTORNO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTESTORNO | DATE | Sem descrição | OPERACIONAL | — |
+| CODBANCOCUSTODIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTCUSTODIA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMCUSTODIA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| DVCOB | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTREGCARTEIRA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTDEVCLI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTINCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCINC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCDESD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTESTORNO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCESTORNO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCDESD1 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CONTRATOVENDOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTREMVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCVEND | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCONTACORRENTE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| HORADESD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTODESD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| HORAFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CGCCPFCH | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| COMPENSACAOBCO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMLOTECUSTODIA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DVAGENCIA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DVCONTA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DVCHEQUE | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ROTDESD | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM2 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| PERCOM3 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| CODBANCOVENDOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPORTADOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPORTADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODOCORRBAIXA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DIGITAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMBORDERO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTBORDERO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCBORDERO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| OBSFINANC | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| VLTXVENDOR | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| VLTXIOF | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| NUMDIASCARENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIASPRAZOPROTESTO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODBANCOCM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VALORLIQCOMSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCONTRATOVENDOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTODOCVENDOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| CARTORIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBLOCO | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBRADOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMRECIBO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODESTABELECIMENTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| NUMCAIXAFISCAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| VALORDESCORIG | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTVENCVALE | DATE | Sem descrição | OPERACIONAL | — |
+| GERACAORAZAOAUXILIAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| AGRUPADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODADMCARTAO | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| PRESTTEF | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| PARCELAMENTOTEF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSURPGCOMISSAO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAOORIG | DATE | Sem descrição | OPERACIONAL | — |
+| ORIGEMBOLETO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPOOPERACAOTEF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODBANDEIRATEF | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| BLOQDESDEMITENTEDIF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARTAO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMLOTECARTAOTEF | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIXACONCILIADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONCIL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCONCIL | DATE | Sem descrição | OPERACIONAL | — |
+| DTCONCILVENC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONCILVENC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SOMATXBOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERMITEESTORNO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALORESTORNO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODEMITENTEPEDIDO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDESCONTOTITBCO | DATE | Sem descrição | OPERACIONAL | — |
+| DATAHORAMINUTOBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAOPROF | DATE | Sem descrição | OPERACIONAL | — |
+| DTCRIACAO | DATE | Sem descrição | OPERACIONAL | — |
+| CHEQUETERCEIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| HORAESTORNO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOESTORNO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DTINCLUSAOMANUAL | DATE | Sem descrição | OPERACIONAL | — |
+| DTBAIXACRED | DATE | Sem descrição | OPERACIONAL | — |
+| QTPARCELASPOS | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBPOS | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DTLIBERACAOFECHAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| CODBARRA2 | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| CODBANCOCM2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| LINHADIG2 | VARCHAR2(65) | Sem descrição | OPERACIONAL | — |
+| DTVENCANTERIOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODAGENTECOBRANCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDEFAGENTE | DATE | Sem descrição | OPERACIONAL | — |
+| DTPROCESSAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMREMESSA | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| NOMEARQUIVO | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| CODBCOCUSTODIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBSCUSTODIA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DTDESCONTADO | DATE | Sem descrição | OPERACIONAL | — |
+| DTABERTURACONTA | DATE | Sem descrição | OPERACIONAL | — |
+| CODUSURANT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCPRORROG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| HOBPERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| HOBPERCOMMOT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODUSUR4 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM4 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO2 | DATE | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO3 | DATE | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO4 | DATE | Sem descrição | OPERACIONAL | — |
+| CODBANCOBAIXA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARANTERIOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQRETORNO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ARQRETORNO | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
+| IDTITULO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| IDCOB | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTENVIOSERASA | DATE | Sem descrição | OPERACIONAL | — |
+| DTLIBERACAOENTREGA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBERACAOENTREGA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DADOSECF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PROTESTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCXMOTHHMMSS | DATE | Sem descrição | OPERACIONAL | — |
+| VLRDESPBANCARIAS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRDESPCARTORAIS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRIMPRENDAORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRCONTSOCIALORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRPISORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRCOFINSORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRICMSRETORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLROUTRASDEDUCOESORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLTXIOFCOMPLEMENTAR | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLRTOTDESPESASEJUROS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CNPJCISP | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| DTRETIRADASERASA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDAST | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLROUTROSACRESC | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| RESPONSAVELPAG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMASSOCDNI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTASSOCIADNICLI | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCDNICLI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| EQUIPLANC | VARCHAR2(64) | Sem descrição | OPERACIONAL | — |
+| ROTINALANCULTALT | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| FUNCLANC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| STATUSSCI | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ENVIADOQIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODSTATUSCOB | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TXPERMPREVISTO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTRECEBIMENTOPREVISTO | DATE | Sem descrição | OPERACIONAL | — |
+| TXPERMPREVREAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| OBSTITULO | VARCHAR2(1000) | Sem descrição | OPERACIONAL | — |
+| HISTORIGDESDOBRAMENTO | VARCHAR2(1000) | Sem descrição | OPERACIONAL | — |
+| CODCRED | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARTAOCRM | VARCHAR2(19) | Sem descrição | OPERACIONAL | — |
+| NSUHOST | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMFECHAMENTOMOVCX | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTMOVIMENTOCX | DATE | Sem descrição | OPERACIONAL | — |
+| CODAUTORICREDTEF | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMSERIESAT | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| DTTRANSACAOCC | DATE | Sem descrição | OPERACIONAL | — |
+| DTIMPRESSAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFILIALREC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODCLICC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOVENDORDESC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CORRESPONDENTE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ROTINAPAG | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ROTINAFECHA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ROTINADESD | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CNPJCREDENCCARTAO | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| NUMRESUMO | VARCHAR2(22) | Sem descrição | OPERACIONAL | — |
+| PDV | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| CODBAIXACARTAOREDE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| ROTINAINSERT | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODEDITAL | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| VALORMULTA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| NUMPROTOCOLOCHQ | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| HASH | VARCHAR2(32) | Sem descrição | OPERACIONAL | — |
+| VERSAOHASH | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBSEFAZ | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| BANDEIRACARTAO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| RAZAOCREDENCCARTAO | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| IDPAGAMENTO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| IDPAGAMENTOLOCAL | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| SERIALPOS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| IDRESPFISCAL | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLTROCO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PASTAARQUIVOBOLETO | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| NUMOS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERCOMLIQ | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| CREDPAGCOMISSMED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOOPEREDITAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DATACONSOLIDACAOPREFAT | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOCORBAN | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VALORENTFUT | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PROCESSADORTRANSPAGDIGITAL | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSPAGDIGITAL | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| NSUPAGDIGITAL | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| CARTEIRADIGITAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NOMECARTEIRADIGITAL | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| ARQUIVOSERASA | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

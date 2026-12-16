@@ -2,408 +2,409 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela                    Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPEDI_BKP2202                    NUMPED   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                      DATA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    CODCLI    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   CODPROD    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   CODUSUR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                        QT   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    PVENDA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PTABELA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    NUMCAR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   POSICAO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                        ST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                VLCUSTOFIN   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               VLCUSTOREAL   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    PERCOM    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PERDESC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   QTFALTA   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    NUMSEQ   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  TIPOPESO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 PERCOMTAB    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PERDESCTAB    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           CODMOTNAOCOMPRA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLDESCCUSTOCMV   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                QTSEPARADA   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                QTVENDAEMB   NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 PVENDAEMB   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  VLOUTROS   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               QTEMBALAGEM   NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PVENDAEMBALAGEM   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODAUXILIAR   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                VLCUSTOREP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               VLCUSTOCONT   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODCERTIFIC    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PVENDABASE   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           NOMECONCORRENTE   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     PRECO   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     PRAZO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               QTNAOCOMPRA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           CODFILIALRETIRA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   NUMTIRA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                CODFUNCSEP    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             VLDESCSUFRAMA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   NUMLOTE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             VLDESCREPASSE  NUMBER(12,12)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    REFCOR   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODFUNCCONF    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  DATACONF           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          VLDESCICMISENCAO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                QTORIGINAL   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLDESCFORNEC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   VLFRETE   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     VLIPI   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    QTORIG   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               QTSEPARARUN   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               QTSEPARARCX   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     CODST    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 VLDESCFIN   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PERCIPI   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                       IVA    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 ALIQICMS1    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 ALIQICMS2    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     PAUTA    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               PERCBASERED    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 VLDESCCOM   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PERDESCCOM   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PERDESCFIN   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 VLBONIFIC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PERBONIFIC   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 PORIGINAL   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLREBAIXACMV   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  NUMAPLIC    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               PERFRETECMV    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLDESCRODAPE   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             STCLIENTEGNRE   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   IMPRIME    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               COMPLEMENTO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CUSTOFINEST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        PERCBASEREDSTFONTE    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             PERCBASEREDST    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              PERDESCCUSTO    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 CODICMTAB    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   TXVENDA    NUMBER(8,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PERCOM2    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PERCOM3    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PERCISS    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     VLISS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               NUMTRANSWMS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODPROMOCAO   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PRAZOMEDIO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               LOCALIZACAO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 VLREPASSE   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  PBONIFIC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 PERCVENDA    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          VLDESCPISSUFRAMA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             CODDEGUSTACAO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              QTLOCALIZADA    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               PERDESCFLEX   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                VLDESCFLEX   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              PERREDCOMISS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               VLREDCOMISS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          TIPODESCAPLICADO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  PBASERCA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 PESOBRUTO    NUMBER(7,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            NUMVERBAREBCMV    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 CONDVENDA    NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  CODPLPAG    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                EANCODPROD   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    BRINDE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 PERCOMSUP    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PERREDCOMISSSUP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLREDCOMISSSUP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  BASEICST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     NUMOP    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                      QTCX   NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   QTPECAS   NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    CODECF    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               LETRACOMISS    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLACRESCRODAPE   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            NUMCONFERENCIA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         PERDESCISENTOICMS    NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PERCOMPROF    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 NUMCARAUX    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PVENDA1   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PERCAGREGADORST    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             VLVERBACMVCLI   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLOUTRASDESP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          EXPORTADOSERVINT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       DTEXPORTACAOSERVINT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202     DTIMPORTACAOSERVPRINC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        IMPORTADOSERVPRINC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              CODVASILHAME    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  QTAPANHA   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  QTUNITCX    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               TRUNCARITEM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                ABASTECIDO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                QTIMEDIATA   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODFUNCLANC    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                ROTINALANC    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    DTLANC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           CODFUNCULTALTER    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           ROTINAULTLALTER    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               DTULTLALTER           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        CODFUNCALTERACAOOS    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             DTALTERACAOOS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  QTPENDOS   NUMBER(10,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLDIFALIQUOTAS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          BASEDIFALIQUOTAS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          PERCDIFALIQUOTAS    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      GERAGNRE_CNPJCLIENTE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202     PRODDESCRICAOCONTRATO  VARCHAR2(300)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     NUMOS   NUMBER(15,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              DTINICIALSEP           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                DTFINALSEP           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               DATACONFFIM           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                SITUACAOOS    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 NUMVIASOS    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             DTINICIALPEND           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               DTFINALPEND           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODFUNCPEND    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   DTLIBOS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              CODFUNCLIBOS    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             LOCALIZACAOOS   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               NUMOSORIGEM   NUMBER(15,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PERDESCPOLITICA    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            PVENDAANTERIOR   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               TIPOENTREGA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   TVBONIF    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              CODIGOBRINDE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           CODFUNCAJUSTEOS    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                DTAJUSTEOS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       POLITICAPRIORITARIA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             TIPOCALCULOST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 QTUNITEMB   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLFRETE_RATEIO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           VLOUTRAS_RATEIO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       BASEICST_ANT_RATEIO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             ST_ANT_RATEIO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             ST_DIF_RATEIO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                VLVERBACMV   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              CODFUNCCONF2    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             TIPOSEPARACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202     NUMVOLUMESCONFERENCIA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    ROTINA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               PERCDESCPIS   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            PERCDESCCOFINS   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          VLDESCREDUCAOPIS   NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       VLDESCREDUCAOCOFINS   NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PERCOM4    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               NUMETIQUETA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               DTGERACAOOS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            CODFUNCALTLOTE    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              PRECOFVBRUTO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               ALTERNATIVO   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            SIGLAQUALIDADE   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VOLUMEDESEJADO   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   CODBASE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                CODFORMULA   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        USADEBCREDRCABRIND    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODDESCONTO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  CODCOMBO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 DTENTREGA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202 MOVIMENTACONTACORRENTERCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              IDPATRIMONIO   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      VLREDPVENDASIMPLESNA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        VLREDCMVSIMPLESNAC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PERDESCFOB    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            PRECOMAXCONSUM   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              DESCPRECOFAB   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          ROTINALANCULTALT   VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  NUMCAIXA   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   PERCICM   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODCONTRATO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        PRODDESCRICAODANFE  VARCHAR2(500)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   IDVENDA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         PERCDESCINDUSTRIA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             PERDESCBOLETO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             CODLINHAPRAZO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                STPBASERCA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 STPTABELA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                QTLITRAGEM   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   BONIFIC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               RP_IMEDIATA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          GRUPOFATURAMENTO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             PARTICIPAGIRO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                      QTUN   NUMBER(16,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               VLIPIOUTRAS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             PERCIPIOUTRAS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          VLDESCABATIMENTO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        PERCDESCABATIMENTO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               QTRESERVANT   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLDESCBOLETO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        NUMSEQITEMCONTRATO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  NUMLISTA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          ROTINALANCBRINDE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  SUGESTAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202     CODEMITENTEITEMPEDIDO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          PERDESCINICOMISS   NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          PERDESCFIMCOMISS   NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202    CONCEDERMAIORCOMISSREG    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLSUBTOTITEM   NUMBER(18,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          PERDESCNEGOCIADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           FORMANEGOCIACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             PERDESCAVISTA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       NEGOCIACAOPOSTERIOR    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              CODPRECOFIXO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLACRESFRETEKG   NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              STATUSSUCATA    NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PTABELAAUTPECAS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            GRPREGRABRINDE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                NUMITEMPED    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLITEMTRIBUTOS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              PERCTRIBUTOS    NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       TOTALIZADORALIQUOTA   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              PERDESCPAUTA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  ORIGEMST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       VLDESCSOCIOTORCEDOR   NUMBER(18,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202  INICIOINTERVALODESCQUANT   NUMBER(10,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            CODPROMOCAOMED    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 NUMRECOPI   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              NUMERORECOPI   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   UNIDADE    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  AMBIENTE   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         TAXACASOMOEDAREAL   NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        CODMOEDAESTRAGEIRA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        VLRMOEDAESTRAGEIRA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         QTDIASENTREGAITEM    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                PERCIPIECF   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  VLIPIECF   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                BASEIPIECF   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          USAUNIDADEMASTER    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         DTINICIOPROMOLOTE           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            DTFIMPROMOLOTE           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          QT_SEPARADAMANIF   NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      CODCONTROLEVASILHAME    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           CODVASILHAMEECF    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          QTSAIDAVASILHAME    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        QTVENDIDAVASILHAME    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         VLACRESCVASILHAME   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PVENDAVASILHAME   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            PERCREDALIQIPI   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     CORTE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               NUMSERIESAT   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        CODDESCONTOBASERCA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              CODPRODCESTA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         NUMSEQCESTABASICA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             ORIGEMDEPRECO           CLOB                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202    CODINDICEMULTIPLICADOR    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 PVENDALIQ   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202     VLBASEPART_DESATIVADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202    ALIQFCPPART_DESATIVADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202   ALIQICMSPART_DESATIVADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 VLFCPPART   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                VLICMSPART   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202    VLACRESPART_DESATIVADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              PERCPROVPART    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         VLICMSDIFALIQPART   NUMBER(22,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PERCBASEREDPART    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLICMSPARTDEST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            VLBASEPARTDEST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   ALIQFCP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           ALIQINTERNADEST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             VLICMSPARTREM   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         ALIQINTERORIGPART   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLIPIPTABELA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             VLIPIPBASERCA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         VLICMSPARTPTABELA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        VLICMSPARTPBASERCA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   CODCEST    VARCHAR2(7)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 QTDIFPESO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 MARGEMMIN   NUMBER(18,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 NUMPEDRAS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 NUMSEQRAS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                VLBASEPART   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               ALIQFCPPART   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              ALIQICMSPART   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               VLACRESPART   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              ORIGMERCTRIB    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202     CODFIGVENDATRIANGULAR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              NUMOSSERVICO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           CODBARRABALANCA  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 CODFISCAL    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 SITTRIBUT    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202     VERSAOSERVICOPARTILHA   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLTOTSERVICO   NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            PRODUZIR_TINTA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            QTMINATACVENDA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         TIPODESCATACVENDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      CODDESCONTOSIMULADOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         PRODIMPORTADOPEPS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           NUMTRANSENTPEPS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         PTABELAFABRICAZFM   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             CODSUPERVISOR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             VLDESCCARCACA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          DEVOLUCAOCARCACA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               NUMCHAVEEXP   VARCHAR2(44)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               NUMDRAWBACK   NUMBER(11,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 NUMREGEXP   NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 CODOFERTA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            CNPJFABRICANTE   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                FABRICANTE   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        INDESCALARELEVANTE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        CODBENEFICIOFISCAL   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              CODAGREGACAO   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              FATCONVCOMBO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 TIPOCOMBO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             VLBASEFCPICMS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               VLBASEFCPST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLBCFCPSTRET   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               PERFCPSTRET   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                VLFCPSTRET   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                  PERFCPSN   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           VLCREDFCPICMSSN   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                    VLFECP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         VLACRESCIMOFUNCEP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        PERACRESCIMOFUNCEP   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              ALIQICMSFECP   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              BRINDEVAREJO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      UTILIZOUMOTORCALCULO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                      PGLP    NUMBER(7,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                      PGNN    NUMBER(7,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                      PGNI    NUMBER(7,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                     VPART  NUMBER(23,10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                       ANP    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                   DESCANP   VARCHAR2(95)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          NUMSEQITEMBRINDE   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 QTORIGTV8   NUMBER(22,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             CUPOMDESCONTO   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          CODCUPOMDESCONTO   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         BAIXAQTFRENTELOJA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                CODMAQUINA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          NUMVERBACAMPANHA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202            PERCCUSTFORNEC   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLCUSTFORNEC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             CODPRECOCESTA   NUMBER(22,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      DTCONSOLIDACAOAUXPRO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              IDREMESSAWEB   NUMBER(22,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               POSICAOCFAT    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      REGIMEESPISENSTFONTE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202         OBSERVACAOSTFONTE VARCHAR2(2000)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        CODCONFIGFUNCEPMED    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               CODDEPOSITO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202             CODFORMULACMV  VARCHAR2(200)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       FATORGRAMATURALICIT  NUMBER(30,16)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 NUMPEDCLI   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202        NUMLOTEPROMOCAOMED   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       CODIGOINTEGRACAOWMS   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202          NUMVIASMAPASEPRI    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                NUMEMPENHO   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                 CODEDITAL    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              LOTECONTRATO   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           PRECOSEMIMPOSTO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202      VLDESCCMVPROMOCAOMED   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202           BCSTRETANTERIOR   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202  VLICMSSUBSTITUTOANTERIOR   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202       VLICMSSTRETANTERIOR   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                NUMSEQORIG   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202               USACASHBACK    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202                QBCMONORET   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              ADREMICMSRET   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VICMSMONORET   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLIPISUPENSO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDI_BKP2202              VLIISUSPENSO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QT | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| PVENDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| POSICAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOREAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTFALTA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| NUMSEQ | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPESO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCOMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESCTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODMOTNAOCOMPRA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLDESCCUSTOCMV | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| QTSEPARADA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| QTVENDAEMB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| PVENDAEMB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTROS | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTEMBALAGEM | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| PVENDAEMBALAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOREP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODCERTIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PVENDABASE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NOMECONCORRENTE | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| PRECO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PRAZO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| QTNAOCOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODFILIALRETIRA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMTIRA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCSEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLDESCSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| VLDESCREPASSE | NUMBER(12,12) | Sem descrição | OPERACIONAL | — |
+| REFCOR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATACONF | DATE | Sem descrição | OPERACIONAL | — |
+| VLDESCICMISENCAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTORIGINAL | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCFORNEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTORIG | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| QTSEPARARUN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTSEPARARCX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODST | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLDESCFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIPI | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASERED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCCOM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCCOM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERBONIFIC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PORIGINAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREBAIXACMV | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMAPLIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERFRETECMV | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STCLIENTEGNRE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| IMPRIME | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CUSTOFINEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESCCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TXVENDA | NUMBER(8,6) | Sem descrição | OPERACIONAL | — |
+| PERCOM2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCOM3 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSWMS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VLREPASSE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCVENDA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| VLDESCPISSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODDEGUSTACAO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| QTLOCALIZADA | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPODESCAPLICADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PBASERCA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(7,3) | Sem descrição | OPERACIONAL | — |
+| NUMVERBAREBCMV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EANCODPROD | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| BRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMOP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| QTCX | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| QTPECAS | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| CODECF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| LETRACOMISS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLACRESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMCONFERENCIA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCISENTOICMS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| PERCOMPROF | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| NUMCARAUX | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PVENDA1 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCAGREGADORST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLVERBACMVCLI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODVASILHAME | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QTAPANHA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| QTUNITCX | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| TRUNCARITEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ABASTECIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTIMEDIATA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTLANC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ROTINAULTLALTER | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTULTLALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCALTERACAOOS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTALTERACAOOS | DATE | Sem descrição | OPERACIONAL | — |
+| QTPENDOS | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| VLDIFALIQUOTAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEDIFALIQUOTAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDIFALIQUOTAS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| GERAGNRE_CNPJCLIENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRODDESCRICAOCONTRATO | VARCHAR2(300) | Sem descrição | OPERACIONAL | — |
+| NUMOS | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| DTINICIALSEP | DATE | Sem descrição | OPERACIONAL | — |
+| DTFINALSEP | DATE | Sem descrição | OPERACIONAL | — |
+| DATACONFFIM | DATE | Sem descrição | OPERACIONAL | — |
+| SITUACAOOS | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASOS | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| DTINICIALPEND | DATE | Sem descrição | OPERACIONAL | — |
+| DTFINALPEND | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCPEND | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTLIBOS | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBOS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAOOS | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| NUMOSORIGEM | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCPOLITICA | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PVENDAANTERIOR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOENTREGA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TVBONIF | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODIGOBRINDE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCAJUSTEOS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTAJUSTEOS | DATE | Sem descrição | OPERACIONAL | — |
+| POLITICAPRIORITARIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCULOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTUNITEMB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETE_RATEIO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTRAS_RATEIO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICST_ANT_RATEIO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ST_ANT_RATEIO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ST_DIF_RATEIO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLVERBACMV | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONF2 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| TIPOSEPARACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMVOLUMESCONFERENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ROTINA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| PERCDESCPIS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESCCOFINS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCREDUCAOPIS | NUMBER(24,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCREDUCAOCOFINS | NUMBER(24,6) | Sem descrição | OPERACIONAL | — |
+| PERCOM4 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| NUMETIQUETA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTGERACAOOS | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCALTLOTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PRECOFVBRUTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALTERNATIVO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| SIGLAQUALIDADE | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| VOLUMEDESEJADO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CODBASE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODFORMULA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| USADEBCREDRCABRIND | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODDESCONTO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODCOMBO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTENTREGA | DATE | Sem descrição | OPERACIONAL | — |
+| MOVIMENTACONTACORRENTERCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IDPATRIMONIO | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| VLREDPVENDASIMPLESNA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREDCMVSIMPLESNAC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCFOB | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PRECOMAXCONSUM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DESCPRECOFAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ROTINALANCULTALT | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| NUMCAIXA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PERCICM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CODCONTRATO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PRODDESCRICAODANFE | VARCHAR2(500) | Sem descrição | OPERACIONAL | — |
+| IDVENDA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCDESCINDUSTRIA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCBOLETO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODLINHAPRAZO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| STPBASERCA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STPTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTLITRAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BONIFIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RP_IMEDIATA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GRUPOFATURAMENTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PARTICIPAGIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTUN | NUMBER(16,0) | Sem descrição | OPERACIONAL | — |
+| VLIPIOUTRAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIPIOUTRAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCABATIMENTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESCABATIMENTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTRESERVANT | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCBOLETO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMSEQITEMCONTRATO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMLISTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ROTINALANCBRINDE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| SUGESTAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODEMITENTEITEMPEDIDO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCINICOMISS | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIMCOMISS | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| CONCEDERMAIORCOMISSREG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLSUBTOTITEM | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCNEGOCIADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| FORMANEGOCIACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCAVISTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NEGOCIACAOPOSTERIOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPRECOFIXO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESFRETEKG | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| STATUSSUCATA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| PTABELAAUTPECAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| GRPREGRABRINDE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMITEMPED | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLITEMTRIBUTOS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCTRIBUTOS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| TOTALIZADORALIQUOTA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PERDESCPAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ORIGEMST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLDESCSOCIOTORCEDOR | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| INICIOINTERVALODESCQUANT | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| NUMRECOPI | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| NUMERORECOPI | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| UNIDADE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| AMBIENTE | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| TAXACASOMOEDAREAL | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| CODMOEDAESTRAGEIRA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLRMOEDAESTRAGEIRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTDIASENTREGAITEM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCIPIECF | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLIPIECF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEIPIECF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| USAUNIDADEMASTER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTINICIOPROMOLOTE | DATE | Sem descrição | OPERACIONAL | — |
+| DTFIMPROMOLOTE | DATE | Sem descrição | OPERACIONAL | — |
+| QT_SEPARADAMANIF | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| CODCONTROLEVASILHAME | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODVASILHAMEECF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| QTSAIDAVASILHAME | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| QTVENDIDAVASILHAME | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLACRESCVASILHAME | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PVENDAVASILHAME | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCREDALIQIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CORTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSERIESAT | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| CODDESCONTOBASERCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODPRODCESTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQCESTABASICA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ORIGEMDEPRECO | CLOB | Sem descrição | OPERACIONAL | — |
+| CODINDICEMULTIPLICADOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PVENDALIQ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLBASEPART_DESATIVADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQFCPPART_DESATIVADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSPART_DESATIVADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFCPPART | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSPART | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESPART_DESATIVADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCPROVPART | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| VLICMSDIFALIQPART | NUMBER(22,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDPART | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| VLICMSPARTDEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLBASEPARTDEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQFCP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQINTERNADEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSPARTREM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQINTERORIGPART | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPIPTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPIPBASERCA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSPARTPTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSPARTPBASERCA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODCEST | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
+| QTDIFPESO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| MARGEMMIN | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| NUMPEDRAS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQRAS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLBASEPART | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQFCPPART | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSPART | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESPART | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ORIGMERCTRIB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFIGVENDATRIANGULAR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMOSSERVICO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODBARRABALANCA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| VERSAOSERVICOPARTILHA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| VLTOTSERVICO | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| PRODUZIR_TINTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTMINATACVENDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPODESCATACVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODDESCONTOSIMULADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PRODIMPORTADOPEPS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTPEPS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PTABELAFABRICAZFM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLDESCCARCACA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DEVOLUCAOCARCACA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCHAVEEXP | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| NUMDRAWBACK | NUMBER(11,0) | Sem descrição | OPERACIONAL | — |
+| NUMREGEXP | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| CODOFERTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CNPJFABRICANTE | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| FABRICANTE | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| INDESCALARELEVANTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBENEFICIOFISCAL | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| CODAGREGACAO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| FATCONVCOMBO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOCOMBO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLBASEFCPICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLBASEFCPST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLBCFCPSTRET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERFCPSTRET | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLFCPSTRET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERFCPSN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLCREDFCPICMSSN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFECP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESCIMOFUNCEP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOFUNCEP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSFECP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| BRINDEVAREJO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZOUMOTORCALCULO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PGLP | NUMBER(7,4) | Sem descrição | OPERACIONAL | — |
+| PGNN | NUMBER(7,4) | Sem descrição | OPERACIONAL | — |
+| PGNI | NUMBER(7,4) | Sem descrição | OPERACIONAL | — |
+| VPART | NUMBER(23,10) | Sem descrição | OPERACIONAL | — |
+| ANP | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| DESCANP | VARCHAR2(95) | Sem descrição | OPERACIONAL | — |
+| NUMSEQITEMBRINDE | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| QTORIGTV8 | NUMBER(22,6) | Sem descrição | OPERACIONAL | — |
+| CUPOMDESCONTO | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| CODCUPOMDESCONTO | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| BAIXAQTFRENTELOJA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODMAQUINA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMVERBACAMPANHA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCCUSTFORNEC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLCUSTFORNEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODPRECOCESTA | NUMBER(22,0) | Sem descrição | OPERACIONAL | — |
+| DTCONSOLIDACAOAUXPRO | DATE | Sem descrição | OPERACIONAL | — |
+| IDREMESSAWEB | NUMBER(22,0) | Sem descrição | OPERACIONAL | — |
+| POSICAOCFAT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| REGIMEESPISENSTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSERVACAOSTFONTE | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| CODCONFIGFUNCEPMED | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODDEPOSITO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFORMULACMV | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| FATORGRAMATURALICIT | NUMBER(30,16) | Sem descrição | OPERACIONAL | — |
+| NUMPEDCLI | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMLOTEPROMOCAOMED | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODIGOINTEGRACAOWMS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMVIASMAPASEPRI | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMEMPENHO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODEDITAL | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| LOTECONTRATO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PRECOSEMIMPOSTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCCMVPROMOCAOMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BCSTRETANTERIOR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSSUBSTITUTOANTERIOR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSSTRETANTERIOR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMSEQORIG | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| USACASHBACK | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QBCMONORET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ADREMICMSRET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VICMSMONORET | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPISUPENSO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIISUSPENSO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

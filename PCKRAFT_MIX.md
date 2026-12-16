@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-     Tabela            Coluna Tipo/Tamanho          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCKRAFT_MIX            CODIGO  NUMBER(6,0)           Código do produto.    CHAVE PRIMÁRIA (PK)                        —
-PCKRAFT_MIX DTINICIALVIGENCIA         DATE    Data inicial da vigência.            OPERACIONAL                        —
-PCKRAFT_MIX   DTFINALVIGENCIA         DATE      Data final da vigência.            OPERACIONAL                        —
-PCKRAFT_MIX           CODATIV  NUMBER(6,0) Código do ramo de atividade.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(6,0) | Código do produto. | CHAVE PRIMÁRIA (PK) | — |
+| DTINICIALVIGENCIA | DATE | Data inicial da vigência. | OPERACIONAL | — |
+| DTFINALVIGENCIA | DATE | Data final da vigência. | OPERACIONAL | — |
+| CODATIV | NUMBER(6,0) | Código do ramo de atividade. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela      Coluna Tipo/Tamanho                       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFORMPRODML CODPRODACAB  NUMBER(6,0)                 Código do produto acabado            OPERACIONAL                        —
-PCFORMPRODML   CODPRODMP  NUMBER(6,0)          Código do produto matéria prima             OPERACIONAL                        —
-PCFORMPRODML    QTPRODMP NUMBER(12,6) Quantidade de matéria prima da composição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPRODACAB | NUMBER(6,0) | Código do produto acabado | OPERACIONAL | — |
+| CODPRODMP | NUMBER(6,0) | Código do produto matéria prima | OPERACIONAL | — |
+| QTPRODMP | NUMBER(12,6) | Quantidade de matéria prima da composição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela      Coluna Tipo/Tamanho                    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGMPARAMFILTRO      CODIGO NUMBER(10,0)       Código da parametrização da meta    CHAVE PRIMÁRIA (PK)                        —
-PCGMPARAMFILTRO      FILTRO  VARCHAR2(7)        Sigla do filtro do tipo de meta    CHAVE PRIMÁRIA (PK)                        —
-PCGMPARAMFILTRO ABRANGENCIA  VARCHAR2(1) (T)Total, (E)Exclusivo ou (X)Excluidos            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(10,0) | Código da parametrização da meta | CHAVE PRIMÁRIA (PK) | — |
+| FILTRO | VARCHAR2(7) | Sigla do filtro do tipo de meta | CHAVE PRIMÁRIA (PK) | — |
+| ABRANGENCIA | VARCHAR2(1) | (T)Total, (E)Exclusivo ou (X)Excluidos | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

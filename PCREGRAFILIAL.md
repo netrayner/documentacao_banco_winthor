@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela    Coluna Tipo/Tamanho        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCREGRAFILIAL  CODREGRA NUMBER(10,0)   Indica o código da rega.    CHAVE PRIMÁRIA (PK)                        —
-PCREGRAFILIAL CODFILIAL  VARCHAR2(2) Indica o código da filial.    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODREGRA | NUMBER(10,0) | Indica o código da rega. | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIAL | VARCHAR2(2) | Indica o código da filial. | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

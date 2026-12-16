@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela     Coluna  Tipo/Tamanho         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGRUPOTINTA CODMAQUINA   NUMBER(4,0)   MÁQUINA DO GRUPO DA TINTA    CHAVE PRIMÁRIA (PK)                        —
-PCGRUPOTINTA   CODGRUPO  VARCHAR2(10)      CÓD. DO GRUPO DA TINTA    CHAVE PRIMÁRIA (PK)                        —
-PCGRUPOTINTA   DESGRUPO VARCHAR2(100) DESCRIÇÃO DO GRUPO DA TINTA            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODMAQUINA | NUMBER(4,0) | MÁQUINA DO GRUPO DA TINTA | CHAVE PRIMÁRIA (PK) | — |
+| CODGRUPO | VARCHAR2(10) | CÓD. DO GRUPO DA TINTA | CHAVE PRIMÁRIA (PK) | — |
+| DESGRUPO | VARCHAR2(100) | DESCRIÇÃO DO GRUPO DA TINTA | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

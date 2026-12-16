@@ -2,23 +2,24 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela         Coluna  Tipo/Tamanho                                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCHEQUEPROPRIO      NUMCHEQUE  NUMBER(10,0)                            Número do cheque próprio    CHAVE PRIMÁRIA (PK)                        —
-PCCHEQUEPROPRIO       NUMTALAO  NUMBER(10,0)                           Número do talão do cheque            OPERACIONAL                        —
-PCCHEQUEPROPRIO         CODCLI   NUMBER(6,0) Código do cliente pra quem foi direcionado o cheque CHAVE ESTRANGEIRA (FK)                   PCCLIENT
-PCCHEQUEPROPRIO     DTCADASTRO          DATE                                    Data de cadastro            OPERACIONAL                        —
-PCCHEQUEPROPRIO    USUCADASTRO   NUMBER(8,0)                               Usuário que cadastrou            OPERACIONAL                        —
-PCCHEQUEPROPRIO      DTSUSTADO          DATE                    Data em que o cheque foi sustado            OPERACIONAL                        —
-PCCHEQUEPROPRIO     USUSUSTADO   NUMBER(8,0)                         Usuário que sustou o cheque            OPERACIONAL                        —
-PCCHEQUEPROPRIO     DTIMPRESSO          DATE                   Data em que o cheque foi impresso            OPERACIONAL                        —
-PCCHEQUEPROPRIO    USUIMPRESSO   NUMBER(8,0)                       Usuário que imprimiu o cheque            OPERACIONAL                        —
-PCCHEQUEPROPRIO    DTUTILIZADO          DATE                  Data em que o cheque foi utilizado            OPERACIONAL                        —
-PCCHEQUEPROPRIO  NUMTRANSVENDA  NUMBER(10,0)                                  Transação de Venda CHAVE ESTRANGEIRA (FK)                   PCNFSAID
-PCCHEQUEPROPRIO         STATUS   VARCHAR2(1)                                  Situação do Cheque            OPERACIONAL                        —
-PCCHEQUEPROPRIO     OBSERVACAO VARCHAR2(500)                                          Observação            OPERACIONAL                        —
-PCCHEQUEPROPRIO   IMPRTERCEIRO   VARCHAR2(1)      Indicador se o cheque foi impresso em teceiros            OPERACIONAL                        —
-PCCHEQUEPROPRIO USUREUTILIZADO   NUMBER(8,0)          Codígo do usuario que reutilizaou o cheque            OPERACIONAL                        —
-PCCHEQUEPROPRIO  DTREUTILIZADO          DATE                      Data de reutilização do cheque            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMCHEQUE | NUMBER(10,0) | Número do cheque próprio | CHAVE PRIMÁRIA (PK) | — |
+| NUMTALAO | NUMBER(10,0) | Número do talão do cheque | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Código do cliente pra quem foi direcionado o cheque | CHAVE ESTRANGEIRA (FK) | [PCCLIENT](PCCLIENT.md) |
+| DTCADASTRO | DATE | Data de cadastro | OPERACIONAL | — |
+| USUCADASTRO | NUMBER(8,0) | Usuário que cadastrou | OPERACIONAL | — |
+| DTSUSTADO | DATE | Data em que o cheque foi sustado | OPERACIONAL | — |
+| USUSUSTADO | NUMBER(8,0) | Usuário que sustou o cheque | OPERACIONAL | — |
+| DTIMPRESSO | DATE | Data em que o cheque foi impresso | OPERACIONAL | — |
+| USUIMPRESSO | NUMBER(8,0) | Usuário que imprimiu o cheque | OPERACIONAL | — |
+| DTUTILIZADO | DATE | Data em que o cheque foi utilizado | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Transação de Venda | CHAVE ESTRANGEIRA (FK) | [PCNFSAID](PCNFSAID.md) |
+| STATUS | VARCHAR2(1) | Situação do Cheque | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(500) | Observação | OPERACIONAL | — |
+| IMPRTERCEIRO | VARCHAR2(1) | Indicador se o cheque foi impresso em teceiros | OPERACIONAL | — |
+| USUREUTILIZADO | NUMBER(8,0) | Codígo do usuario que reutilizaou o cheque | OPERACIONAL | — |
+| DTREUTILIZADO | DATE | Data de reutilização do cheque | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela       Coluna  Tipo/Tamanho   Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDESCRDESCONTO CODDESCRICAO   NUMBER(6,0)   Código da descrição    CHAVE PRIMÁRIA (PK)                        —
-PCDESCRDESCONTO    DESCRICAO VARCHAR2(100) Descrição do Desconto            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODDESCRICAO | NUMBER(6,0) | Código da descrição | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(100) | Descrição do Desconto | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

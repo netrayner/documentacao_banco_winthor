@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela       Coluna Tipo/Tamanho                                                                                                                         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGMPREMIO       CODIGO NUMBER(10,0)                                                                                                                            Código do prêmio    CHAVE PRIMÁRIA (PK)                        —
-PCGMPREMIO CODPARAMMETA NUMBER(10,0)                                                                                                          Código da parametrização do prêmio CHAVE ESTRANGEIRA (FK)              PCGMPARAMMETA
-PCGMPREMIO GRATIFICACAO  VARCHAR2(1)  Tipo de gratificação: ''V'' VALOR,''P'' PONTO,''G'' %FATURAMENTO GERAL,''F'' %FATURAMENTO CRITÉRIO, ''I'' INADIMPLÊNCIA ,''R'' RECEBIMENTO            OPERACIONAL                        —
-PCGMPREMIO DATAEXCLUSAO         DATE                                                                                                                  Data da exclusão do prêmio            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(10,0) | Código do prêmio | CHAVE PRIMÁRIA (PK) | — |
+| CODPARAMMETA | NUMBER(10,0) | Código da parametrização do prêmio | CHAVE ESTRANGEIRA (FK) | [PCGMPARAMMETA](PCGMPARAMMETA.md) |
+| GRATIFICACAO | VARCHAR2(1) | Tipo de gratificação: ''V'' VALOR,''P'' PONTO,''G'' %FATURAMENTO GERAL,''F'' %FATURAMENTO CRITÉRIO, ''I'' INADIMPLÊNCIA ,''R'' RECEBIMENTO | OPERACIONAL | — |
+| DATAEXCLUSAO | DATE | Data da exclusão do prêmio | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

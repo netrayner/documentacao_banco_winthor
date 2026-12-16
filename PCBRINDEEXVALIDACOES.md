@@ -2,21 +2,22 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela             Coluna Tipo/Tamanho                                                                                                                                                                    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBRINDEEXVALIDACOES            CODBREX  NUMBER(6,0)                                                                                                                                                                    Código da campanha.    CHAVE PRIMÁRIA (PK)                        —
-PCBRINDEEXVALIDACOES               TIPO  VARCHAR2(2) Tipo do objeto a ser validado, "P"roduto, "D"epartamento, "S"eção, Grupos de Produtos "GP", "F"ornecedor, Produto Principal "PP", "VL" Valor Total, "QT" Qtde Total e "PE" Peso Total.    CHAVE PRIMÁRIA (PK)                        —
-PCBRINDEEXVALIDACOES             CODIGO  NUMBER(6,0)                                                                                                                                                       Código do objeto a ser validado.    CHAVE PRIMÁRIA (PK)                        —
-PCBRINDEEXVALIDACOES          TIPOVALOR  VARCHAR2(2)                                                                                                                Tipo do valor a ser comparado, "VL" valor, "QT" quantidade e "PE" peso.    CHAVE PRIMÁRIA (PK)                        —
-PCBRINDEEXVALIDACOES              VLMIN NUMBER(18,6)                                                                                                                                                                          Valor minímo.            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES              VLMAX NUMBER(18,6)                                                                                                                                                                          Valor máximo.            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES         GRUPOREGRA  NUMBER(6,0)                                                                                                                                                              Código do grupo da regra.    CHAVE PRIMÁRIA (PK)                        —
-PCBRINDEEXVALIDACOES QTMINREGRASATENDER  NUMBER(6,0)                                                                                                                                 Qtde minima de de regras que a validação deve atender.            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES       GRPREGRACAMP  VARCHAR2(1)                                                                                                                                                            Grupo de regra da campanha.            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES        BASECALCULO  VARCHAR2(2)                                                                                                                      Base de cálculo, "PS" Preço sem imposto e "PC" Preço com Imposto.            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES       CODFILIALEMB  VARCHAR2(2)                                                                                                                                                          Código da filial da embalagem            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES        CODAUXILIAR NUMBER(20,0)                                                                                                                                                                    Código da embalagem            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES    PRECOSEMIMPOSTO  VARCHAR2(2)                                                                                                  Define se campanhas por valor utilizarão o preço sem impostos para apuração do brinde            OPERACIONAL                        —
-PCBRINDEEXVALIDACOES         DTMXSALTER         DATE                                                                                                                                                                                    Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODBREX | NUMBER(6,0) | Código da campanha. | CHAVE PRIMÁRIA (PK) | — |
+| TIPO | VARCHAR2(2) | Tipo do objeto a ser validado, "P"roduto, "D"epartamento, "S"eção, Grupos de Produtos "GP", "F"ornecedor, Produto Principal "PP", "VL" Valor Total, "QT" Qtde Total e "PE" Peso Total. | CHAVE PRIMÁRIA (PK) | — |
+| CODIGO | NUMBER(6,0) | Código do objeto a ser validado. | CHAVE PRIMÁRIA (PK) | — |
+| TIPOVALOR | VARCHAR2(2) | Tipo do valor a ser comparado, "VL" valor, "QT" quantidade e "PE" peso. | CHAVE PRIMÁRIA (PK) | — |
+| VLMIN | NUMBER(18,6) | Valor minímo. | OPERACIONAL | — |
+| VLMAX | NUMBER(18,6) | Valor máximo. | OPERACIONAL | — |
+| GRUPOREGRA | NUMBER(6,0) | Código do grupo da regra. | CHAVE PRIMÁRIA (PK) | — |
+| QTMINREGRASATENDER | NUMBER(6,0) | Qtde minima de de regras que a validação deve atender. | OPERACIONAL | — |
+| GRPREGRACAMP | VARCHAR2(1) | Grupo de regra da campanha. | OPERACIONAL | — |
+| BASECALCULO | VARCHAR2(2) | Base de cálculo, "PS" Preço sem imposto e "PC" Preço com Imposto. | OPERACIONAL | — |
+| CODFILIALEMB | VARCHAR2(2) | Código da filial da embalagem | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Código da embalagem | OPERACIONAL | — |
+| PRECOSEMIMPOSTO | VARCHAR2(2) | Define se campanhas por valor utilizarão o preço sem impostos para apuração do brinde | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

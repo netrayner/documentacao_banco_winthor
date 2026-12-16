@@ -2,518 +2,519 @@
 
 ### Estrutura de Colunas e Restrições
 
-Tabela                    Coluna  Tipo/Tamanho                                                                                                                                                                                                       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
- PCMOV                     DTMOV          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   CODPROD   NUMBER(6,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   NUMNOTA  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   CODOPER   VARCHAR2(2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                        QT  NUMBER(20,6)                                                                                                                                                                                        Quantidade faturada da mercadoria.            OPERACIONAL                        —
- PCMOV                     PUNIT  NUMBER(18,6)                                                                                                                                                                                             Preço unitario da mercadoria.            OPERACIONAL                        —
- PCMOV                 CODFILIAL   VARCHAR2(2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    STATUS   VARCHAR2(2)                                                                                                                                                                                             Classificação ABC do produto.            OPERACIONAL                        —
- PCMOV                    CODCLI   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   CODUSUR   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  CUSTOFIN  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    NUMCAR   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    NUMPED  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PTABELA  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 NUMREGIAO   NUMBER(4,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 CUSTOCONT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                        ST  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 SITTRIBUT   VARCHAR2(3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  BASEICMS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  BASEICST  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  ALIQICST   NUMBER(4,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    QTCONT  NUMBER(20,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PUNITCONT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 CUSTOREAL  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                NUMNOTADEV  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             NUMTRANSVENDA  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   CODEPTO   NUMBER(6,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    CODSEC   NUMBER(6,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   VLFRETE  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  VLOUTROS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              CUSTOCONTANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              CUSTOREALANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CUSTOFINANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  NUMBONUS  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               NUMTRANSENT  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 CODFORNEC   NUMBER(6,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  CODPLPAG   NUMBER(4,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PERCIPI  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PERCICM  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    PERCST  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PERCBON  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PERCFRETE  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  PERCDESC  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               NUMTRANSDEV  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            CUSTOULTENTANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            VALORULTENTANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CUSTOULTENT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               VALORULTENT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               QTESTGERANT  NUMBER(16,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  QTESTANT  NUMBER(16,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             QTSALDOESTGER  NUMBER(16,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                QTSALDOEST  NUMBER(16,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLBASEIPI  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                     VLIPI  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              CODMOTORISTA   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         PERICMSANTECIPADO  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 NUMLANCCP   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 CODFISCAL   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                     CODST   NUMBER(4,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PUNITNF  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    PERCOM   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CODFILIALNF   VARCHAR2(2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                VLDESCONTO  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  CODDEVOL   NUMBER(4,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV       ESTOQUEDESBLOQUEADO   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLBONIFIC  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         PERCDESPADICIONAL  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCDESPFIN  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERCFRETEFOB  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            PERCOUTRASDESP  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              VLOUTRASDESP  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCDESCFIN  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            VLDESCCUSTOCMV  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PERCIVA  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCINTEIRO   NUMBER(6,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERCQUEBRADO   NUMBER(6,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERCIMPUREZA   NUMBER(6,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERCVERMELHO   NUMBER(6,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCUMIDADE   NUMBER(6,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   NUMBONO   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                PERCICMRED  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                QTVENDAEMB  NUMBER(12,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PVENDAEMB  NUMBER(12,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    NUMSEQ  NUMBER(20,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               QTEMBALAGEM  NUMBER(12,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           PVENDAEMBALAGEM  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  CUSTOREP  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    NUMIDF  VARCHAR2(30)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             NUMFORMULARIO  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CODCERTIFIC   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CODAUXILIAR  NUMBER(20,0)                                                                                                                                                                                                  Cód.Auxiliar do produto.            OPERACIONAL                        —
- PCMOV                  DTCANCEL          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  DTMOVLOG          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              CODPRODPRINC   NUMBER(6,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    PERPIS  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLCREDPIS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                VLCREDICMS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERICMFRETE   NUMBER(6,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           VLCREDICMSFRETE  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               QTULTENTANT  NUMBER(16,3)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               DTULTENTANT          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            CUSTOULTENTMED  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            VALORULTENTMED  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         CUSTOULTENTMEDANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         VALORULTENTMEDANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  PTABELA2  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  QTAVARIA  NUMBER(20,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              HORAPRODUCAO          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             VLDESCSUFRAMA  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV          PERCOUTROSCUSTOS  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                CODFUNCREQ   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            DATAFABRICACAO          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              DATAVALIDADE          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    REFCOR  VARCHAR2(20)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CODFUNCLANC   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         DATALIBQUARENTENA          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         CODFUNCQUARENTENA   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   QTHORAS   NUMBER(6,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   QTDEVOL  NUMBER(20,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV          VLDESCICMISENCAO  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   NUMLOTE  VARCHAR2(15)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                     NUMOP   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                NUMTRANSOP  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         CUSTOREALSEMSTANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            CUSTOREALSEMST  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLINDENIZ  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCSUFRAMA  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLSUFRAMA  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   TIPOTIS   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               ALIQUOTATIS   NUMBER(5,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  INDLOCAL   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         PERICMGUIAPROPRIA   NUMBER(5,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CUSTOREPANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PERCICMCP  NUMBER(10,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            NUMTRANSAVULSA  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                       IVA   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 ALIQICMS1  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 ALIQICMS2  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                     PAUTA  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCBASERED   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLDESCCOM  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                PERDESCCOM  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLDESCFIN  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                PERDESCFIN  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                PERBONIFIC  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  HORALANC   VARCHAR2(2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                MINUTOLANC   VARCHAR2(2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                ROTINALANC  VARCHAR2(48)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 EQUIPLANC  VARCHAR2(64)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  FUNCLANC  VARCHAR2(30)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERFRETECMV   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              VLDESCRODAPE  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             STCLIENTEGNRE  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               COMPLEMENTO  VARCHAR2(40)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CUSTOFINEST  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV        PERCBASEREDSTFONTE   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             PERCBASEREDST   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERDESCCUSTO   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 CODICMTAB   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   TXVENDA   NUMBER(8,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            NUMFORMULARIO2  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PERCOM2   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PERCOM3   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PERCISS   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                     VLISS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV      PERCCREDICMPRESUMIDO   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            CUSTOULTENTFIN  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV         CUSTOULTENTFINANT  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   BASEBCR  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                     STBCR  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               CODPROMOCAO  VARCHAR2(10)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                PRAZOMEDIO   NUMBER(4,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               LOCALIZACAO  VARCHAR2(40)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           VLCREDPRESUMIDO  NUMBER(18,6)                                                                                                                                                                              Indica o valor do credito presumido de ICMS.            OPERACIONAL                        —
- PCMOV                 VLREPASSE  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  PBONIFIC  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PERCVENDA   NUMBER(5,2)                                                                                                                                                                                   Indica o percentual negociado na venda.            OPERACIONAL                        —
- PCMOV         NUMTRANSENTULTENT  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV      NUMTRANSENTULTENTANT  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  PERCIVA2  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERCALIQINT2  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  VLPAUTA2  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERCALIQEXT2  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                VLBASEGNRE  NUMBER(20,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV          VLDESCPISSUFRAMA  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               QTBLOQUEADA  NUMBER(20,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    BRINDE   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            ITEMDIVERGENTE   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                PVENDABASE  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           QUALDIVERGENCIA   VARCHAR2(6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           CUSTOULTENTANT2  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            PRODBONIFICADO   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                PERCMEXIVA  NUMBER(10,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCMEXIEPS  NUMBER(10,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERCMEXFPGC  NUMBER(10,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  VLMEXIVA  NUMBER(10,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLMEXIEPS  NUMBER(10,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLMEXFPGC  NUMBER(10,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           VLADICIONALBCST  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               PERDESCFLEX  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                VLDESCFLEX  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PERREDCOMISS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               VLREDCOMISS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV          TIPODESCAPLICADO   VARCHAR2(2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  PBASERCA  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PESOBRUTO  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              VLFRETEPORKG  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             VLFRETECONHEC  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                VLVERBACMV  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            NUMVERBAREBCMV   NUMBER(6,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            CODEQUIPAMENTO  NUMBER(10,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               BASEICMSBCR  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 VLICMSBCR  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PERCOMSUP   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           PERREDCOMISSSUP  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            VLREDCOMISSSUP  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  PERCICM2  NUMBER(10,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               ALIQSTSAIDA   NUMBER(8,4) Alíquota de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual como exemplo legislação do estado de Alagoas. Esta substituição tributária não afeta o valor da venda ou CMV.            OPERACIONAL                        —
- PCMOV               BASESTSAIDA  NUMBER(18,6)    Base de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual, como exemplo legislação do estado de Alagoas. Esta substituição tributária não afeta o valor da venda ou CMV.            OPERACIONAL                        —
- PCMOV                   STSAIDA  NUMBER(18,6)                                                                    Base de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual, como exemplo legislação do estado de Alagoas.            OPERACIONAL                        —
- PCMOV                      QTCX  NUMBER(14,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   QTPECAS  NUMBER(14,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                    CODECF   VARCHAR2(4)                                                                                                                                                                                                Cód.de tributação do ECF .            OPERACIONAL                        —
- PCMOV                PERCIVAMEX   NUMBER(8,4)                                                                                                                                                                                      Utilizado no cálculo do IVA (México)            OPERACIONAL                        —
- PCMOV                BASEIVAMEX  NUMBER(18,6)                                                                                                                                                                                      Utilizado no cálculo do IVA (México)            OPERACIONAL                        —
- PCMOV                  VLIVAMEX  NUMBER(18,6)                                                                                                                                                                                      Utilizado no cálculo do IVA (México)            OPERACIONAL                        —
- PCMOV                 BASEICMS2  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 NUMSEQPED   NUMBER(6,0)                                                                                                                      Identificar qual é o produto do pedido de compra que gerou o desdobramento do mesmo no Item da Nota.            OPERACIONAL                        —
- PCMOV            PERACRESCIMOPF   NUMBER(8,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           BASEACRESCIMOPF  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             VLACRESCIMOPF  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                REDBASEIVA  NUMBER(18,6)                                                                                                                                     Será utilizado para Redução da Base de Cálculo de Substituição Tributária na Entrada.            OPERACIONAL                        —
- PCMOV            REDBASEALIQEXT  NUMBER(18,6)                                                                                                              Será utilizado para Redução da Base de Cálculo da Aliquota Externa ref a substituição Tributária na Entrada.            OPERACIONAL                        —
- PCMOV             NUMNEGOCIACAO  NUMBER(12,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           CODFILIALRETIRA   VARCHAR2(2)                                                                                                                                                                                                 Código da Filial Retira.             OPERACIONAL                        —
- PCMOV            NUMVERBAOUTRAS   NUMBER(8,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             PERCBONOUTRAS  NUMBER(14,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           VLBONIFICOUTRAS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            PERCIMPORTACAO   NUMBER(8,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                VLSISCOMEX  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV               VLADUANEIRA  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              VLIMPORTACAO  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                 PERCOFINS  NUMBER(12,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              VLCREDCOFINS  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV           VLOUTRASDESPIMP  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV            VLACRESCRODAPE  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                     VLPIS  NUMBER(18,6)                                                                                                                                                                                                            Valor do PIS.             OPERACIONAL                        —
- PCMOV            NUMTRANSDEVFOR  NUMBER(10,0)                                                                                                                                               Valor do PIS. |Campo do tipo numérico, de tamanho 18, com 6 casas decimais.            OPERACIONAL                        —
- PCMOV         PERDESCISENTOICMS   NUMBER(4,2)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PLIQPED  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              PROMOCAOBIRO   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV    CODFISCALOUTRASDESPENT   NUMBER(4,0)                                                                                                                                            Indicar a CFOP a ser utilizado para a tributação do valor de outras despesas.             OPERACIONAL                        —
- PCMOV      ALIQICMOUTRASDESPENT   NUMBER(4,2)                                                                                                                                          Indicar a alíquota a ser utilizada para tributação do valor de outras despesas.             OPERACIONAL                        —
- PCMOV         CODFISCALFRETEENT   NUMBER(4,0)                                                                                                                                                      Indicar CFOP a ser utilizado para tributação do valor de frete CIF.             OPERACIONAL                        —
- PCMOV           ALIQICMFRETEENT   NUMBER(4,2)                                                                                                                                                Indicar a alíquota a ser utilizado para tributação do valor de frete CIF.             OPERACIONAL                        —
- PCMOV        FATORCUSTONATRANSF  NUMBER(18,6)                                                                                    Indicar a alíquota a ser utilizado para tributação do valor de frete CIF. |Campo do tipo numérico, de tamanho 4, com 2 casas decimais.            OPERACIONAL                        —
- PCMOV                  TIPOITEM   VARCHAR2(1)                                                                                                           Utilizado no Faturamento (rotina 1400), gravando os seguintes valores: C - Cesta / I - Item da Cesta / N - nda.            OPERACIONAL                        —
- PCMOV            VLBASESTFORANF  NUMBER(18,6)                                                                              Utilizado no Faturamento (rotina 1400), gravando os seguintes valores: C - Cesta / I - Item da Cesta / N - nda. |Campo caracter de tamanho 1            OPERACIONAL                        —
- PCMOV           VLDESPADICIONAL  NUMBER(18,6)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                   PVENDA1  NUMBER(18,6)                                                                                                                                      Valor do preço a vista, para realização de cálculo de comissão sobre preço a vista.             OPERACIONAL                        —
- PCMOV           PERCAGREGADORST   NUMBER(8,4)                                                                       Valor do preço a vista, para realização de cálculo de comissão sobre preço a vista. |Campo do tipo numérico, de tamanho 18, sendo 6 casas decimais.            OPERACIONAL                        —
- PCMOV                PRECOPAUTA  NUMBER(18,6)                                                                                                                                                                                                 Indica o Preço de Pauta.             OPERACIONAL                        —
- PCMOV      PERCBASEREDADICIONAL  NUMBER(18,6)                                                                                                                                                                      Indica o valor de Redução de Base de ICMS Adicional.            OPERACIONAL                        —
- PCMOV         BASEICMSADICIONAL  NUMBER(18,6)                                                                                                                                                                                    Indica o valor Base de ICMS Adicional.            OPERACIONAL                        —
- PCMOV             VLVERBACMVCLI  NUMBER(18,6)                                                                                                                                                                  Indica o valor total da verba CMV registrado no pedido.             OPERACIONAL                        —
- PCMOV           PERCICMORIGINAL  NUMBER(10,2)                                                                                                                     Percentual do ICMS original sem redução|Campo do tipo numérico, de tamanho 10, com 2 casas decimais.             OPERACIONAL                        —
- PCMOV                 VLPERCBON  NUMBER(18,6)                                                                                                                                                              Valor da verba em mercadoria (segue padrão da tabela PCITEM)            OPERACIONAL                        —
- PCMOV             PERCVLBONIFIC  NUMBER(12,4)                                                                                                                                                           Percentual da verba em dinheiro (segue padrão da tabela PCITEM)            OPERACIONAL                        —
- PCMOV         APROVEITACREDICMS   VARCHAR2(1)                                                                                                                                               Campo para indicar se o produto sera aproveitado credito de icms na entrada            OPERACIONAL                        —
- PCMOV       DTEXPORTACAOSERVINT          DATE                                                                                                        Campo para indicar se o produto sera aproveitado credito de icms na entrada|Campo do tipo caracter, de tamanho 1.             OPERACIONAL                        —
- PCMOV          EXPORTADOSERVINT   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV        IMPORTADOSERVPRINC   VARCHAR2(1)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV     DTIMPORTACAOSERVPRINC          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV              CODVASILHAME   NUMBER(6,0)                                                                                                                     Código do Vasilhame associado ao produto. |Campo do tipo numérico, de tamanho 6, sem casas decimais.             OPERACIONAL                        —
- PCMOV    APROVEITACREDPISCOFINS   VARCHAR2(1)                                                                                                                     Código do Vasilhame associado ao produto. |Campo do tipo numérico, de tamanho 6, sem casas decimais.             OPERACIONAL                        —
- PCMOV         VLULTENTCONTSEMST  NUMBER(18,6)                                                                                                                                                                                        Valor da última entrada contábil.             OPERACIONAL                        —
- PCMOV      VLULTENTCONTSEMSTANT  NUMBER(18,6)                                                                                                                                                                               Valor da última entrada contábil anterior.             OPERACIONAL                        —
- PCMOV               TRUNCARITEM   VARCHAR2(1)                                                                                                                   Para correção de diferenças de truncamento/arredondamento no subtotal do item das impressoras fiscais.             OPERACIONAL                        —
- PCMOV           DTEXPORTACAOWMS          DATE                                                                                                                                                                                               Data de exportação para WMS            OPERACIONAL                        —
- PCMOV      CODFUNCEXPORTACAOWMS   NUMBER(8,0)                                                                                                                                                                                   Código do funcionário da exportação WMS            OPERACIONAL                        —
- PCMOV           DTIMPORTACAOWMS          DATE                                                                                                                                                                                               Data de importação para WMS            OPERACIONAL                        —
- PCMOV      CODFUNCIMPORTACAOWMS   NUMBER(8,0)                                                                                                                                                                                   Código do funcionário da importação WMS            OPERACIONAL                        —
- PCMOV     PRODDESCRICAOCONTRATO VARCHAR2(300)                                                                                                                                                             Campo armazena a descrição do produto registrada no contrato.            OPERACIONAL                        —
- PCMOV    PERCDIREITOSADUANEIROS   NUMBER(8,4)                                                                                                                                                                Campo para armazenar o percentual dos direitos aduaneiros.            OPERACIONAL                        —
- PCMOV        PERCIMPOSTOCONSUMO   NUMBER(8,4)                                                                                                                                                                  Campo para armazenar o percentual do imposto de consumo.            OPERACIONAL                        —
- PCMOV           PERCIMPOSTOSELO   NUMBER(8,4)                                                                                                                                                                     Campo para armazenar o percentual do imposto de selo.            OPERACIONAL                        —
- PCMOV   VALORDIREITOSADUANEIROS  NUMBER(18,6)                                                                                                                                                                     Campo para armazenar o valor dos direitos aduaneiros.            OPERACIONAL                        —
- PCMOV       VALORIMPOSTOCONSUMO  NUMBER(18,6)                                                                                                                                                                       Campo para armazenar o valor do imposto de consumo.            OPERACIONAL                        —
- PCMOV          VALORIMPOSTOSELO  NUMBER(18,6)                                                                                                                                                                          Campo para armazenar o valor do imposto de selo.            OPERACIONAL                        —
- PCMOV                VLIPIPORKG  NUMBER(18,6)                                                                                                                                                                                               Indica valor do IPI por KG.            OPERACIONAL                        —
- PCMOV               PERCREDICMS  NUMBER(12,4)                                                                                                                                                                                      Indica o percentual de crédito ICMS.            OPERACIONAL                        —
- PCMOV            VLDIFALIQUOTAS  NUMBER(18,6)                                                                                                                                                                                          Valor da diferença de aliquotas.            OPERACIONAL                        —
- PCMOV          BASEDIFALIQUOTAS  NUMBER(18,6)                                                                                                                                                                                        Base da diferença entre alíquotas.            OPERACIONAL                        —
- PCMOV          PERCDIFALIQUOTAS   NUMBER(8,4)                                                                                                                                                                                    Percentual de diferença de tributação.            OPERACIONAL                        —
- PCMOV      GERAGNRE_CNPJCLIENTE   VARCHAR2(1)                                                                                                                                                                      Campo para definir se a GNRE será paga pelo cliente.            OPERACIONAL                        —
- PCMOV                DTAPURACAO          DATE                                                                                                                                                                                    Indica a data de apuração rebaixa CMV.            OPERACIONAL                        —
- PCMOV       PERCIMPPRODUTORURAL  NUMBER(12,2)                                                                                                                                                                         Indica o percentual do imposto do produtor rural.            OPERACIONAL                        —
- PCMOV           VLBASEPISCOFINS  NUMBER(20,6)                                                                                                                                                                                 Indica o valor da base para o PIS/COFINS.            OPERACIONAL                        —
- PCMOV                    QTCONF  NUMBER(20,6)                                                                                                                                                                                            Indica a quantidade conferida.            OPERACIONAL                        —
- PCMOV              DTINICIOCONF          DATE                                                                                                                                                                                   Indica a data de inicio da conferência.            OPERACIONAL                        —
- PCMOV                 DTFIMCONF          DATE                                                                                                                                                                                      Indica a data de fim da conferência.            OPERACIONAL                        —
- PCMOV               CODFUNCCONF   NUMBER(8,0)                                                                                                                                                                Indica o código do funcionário que realizou a conferência.            OPERACIONAL                        —
- PCMOV              CODFUNCEMBAL   NUMBER(8,0)                                                                                                                                                                                 Indica o código do funcionário embalador.            OPERACIONAL                        —
- PCMOV                 QTUNITEMB  NUMBER(18,6)                                                                                                                                                                                 Indica a quantidade uitaria da embalagem.            OPERACIONAL                        —
- PCMOV            VLFRETE_RATEIO  NUMBER(18,6)                                                                                                                                                                                       Indica o valor do frete no raterio.            OPERACIONAL                        —
- PCMOV           VLOUTRAS_RATEIO  NUMBER(18,6)                                                                                                                                                                              Indica o valor de outras despesas no rateio.            OPERACIONAL                        —
- PCMOV                NUMLOTEFAB  VARCHAR2(20)                                                                                                                                                                                   Indica o número de frabricação do lote.            OPERACIONAL                        —
- PCMOV       GERAICMSLIVROFISCAL   VARCHAR2(1)                                                                                                                                                                                                    Gera ICMS livro fiscal            OPERACIONAL                        —
- PCMOV                 TRGPCLOTE   VARCHAR2(1)                                                                                                                                   Definir se a trigger que atualiza o PCLOTE foi acionada ao inserir o registro no PCMOV.            OPERACIONAL                        —
- PCMOV                 DESCRICAO  VARCHAR2(40)                                                                                                                                                                                                     Descrição do produto.            OPERACIONAL                        —
- PCMOV                    PERICM  NUMBER(12,4)                                                                                                                                                                                                           % ICMS produto.            OPERACIONAL                        —
- PCMOV           ALIQICMSVIGENTE   NUMBER(5,2)                                                                                                                                                                                  Aliq. ICMS vigente para o produto na UF.            OPERACIONAL                        —
- PCMOV                   UNIDADE   VARCHAR2(2)                                                                                                                                                                                             Unidade de medida do produto.            OPERACIONAL                        —
- PCMOV             TIPOMERCDEPTO   VARCHAR2(2)                                                                                                                                                                                    Tipo merc. do departamento do produto.            OPERACIONAL                        —
- PCMOV                       NBM  VARCHAR2(15)                                                                                                                                                                                                           NCM do produto.            OPERACIONAL                        —
- PCMOV                        DV   NUMBER(1,0)                                                                                                                                                                                            Digito verificador do produto.            OPERACIONAL                        —
- PCMOV                 IVATRIBUT   NUMBER(8,4)                                                                                                                                                                                             IVA da tributação do produto.            OPERACIONAL                        —
- PCMOV           CODPRODSINTEGRA  VARCHAR2(20)                                                                                                                                                                                 Cód.Prod. para envio no arquivo sintegra.            OPERACIONAL                        —
- PCMOV                 IMPORTADO   VARCHAR2(1)                                                                                                                                                                                          Indica se o produto é Importado.            OPERACIONAL                        —
- PCMOV                 EMBALAGEM  VARCHAR2(12)                                                                                                                                                                                                     Embalagem do produto.            OPERACIONAL                        —
- PCMOV           CLASSIFICFISCAL  VARCHAR2(20)                                                                                                                                                                                          Classificação fiscal do produto.            OPERACIONAL                        —
- PCMOV                   PESOLIQ  NUMBER(12,6)                                                                                                                                                                                                  Peso liquido do produto.            OPERACIONAL                        —
- PCMOV                       RUA   NUMBER(4,0)                                                                                                                                                                                                Rua do produto no estoque.            OPERACIONAL                        —
- PCMOV                  UFFORNEC   VARCHAR2(2)                                                                                                                                                                                              UF do fornecedor do produto.            OPERACIONAL                        —
- PCMOV                 HISTORICO   VARCHAR2(1)                                                                                                                                                                              Gerou histórico para o registro, sim ou não.            OPERACIONAL                        —
- PCMOV           PISCOFINSRETIDO   VARCHAR2(1)                                                                                                                                                                                          Indica se o PIS/COFINS é retido.            OPERACIONAL                        —
- PCMOV        PERCICMSFRETEFOBST  NUMBER(12,4)                                                                                                                                         Percentual de crédito de ICMS sobre o valor Frete FOB, utilizado no calculo do ST            OPERACIONAL                        —
- PCMOV         PERACRESCIMOCUSTO   NUMBER(8,4)                                                                                                                                                              Indica o precentual de acrescimo para o produto informática.            OPERACIONAL                        —
- PCMOV               VLPAUTAICMS  NUMBER(18,6)                                                                                                                                                                                             Indica o valor de pauta ICMS.            OPERACIONAL                        —
- PCMOV                     BCISS  NUMBER(18,6)                                                                                                                                                                                                    Indica a base de ISSQN            OPERACIONAL                        —
- PCMOV          COMPRACONSIGNADO   VARCHAR2(1)                                                                                                                                                                                 Indica o produto adquirido em consignação            OPERACIONAL                        —
- PCMOV          CONTROLANUMSERIE   VARCHAR2(1)                                                                                                                                                                                                 Controla número de série.            OPERACIONAL                        —
- PCMOV             TIPOSEPARACAO   VARCHAR2(1)                                                                                                                                                                                               Indica o tipo de separação.            OPERACIONAL                        —
- PCMOV     NUMVOLUMESCONFERENCIA   NUMBER(4,0)                                                                                                                                                                                Indica o número de volumes na conferência.            OPERACIONAL                        —
- PCMOV            PERCDESPFORANF  NUMBER(12,4)                                                                                                                                                                              Indica o percentual de despesa fora da nota.            OPERACIONAL                        —
- PCMOV              VLDESPFORANF  NUMBER(18,6)                                                                                                                                                                                   Indica o valor da despesa fora da nota.            OPERACIONAL                        —
- PCMOV               CUSTOFORNEC  NUMBER(18,6)                                                                                                                                                                           Indica o último custo do produto no fornecedor.            OPERACIONAL                        —
- PCMOV                     DTWMS          DATE                                                                                                                                                                                                  Data de gravação do WMS.            OPERACIONAL                        —
- PCMOV        PERCOMFILIALBROKER   NUMBER(8,4)                                                                                                                                                                       Indica o percentual de comissão para filial broker.            OPERACIONAL                        —
- PCMOV                 PERCOMMOT   NUMBER(8,4)                                                                                                                                                                           Indica o percentual de comissão para motorista.            OPERACIONAL                        —
- PCMOV      TRANSACAOTRANSFERIDA   VARCHAR2(1)                                                                                                                                                                                                Transferência já efetuada.            OPERACIONAL                        —
- PCMOV                  VLCOFINS  NUMBER(24,6)                                                                                                                                                                                                 Indica o valor do COFINS.            OPERACIONAL                        —
- PCMOV               PERCDESCPIS  NUMBER(12,4)                                                                                                                                                                             Indica o % de desconto PIS aplicado na venda.            OPERACIONAL                        —
- PCMOV            PERCDESCCOFINS  NUMBER(12,4)                                                                                                                                                                          Indica o % de desconto COFINS aplicado na venda.            OPERACIONAL                        —
- PCMOV          VLDESCREDUCAOPIS  NUMBER(24,6)                                                                                                                                                                         Indica o valor de desconto PIS aplicado na venda.            OPERACIONAL                        —
- PCMOV       VLDESCREDUCAOCOFINS  NUMBER(24,6)                                                                                                                                                                      Indica o valor de desconto COFINS aplicado na venda.            OPERACIONAL                        —
- PCMOV                   PERCOM4   NUMBER(8,4)                                                                                                                                                                               Indica a comissão do terceiro profissional.            OPERACIONAL                        —
- PCMOV                TIPOFORNEC   VARCHAR2(1)                                                                                                                                                                                              Indica o tipo do fornecedor.            OPERACIONAL                        —
- PCMOV                    VOLUME  NUMBER(20,8)                                                                                                                                                                                               Indica o volume do produto.            OPERACIONAL                        —
- PCMOV                DESCRICAO1  VARCHAR2(45)                                                                                                                                                                                          Descrição secundaria do produto.            OPERACIONAL                        —
- PCMOV                IVARESSARC  NUMBER(10,2)                                                                                                                                                                                                   IVA para ressarcimento.            OPERACIONAL                        —
- PCMOV               ICMSRESSARC  NUMBER(10,2)                                                                                                                                                                                            Aliq. ICMS para ressarcimento.            OPERACIONAL                        —
- PCMOV               CALCCREDIPI   VARCHAR2(1)                                                                                                                                                                                              Calcula custo com cred. IPI.            OPERACIONAL                        —
- PCMOV            ALIQAVULSADARE   NUMBER(5,2)                                                                                                                                                                                                  Aliquota avulsa de DARE.            OPERACIONAL                        —
- PCMOV          VLPAUTAICMSANTEC  NUMBER(18,6)                                                                                                                                                                                            Vl.Pauta para ICMS antecipado.            OPERACIONAL                        —
- PCMOV         PERCIVAICMANTECIP  NUMBER(12,4)                                                                                                                                                                                              Aliquota de ICMS antecipado.            OPERACIONAL                        —
- PCMOV     PERCALIQINTICMANTECIP  NUMBER(12,4)                                                                                                                                                                                    Aliquota interna para ICMS antecipado.            OPERACIONAL                        —
- PCMOV     PERCALIQEXTICMANTECIP  NUMBER(12,4)                                                                                                                                                                                    Aliquota externa para ICMS antecipado.            OPERACIONAL                        —
- PCMOV               TRIBFEDERAL  VARCHAR2(15)                                                                                                                                                                                                       Tributação federal.            OPERACIONAL                        —
- PCMOV                    QTUNIT   NUMBER(6,2)                                                                                                                                                                                                        Menor Qt.Unitária.            OPERACIONAL                        —
- PCMOV                  QTUNITCX   NUMBER(8,2)                                                                                                                                                                                                        Quantidade master.            OPERACIONAL                        —
- PCMOV            CODPASSEFISCAL   NUMBER(8,0)                                                                                                                                                                                                   Código do passe fiscal.            OPERACIONAL                        —
- PCMOV                PASSELIVRE   VARCHAR2(1)                                                                                                                                                                                                              Passe Livre.            OPERACIONAL                        —
- PCMOV           TIPOTRIBUTMEDIC   VARCHAR2(2)                                                                                                                                                                                          Tipo tributação de medicamentos.            OPERACIONAL                        —
- PCMOV             CODFORNECPROD   NUMBER(6,0)                                                                                                                                                                                          Código do fornecedor do produto.            OPERACIONAL                        —
- PCMOV           CODGENEROFISCAL   NUMBER(6,0)                                                                                                                                                                                                     Código genero fiscal.            OPERACIONAL                        —
- PCMOV                  TIPOMERC   VARCHAR2(2)                                                                                                                                                                                                       Tipo da mercadoria.            OPERACIONAL                        —
- PCMOV                  PERCINSS   NUMBER(8,4)                                                                                                                                                                                              Indica o percentual de INSS.            OPERACIONAL                        —
- PCMOV                    VLINSS  NUMBER(18,6)                                                                                                                                                                                                   Indica o valor do INSS.            OPERACIONAL                        —
- PCMOV            NUMCARANTERIOR   NUMBER(8,0)                                                                                                                                                                                 Indica o numero do carregamento anterior.            OPERACIONAL                        —
- PCMOV          PERCICMSDIFERIDO   NUMBER(8,4)                                                                                                                                                                                     Indica o percentual do ICMS diferido.            OPERACIONAL                        —
- PCMOV            VLICMSDIFERIDO  NUMBER(14,4)                                                                                                                                                                                          Indica o valor do ICMS diferido.            OPERACIONAL                        —
- PCMOV  PAGTOGNRENOMEDOREMETENTE   VARCHAR2(1)                                                                                                                                                                                          Gerar GNRE em nome do remetente.            OPERACIONAL                        —
- PCMOV                PERCSEGURO  NUMBER(12,4)                                                                                                                                                                                            Indica o percentual de seguro.            OPERACIONAL                        —
- PCMOV                  VLSEGURO  NUMBER(18,6)                                                                                                                                                                                                 Indica o valor do seguro.            OPERACIONAL                        —
- PCMOV          PERCDESPDENTRONF  NUMBER(12,4)                                                                                                                                                                                 Indica o percentual outras despesa na NF.            OPERACIONAL                        —
- PCMOV            VLDESPDENTRONF  NUMBER(18,6)                                                                                                                                                                                     Indica o Valor outras despesas na NF.            OPERACIONAL                        —
- PCMOV                FUNDAPIANO   VARCHAR2(1)                                                                                                                           Produto pertencente ao FUNDAP, legislação do Espirito Santos, para impressão de livros fiscais.            OPERACIONAL                        —
- PCMOV              CUSTONFSEMST  NUMBER(18,6)                                                                                                                                                                                                       Custo da NF sem ST.            OPERACIONAL                        —
- PCMOV            BASEICMSULTENT  NUMBER(18,6)                                                                                                                                                                                         Base de ICMS para última entrada.            OPERACIONAL                        —
- PCMOV           CUSTONFSEMSTANT  NUMBER(18,6)                                                                                                                                                                                              Custo da NF sem ST/anterior.            OPERACIONAL                        —
- PCMOV         BASEICMSULTENTANT  NUMBER(18,6)                                                                                                                                                                              Base de ICMS para última entrada / Anterior.            OPERACIONAL                        —
- PCMOV           PERCDESCICMSDIF   NUMBER(8,4)                                                                                                                                                                                Percentual do desconto de ICMS Difererido.            OPERACIONAL                        —
- PCMOV             VLDESCICMSDIF  NUMBER(18,6)                                                                                                                                                                                     Valor do desconto de ICMS Difererido.            OPERACIONAL                        —
- PCMOV               ALTERNATIVO  VARCHAR2(10)                                                                                                                                                                                          alternativa da formula de tinta.            OPERACIONAL                        —
- PCMOV            SIGLAQUALIDADE  VARCHAR2(10)                                                                                                                                                                                              sigla da qualidade da tinta.            OPERACIONAL                        —
- PCMOV            VOLUMEDESEJADO  NUMBER(12,4)                                                                                                                                                                                                  volume de tinta vendido.            OPERACIONAL                        —
- PCMOV                   CODBASE  VARCHAR2(40)                                                                                                                                                                                                   código da base vendida.            OPERACIONAL                        —
- PCMOV                CODFORMULA  VARCHAR2(20)                                                                                                                                                                                                código da formula vendida.            OPERACIONAL                        —
- PCMOV        USADEBCREDRCABRIND   VARCHAR2(1)                                                                                                                                                                      Gerar débito ou crédito para o RCA no pedido brinde.            OPERACIONAL                        —
- PCMOV                 PERCICMOP  NUMBER(10,2)                                                                                                                                                                   Percentual de ICMS de uma nota fical para orgão público            OPERACIONAL                        —
- PCMOV               CODDESCONTO   NUMBER(8,0)                                                                                                                                                                                           Código de desconto (rotina 561)            OPERACIONAL                        —
- PCMOV                 ISSRETIDO   VARCHAR2(1)                                                                                                                                                                          Se ISS retido sobre o valor do serviço prestado.            OPERACIONAL                        —
- PCMOV           PERCALIQEXTGUIA  NUMBER(12,4)                                                                                                                                                                   Percentual da alíquota externa para calculo do ST Guia.            OPERACIONAL                        —
- PCMOV            VLDIFPUNITCONT  NUMBER(18,6)                                                                                                                                                         Valor da diferença entre a soma dos itens e total da nota fiscal.            OPERACIONAL                        —
- PCMOV                 NUMADICAO   NUMBER(3,0)                                                                                                                                                                Indica o número de adição em que está ligados os produtos.            OPERACIONAL                        —
- PCMOV              NUMSEQADICAO   NUMBER(3,0)                                                                                                                                                                         Indica o número sequencial de controle de adição.            OPERACIONAL                        —
- PCMOV              CODPRODRELEV  NUMBER(10,0)                                                                                                                                                                                              Código de Produto Relevante.            OPERACIONAL                        —
- PCMOV       CODSITTRIBPISCOFINS   NUMBER(3,0)                                                                                                                                                                              Código da Situação tributária do PIS/COFINS.            OPERACIONAL                        —
- PCMOV                CODPRODDNF   NUMBER(3,0)                                                                                                                                                                                                    Código do produto DNF.            OPERACIONAL                        —
- PCMOV                 CAPVOLDNF   NUMBER(5,0)                                                                                                                                                                                               Capacidade volumetrica DNF.            OPERACIONAL                        —
- PCMOV              FATORCONVDNF  NUMBER(18,6)                                                                                                                                                                                                   Fator de conversão DNF.            OPERACIONAL                        —
- PCMOV            PERCIISUSPENSO   NUMBER(8,4)                                                                                                                                     Percenctual de imposto de importação suspenso para cáculo do PIS, COFINS, ICMS e IPI.            OPERACIONAL                        —
- PCMOV MOVIMENTACONTACORRENTERCA   VARCHAR2(1)                                                                                                                                                                                             Movimenta conta corrente RCA.            OPERACIONAL                        —
- PCMOV              NUMTRANSITEM  NUMBER(18,0)                                                                                                                                                                          Número do item relacionado a tabela PCMOVCOMPLE.            OPERACIONAL                        —
- PCMOV                 ROTINACAD  VARCHAR2(48)                                                                                                                                                                           Gravar a rotina que inseriu o registro na PCMOV            OPERACIONAL                        —
- PCMOV         APLICPERCIVAPAUTA   VARCHAR2(1)                                                                                                                                                                                            Aplica %IVA sobre a Pauta ST..            OPERACIONAL                        —
- PCMOV                    SEQMOV  NUMBER(18,0)                                                                                                                                                                                               GRAVAR A SEQUENCIA DA PCMOV            OPERACIONAL                        —
- PCMOV       TIPOEMBALAGEMPEDIDO   VARCHAR2(1)                                                                                                                                                                                                 Tipo da embalagem do item            OPERACIONAL                        —
- PCMOV      APROVEITACREDITOICMS   VARCHAR2(1)                                                                                                                                                                                                 Aproveita crédito de ICMS            OPERACIONAL                        —
- PCMOV             CALCBCRMANUAL   VARCHAR2(1)                                                                                                                                                                                          Calcula BCR Manual ou automatico            OPERACIONAL                        —
- PCMOV                DTDENEGADA          DATE                                                                                                                                                                                                             Data denegada            OPERACIONAL                        —
- PCMOV                CODINTERNO  VARCHAR2(20)                                                                                                                                                                                      Código interno do produto da empresa            OPERACIONAL                        —
- PCMOV       MOVESTOQUEGERENCIAL   VARCHAR2(1)                                                                                                                                                                                               Movimenta estoque gerencial            OPERACIONAL                        —
- PCMOV        MOVESTOQUECONTABIL   VARCHAR2(1)                                                                                                                                                                                                Movimenta estoque contabil            OPERACIONAL                        —
- PCMOV       NUMTRANSENTDESDLOTE  NUMBER(10,0)                                                                                                                                                                               Transação original do desdobramento do lote            OPERACIONAL                        —
- PCMOV   NUMTRANSENTORIGDESDLOTE  NUMBER(10,0)                                                                                                                                                                               Transação original do desdobramento do lote            OPERACIONAL                        —
- PCMOV         NUMTRANSHISTORICO  NUMBER(18,0)                                                                                                                                                                                   Número Transação Histórico Movimentação            OPERACIONAL                        —
- PCMOV    DATACONSOLIDACAOPREFAT          DATE                                                                                                                                                                                         Data consolidação Pré-Faturamento            OPERACIONAL                        —
- PCMOV               CODDEPOSITO  NUMBER(10,0)                                                                                                                                                                                     Código do Depósito da Filial de Venda            OPERACIONAL                        —
- PCMOV            CODPROMOCAOMED   NUMBER(9,0)                                                                                                                                                                                            Código da Promoção Medicamento            OPERACIONAL                        —
- PCMOV               PCT_ESTOQUE   VARCHAR2(1)                                                                                                                                                              Informa se a movimentação em questão passou pela PKG_ESTOQUE            OPERACIONAL                        —
- PCMOV               DATAESTOQUE          DATE                                                                                                                                                                                           DATA DE MOVIMENTAÇÃO DE ESTOQUE            OPERACIONAL                        —
- PCMOV               QTINDUSTRIA  NUMBER(20,6)                                                                                                                                                        Estoque indústira na movimentação de entrada, saída e cancelamento            OPERACIONAL                        —
- PCMOV              DEVSIMBOLICA   VARCHAR2(1)                                                                                                                                                                                                Devolucao Simbolica S ou N            OPERACIONAL                        —
- PCMOV                DTMXSALTER          DATE                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV                  CODMARCA   NUMBER(8,0)                                                                                                                                                     Código da marca do produto que está cadastrado no cadastro de produto            OPERACIONAL                        —
- PCMOV         CUSTOULTENTFISCAL  NUMBER(18,6)                                                                                                                                                                                                         Custo Patrimonial            OPERACIONAL                        —
- PCMOV       CODIGOTRIBUTACAOCBS  NUMBER(10,0)                                                                                                                                                              Código da tributação cadastrada na rotina 4000 PCTRIBUTACAO.            OPERACIONAL                        —
- PCMOV                    CSTCBS   VARCHAR2(3)                                                                                                                                                                          Código de Situação Tributária específico da CBS.            OPERACIONAL                        —
- PCMOV             CCLASSTRIBCBS   VARCHAR2(6)                                                                                                                                                                                Código de Classificação Tributária da CBS.            OPERACIONAL                        —
- PCMOV                 VLBASECBS  NUMBER(18,6)                                                                                                                                                                                          Valor da Base de Cálculo da CBS.            OPERACIONAL                        —
- PCMOV                   ALIQCBS  NUMBER(10,4)                                                                                                                                                                                                              Alíquota CBS            OPERACIONAL                        —
- PCMOV            PERCREDBASECBS  NUMBER(10,4)                                                                                                                                                            Percentual de redução da base de cálculo da CBS, se aplicável.            OPERACIONAL                        —
- PCMOV                     VLCBS NUMBER(23,10)                                                                                                                                                                                                              Valor da CBS            OPERACIONAL                        —
- PCMOV         ALIQESPECIFICACBS  NUMBER(10,4)                                                                                                             Alíquota específica da CBS, utilizada em casos onde a tributação é baseada em unidades de medida específicas.            OPERACIONAL                        —
- PCMOV       CODIGOTRIBUTACAOIBS  NUMBER(10,0)                                                                                                                                                          Código da tributação IBS cadastrada na rotina 4000 PCTRIBUTACAO.            OPERACIONAL                        —
- PCMOV                    CSTIBS   VARCHAR2(3)                                                                                                                                                                          Código de Situação Tributária específico do IBS.            OPERACIONAL                        —
- PCMOV             CCLASSTRIBIBS   VARCHAR2(6)                                                                                                                                                                                Código de Classificação Tributária do IBS.            OPERACIONAL                        —
- PCMOV                 VLBASEIBS  NUMBER(18,6)                                                                                                                                                                                          Valor da Base de Cálculo do IBS.            OPERACIONAL                        —
- PCMOV                   ALIQIBS  NUMBER(10,4)                                                                                                                                                                                               Alíquota percentual do IBS.            OPERACIONAL                        —
- PCMOV            PERCREDBASEIBS  NUMBER(10,4)                                                                                                                                                            Percentual de redução da base de cálculo do IBS, se aplicável.            OPERACIONAL                        —
- PCMOV                     VLIBS NUMBER(23,10)                                                                                                                                                                                                   Valor do IBS calculado.            OPERACIONAL                        —
- PCMOV         ALIQESPECIFICAIBS  NUMBER(10,4)                                                                                                             Alíquota específica do IBS, utilizada em casos onde a tributação é baseada em unidades de medida específicas.            OPERACIONAL                        —
- PCMOV        CODIGOTRIBUTACAOIS  NUMBER(10,0)                                                                                                                                                                                Código da figura tributária na Rotina 4000            OPERACIONAL                        —
- PCMOV                     CSTIS   VARCHAR2(3)                                                                                                                                                                       Código de Situação Tributária do Imposto Seletivo E            OPERACIONAL                        —
- PCMOV              CCLASSTRIBIS   VARCHAR2(6)                                                                                                                                                                    Código de Classificação Tributária do Imposto Seletivo            OPERACIONAL                        —
- PCMOV                  VLBASEIS NUMBER(23,10)                                                                                                                                                                              Valor da Base de Cálculo do Imposto Seletivo            OPERACIONAL                        —
- PCMOV                    ALIQIS  NUMBER(10,4)                                                                                                                                                                                              Alíquota do Imposto Seletivo            OPERACIONAL                        —
- PCMOV                      VLIS NUMBER(23,10)                                                                                                                                                                                                 Valor do Imposto Seletivo            OPERACIONAL                        —
- PCMOV          ALIQESPECIFICAIS  NUMBER(10,4)                                                                                                                                                                      Alíquota específica por unidade de medida apropriada            OPERACIONAL                        —
- PCMOV           SOMATOTALNF_CBS   VARCHAR2(1)                                                                                                                                                Define se o valor do CBS irá somar no valor total da nota S(Sim) ou N(Não)            OPERACIONAL                        —
- PCMOV           SOMATOTALNF_IBS   VARCHAR2(1)                                                                                                                                                Define se irá somar o valor do IBS no valor total da nota S(Sim) ou N(Não)            OPERACIONAL                        —
- PCMOV            SOMATOTALNF_IS   VARCHAR2(1)                                                                                                                                                 Define se irá somar o valor do IS no valor total da nota S(Sim) ou N(Não)            OPERACIONAL                        —
- PCMOV        DFEREF_CHAVEACESSO  VARCHAR2(44)                                                                                                                                                                                      Chave de acesso do DF-e referenciado            OPERACIONAL                        —
- PCMOV              DFEREF_NITEM   NUMBER(3,0)                                                                                                                                                                                  Número do item do documento referenciado            OPERACIONAL                        —
- PCMOV    CODIGOTRIBUTACAOCBSIBS  NUMBER(10,0)                                                                                                                                                                                Código da figura tributária na Rotina 4000            OPERACIONAL                        —
- PCMOV                 CSTIBSCBS   VARCHAR2(3)                                                                                                                                                                                                          CST de IBS e CBS            OPERACIONAL                        —
- PCMOV          CCLASSTRIBIBSCBS   VARCHAR2(6)                                                                                                                                                                                                      CClassTrib IBS e CBS            OPERACIONAL                        —
- PCMOV              VLBASEIBSCBS NUMBER(23,10)                                                                                                                                                                                              Base de cálculo para IBS CBS            OPERACIONAL                        —
- PCMOV            VLTOTALITEMNFE  NUMBER(18,6)                                                                                                                                                                                               Valor Total do Item da NF-e            OPERACIONAL                        —
- PCMOV                     IBSUF   NUMBER(7,4)                                                                                                                                                                                     Alíquota do IBS de competência das UF            OPERACIONAL                        —
- PCMOV                 PDIFIBSUF   NUMBER(7,4)                                                                                                                                                                                                 Percentual do diferimento            OPERACIONAL                        —
- PCMOV                 VDIFIBSUF NUMBER(23,10)                                                                                                                                                                                                      Valor do Diferimento            OPERACIONAL                        —
- PCMOV             PREDALIQIBSUF   NUMBER(7,4)                                                                                                                                                                                         Percentual da redução de alíquota            OPERACIONAL                        —
- PCMOV            PALIQEFETIBSUF   NUMBER(7,4)                                                                                                                                         Alíquota Efetiva do IBS de competência das UF que será aplicada a Base de Cálculo            OPERACIONAL                        —
- PCMOV                    VIBSUF NUMBER(23,10)                                                                                                                                                                                         Valor do IBS de competência da UF            OPERACIONAL                        —
- PCMOV                   PIBSMUN   NUMBER(7,4)                                                                                                                                                                             Alíquota do IBS de competência dos municípios            OPERACIONAL                        —
- PCMOV                PDIFIBSMUN   NUMBER(7,4)                                                                                                                                                                                                 Percentual do diferimento            OPERACIONAL                        —
- PCMOV                VDIFIBSMUN NUMBER(23,10)                                                                                                                                                                                                      Valor do Diferimento            OPERACIONAL                        —
- PCMOV            PREDALIQIBSMUN   NUMBER(7,4)                                                                                                                                                                                         Percentual da redução de alíquota            OPERACIONAL                        —
- PCMOV           PALIQEFETIBSMUN   NUMBER(7,4)                                                                                                                                   Alíquota Efetiva do IBS de competência do Município que será aplicada a Base de Cálculo            OPERACIONAL                        —
- PCMOV                   VIBSMUN NUMBER(23,10)                                                                                                                                                                                  Valor do IBS de competência do Município            OPERACIONAL                        —
- PCMOV                   PDIFCBS   NUMBER(7,4)                                                                                                                                                                                                 Percentual do diferimento            OPERACIONAL                        —
- PCMOV                   VDIFCBS NUMBER(23,10)                                                                                                                                                                                                      Valor do Diferimento            OPERACIONAL                        —
- PCMOV               PREDALIQCBS   NUMBER(7,4)                                                                                                                                                                                         Percentual da redução de alíquota            OPERACIONAL                        —
- PCMOV              PALIQEFETCBS   NUMBER(7,4)                                                                                                                                                               Alíquota Efetiva da CBS que será aplicada a Base de Cálculo            OPERACIONAL                        —
- PCMOV                CSTTRIBREG   VARCHAR2(3)                                                                                                                                                                                Código de Situação Tributária do IBS e CBS            OPERACIONAL                        —
- PCMOV             CCLASSTRIBREG   VARCHAR2(6)                                                                                                                                                                           Código de Classificação Tributária do IBS e CBS            OPERACIONAL                        —
- PCMOV         PALIQEFETREGIBSUF   NUMBER(7,4)                                                                                                                                                                                            Valor da alíquota do IBS da UF            OPERACIONAL                        —
- PCMOV             VTRIBREGIBSUF NUMBER(23,10)                                                                                                                                                                                             Valor do Tributo do IBS da UF            OPERACIONAL                        —
- PCMOV         ALIQEFETREGIBSMUN   NUMBER(7,4)                                                                                                                                                                                     Valor da alíquota do IBS do Município            OPERACIONAL                        —
- PCMOV            VTRIBREGIBSMUN NUMBER(23,10)                                                                                                                                                                                      Valor do Tributo do IBS do Município            OPERACIONAL                        —
- PCMOV           PALIQEFETREGCBS   NUMBER(7,4)                                                                                                                                                                                                  Valor da alíquota da CBS            OPERACIONAL                        —
- PCMOV               VTRIBREGCBS NUMBER(23,10)                                                                                                                                                                                                   Valor do Tributo da CBS            OPERACIONAL                        —
- PCMOV           PIBSUFCOMPRAGOV   NUMBER(7,4)                                                                                                                                                        Alíquota do IBS de competência do Estado para compra governamental            OPERACIONAL                        —
- PCMOV           VIBSUFCOMPRAGOV NUMBER(23,10)                                                                                                                                                        Valor do Tributo do IBS da UF calculado  para compra governamental            OPERACIONAL                        —
- PCMOV          PIBSMUNCOMPRAGOV   NUMBER(7,4)                                                                                                                                                     Alíquota do IBS de competência do Município para compra governamental            OPERACIONAL                        —
- PCMOV          VIBSMUNCOMPRAGOV NUMBER(23,10)                                                                                                                                                  Valor do Tributo do IBS do Município calculado para compra governamental            OPERACIONAL                        —
- PCMOV             PCBGCOMPRAGOV   NUMBER(7,4)                                                                                                                                                                                 Alíquota da CBS para compra governamental            OPERACIONAL                        —
- PCMOV             VCBSCOMPRAGOV NUMBER(23,10)                                                                                                                                                               Valor do Tributo da CBS calculado para compra governamental            OPERACIONAL                        —
- PCMOV                     VITEM NUMBER(22,10)                                                                                                                                                                                                             Valor do item            OPERACIONAL                        —
- PCMOV        SOMATOTALNF_CBSIBS   VARCHAR2(1)                                                                                                                                             Define se o valor do CBSIBS irá somar no valor total da nota S(Sim) ou N(Não)            OPERACIONAL                        —
- PCMOV                  NUMLISTA   NUMBER(6,0)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV             PERCREDBASEIS  NUMBER(10,4)                                                                                                                                                                                                                       Sem descrição            OPERACIONAL                        —
- PCMOV    CPFRESPTECNICOAGRICOLA  VARCHAR2(14)                                                                                                                                                                                          CPF Responsável Técnico Agrícola            OPERACIONAL                        —
- PCMOV    NUMRECEITUARIOAGRICOLA  VARCHAR2(30)                                                                                                                                                                                                   Nº Receituário Agrícola            OPERACIONAL                        —
- PCMOV              QTORIGEMTV10  NUMBER(20,6)                                                                                                                                                                                                  QT ORIGINAL DA NOTA TV10            OPERACIONAL                        —
- PCMOV         CODPRODORIGEMTV10   NUMBER(6,0)                                                                                                                                                                                                      CODPROD DA NOTA TV10            OPERACIONAL                        —
- PCMOV                    INDTOT   NUMBER(1,0)                                                                                                                                                                                         Gravar valor da tag indTot do xml            OPERACIONAL                        —
- PCMOV               VCBSESTCRED  NUMBER(15,2)                                                                                                                                                                                              Valor CBS Estorno de Crédito            OPERACIONAL                        —
- PCMOV               VIBSESTCRED  NUMBER(15,2)                                                                                                                                                                                              Valor IBS Estorno de Crédito            OPERACIONAL                        —
- PCMOV                   CODROTA  NUMBER(10,0)                                                                                                                                                                   Código da rota de abastecimento de compra PCROTACOMPRAC            OPERACIONAL                        —
- PCMOV          CODFILIALDESTINO   VARCHAR2(2)                                                                                                                                                  Código da filial de destino da compra da rota de abastecimento de compra            OPERACIONAL                        —
- PCMOV            VDEVTRIBIBSMUN NUMBER(23,10)                                                                                                                                                                           Valor do tributo devolvido referente ao IBS Mun            OPERACIONAL                        —
- PCMOV             VDEVTRIBIBSUF NUMBER(23,10)                                                                                                                                                                            Valor do tributo devolvido referente ao IBS UF            OPERACIONAL                        —
- PCMOV               VDEVTRIBCBS NUMBER(23,10)                                                                                                                                                                               Valor do tributo devolvido referente ao CBS            OPERACIONAL                        —
- PCMOV            PERIBSCREDPRES   NUMBER(7,4)                                                                                                                                                                                           Percentual do Crédito Presumido            OPERACIONAL                        —
- PCMOV              VIBSCREDPRES NUMBER(23,10)                                                                                                                                                                               Valor do Crédito Presumido referente ao IBS            OPERACIONAL                        —
- PCMOV            PERCBSCREDPRES   NUMBER(7,4)                                                                                                                                                                                           Percentual do Crédito Presumido            OPERACIONAL                        —
- PCMOV              VCBSCREDPRES NUMBER(23,10)                                                                                                                                                                               Valor do Crédito Presumido referente ao CBS            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DTMOV | DATE | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODOPER | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| QT | NUMBER(20,6) | Quantidade faturada da mercadoria. | OPERACIONAL | — |
+| PUNIT | NUMBER(18,6) | Preço unitario da mercadoria. | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(2) | Classificação ABC do produto. | OPERACIONAL | — |
+| CODCLI | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| BASEICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQICST | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| QTCONT | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| PUNITCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTROS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOCONTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOFINANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMBONUS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCIPI | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCICM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCST | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCBON | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCFRETE | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSDEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTESTGERANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTESTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTSALDOESTGER | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTSALDOEST | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLBASEIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERICMSANTECIPADO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| NUMLANCCP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODST | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PUNITNF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLDESCONTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODDEVOL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ESTOQUEDESBLOQUEADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESPADICIONAL | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCFRETEFOB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCOUTRASDESP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCCUSTOCMV | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCIVA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCINTEIRO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCQUEBRADO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCIMPUREZA | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCVERMELHO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCUMIDADE | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| NUMBONO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCICMRED | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| QTVENDAEMB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| PVENDAEMB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| NUMSEQ | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| QTEMBALAGEM | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| PVENDAEMBALAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMIDF | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMFORMULARIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCERTIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Cód.Auxiliar do produto. | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| DTMOVLOG | DATE | Sem descrição | OPERACIONAL | — |
+| CODPRODPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERPIS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLCREDPIS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCREDICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERICMFRETE | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| VLCREDICMSFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTULTENTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| DTULTENTANT | DATE | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTMEDANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENTMEDANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PTABELA2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTAVARIA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| HORAPRODUCAO | DATE | Sem descrição | OPERACIONAL | — |
+| VLDESCSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOUTROSCUSTOS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CODFUNCREQ | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAFABRICACAO | DATE | Sem descrição | OPERACIONAL | — |
+| DATAVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| REFCOR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATALIBQUARENTENA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCQUARENTENA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| QTHORAS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| QTDEVOL | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCICMISENCAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMOP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSOP | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALSEMSTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLINDENIZ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCSUFRAMA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOTIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ALIQUOTATIS | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| INDLOCAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERICMGUIAPROPRIA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICMCP | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSAVULSA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASERED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCCOM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCCOM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERBONIFIC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| HORALANC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| MINUTOLANC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| EQUIPLANC | VARCHAR2(64) | Sem descrição | OPERACIONAL | — |
+| FUNCLANC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| PERFRETECMV | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STCLIENTEGNRE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CUSTOFINEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESCCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TXVENDA | NUMBER(8,6) | Sem descrição | OPERACIONAL | — |
+| NUMFORMULARIO2 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCOM3 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCREDICMPRESUMIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFINANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VLCREDPRESUMIDO | NUMBER(18,6) | Indica o valor do credito presumido de ICMS. | OPERACIONAL | — |
+| VLREPASSE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCVENDA | NUMBER(5,2) | Indica o percentual negociado na venda. | OPERACIONAL | — |
+| NUMTRANSENTULTENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTULTENTANT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERCIVA2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQINT2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLPAUTA2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXT2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLBASEGNRE | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCPISSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTBLOQUEADA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| BRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ITEMDIVERGENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PVENDABASE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QUALDIVERGENCIA | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTANT2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRODBONIFICADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PERCMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PERCMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLADICIONALBCST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPODESCAPLICADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PBASERCA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETEPORKG | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETECONHEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLVERBACMV | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMVERBAREBCMV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODEQUIPAMENTO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| BASEICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICM2 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| ALIQSTSAIDA | NUMBER(8,4) | Alíquota de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual como exemplo legislação do estado de Alagoas. Esta substituição tributária não afeta o valor da venda ou CMV. | OPERACIONAL | — |
+| BASESTSAIDA | NUMBER(18,6) | Base de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual, como exemplo legislação do estado de Alagoas. Esta substituição tributária não afeta o valor da venda ou CMV. | OPERACIONAL | — |
+| STSAIDA | NUMBER(18,6) | Base de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual, como exemplo legislação do estado de Alagoas. | OPERACIONAL | — |
+| QTCX | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| QTPECAS | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| CODECF | VARCHAR2(4) | Cód.de tributação do ECF . | OPERACIONAL | — |
+| PERCIVAMEX | NUMBER(8,4) | Utilizado no cálculo do IVA (México) | OPERACIONAL | — |
+| BASEIVAMEX | NUMBER(18,6) | Utilizado no cálculo do IVA (México) | OPERACIONAL | — |
+| VLIVAMEX | NUMBER(18,6) | Utilizado no cálculo do IVA (México) | OPERACIONAL | — |
+| BASEICMS2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMSEQPED | NUMBER(6,0) | Identificar qual é o produto do pedido de compra que gerou o desdobramento do mesmo no Item da Nota. | OPERACIONAL | — |
+| PERACRESCIMOPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| BASEACRESCIMOPF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESCIMOPF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| REDBASEIVA | NUMBER(18,6) | Será utilizado para Redução da Base de Cálculo de Substituição Tributária na Entrada. | OPERACIONAL | — |
+| REDBASEALIQEXT | NUMBER(18,6) | Será utilizado para Redução da Base de Cálculo da Aliquota Externa ref a substituição Tributária na Entrada. | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIALRETIRA | VARCHAR2(2) | Código da Filial Retira. | OPERACIONAL | — |
+| NUMVERBAOUTRAS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| VLBONIFICOUTRAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIMPORTACAO | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| VLSISCOMEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLADUANEIRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIMPORTACAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOFINS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLCREDCOFINS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESPIMP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPIS | NUMBER(18,6) | Valor do PIS. | OPERACIONAL | — |
+| NUMTRANSDEVFOR | NUMBER(10,0) | Valor do PIS. \|Campo do tipo numérico, de tamanho 18, com 6 casas decimais. | OPERACIONAL | — |
+| PERDESCISENTOICMS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| PLIQPED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PROMOCAOBIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALOUTRASDESPENT | NUMBER(4,0) | Indicar a CFOP a ser utilizado para a tributação do valor de outras despesas. | OPERACIONAL | — |
+| ALIQICMOUTRASDESPENT | NUMBER(4,2) | Indicar a alíquota a ser utilizada para tributação do valor de outras despesas. | OPERACIONAL | — |
+| CODFISCALFRETEENT | NUMBER(4,0) | Indicar CFOP a ser utilizado para tributação do valor de frete CIF. | OPERACIONAL | — |
+| ALIQICMFRETEENT | NUMBER(4,2) | Indicar a alíquota a ser utilizado para tributação do valor de frete CIF. | OPERACIONAL | — |
+| FATORCUSTONATRANSF | NUMBER(18,6) | Indicar a alíquota a ser utilizado para tributação do valor de frete CIF. \|Campo do tipo numérico, de tamanho 4, com 2 casas decimais. | OPERACIONAL | — |
+| TIPOITEM | VARCHAR2(1) | Utilizado no Faturamento (rotina 1400), gravando os seguintes valores: C - Cesta / I - Item da Cesta / N - nda. | OPERACIONAL | — |
+| VLBASESTFORANF | NUMBER(18,6) | Utilizado no Faturamento (rotina 1400), gravando os seguintes valores: C - Cesta / I - Item da Cesta / N - nda. \|Campo caracter de tamanho 1 | OPERACIONAL | — |
+| VLDESPADICIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PVENDA1 | NUMBER(18,6) | Valor do preço a vista, para realização de cálculo de comissão sobre preço a vista. | OPERACIONAL | — |
+| PERCAGREGADORST | NUMBER(8,4) | Valor do preço a vista, para realização de cálculo de comissão sobre preço a vista. \|Campo do tipo numérico, de tamanho 18, sendo 6 casas decimais. | OPERACIONAL | — |
+| PRECOPAUTA | NUMBER(18,6) | Indica o Preço de Pauta. | OPERACIONAL | — |
+| PERCBASEREDADICIONAL | NUMBER(18,6) | Indica o valor de Redução de Base de ICMS Adicional. | OPERACIONAL | — |
+| BASEICMSADICIONAL | NUMBER(18,6) | Indica o valor Base de ICMS Adicional. | OPERACIONAL | — |
+| VLVERBACMVCLI | NUMBER(18,6) | Indica o valor total da verba CMV registrado no pedido. | OPERACIONAL | — |
+| PERCICMORIGINAL | NUMBER(10,2) | Percentual do ICMS original sem redução\|Campo do tipo numérico, de tamanho 10, com 2 casas decimais. | OPERACIONAL | — |
+| VLPERCBON | NUMBER(18,6) | Valor da verba em mercadoria (segue padrão da tabela PCITEM) | OPERACIONAL | — |
+| PERCVLBONIFIC | NUMBER(12,4) | Percentual da verba em dinheiro (segue padrão da tabela PCITEM) | OPERACIONAL | — |
+| APROVEITACREDICMS | VARCHAR2(1) | Campo para indicar se o produto sera aproveitado credito de icms na entrada | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Campo para indicar se o produto sera aproveitado credito de icms na entrada\|Campo do tipo caracter, de tamanho 1. | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| CODVASILHAME | NUMBER(6,0) | Código do Vasilhame associado ao produto. \|Campo do tipo numérico, de tamanho 6, sem casas decimais. | OPERACIONAL | — |
+| APROVEITACREDPISCOFINS | VARCHAR2(1) | Código do Vasilhame associado ao produto. \|Campo do tipo numérico, de tamanho 6, sem casas decimais. | OPERACIONAL | — |
+| VLULTENTCONTSEMST | NUMBER(18,6) | Valor da última entrada contábil. | OPERACIONAL | — |
+| VLULTENTCONTSEMSTANT | NUMBER(18,6) | Valor da última entrada contábil anterior. | OPERACIONAL | — |
+| TRUNCARITEM | VARCHAR2(1) | Para correção de diferenças de truncamento/arredondamento no subtotal do item das impressoras fiscais. | OPERACIONAL | — |
+| DTEXPORTACAOWMS | DATE | Data de exportação para WMS | OPERACIONAL | — |
+| CODFUNCEXPORTACAOWMS | NUMBER(8,0) | Código do funcionário da exportação WMS | OPERACIONAL | — |
+| DTIMPORTACAOWMS | DATE | Data de importação para WMS | OPERACIONAL | — |
+| CODFUNCIMPORTACAOWMS | NUMBER(8,0) | Código do funcionário da importação WMS | OPERACIONAL | — |
+| PRODDESCRICAOCONTRATO | VARCHAR2(300) | Campo armazena a descrição do produto registrada no contrato. | OPERACIONAL | — |
+| PERCDIREITOSADUANEIROS | NUMBER(8,4) | Campo para armazenar o percentual dos direitos aduaneiros. | OPERACIONAL | — |
+| PERCIMPOSTOCONSUMO | NUMBER(8,4) | Campo para armazenar o percentual do imposto de consumo. | OPERACIONAL | — |
+| PERCIMPOSTOSELO | NUMBER(8,4) | Campo para armazenar o percentual do imposto de selo. | OPERACIONAL | — |
+| VALORDIREITOSADUANEIROS | NUMBER(18,6) | Campo para armazenar o valor dos direitos aduaneiros. | OPERACIONAL | — |
+| VALORIMPOSTOCONSUMO | NUMBER(18,6) | Campo para armazenar o valor do imposto de consumo. | OPERACIONAL | — |
+| VALORIMPOSTOSELO | NUMBER(18,6) | Campo para armazenar o valor do imposto de selo. | OPERACIONAL | — |
+| VLIPIPORKG | NUMBER(18,6) | Indica valor do IPI por KG. | OPERACIONAL | — |
+| PERCREDICMS | NUMBER(12,4) | Indica o percentual de crédito ICMS. | OPERACIONAL | — |
+| VLDIFALIQUOTAS | NUMBER(18,6) | Valor da diferença de aliquotas. | OPERACIONAL | — |
+| BASEDIFALIQUOTAS | NUMBER(18,6) | Base da diferença entre alíquotas. | OPERACIONAL | — |
+| PERCDIFALIQUOTAS | NUMBER(8,4) | Percentual de diferença de tributação. | OPERACIONAL | — |
+| GERAGNRE_CNPJCLIENTE | VARCHAR2(1) | Campo para definir se a GNRE será paga pelo cliente. | OPERACIONAL | — |
+| DTAPURACAO | DATE | Indica a data de apuração rebaixa CMV. | OPERACIONAL | — |
+| PERCIMPPRODUTORURAL | NUMBER(12,2) | Indica o percentual do imposto do produtor rural. | OPERACIONAL | — |
+| VLBASEPISCOFINS | NUMBER(20,6) | Indica o valor da base para o PIS/COFINS. | OPERACIONAL | — |
+| QTCONF | NUMBER(20,6) | Indica a quantidade conferida. | OPERACIONAL | — |
+| DTINICIOCONF | DATE | Indica a data de inicio da conferência. | OPERACIONAL | — |
+| DTFIMCONF | DATE | Indica a data de fim da conferência. | OPERACIONAL | — |
+| CODFUNCCONF | NUMBER(8,0) | Indica o código do funcionário que realizou a conferência. | OPERACIONAL | — |
+| CODFUNCEMBAL | NUMBER(8,0) | Indica o código do funcionário embalador. | OPERACIONAL | — |
+| QTUNITEMB | NUMBER(18,6) | Indica a quantidade uitaria da embalagem. | OPERACIONAL | — |
+| VLFRETE_RATEIO | NUMBER(18,6) | Indica o valor do frete no raterio. | OPERACIONAL | — |
+| VLOUTRAS_RATEIO | NUMBER(18,6) | Indica o valor de outras despesas no rateio. | OPERACIONAL | — |
+| NUMLOTEFAB | VARCHAR2(20) | Indica o número de frabricação do lote. | OPERACIONAL | — |
+| GERAICMSLIVROFISCAL | VARCHAR2(1) | Gera ICMS livro fiscal | OPERACIONAL | — |
+| TRGPCLOTE | VARCHAR2(1) | Definir se a trigger que atualiza o PCLOTE foi acionada ao inserir o registro no PCMOV. | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(40) | Descrição do produto. | OPERACIONAL | — |
+| PERICM | NUMBER(12,4) | % ICMS produto. | OPERACIONAL | — |
+| ALIQICMSVIGENTE | NUMBER(5,2) | Aliq. ICMS vigente para o produto na UF. | OPERACIONAL | — |
+| UNIDADE | VARCHAR2(2) | Unidade de medida do produto. | OPERACIONAL | — |
+| TIPOMERCDEPTO | VARCHAR2(2) | Tipo merc. do departamento do produto. | OPERACIONAL | — |
+| NBM | VARCHAR2(15) | NCM do produto. | OPERACIONAL | — |
+| DV | NUMBER(1,0) | Digito verificador do produto. | OPERACIONAL | — |
+| IVATRIBUT | NUMBER(8,4) | IVA da tributação do produto. | OPERACIONAL | — |
+| CODPRODSINTEGRA | VARCHAR2(20) | Cód.Prod. para envio no arquivo sintegra. | OPERACIONAL | — |
+| IMPORTADO | VARCHAR2(1) | Indica se o produto é Importado. | OPERACIONAL | — |
+| EMBALAGEM | VARCHAR2(12) | Embalagem do produto. | OPERACIONAL | — |
+| CLASSIFICFISCAL | VARCHAR2(20) | Classificação fiscal do produto. | OPERACIONAL | — |
+| PESOLIQ | NUMBER(12,6) | Peso liquido do produto. | OPERACIONAL | — |
+| RUA | NUMBER(4,0) | Rua do produto no estoque. | OPERACIONAL | — |
+| UFFORNEC | VARCHAR2(2) | UF do fornecedor do produto. | OPERACIONAL | — |
+| HISTORICO | VARCHAR2(1) | Gerou histórico para o registro, sim ou não. | OPERACIONAL | — |
+| PISCOFINSRETIDO | VARCHAR2(1) | Indica se o PIS/COFINS é retido. | OPERACIONAL | — |
+| PERCICMSFRETEFOBST | NUMBER(12,4) | Percentual de crédito de ICMS sobre o valor Frete FOB, utilizado no calculo do ST | OPERACIONAL | — |
+| PERACRESCIMOCUSTO | NUMBER(8,4) | Indica o precentual de acrescimo para o produto informática. | OPERACIONAL | — |
+| VLPAUTAICMS | NUMBER(18,6) | Indica o valor de pauta ICMS. | OPERACIONAL | — |
+| BCISS | NUMBER(18,6) | Indica a base de ISSQN | OPERACIONAL | — |
+| COMPRACONSIGNADO | VARCHAR2(1) | Indica o produto adquirido em consignação | OPERACIONAL | — |
+| CONTROLANUMSERIE | VARCHAR2(1) | Controla número de série. | OPERACIONAL | — |
+| TIPOSEPARACAO | VARCHAR2(1) | Indica o tipo de separação. | OPERACIONAL | — |
+| NUMVOLUMESCONFERENCIA | NUMBER(4,0) | Indica o número de volumes na conferência. | OPERACIONAL | — |
+| PERCDESPFORANF | NUMBER(12,4) | Indica o percentual de despesa fora da nota. | OPERACIONAL | — |
+| VLDESPFORANF | NUMBER(18,6) | Indica o valor da despesa fora da nota. | OPERACIONAL | — |
+| CUSTOFORNEC | NUMBER(18,6) | Indica o último custo do produto no fornecedor. | OPERACIONAL | — |
+| DTWMS | DATE | Data de gravação do WMS. | OPERACIONAL | — |
+| PERCOMFILIALBROKER | NUMBER(8,4) | Indica o percentual de comissão para filial broker. | OPERACIONAL | — |
+| PERCOMMOT | NUMBER(8,4) | Indica o percentual de comissão para motorista. | OPERACIONAL | — |
+| TRANSACAOTRANSFERIDA | VARCHAR2(1) | Transferência já efetuada. | OPERACIONAL | — |
+| VLCOFINS | NUMBER(24,6) | Indica o valor do COFINS. | OPERACIONAL | — |
+| PERCDESCPIS | NUMBER(12,4) | Indica o % de desconto PIS aplicado na venda. | OPERACIONAL | — |
+| PERCDESCCOFINS | NUMBER(12,4) | Indica o % de desconto COFINS aplicado na venda. | OPERACIONAL | — |
+| VLDESCREDUCAOPIS | NUMBER(24,6) | Indica o valor de desconto PIS aplicado na venda. | OPERACIONAL | — |
+| VLDESCREDUCAOCOFINS | NUMBER(24,6) | Indica o valor de desconto COFINS aplicado na venda. | OPERACIONAL | — |
+| PERCOM4 | NUMBER(8,4) | Indica a comissão do terceiro profissional. | OPERACIONAL | — |
+| TIPOFORNEC | VARCHAR2(1) | Indica o tipo do fornecedor. | OPERACIONAL | — |
+| VOLUME | NUMBER(20,8) | Indica o volume do produto. | OPERACIONAL | — |
+| DESCRICAO1 | VARCHAR2(45) | Descrição secundaria do produto. | OPERACIONAL | — |
+| IVARESSARC | NUMBER(10,2) | IVA para ressarcimento. | OPERACIONAL | — |
+| ICMSRESSARC | NUMBER(10,2) | Aliq. ICMS para ressarcimento. | OPERACIONAL | — |
+| CALCCREDIPI | VARCHAR2(1) | Calcula custo com cred. IPI. | OPERACIONAL | — |
+| ALIQAVULSADARE | NUMBER(5,2) | Aliquota avulsa de DARE. | OPERACIONAL | — |
+| VLPAUTAICMSANTEC | NUMBER(18,6) | Vl.Pauta para ICMS antecipado. | OPERACIONAL | — |
+| PERCIVAICMANTECIP | NUMBER(12,4) | Aliquota de ICMS antecipado. | OPERACIONAL | — |
+| PERCALIQINTICMANTECIP | NUMBER(12,4) | Aliquota interna para ICMS antecipado. | OPERACIONAL | — |
+| PERCALIQEXTICMANTECIP | NUMBER(12,4) | Aliquota externa para ICMS antecipado. | OPERACIONAL | — |
+| TRIBFEDERAL | VARCHAR2(15) | Tributação federal. | OPERACIONAL | — |
+| QTUNIT | NUMBER(6,2) | Menor Qt.Unitária. | OPERACIONAL | — |
+| QTUNITCX | NUMBER(8,2) | Quantidade master. | OPERACIONAL | — |
+| CODPASSEFISCAL | NUMBER(8,0) | Código do passe fiscal. | OPERACIONAL | — |
+| PASSELIVRE | VARCHAR2(1) | Passe Livre. | OPERACIONAL | — |
+| TIPOTRIBUTMEDIC | VARCHAR2(2) | Tipo tributação de medicamentos. | OPERACIONAL | — |
+| CODFORNECPROD | NUMBER(6,0) | Código do fornecedor do produto. | OPERACIONAL | — |
+| CODGENEROFISCAL | NUMBER(6,0) | Código genero fiscal. | OPERACIONAL | — |
+| TIPOMERC | VARCHAR2(2) | Tipo da mercadoria. | OPERACIONAL | — |
+| PERCINSS | NUMBER(8,4) | Indica o percentual de INSS. | OPERACIONAL | — |
+| VLINSS | NUMBER(18,6) | Indica o valor do INSS. | OPERACIONAL | — |
+| NUMCARANTERIOR | NUMBER(8,0) | Indica o numero do carregamento anterior. | OPERACIONAL | — |
+| PERCICMSDIFERIDO | NUMBER(8,4) | Indica o percentual do ICMS diferido. | OPERACIONAL | — |
+| VLICMSDIFERIDO | NUMBER(14,4) | Indica o valor do ICMS diferido. | OPERACIONAL | — |
+| PAGTOGNRENOMEDOREMETENTE | VARCHAR2(1) | Gerar GNRE em nome do remetente. | OPERACIONAL | — |
+| PERCSEGURO | NUMBER(12,4) | Indica o percentual de seguro. | OPERACIONAL | — |
+| VLSEGURO | NUMBER(18,6) | Indica o valor do seguro. | OPERACIONAL | — |
+| PERCDESPDENTRONF | NUMBER(12,4) | Indica o percentual outras despesa na NF. | OPERACIONAL | — |
+| VLDESPDENTRONF | NUMBER(18,6) | Indica o Valor outras despesas na NF. | OPERACIONAL | — |
+| FUNDAPIANO | VARCHAR2(1) | Produto pertencente ao FUNDAP, legislação do Espirito Santos, para impressão de livros fiscais. | OPERACIONAL | — |
+| CUSTONFSEMST | NUMBER(18,6) | Custo da NF sem ST. | OPERACIONAL | — |
+| BASEICMSULTENT | NUMBER(18,6) | Base de ICMS para última entrada. | OPERACIONAL | — |
+| CUSTONFSEMSTANT | NUMBER(18,6) | Custo da NF sem ST/anterior. | OPERACIONAL | — |
+| BASEICMSULTENTANT | NUMBER(18,6) | Base de ICMS para última entrada / Anterior. | OPERACIONAL | — |
+| PERCDESCICMSDIF | NUMBER(8,4) | Percentual do desconto de ICMS Difererido. | OPERACIONAL | — |
+| VLDESCICMSDIF | NUMBER(18,6) | Valor do desconto de ICMS Difererido. | OPERACIONAL | — |
+| ALTERNATIVO | VARCHAR2(10) | alternativa da formula de tinta. | OPERACIONAL | — |
+| SIGLAQUALIDADE | VARCHAR2(10) | sigla da qualidade da tinta. | OPERACIONAL | — |
+| VOLUMEDESEJADO | NUMBER(12,4) | volume de tinta vendido. | OPERACIONAL | — |
+| CODBASE | VARCHAR2(40) | código da base vendida. | OPERACIONAL | — |
+| CODFORMULA | VARCHAR2(20) | código da formula vendida. | OPERACIONAL | — |
+| USADEBCREDRCABRIND | VARCHAR2(1) | Gerar débito ou crédito para o RCA no pedido brinde. | OPERACIONAL | — |
+| PERCICMOP | NUMBER(10,2) | Percentual de ICMS de uma nota fical para orgão público | OPERACIONAL | — |
+| CODDESCONTO | NUMBER(8,0) | Código de desconto (rotina 561) | OPERACIONAL | — |
+| ISSRETIDO | VARCHAR2(1) | Se ISS retido sobre o valor do serviço prestado. | OPERACIONAL | — |
+| PERCALIQEXTGUIA | NUMBER(12,4) | Percentual da alíquota externa para calculo do ST Guia. | OPERACIONAL | — |
+| VLDIFPUNITCONT | NUMBER(18,6) | Valor da diferença entre a soma dos itens e total da nota fiscal. | OPERACIONAL | — |
+| NUMADICAO | NUMBER(3,0) | Indica o número de adição em que está ligados os produtos. | OPERACIONAL | — |
+| NUMSEQADICAO | NUMBER(3,0) | Indica o número sequencial de controle de adição. | OPERACIONAL | — |
+| CODPRODRELEV | NUMBER(10,0) | Código de Produto Relevante. | OPERACIONAL | — |
+| CODSITTRIBPISCOFINS | NUMBER(3,0) | Código da Situação tributária do PIS/COFINS. | OPERACIONAL | — |
+| CODPRODDNF | NUMBER(3,0) | Código do produto DNF. | OPERACIONAL | — |
+| CAPVOLDNF | NUMBER(5,0) | Capacidade volumetrica DNF. | OPERACIONAL | — |
+| FATORCONVDNF | NUMBER(18,6) | Fator de conversão DNF. | OPERACIONAL | — |
+| PERCIISUSPENSO | NUMBER(8,4) | Percenctual de imposto de importação suspenso para cáculo do PIS, COFINS, ICMS e IPI. | OPERACIONAL | — |
+| MOVIMENTACONTACORRENTERCA | VARCHAR2(1) | Movimenta conta corrente RCA. | OPERACIONAL | — |
+| NUMTRANSITEM | NUMBER(18,0) | Número do item relacionado a tabela PCMOVCOMPLE. | OPERACIONAL | — |
+| ROTINACAD | VARCHAR2(48) | Gravar a rotina que inseriu o registro na PCMOV | OPERACIONAL | — |
+| APLICPERCIVAPAUTA | VARCHAR2(1) | Aplica %IVA sobre a Pauta ST.. | OPERACIONAL | — |
+| SEQMOV | NUMBER(18,0) | GRAVAR A SEQUENCIA DA PCMOV | OPERACIONAL | — |
+| TIPOEMBALAGEMPEDIDO | VARCHAR2(1) | Tipo da embalagem do item | OPERACIONAL | — |
+| APROVEITACREDITOICMS | VARCHAR2(1) | Aproveita crédito de ICMS | OPERACIONAL | — |
+| CALCBCRMANUAL | VARCHAR2(1) | Calcula BCR Manual ou automatico | OPERACIONAL | — |
+| DTDENEGADA | DATE | Data denegada | OPERACIONAL | — |
+| CODINTERNO | VARCHAR2(20) | Código interno do produto da empresa | OPERACIONAL | — |
+| MOVESTOQUEGERENCIAL | VARCHAR2(1) | Movimenta estoque gerencial | OPERACIONAL | — |
+| MOVESTOQUECONTABIL | VARCHAR2(1) | Movimenta estoque contabil | OPERACIONAL | — |
+| NUMTRANSENTDESDLOTE | NUMBER(10,0) | Transação original do desdobramento do lote | OPERACIONAL | — |
+| NUMTRANSENTORIGDESDLOTE | NUMBER(10,0) | Transação original do desdobramento do lote | OPERACIONAL | — |
+| NUMTRANSHISTORICO | NUMBER(18,0) | Número Transação Histórico Movimentação | OPERACIONAL | — |
+| DATACONSOLIDACAOPREFAT | DATE | Data consolidação Pré-Faturamento | OPERACIONAL | — |
+| CODDEPOSITO | NUMBER(10,0) | Código do Depósito da Filial de Venda | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Código da Promoção Medicamento | OPERACIONAL | — |
+| PCT_ESTOQUE | VARCHAR2(1) | Informa se a movimentação em questão passou pela PKG_ESTOQUE | OPERACIONAL | — |
+| DATAESTOQUE | DATE | DATA DE MOVIMENTAÇÃO DE ESTOQUE | OPERACIONAL | — |
+| QTINDUSTRIA | NUMBER(20,6) | Estoque indústira na movimentação de entrada, saída e cancelamento | OPERACIONAL | — |
+| DEVSIMBOLICA | VARCHAR2(1) | Devolucao Simbolica S ou N | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODMARCA | NUMBER(8,0) | Código da marca do produto que está cadastrado no cadastro de produto | OPERACIONAL | — |
+| CUSTOULTENTFISCAL | NUMBER(18,6) | Custo Patrimonial | OPERACIONAL | — |
+| CODIGOTRIBUTACAOCBS | NUMBER(10,0) | Código da tributação cadastrada na rotina 4000 PCTRIBUTACAO. | OPERACIONAL | — |
+| CSTCBS | VARCHAR2(3) | Código de Situação Tributária específico da CBS. | OPERACIONAL | — |
+| CCLASSTRIBCBS | VARCHAR2(6) | Código de Classificação Tributária da CBS. | OPERACIONAL | — |
+| VLBASECBS | NUMBER(18,6) | Valor da Base de Cálculo da CBS. | OPERACIONAL | — |
+| ALIQCBS | NUMBER(10,4) | Alíquota CBS | OPERACIONAL | — |
+| PERCREDBASECBS | NUMBER(10,4) | Percentual de redução da base de cálculo da CBS, se aplicável. | OPERACIONAL | — |
+| VLCBS | NUMBER(23,10) | Valor da CBS | OPERACIONAL | — |
+| ALIQESPECIFICACBS | NUMBER(10,4) | Alíquota específica da CBS, utilizada em casos onde a tributação é baseada em unidades de medida específicas. | OPERACIONAL | — |
+| CODIGOTRIBUTACAOIBS | NUMBER(10,0) | Código da tributação IBS cadastrada na rotina 4000 PCTRIBUTACAO. | OPERACIONAL | — |
+| CSTIBS | VARCHAR2(3) | Código de Situação Tributária específico do IBS. | OPERACIONAL | — |
+| CCLASSTRIBIBS | VARCHAR2(6) | Código de Classificação Tributária do IBS. | OPERACIONAL | — |
+| VLBASEIBS | NUMBER(18,6) | Valor da Base de Cálculo do IBS. | OPERACIONAL | — |
+| ALIQIBS | NUMBER(10,4) | Alíquota percentual do IBS. | OPERACIONAL | — |
+| PERCREDBASEIBS | NUMBER(10,4) | Percentual de redução da base de cálculo do IBS, se aplicável. | OPERACIONAL | — |
+| VLIBS | NUMBER(23,10) | Valor do IBS calculado. | OPERACIONAL | — |
+| ALIQESPECIFICAIBS | NUMBER(10,4) | Alíquota específica do IBS, utilizada em casos onde a tributação é baseada em unidades de medida específicas. | OPERACIONAL | — |
+| CODIGOTRIBUTACAOIS | NUMBER(10,0) | Código da figura tributária na Rotina 4000 | OPERACIONAL | — |
+| CSTIS | VARCHAR2(3) | Código de Situação Tributária do Imposto Seletivo E | OPERACIONAL | — |
+| CCLASSTRIBIS | VARCHAR2(6) | Código de Classificação Tributária do Imposto Seletivo | OPERACIONAL | — |
+| VLBASEIS | NUMBER(23,10) | Valor da Base de Cálculo do Imposto Seletivo | OPERACIONAL | — |
+| ALIQIS | NUMBER(10,4) | Alíquota do Imposto Seletivo | OPERACIONAL | — |
+| VLIS | NUMBER(23,10) | Valor do Imposto Seletivo | OPERACIONAL | — |
+| ALIQESPECIFICAIS | NUMBER(10,4) | Alíquota específica por unidade de medida apropriada | OPERACIONAL | — |
+| SOMATOTALNF_CBS | VARCHAR2(1) | Define se o valor do CBS irá somar no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
+| SOMATOTALNF_IBS | VARCHAR2(1) | Define se irá somar o valor do IBS no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
+| SOMATOTALNF_IS | VARCHAR2(1) | Define se irá somar o valor do IS no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
+| DFEREF_CHAVEACESSO | VARCHAR2(44) | Chave de acesso do DF-e referenciado | OPERACIONAL | — |
+| DFEREF_NITEM | NUMBER(3,0) | Número do item do documento referenciado | OPERACIONAL | — |
+| CODIGOTRIBUTACAOCBSIBS | NUMBER(10,0) | Código da figura tributária na Rotina 4000 | OPERACIONAL | — |
+| CSTIBSCBS | VARCHAR2(3) | CST de IBS e CBS | OPERACIONAL | — |
+| CCLASSTRIBIBSCBS | VARCHAR2(6) | CClassTrib IBS e CBS | OPERACIONAL | — |
+| VLBASEIBSCBS | NUMBER(23,10) | Base de cálculo para IBS CBS | OPERACIONAL | — |
+| VLTOTALITEMNFE | NUMBER(18,6) | Valor Total do Item da NF-e | OPERACIONAL | — |
+| IBSUF | NUMBER(7,4) | Alíquota do IBS de competência das UF | OPERACIONAL | — |
+| PDIFIBSUF | NUMBER(7,4) | Percentual do diferimento | OPERACIONAL | — |
+| VDIFIBSUF | NUMBER(23,10) | Valor do Diferimento | OPERACIONAL | — |
+| PREDALIQIBSUF | NUMBER(7,4) | Percentual da redução de alíquota | OPERACIONAL | — |
+| PALIQEFETIBSUF | NUMBER(7,4) | Alíquota Efetiva do IBS de competência das UF que será aplicada a Base de Cálculo | OPERACIONAL | — |
+| VIBSUF | NUMBER(23,10) | Valor do IBS de competência da UF | OPERACIONAL | — |
+| PIBSMUN | NUMBER(7,4) | Alíquota do IBS de competência dos municípios | OPERACIONAL | — |
+| PDIFIBSMUN | NUMBER(7,4) | Percentual do diferimento | OPERACIONAL | — |
+| VDIFIBSMUN | NUMBER(23,10) | Valor do Diferimento | OPERACIONAL | — |
+| PREDALIQIBSMUN | NUMBER(7,4) | Percentual da redução de alíquota | OPERACIONAL | — |
+| PALIQEFETIBSMUN | NUMBER(7,4) | Alíquota Efetiva do IBS de competência do Município que será aplicada a Base de Cálculo | OPERACIONAL | — |
+| VIBSMUN | NUMBER(23,10) | Valor do IBS de competência do Município | OPERACIONAL | — |
+| PDIFCBS | NUMBER(7,4) | Percentual do diferimento | OPERACIONAL | — |
+| VDIFCBS | NUMBER(23,10) | Valor do Diferimento | OPERACIONAL | — |
+| PREDALIQCBS | NUMBER(7,4) | Percentual da redução de alíquota | OPERACIONAL | — |
+| PALIQEFETCBS | NUMBER(7,4) | Alíquota Efetiva da CBS que será aplicada a Base de Cálculo | OPERACIONAL | — |
+| CSTTRIBREG | VARCHAR2(3) | Código de Situação Tributária do IBS e CBS | OPERACIONAL | — |
+| CCLASSTRIBREG | VARCHAR2(6) | Código de Classificação Tributária do IBS e CBS | OPERACIONAL | — |
+| PALIQEFETREGIBSUF | NUMBER(7,4) | Valor da alíquota do IBS da UF | OPERACIONAL | — |
+| VTRIBREGIBSUF | NUMBER(23,10) | Valor do Tributo do IBS da UF | OPERACIONAL | — |
+| ALIQEFETREGIBSMUN | NUMBER(7,4) | Valor da alíquota do IBS do Município | OPERACIONAL | — |
+| VTRIBREGIBSMUN | NUMBER(23,10) | Valor do Tributo do IBS do Município | OPERACIONAL | — |
+| PALIQEFETREGCBS | NUMBER(7,4) | Valor da alíquota da CBS | OPERACIONAL | — |
+| VTRIBREGCBS | NUMBER(23,10) | Valor do Tributo da CBS | OPERACIONAL | — |
+| PIBSUFCOMPRAGOV | NUMBER(7,4) | Alíquota do IBS de competência do Estado para compra governamental | OPERACIONAL | — |
+| VIBSUFCOMPRAGOV | NUMBER(23,10) | Valor do Tributo do IBS da UF calculado  para compra governamental | OPERACIONAL | — |
+| PIBSMUNCOMPRAGOV | NUMBER(7,4) | Alíquota do IBS de competência do Município para compra governamental | OPERACIONAL | — |
+| VIBSMUNCOMPRAGOV | NUMBER(23,10) | Valor do Tributo do IBS do Município calculado para compra governamental | OPERACIONAL | — |
+| PCBGCOMPRAGOV | NUMBER(7,4) | Alíquota da CBS para compra governamental | OPERACIONAL | — |
+| VCBSCOMPRAGOV | NUMBER(23,10) | Valor do Tributo da CBS calculado para compra governamental | OPERACIONAL | — |
+| VITEM | NUMBER(22,10) | Valor do item | OPERACIONAL | — |
+| SOMATOTALNF_CBSIBS | VARCHAR2(1) | Define se o valor do CBSIBS irá somar no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
+| NUMLISTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCREDBASEIS | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| CPFRESPTECNICOAGRICOLA | VARCHAR2(14) | CPF Responsável Técnico Agrícola | OPERACIONAL | — |
+| NUMRECEITUARIOAGRICOLA | VARCHAR2(30) | Nº Receituário Agrícola | OPERACIONAL | — |
+| QTORIGEMTV10 | NUMBER(20,6) | QT ORIGINAL DA NOTA TV10 | OPERACIONAL | — |
+| CODPRODORIGEMTV10 | NUMBER(6,0) | CODPROD DA NOTA TV10 | OPERACIONAL | — |
+| INDTOT | NUMBER(1,0) | Gravar valor da tag indTot do xml | OPERACIONAL | — |
+| VCBSESTCRED | NUMBER(15,2) | Valor CBS Estorno de Crédito | OPERACIONAL | — |
+| VIBSESTCRED | NUMBER(15,2) | Valor IBS Estorno de Crédito | OPERACIONAL | — |
+| CODROTA | NUMBER(10,0) | Código da rota de abastecimento de compra PCROTACOMPRAC | OPERACIONAL | — |
+| CODFILIALDESTINO | VARCHAR2(2) | Código da filial de destino da compra da rota de abastecimento de compra | OPERACIONAL | — |
+| VDEVTRIBIBSMUN | NUMBER(23,10) | Valor do tributo devolvido referente ao IBS Mun | OPERACIONAL | — |
+| VDEVTRIBIBSUF | NUMBER(23,10) | Valor do tributo devolvido referente ao IBS UF | OPERACIONAL | — |
+| VDEVTRIBCBS | NUMBER(23,10) | Valor do tributo devolvido referente ao CBS | OPERACIONAL | — |
+| PERIBSCREDPRES | NUMBER(7,4) | Percentual do Crédito Presumido | OPERACIONAL | — |
+| VIBSCREDPRES | NUMBER(23,10) | Valor do Crédito Presumido referente ao IBS | OPERACIONAL | — |
+| PERCBSCREDPRES | NUMBER(7,4) | Percentual do Crédito Presumido | OPERACIONAL | — |
+| VCBSCREDPRES | NUMBER(23,10) | Valor do Crédito Presumido referente ao CBS | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela             Coluna  Tipo/Tamanho                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCARREGA_PRODUTO   OBJETOREFERENCIA VARCHAR2(200)           Nome do processo executado            OPERACIONAL                        —
-PCCARREGA_PRODUTO ULTIMAEXECUCAO_BKP  TIMESTAMP(6)                                  Sem descrição            OPERACIONAL                        —
-PCCARREGA_PRODUTO        PROCESSANDO   VARCHAR2(1)                   Status da execução            OPERACIONAL                        —
-PCCARREGA_PRODUTO     ULTIMAEXECUCAO  TIMESTAMP(6) Ultima execução do processo na carga            OPERACIONAL                        —
-PCCARREGA_PRODUTO ULTIMAEXECUCAO_NEW  TIMESTAMP(6)                                  Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| OBJETOREFERENCIA | VARCHAR2(200) | Nome do processo executado | OPERACIONAL | — |
+| ULTIMAEXECUCAO_BKP | TIMESTAMP(6) | Sem descrição | OPERACIONAL | — |
+| PROCESSANDO | VARCHAR2(1) | Status da execução | OPERACIONAL | — |
+| ULTIMAEXECUCAO | TIMESTAMP(6) | Ultima execução do processo na carga | OPERACIONAL | — |
+| ULTIMAEXECUCAO_NEW | TIMESTAMP(6) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

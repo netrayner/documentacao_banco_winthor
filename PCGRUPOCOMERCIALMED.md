@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela               Coluna Tipo/Tamanho       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGRUPOCOMERCIALMED CODGRUPOCOMERCIALMED  NUMBER(4,0)    Codigo grupo comercial    CHAVE PRIMÁRIA (PK)                        —
-PCGRUPOCOMERCIALMED            DESCRICAO VARCHAR2(50) Descrição grupo comercial            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODGRUPOCOMERCIALMED | NUMBER(4,0) | Codigo grupo comercial | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(50) | Descrição grupo comercial | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,17 +2,18 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela                Coluna  Tipo/Tamanho                             Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCREINFR9000                    ID   NUMBER(8,0)                                   Identificador    CHAVE PRIMÁRIA (PK)                        —
-PCREINFR9000               GRUPOID   NUMBER(8,0)                             Grupo identificador            OPERACIONAL                        —
-PCREINFR9000                   MES   NUMBER(8,0)                               Mês de referência            OPERACIONAL                        —
-PCREINFR9000                   ANO   NUMBER(8,0)                               Ano de referência            OPERACIONAL                        —
-PCREINFR9000                EVENTO   VARCHAR2(6)                                          Evento            OPERACIONAL                        —
-PCREINFR9000 DTSOLICITACAOEXCLUSAO          DATE                 Data de solicitação de exclusão            OPERACIONAL                        —
-PCREINFR9000            DTEXCLUSAO          DATE                                Data de exclusão            OPERACIONAL                        —
-PCREINFR9000                RECIBO VARCHAR2(150)                                Numero do recibo            OPERACIONAL                        —
-PCREINFR9000           IDREGEVENTO   NUMBER(8,0)                          Id do evento períodico            OPERACIONAL                        —
-PCREINFR9000    RECUPERACAO_RECIBO  VARCHAR2(10) Informaç.ão se o recibo foi obtido por consulta            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(8,0) | Identificador | CHAVE PRIMÁRIA (PK) | — |
+| GRUPOID | NUMBER(8,0) | Grupo identificador | OPERACIONAL | — |
+| MES | NUMBER(8,0) | Mês de referência | OPERACIONAL | — |
+| ANO | NUMBER(8,0) | Ano de referência | OPERACIONAL | — |
+| EVENTO | VARCHAR2(6) | Evento | OPERACIONAL | — |
+| DTSOLICITACAOEXCLUSAO | DATE | Data de solicitação de exclusão | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Data de exclusão | OPERACIONAL | — |
+| RECIBO | VARCHAR2(150) | Numero do recibo | OPERACIONAL | — |
+| IDREGEVENTO | NUMBER(8,0) | Id do evento períodico | OPERACIONAL | — |
+| RECUPERACAO_RECIBO | VARCHAR2(10) | Informaç.ão se o recibo foi obtido por consulta | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

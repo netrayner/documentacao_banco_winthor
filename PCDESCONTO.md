@@ -2,132 +2,133 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela                       Coluna   Tipo/Tamanho                                                                                                                                        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDESCONTO                  CODDESCONTO    NUMBER(8,0)                                                                                                                                                        Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCDESCONTO                       CODCLI    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                      CODEPTO    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                       CODSEC    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                 CODCATEGORIA    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                      CODPROD    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                     PERCDESC   NUMBER(10,4)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                     DTINICIO           DATE                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                        DTFIM           DATE                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                      CODUSUR    NUMBER(4,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                     CODPLPAG    NUMBER(4,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO               BASECREDDEBRCA    VARCHAR2(1)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO              UTILIZADESCREDE    VARCHAR2(1)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                    CODFORNEC    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                CODSUPERVISOR    NUMBER(4,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                    TIPOVENDA    VARCHAR2(2)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                    NUMREGIAO    NUMBER(4,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                  CODFUNCLANC    NUMBER(8,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                     DATALANC           DATE                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO              CODFUNCULTALTER    NUMBER(8,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                 DATAULTALTER           DATE                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                           UF    VARCHAR2(2)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                      CODATIV    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                    ORIGEMPED    VARCHAR2(1)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                     CODPRACA    NUMBER(4,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                 CODPRODPRINC    NUMBER(6,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                      NUMORCA   NUMBER(10,0)                                                                                                 Indica política de desconto somente para certo orçamento.             OPERACIONAL                        —
-PCDESCONTO                  CLASSEVENDA    VARCHAR2(1)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO               APLICADESCONTO    VARCHAR2(1)                                                                                                 Indica se é aplicado o desconto. Opções: S (Sim) e N (Não)            OPERACIONAL                        —
-PCDESCONTO                    TIPOCARGA    VARCHAR2(1)                                                                                 Indica a restrição de desconto por Tipo de Entrega de Pedidos Call Center.            OPERACIONAL                        —
-PCDESCONTO         CREDITASOBREPOLITICA    VARCHAR2(1)                                      Indica se credita RCA na venda com preço maior que política de desconto que altera base de cálculo de débito/crédito.            OPERACIONAL                        —
-PCDESCONTO                         TIPO    VARCHAR2(1)                                                                    Indica se a política cadastrada utilizará desconto [C - Comercial] ou [F - Financeiro].            OPERACIONAL                        —
-PCDESCONTO                  PERCDESCFIN   NUMBER(10,4)                                                              Indica o percentual de desconto a ser aplicado caso o tipo da política seja [F - Financeiro].            OPERACIONAL                        —
-PCDESCONTO                ALTERAPTABELA    VARCHAR2(1)                                                                            "Alterar preço de tabela ?": Indica se o preço de tabela também será alterado.             OPERACIONAL                        —
-PCDESCONTO          TIPOAPLICDESCONTOCB    VARCHAR2(1)                           "Tipo de aplicação de desconto sobre Cesta Básica/Kit": Indica se este desconto se aplica a itens vendidos em cesta básica/kit.             OPERACIONAL                        —
-PCDESCONTO                    CODPRODCB    NUMBER(6,0)                                           "Cesta Básica": Código de produto cesta básica na qual determinado produto, que é item da cesta, terá desconto.             OPERACIONAL                        —
-PCDESCONTO    PERCCOMPROFISSIONALMINIMO    NUMBER(8,4)                                                                        Valor minino de percentual de comissão de profissional permitido para o orçamento.             OPERACIONAL                        —
-PCDESCONTO               PERCDESCFORNEC   NUMBER(10,4)                                                                                                  Indica o percentual de desconto concedido ao fornecedor.             OPERACIONAL                        —
-PCDESCONTO                  PRIORITARIA    VARCHAR2(1)          Indica se esta campanha é exclusiva e prioritária. Caso exista mais de uma prioritária será utilizada a que tiver o maior percentual de desconto.            OPERACIONAL                        —
-PCDESCONTO      QUESTIONAUSOPRIORITARIA    VARCHAR2(1)                                                       Indica se será questionado o uso da política exclusiva e prioritária na inclusão do pedido de venda.            OPERACIONAL                        —
-PCDESCONTO                  AREAATUACAO    VARCHAR2(1)                                                                                                                           Indica a área de atuação do RCA.            OPERACIONAL                        —
-PCDESCONTO                    CODFILIAL    VARCHAR2(2)                                                                                                                                 Indica o código da filial.            OPERACIONAL                        —
-PCDESCONTO           QTDEMAXIMAPOLITICA   NUMBER(10,4)                                                                                                                    Indica a quantidade máxima da política.            OPERACIONAL                        —
-PCDESCONTO             QTDEMAXIMAPEDIDO   NUMBER(10,4)                                                                                                                      Indica a quantidade máxima do pedido.            OPERACIONAL                        —
-PCDESCONTO                     CODGRUPO   NUMBER(10,0)                                                                                                                      Indica o código do grupo de desconto.            OPERACIONAL                        —
-PCDESCONTO               APENASPLPAGMAX    VARCHAR2(1)                                                                                                                Desconto somente para o plano de pagamento.            OPERACIONAL                        —
-PCDESCONTO                   PERCOMMINT   NUMBER(10,4)                                                                                                                               % Comissao vendedor interno.            OPERACIONAL                        —
-PCDESCONTO                    PERCOMREP   NUMBER(10,4)                                                                                                                                  % Comissao representante.            OPERACIONAL                        —
-PCDESCONTO                    PERCOMEXT   NUMBER(10,4)                                                                                                                               % Comissao vendedor externo.            OPERACIONAL                        —
-PCDESCONTO    APLICADESCSIMPLESNACIONAL    VARCHAR2(1)                                                                                                                          Aplica Desconto simples nacional.            OPERACIONAL                        —
-PCDESCONTO                  OBSDESCONTO  VARCHAR2(200)                                                                                                                                    Observações de desconto            OPERACIONAL                        —
-PCDESCONTO                     CODMARCA    NUMBER(8,0)                                                                                                                                            Código da Marca            OPERACIONAL                        —
-PCDESCONTO                      CODREDE    NUMBER(4,0)                                                                                                                                             Código da Rede            OPERACIONAL                        —
-PCDESCONTO                       TIPOFV    VARCHAR2(2)                                                                                                                                        Tipo Força de Venda            OPERACIONAL                        —
-PCDESCONTO             CODCONDICAOVENDA    NUMBER(6,0)                                                                                                                                          Condição de venda            OPERACIONAL                        —
-PCDESCONTO             PRIORITARIAGERAL    VARCHAR2(1)                                                                                                           Forçar Aplicação desta Política sobre as Demais.            OPERACIONAL                        —
-PCDESCONTO       CONSIDERACALCGIROMEDIC    VARCHAR2(1)                                                                                                       Considera politica no calculo do giro (medicamentos)            OPERACIONAL                        —
-PCDESCONTO                       TIPOFJ    VARCHAR2(1)                                                                                                           Clientes (Pessoa Física, Pessoa Jurídica, Ambas)            OPERACIONAL                        —
-PCDESCONTO                      NUMROLO   VARCHAR2(10)                                                                                                                                             Número do Rolo            OPERACIONAL                        —
-PCDESCONTO             CODIDENTIFICADOR   NUMBER(10,0)                                                                                                                          Código identificador de politicas            OPERACIONAL                        —
-PCDESCONTO       CONCEDERMAIORCOMISSREG    VARCHAR2(1)                                                                                                    Determina se será utilizado a maior comissão por regiâo            OPERACIONAL                        —
-PCDESCONTO                    PRECOFIXO   NUMBER(10,4)                                                                                                                                             PREÇO DESCONTO            OPERACIONAL                        —
-PCDESCONTO                   CODCLICONV    NUMBER(8,0)                                                                                                                               CÓDIGO DO CLIENTE CONVENIADO            OPERACIONAL                        —
-PCDESCONTO              QTDEMINDESCONTO    NUMBER(8,0)                                                                                                            QUANTIDADE MINÍMA PARA SER CONCEDIDO O DESCONTO            OPERACIONAL                        —
-PCDESCONTO                 SUBCATEGORIA    NUMBER(8,0)                                                                                                                                    SUBCATEGORIA DO PRODUTO            OPERACIONAL                        —
-PCDESCONTO                  FISCALCAIXA    VARCHAR2(1)                                                                                                             Se o desconto é somente para o fiscal de caixa            OPERACIONAL                        —
-PCDESCONTO                 CODLINHAPROD    NUMBER(6,0)                                                                                                                                 Código da Linha de Produto            OPERACIONAL                        —
-PCDESCONTO               CODPROMOCAOMED    NUMBER(9,0)                                                                                                                                         Código da Promoção            OPERACIONAL                        —
-PCDESCONTO                       SYNCFV    VARCHAR2(1)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                  PERCDESCMAX   NUMBER(10,4)                                                                                                             Percentual máximo de desconto no preço à vista            OPERACIONAL                        —
-PCDESCONTO                        QTINI   NUMBER(10,4)                                                                                                                           Quantidade inicial para desconto            OPERACIONAL                        —
-PCDESCONTO                        QTFIM   NUMBER(10,4)                                                                                                                             Quantidade final para desconto            OPERACIONAL                        —
-PCDESCONTO                 CODGRUPOREST    NUMBER(6,0)                                                                                                                               Código do grupo de restrição            OPERACIONAL                        —
-PCDESCONTO                TIPOGRUPOREST    VARCHAR2(2)                                                                                                                                 Tipo do grupo de restrição            OPERACIONAL                        —
-PCDESCONTO             PRAZOMAXIMOVENDA    NUMBER(4,0)                                                                                                                                      PRAZO MÁXIMO DE VENDA            OPERACIONAL                        —
-PCDESCONTO                      CODFUNC    NUMBER(8,0)                                                                                                                                      CÓDIGO DO FUNCIONÁRIO            OPERACIONAL                        —
-PCDESCONTO                       CODCOB    VARCHAR2(4)                                                                                                                                            CÓDIGO COBRANÇA            OPERACIONAL                        —
-PCDESCONTO                    VLRMINIMO   NUMBER(18,6)                                                                                                                                 Valor mínimo para desconto            OPERACIONAL                        —
-PCDESCONTO                    VLRMAXIMO   NUMBER(18,6)                                                                                                                                 Valor máximo para desconto            OPERACIONAL                        —
-PCDESCONTO                 TIPODESCONTO    VARCHAR2(1)                                                                                                                                              Tipo Desconto            OPERACIONAL                        —
-PCDESCONTO                  CODAUXILIAR   NUMBER(20,0)                                                                                                                                        Código da embalagem            OPERACIONAL                        —
-PCDESCONTO                   CLASSEPROD    VARCHAR2(1)                                                                                                                                          Classe de Produto            OPERACIONAL                        —
-PCDESCONTO                      NUMLOTE   VARCHAR2(15)                                                                                                                                             número do lote            OPERACIONAL                        —
-PCDESCONTO                CODDESCONTOID   NUMBER(16,0)                                                    Código de identificação que vincula todas as politicas de descontos criadas a partir da mesma inclusão.            OPERACIONAL                        —
-PCDESCONTO            QTDAPLICACOESDESC   NUMBER(10,4)                                                                           Quandidade maxima de itens que podem ser vendidos para esse politica de desconto            OPERACIONAL                        —
-PCDESCONTO             QTMINESTPARADESC   NUMBER(10,4)                                                                                                        Quantidade mínima de estoque para conceder desconto            OPERACIONAL                        —
-PCDESCONTO                    DTFIMPREV           DATE                                                                                                                                          Data Fim prevista            OPERACIONAL                        —
-PCDESCONTO                 DTINICIOPREV           DATE                                                                                                                                       Data Inicio prevista            OPERACIONAL                        —
-PCDESCONTO                 DTENVIOFLUIG           DATE                                                                                                       Data de envio da solicitação ao Fluig para aprovação            OPERACIONAL                        —
-PCDESCONTO          NUMSOLICITACAOFLUIG   NUMBER(10,0)                                                                                                                Número da solicitação de aprovação do fliug            OPERACIONAL                        —
-PCDESCONTO            TIPOCONTACORRENTE    VARCHAR2(1)                                                                                             Tipo de conta corrente movimentada: RCA, Supervisor ou Gerente            OPERACIONAL                        —
-PCDESCONTO                PERDESCFORNEC   NUMBER(10,4)                                                                                                     Usado no PCVAR561, percentual de desconto fornecedor.             OPERACIONAL                        —
-PCDESCONTO                  TIPOENTREGA    VARCHAR2(2)                                                                                                                                            tipo de entrega            OPERACIONAL                        —
-PCDESCONTO                   PERCFORNEC   NUMBER(10,4)                                                                                                                        Percentual custeado pelo fornecedor            OPERACIONAL                        —
-PCDESCONTO                    DESCRICAO  VARCHAR2(100)                                                                                                  Indica a descrição da metodologia da campanha de desconto            OPERACIONAL                        —
-PCDESCONTO                     NUMVERBA    NUMBER(8,0)                                                                                                                         Nr. da verba atribuída a campanha.            OPERACIONAL                        —
-PCDESCONTO               PERCCUSTFORNEC   NUMBER(12,4)                                                                                                                       Percentual custeado pelo fornecedor.            OPERACIONAL                        —
-PCDESCONTO             CODESCALONAMENTO   NUMBER(20,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO               TK_CODPROMOCAO   NUMBER(20,0)                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO                   DTMXSALTER           DATE                                                                                                                                                        Sem descrição            OPERACIONAL                        —
-PCDESCONTO          COMISSAOPRIORITARIA    VARCHAR2(1) Considera o percentual de desconto encontrado após aplicada a política de desconto na validação da Comissão, para que a comissão da Política seja acatada.            OPERACIONAL                        —
-PCDESCONTO                 CODDESCRICAO    NUMBER(6,0)                                                                                                                        Código da descrição PCDESCRDESCONTO            OPERACIONAL                        —
-PCDESCONTO         REGRAALTERARDESCONTO    VARCHAR2(1)                                                                                                                       Regra de Alteração do Desconto/Preço            OPERACIONAL                        —
-PCDESCONTO          CODFILIALINTEGRACAO    NUMBER(3,0)                                                                                                                             Código da Filial de Integração            OPERACIONAL                        —
-PCDESCONTO                    DTALTERC5   TIMESTAMP(6)                                                                                                                                             Data alteração            OPERACIONAL                        —
-PCDESCONTO      TIPOPOLITICAPROMOCAOMED    VARCHAR2(1)                                                                                                                                     Tipo Política Promoção            OPERACIONAL                        —
-PCDESCONTO   INICIOINTERVALOPROMOCAOMED   NUMBER(10,4)                                                                                                                                  Início Intervalo Promoção            OPERACIONAL                        —
-PCDESCONTO      FIMINTERVALOPROMOCAOMED   NUMBER(10,4)                                                                                                                                     Fim Intervalo Promoção            OPERACIONAL                        —
-PCDESCONTO         PRECOFIXOPROMOCAOMED   NUMBER(18,6)                                                                                                                                        Preço Fixo Promoção            OPERACIONAL                        —
-PCDESCONTO     PARTICIPACOMISSGARANTIDA    VARCHAR2(1)                                                                                                                               Participa Comissão Garantida            OPERACIONAL                        —
-PCDESCONTO       PROMOCAOMEDOBRIGATORIO    VARCHAR2(1)                                                                                                                                   Promoção med Obrigatório            OPERACIONAL                        —
-PCDESCONTO              PERCDESCBASERCA   NUMBER(10,4)                                                                                                                               Percentual Desconto Base RCA            OPERACIONAL                        —
-PCDESCONTO              PERCBONIFICMERC   NUMBER(10,4)                                                                                                                                     Percentual Bonificação            OPERACIONAL                        —
-PCDESCONTO                PERCMARKUPMED   NUMBER(10,4)                                                                                                                                          Percentual Markup            OPERACIONAL                        —
-PCDESCONTO   PERMITIRAUMENTARQTDEKITMED    VARCHAR2(1)                                                                                                                                Permitir Aumentar Qt de Kit            OPERACIONAL                        —
-PCDESCONTO                 VALORCOTAMED   NUMBER(18,2)                                                                                                                                                 Valor Cota            OPERACIONAL                        —
-PCDESCONTO          CODIGOINTEGRACAOWMS   VARCHAR2(20)                                                                                                                                      Código Integração WMS            OPERACIONAL                        —
-PCDESCONTO         VLDESCCMVPROMOCAOMED   NUMBER(18,6)                                                                                                                                Valor desconto CMV Promoção            OPERACIONAL                        —
-PCDESCONTO                   QTCOMBOMED   NUMBER(10,4)                                                                                                                         Quantidade no combo para promoções            OPERACIONAL                        —
-PCDESCONTO IGNORARMARGEMMINIMAPLANOPGTO    VARCHAR2(1)                                                                                                                Ignorar margem mínima do plano de pagamento            OPERACIONAL                        —
-PCDESCONTO                  QTMINIMAMED   NUMBER(10,4)                                                                                                                           Quantidade mínima do medicamento            OPERACIONAL                        —
-PCDESCONTO              GRUPO_VALIDACAO VARCHAR2(1000)                                                                                                                                Grupo atendido na validação            OPERACIONAL                        —
-PCDESCONTO        OBRIGATORIOPARCIALMED    VARCHAR2(1)                                                                                                                                        Obrigatório Parcial            OPERACIONAL                        —
-PCDESCONTO        QTMINMIXFORNECEDORMED   NUMBER(10,4)                                                                                                                     Quantidade Minima de Mix do Fornecedor            OPERACIONAL                        —
-PCDESCONTO            CODFILTROAVANCADO   NUMBER(10,0)                                                                                                                                  Código do Filtro Avançado            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODDESCONTO | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCATEGORIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCDESC | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| DTINICIO | DATE | Sem descrição | OPERACIONAL | — |
+| DTFIM | DATE | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| BASECREDDEBRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZADESCREDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATALANC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODATIV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ORIGEMPED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPRACA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPRODPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMORCA | NUMBER(10,0) | Indica política de desconto somente para certo orçamento. | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APLICADESCONTO | VARCHAR2(1) | Indica se é aplicado o desconto. Opções: S (Sim) e N (Não) | OPERACIONAL | — |
+| TIPOCARGA | VARCHAR2(1) | Indica a restrição de desconto por Tipo de Entrega de Pedidos Call Center. | OPERACIONAL | — |
+| CREDITASOBREPOLITICA | VARCHAR2(1) | Indica se credita RCA na venda com preço maior que política de desconto que altera base de cálculo de débito/crédito. | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Indica se a política cadastrada utilizará desconto [C - Comercial] ou [F - Financeiro]. | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(10,4) | Indica o percentual de desconto a ser aplicado caso o tipo da política seja [F - Financeiro]. | OPERACIONAL | — |
+| ALTERAPTABELA | VARCHAR2(1) | "Alterar preço de tabela ?": Indica se o preço de tabela também será alterado. | OPERACIONAL | — |
+| TIPOAPLICDESCONTOCB | VARCHAR2(1) | "Tipo de aplicação de desconto sobre Cesta Básica/Kit": Indica se este desconto se aplica a itens vendidos em cesta básica/kit. | OPERACIONAL | — |
+| CODPRODCB | NUMBER(6,0) | "Cesta Básica": Código de produto cesta básica na qual determinado produto, que é item da cesta, terá desconto. | OPERACIONAL | — |
+| PERCCOMPROFISSIONALMINIMO | NUMBER(8,4) | Valor minino de percentual de comissão de profissional permitido para o orçamento. | OPERACIONAL | — |
+| PERCDESCFORNEC | NUMBER(10,4) | Indica o percentual de desconto concedido ao fornecedor. | OPERACIONAL | — |
+| PRIORITARIA | VARCHAR2(1) | Indica se esta campanha é exclusiva e prioritária. Caso exista mais de uma prioritária será utilizada a que tiver o maior percentual de desconto. | OPERACIONAL | — |
+| QUESTIONAUSOPRIORITARIA | VARCHAR2(1) | Indica se será questionado o uso da política exclusiva e prioritária na inclusão do pedido de venda. | OPERACIONAL | — |
+| AREAATUACAO | VARCHAR2(1) | Indica a área de atuação do RCA. | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Indica o código da filial. | OPERACIONAL | — |
+| QTDEMAXIMAPOLITICA | NUMBER(10,4) | Indica a quantidade máxima da política. | OPERACIONAL | — |
+| QTDEMAXIMAPEDIDO | NUMBER(10,4) | Indica a quantidade máxima do pedido. | OPERACIONAL | — |
+| CODGRUPO | NUMBER(10,0) | Indica o código do grupo de desconto. | OPERACIONAL | — |
+| APENASPLPAGMAX | VARCHAR2(1) | Desconto somente para o plano de pagamento. | OPERACIONAL | — |
+| PERCOMMINT | NUMBER(10,4) | % Comissao vendedor interno. | OPERACIONAL | — |
+| PERCOMREP | NUMBER(10,4) | % Comissao representante. | OPERACIONAL | — |
+| PERCOMEXT | NUMBER(10,4) | % Comissao vendedor externo. | OPERACIONAL | — |
+| APLICADESCSIMPLESNACIONAL | VARCHAR2(1) | Aplica Desconto simples nacional. | OPERACIONAL | — |
+| OBSDESCONTO | VARCHAR2(200) | Observações de desconto | OPERACIONAL | — |
+| CODMARCA | NUMBER(8,0) | Código da Marca | OPERACIONAL | — |
+| CODREDE | NUMBER(4,0) | Código da Rede | OPERACIONAL | — |
+| TIPOFV | VARCHAR2(2) | Tipo Força de Venda | OPERACIONAL | — |
+| CODCONDICAOVENDA | NUMBER(6,0) | Condição de venda | OPERACIONAL | — |
+| PRIORITARIAGERAL | VARCHAR2(1) | Forçar Aplicação desta Política sobre as Demais. | OPERACIONAL | — |
+| CONSIDERACALCGIROMEDIC | VARCHAR2(1) | Considera politica no calculo do giro (medicamentos) | OPERACIONAL | — |
+| TIPOFJ | VARCHAR2(1) | Clientes (Pessoa Física, Pessoa Jurídica, Ambas) | OPERACIONAL | — |
+| NUMROLO | VARCHAR2(10) | Número do Rolo | OPERACIONAL | — |
+| CODIDENTIFICADOR | NUMBER(10,0) | Código identificador de politicas | OPERACIONAL | — |
+| CONCEDERMAIORCOMISSREG | VARCHAR2(1) | Determina se será utilizado a maior comissão por regiâo | OPERACIONAL | — |
+| PRECOFIXO | NUMBER(10,4) | PREÇO DESCONTO | OPERACIONAL | — |
+| CODCLICONV | NUMBER(8,0) | CÓDIGO DO CLIENTE CONVENIADO | OPERACIONAL | — |
+| QTDEMINDESCONTO | NUMBER(8,0) | QUANTIDADE MINÍMA PARA SER CONCEDIDO O DESCONTO | OPERACIONAL | — |
+| SUBCATEGORIA | NUMBER(8,0) | SUBCATEGORIA DO PRODUTO | OPERACIONAL | — |
+| FISCALCAIXA | VARCHAR2(1) | Se o desconto é somente para o fiscal de caixa | OPERACIONAL | — |
+| CODLINHAPROD | NUMBER(6,0) | Código da Linha de Produto | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Código da Promoção | OPERACIONAL | — |
+| SYNCFV | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCDESCMAX | NUMBER(10,4) | Percentual máximo de desconto no preço à vista | OPERACIONAL | — |
+| QTINI | NUMBER(10,4) | Quantidade inicial para desconto | OPERACIONAL | — |
+| QTFIM | NUMBER(10,4) | Quantidade final para desconto | OPERACIONAL | — |
+| CODGRUPOREST | NUMBER(6,0) | Código do grupo de restrição | OPERACIONAL | — |
+| TIPOGRUPOREST | VARCHAR2(2) | Tipo do grupo de restrição | OPERACIONAL | — |
+| PRAZOMAXIMOVENDA | NUMBER(4,0) | PRAZO MÁXIMO DE VENDA | OPERACIONAL | — |
+| CODFUNC | NUMBER(8,0) | CÓDIGO DO FUNCIONÁRIO | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | CÓDIGO COBRANÇA | OPERACIONAL | — |
+| VLRMINIMO | NUMBER(18,6) | Valor mínimo para desconto | OPERACIONAL | — |
+| VLRMAXIMO | NUMBER(18,6) | Valor máximo para desconto | OPERACIONAL | — |
+| TIPODESCONTO | VARCHAR2(1) | Tipo Desconto | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Código da embalagem | OPERACIONAL | — |
+| CLASSEPROD | VARCHAR2(1) | Classe de Produto | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | número do lote | OPERACIONAL | — |
+| CODDESCONTOID | NUMBER(16,0) | Código de identificação que vincula todas as politicas de descontos criadas a partir da mesma inclusão. | OPERACIONAL | — |
+| QTDAPLICACOESDESC | NUMBER(10,4) | Quandidade maxima de itens que podem ser vendidos para esse politica de desconto | OPERACIONAL | — |
+| QTMINESTPARADESC | NUMBER(10,4) | Quantidade mínima de estoque para conceder desconto | OPERACIONAL | — |
+| DTFIMPREV | DATE | Data Fim prevista | OPERACIONAL | — |
+| DTINICIOPREV | DATE | Data Inicio prevista | OPERACIONAL | — |
+| DTENVIOFLUIG | DATE | Data de envio da solicitação ao Fluig para aprovação | OPERACIONAL | — |
+| NUMSOLICITACAOFLUIG | NUMBER(10,0) | Número da solicitação de aprovação do fliug | OPERACIONAL | — |
+| TIPOCONTACORRENTE | VARCHAR2(1) | Tipo de conta corrente movimentada: RCA, Supervisor ou Gerente | OPERACIONAL | — |
+| PERDESCFORNEC | NUMBER(10,4) | Usado no PCVAR561, percentual de desconto fornecedor. | OPERACIONAL | — |
+| TIPOENTREGA | VARCHAR2(2) | tipo de entrega | OPERACIONAL | — |
+| PERCFORNEC | NUMBER(10,4) | Percentual custeado pelo fornecedor | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(100) | Indica a descrição da metodologia da campanha de desconto | OPERACIONAL | — |
+| NUMVERBA | NUMBER(8,0) | Nr. da verba atribuída a campanha. | OPERACIONAL | — |
+| PERCCUSTFORNEC | NUMBER(12,4) | Percentual custeado pelo fornecedor. | OPERACIONAL | — |
+| CODESCALONAMENTO | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| TK_CODPROMOCAO | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| COMISSAOPRIORITARIA | VARCHAR2(1) | Considera o percentual de desconto encontrado após aplicada a política de desconto na validação da Comissão, para que a comissão da Política seja acatada. | OPERACIONAL | — |
+| CODDESCRICAO | NUMBER(6,0) | Código da descrição PCDESCRDESCONTO | OPERACIONAL | — |
+| REGRAALTERARDESCONTO | VARCHAR2(1) | Regra de Alteração do Desconto/Preço | OPERACIONAL | — |
+| CODFILIALINTEGRACAO | NUMBER(3,0) | Código da Filial de Integração | OPERACIONAL | — |
+| DTALTERC5 | TIMESTAMP(6) | Data alteração | OPERACIONAL | — |
+| TIPOPOLITICAPROMOCAOMED | VARCHAR2(1) | Tipo Política Promoção | OPERACIONAL | — |
+| INICIOINTERVALOPROMOCAOMED | NUMBER(10,4) | Início Intervalo Promoção | OPERACIONAL | — |
+| FIMINTERVALOPROMOCAOMED | NUMBER(10,4) | Fim Intervalo Promoção | OPERACIONAL | — |
+| PRECOFIXOPROMOCAOMED | NUMBER(18,6) | Preço Fixo Promoção | OPERACIONAL | — |
+| PARTICIPACOMISSGARANTIDA | VARCHAR2(1) | Participa Comissão Garantida | OPERACIONAL | — |
+| PROMOCAOMEDOBRIGATORIO | VARCHAR2(1) | Promoção med Obrigatório | OPERACIONAL | — |
+| PERCDESCBASERCA | NUMBER(10,4) | Percentual Desconto Base RCA | OPERACIONAL | — |
+| PERCBONIFICMERC | NUMBER(10,4) | Percentual Bonificação | OPERACIONAL | — |
+| PERCMARKUPMED | NUMBER(10,4) | Percentual Markup | OPERACIONAL | — |
+| PERMITIRAUMENTARQTDEKITMED | VARCHAR2(1) | Permitir Aumentar Qt de Kit | OPERACIONAL | — |
+| VALORCOTAMED | NUMBER(18,2) | Valor Cota | OPERACIONAL | — |
+| CODIGOINTEGRACAOWMS | VARCHAR2(20) | Código Integração WMS | OPERACIONAL | — |
+| VLDESCCMVPROMOCAOMED | NUMBER(18,6) | Valor desconto CMV Promoção | OPERACIONAL | — |
+| QTCOMBOMED | NUMBER(10,4) | Quantidade no combo para promoções | OPERACIONAL | — |
+| IGNORARMARGEMMINIMAPLANOPGTO | VARCHAR2(1) | Ignorar margem mínima do plano de pagamento | OPERACIONAL | — |
+| QTMINIMAMED | NUMBER(10,4) | Quantidade mínima do medicamento | OPERACIONAL | — |
+| GRUPO_VALIDACAO | VARCHAR2(1000) | Grupo atendido na validação | OPERACIONAL | — |
+| OBRIGATORIOPARCIALMED | VARCHAR2(1) | Obrigatório Parcial | OPERACIONAL | — |
+| QTMINMIXFORNECEDORMED | NUMBER(10,4) | Quantidade Minima de Mix do Fornecedor | OPERACIONAL | — |
+| CODFILTROAVANCADO | NUMBER(10,0) | Código do Filtro Avançado | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

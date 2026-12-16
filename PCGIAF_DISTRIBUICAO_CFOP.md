@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-                  Tabela                   Coluna Tipo/Tamanho                            Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGIAF_DISTRIBUICAO_CFOP CODAPURGIAF_DISTRIBUICAO       NUMBER Código da Apuração do GIAF para a Distribuição CHAVE ESTRANGEIRA (FK)        PCGIAF_DISTRIBUICAO
-PCGIAF_DISTRIBUICAO_CFOP         CODGIAF_DIS_CFOP       NUMBER     Código do CFOP do GIAF para a Distribuição    CHAVE PRIMÁRIA (PK)                        —
-PCGIAF_DISTRIBUICAO_CFOP                CODFISCAL  NUMBER(8,0)                 Código Fiscal Operacional CFOP            OPERACIONAL                        —
-PCGIAF_DISTRIBUICAO_CFOP              INCENTIVADO  VARCHAR2(2)                 Definição do Incentivo do CFOP            OPERACIONAL                        —
-PCGIAF_DISTRIBUICAO_CFOP               CODINFITEM  VARCHAR2(8)                     Código descrição do ajuste            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODAPURGIAF_DISTRIBUICAO | NUMBER | Código da Apuração do GIAF para a Distribuição | CHAVE ESTRANGEIRA (FK) | [PCGIAF_DISTRIBUICAO](PCGIAF_DISTRIBUICAO.md) |
+| CODGIAF_DIS_CFOP | NUMBER | Código do CFOP do GIAF para a Distribuição | CHAVE PRIMÁRIA (PK) | — |
+| CODFISCAL | NUMBER(8,0) | Código Fiscal Operacional CFOP | OPERACIONAL | — |
+| INCENTIVADO | VARCHAR2(2) | Definição do Incentivo do CFOP | OPERACIONAL | — |
+| CODINFITEM | VARCHAR2(8) | Código descrição do ajuste | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

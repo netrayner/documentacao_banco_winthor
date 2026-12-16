@@ -2,14 +2,15 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela   Coluna Tipo/Tamanho                                                                             Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGPEDIDOAPI     DATA         DATE                                                                                Data de registro            OPERACIONAL                        —
-PCLOGPEDIDOAPI   NUMPED NUMBER(10,0)                                                                                Número do pedido            OPERACIONAL                        —
-PCLOGPEDIDOAPI  POSICAO  VARCHAR2(1)                                                                               Posição do pedido            OPERACIONAL                        —
-PCLOGPEDIDOAPI OPERACAO  VARCHAR2(1) Define qual o tipo de opeção está sendo acionado podendo ser inclusão, alteração e cancelamento            OPERACIONAL                        —
-PCLOGPEDIDOAPI   STATUS  VARCHAR2(1)                       Armazena os status do pedido, podendo ser aceito, rejeitado e processando            OPERACIONAL                        —
-PCLOGPEDIDOAPI     JSON         CLOB                                    Armazena o objeto pedido de venda convertido em formato JSON            OPERACIONAL                        —
-PCLOGPEDIDOAPI   CODCLI NUMBER(10,0)                                                                               Código do cliente            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DATA | DATE | Data de registro | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Número do pedido | OPERACIONAL | — |
+| POSICAO | VARCHAR2(1) | Posição do pedido | OPERACIONAL | — |
+| OPERACAO | VARCHAR2(1) | Define qual o tipo de opeção está sendo acionado podendo ser inclusão, alteração e cancelamento | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Armazena os status do pedido, podendo ser aceito, rejeitado e processando | OPERACIONAL | — |
+| JSON | CLOB | Armazena o objeto pedido de venda convertido em formato JSON | OPERACIONAL | — |
+| CODCLI | NUMBER(10,0) | Código do cliente | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

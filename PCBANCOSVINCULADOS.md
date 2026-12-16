@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela          Coluna Tipo/Tamanho                                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBANCOSVINCULADOS          NUMSEQ  NUMBER(8,0)                 Número de sequencia dos registros.    CHAVE PRIMÁRIA (PK)                        —
-PCBANCOSVINCULADOS        CODBANCO  NUMBER(4,0) Código do banco "Principal" cadastrado na PCBANCO.            OPERACIONAL                        —
-PCBANCOSVINCULADOS CODBANCODESTINO  NUMBER(4,0) Código do banco "Vinculado" cadastrado na PCBANCO.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMSEQ | NUMBER(8,0) | Número de sequencia dos registros. | CHAVE PRIMÁRIA (PK) | — |
+| CODBANCO | NUMBER(4,0) | Código do banco "Principal" cadastrado na PCBANCO. | OPERACIONAL | — |
+| CODBANCODESTINO | NUMBER(4,0) | Código do banco "Vinculado" cadastrado na PCBANCO. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                   Tabela                     Coluna  Tipo/Tamanho                     Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBIONEXOPDCCCONSOLIDADOR                     ID_PDC  NUMBER(10,0)                 Identificação do pedido            OPERACIONAL                        —
-PCBIONEXOPDCCCONSOLIDADOR        ID_PDC_CONSOLIDADOR  NUMBER(10,0) Consolidador da identificaçãod o pedido            OPERACIONAL                        —
-PCBIONEXOPDCCCONSOLIDADOR NOME_HOSPITAL_CONSOLIDADOR VARCHAR2(150)                        Nome do hospital            OPERACIONAL                        —
-PCBIONEXOPDCCCONSOLIDADOR          CNPJ_CONSOLIDADOR  VARCHAR2(27)                        CNPJ do hospital            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID_PDC | NUMBER(10,0) | Identificação do pedido | OPERACIONAL | — |
+| ID_PDC_CONSOLIDADOR | NUMBER(10,0) | Consolidador da identificaçãod o pedido | OPERACIONAL | — |
+| NOME_HOSPITAL_CONSOLIDADOR | VARCHAR2(150) | Nome do hospital | OPERACIONAL | — |
+| CNPJ_CONSOLIDADOR | VARCHAR2(27) | CNPJ do hospital | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

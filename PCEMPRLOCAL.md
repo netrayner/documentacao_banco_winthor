@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-     Tabela   Coluna Tipo/Tamanho                               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEMPRLOCAL  CODFUNC NUMBER(10,0)                             Codigo do funcionário            OPERACIONAL                        —
-PCEMPRLOCAL CODLOCAL NUMBER(10,0) Local de armazenagem permitido para o funcionario            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFUNC | NUMBER(10,0) | Codigo do funcionário | OPERACIONAL | — |
+| CODLOCAL | NUMBER(10,0) | Local de armazenagem permitido para o funcionario | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

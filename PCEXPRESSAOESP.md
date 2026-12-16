@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela        Coluna   Tipo/Tamanho    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEXPRESSAOESP  CODRELATORIO    NUMBER(4,0)    CÓDIGO DO RELATORIO            OPERACIONAL                        —
-PCEXPRESSAOESP  CODEXPRESSAO    NUMBER(6,0)    CÓDIGO DA EXPRESSAO    CHAVE PRIMÁRIA (PK)                        —
-PCEXPRESSAOESP DESCEXPRESSAO VARCHAR2(1000) DESCRICAO DA EXPRESSAO            OPERACIONAL                        —
-PCEXPRESSAOESP NOMEEXPRESSAO  VARCHAR2(200)      NOME DA EXPRESSAO            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODRELATORIO | NUMBER(4,0) | CÓDIGO DO RELATORIO | OPERACIONAL | — |
+| CODEXPRESSAO | NUMBER(6,0) | CÓDIGO DA EXPRESSAO | CHAVE PRIMÁRIA (PK) | — |
+| DESCEXPRESSAO | VARCHAR2(1000) | DESCRICAO DA EXPRESSAO | OPERACIONAL | — |
+| NOMEEXPRESSAO | VARCHAR2(200) | NOME DA EXPRESSAO | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

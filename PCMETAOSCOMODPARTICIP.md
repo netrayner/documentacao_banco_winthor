@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela      Coluna Tipo/Tamanho                                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMETAOSCOMODPARTICIP     NUMMETA  NUMBER(8,0)               Campo para armazenar o código da meta    CHAVE PRIMÁRIA (PK)                        —
-PCMETAOSCOMODPARTICIP TIPOPARTCIP  NUMBER(1,0)         Campo para armazenar o tipo de participante    CHAVE PRIMÁRIA (PK)                        —
-PCMETAOSCOMODPARTICIP CODPARTICIP  NUMBER(4,0) Campo para armazenar o código do participante meta.    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMMETA | NUMBER(8,0) | Campo para armazenar o código da meta | CHAVE PRIMÁRIA (PK) | — |
+| TIPOPARTCIP | NUMBER(1,0) | Campo para armazenar o tipo de participante | CHAVE PRIMÁRIA (PK) | — |
+| CODPARTICIP | NUMBER(4,0) | Campo para armazenar o código do participante meta. | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

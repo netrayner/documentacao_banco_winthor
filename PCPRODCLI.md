@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-   Tabela     Coluna Tipo/Tamanho      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPRODCLI     CODCLI  NUMBER(6,0)         CÓD. DO CLIENTE.            OPERACIONAL                        —
-PCPRODCLI    CODPROD  NUMBER(6,0)    CÓD. PRODUTO WINTHOR.            OPERACIONAL                        —
-PCPRODCLI CODPRODCLI VARCHAR2(20) CÓD. PRODUTO DO CLIENTE.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(6,0) | CÓD. DO CLIENTE. | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | CÓD. PRODUTO WINTHOR. | OPERACIONAL | — |
+| CODPRODCLI | VARCHAR2(20) | CÓD. PRODUTO DO CLIENTE. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

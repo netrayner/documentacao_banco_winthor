@@ -2,95 +2,96 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela               Coluna Tipo/Tamanho                               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCOTACOMPRA              NUMLANC  NUMBER(8,0)                                               Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCCOTACOMPRA             NUMLISTA  NUMBER(8,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA              CODPROD  NUMBER(6,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            CODFORNEC  NUMBER(6,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            NUMREGIAO  NUMBER(4,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA              PCOMPRA NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PERIPI NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA             PLIQUIDO NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PERICM  NUMBER(6,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA             PERCDESC NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA                VLIPI NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PERCST NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA              PERCBON NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCFRETE NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERCDESPFIN NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERCDESCFIN NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC1 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC2 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC3 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC4 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA    PERICMSANTECIPADO NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA       PERCOUTRASDESP NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA         VLOUTRASDESP NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA              VLFRETE NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA                 VLST NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA         PERCFRETEFOB NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA    PERCDESPADICIONAL NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLBONIFIC NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA        VLFRETECONHEC NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLDESPFIN NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA      VLDESPADICIONAL NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA     VLICMSANTECIPADO NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA        PERCVLBONIFIC NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLPERCBON NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA              PERCIVA NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERCALIQINT NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERCALIQEXT NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PERPIS  NUMBER(6,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLCREDPIS NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           VLCREDICMS NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERICMFRETE  NUMBER(6,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA      VLCREDICMSFRETE NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA              VLPAUTA NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          CODFUNCLANC  NUMBER(8,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               DTLANC         DATE                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            CODFILIAL  VARCHAR2(2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           MARGEMPREV  NUMBER(6,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           VLSUGVENDA NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLDESCFIN NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PBRUTO NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA             CUSTOLIQ NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          CUSTOLIQFIN NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PRAZO1  NUMBER(4,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PRAZO2  NUMBER(4,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PRAZO3  NUMBER(4,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PRAZO4  NUMBER(4,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA               PRAZO5  NUMBER(4,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA             PRAZOMED  NUMBER(4,0)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           MARGEMZERO NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           PERICMSBON NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLICMSBON NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA             QTPEDIDA NUMBER(16,3)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA PERCCREDICMPRESUMIDO  NUMBER(8,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERCSUFRAMA NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLSUFRAMA NUMBER(18,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA    DTVALIDADECOTACAO         DATE                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA             SITUACAO  VARCHAR2(1)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC5 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC6 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC7 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC8 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            PERCDESC9 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           PERCDESC10 NUMBER(10,2)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           PERCICMRED NUMBER(12,4)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           PERCMEXIVA NUMBER(10,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERCMEXIEPS NUMBER(10,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA          PERCMEXFPGC NUMBER(10,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA             VLMEXIVA NUMBER(10,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLMEXIEPS NUMBER(10,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA            VLMEXFPGC NUMBER(10,6)                                               Sem descrição            OPERACIONAL                        —
-PCCOTACOMPRA           CODPARCELA  NUMBER(6,0)                          Código do Parcelamento.             OPERACIONAL                        —
-PCCOTACOMPRA  PERCIMPPRODUTORURAL NUMBER(12,4) Indica o percentual do imposto do produtor rural.            OPERACIONAL                        —
-PCCOTACOMPRA      VLDESCPRODRURAL NUMBER(18,6)        Indica o valor desconto do produtor rural.            OPERACIONAL                        —
-PCCOTACOMPRA          VLPAUTAICMS NUMBER(18,6)                  Indica o valor de pauta do ICMS.            OPERACIONAL                        —
-PCCOTACOMPRA           PERCSEGURO NUMBER(12,4)                    Indica o percentual de seguro.            OPERACIONAL                        —
-PCCOTACOMPRA             VLSEGURO NUMBER(18,6)                         Indica o valor do seguro.            OPERACIONAL                        —
-PCCOTACOMPRA     PERCDESPDENTRONF NUMBER(12,4)         Indica o percentual outras despesa na NF.            OPERACIONAL                        —
-PCCOTACOMPRA       VLDESPDENTRONF NUMBER(18,6)             Indica o Valor outras despesas na NF.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMLANC | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| NUMLISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PCOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERIPI | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PLIQUIDO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERICM | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCST | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCBON | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCFRETE | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC1 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC2 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC3 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC4 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERICMSANTECIPADO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCOUTRASDESP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCFRETEFOB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESPADICIONAL | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETECONHEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESPFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESPADICIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSANTECIPADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCVLBONIFIC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLPERCBON | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIVA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCALIQINT | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXT | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERPIS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| VLCREDPIS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCREDICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERICMFRETE | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| VLCREDICMSFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPAUTA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTLANC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| MARGEMPREV | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| VLSUGVENDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PBRUTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOLIQ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOLIQFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRAZO1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOMED | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| MARGEMZERO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERICMSBON | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSBON | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTPEDIDA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| PERCCREDICMPRESUMIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCSUFRAMA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTVALIDADECOTACAO | DATE | Sem descrição | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCDESC5 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC6 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC7 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC8 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC9 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC10 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCICMRED | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PERCMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PERCMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| CODPARCELA | NUMBER(6,0) | Código do Parcelamento. | OPERACIONAL | — |
+| PERCIMPPRODUTORURAL | NUMBER(12,4) | Indica o percentual do imposto do produtor rural. | OPERACIONAL | — |
+| VLDESCPRODRURAL | NUMBER(18,6) | Indica o valor desconto do produtor rural. | OPERACIONAL | — |
+| VLPAUTAICMS | NUMBER(18,6) | Indica o valor de pauta do ICMS. | OPERACIONAL | — |
+| PERCSEGURO | NUMBER(12,4) | Indica o percentual de seguro. | OPERACIONAL | — |
+| VLSEGURO | NUMBER(18,6) | Indica o valor do seguro. | OPERACIONAL | — |
+| PERCDESPDENTRONF | NUMBER(12,4) | Indica o percentual outras despesa na NF. | OPERACIONAL | — |
+| VLDESPDENTRONF | NUMBER(18,6) | Indica o Valor outras despesas na NF. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

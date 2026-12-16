@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela    Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLICENCAPERFIL CODPERFIL  NUMBER(6,0)    Código do Perfil    CHAVE PRIMÁRIA (PK)                        —
-PCLICENCAPERFIL DESCRICAO VARCHAR2(60) Descrição do Perfil            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPERFIL | NUMBER(6,0) | Código do Perfil | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(60) | Descrição do Perfil | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela     Coluna Tipo/Tamanho                                            Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPERSONALGPD CODPERSONA  NUMBER(8,0)                                            Identificador único    CHAVE PRIMÁRIA (PK)                        —
-PCPERSONALGPD    PERSONA  NUMBER(8,0) Identificação do persona Ex: (Cliente, Motorista, Colaboardor)            OPERACIONAL                        —
-PCPERSONALGPD  DESCRICAO VARCHAR2(40)                                           Descrição do persona            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPERSONA | NUMBER(8,0) | Identificador único | CHAVE PRIMÁRIA (PK) | — |
+| PERSONA | NUMBER(8,0) | Identificação do persona Ex: (Cliente, Motorista, Colaboardor) | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(40) | Descrição do persona | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

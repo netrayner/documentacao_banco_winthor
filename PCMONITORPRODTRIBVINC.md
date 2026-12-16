@@ -2,16 +2,17 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela                Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMONITORPRODTRIBVINC TIPOTRIBUTACAOENTRADA      CHAR(1)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC             CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC               CODPROD  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC             CODFORNEC  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC      CODTRIBPISCOFINS  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC                   NCM VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC              CODNCMEX VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC              UFORIGEM  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORPRODTRIBVINC             UFDESTINO  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| TIPOTRIBUTACAOENTRADA | CHAR(1) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODTRIBPISCOFINS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NCM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODNCMEX | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| UFORIGEM | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| UFDESTINO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

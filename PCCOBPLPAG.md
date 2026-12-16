@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela     Coluna Tipo/Tamanho          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCOBPLPAG     CODCOB  VARCHAR2(4)           Código de cobrança    CHAVE PRIMÁRIA (PK)                        —
-PCCOBPLPAG   CODPLPAG  NUMBER(4,0) Código do plano de pagamento    CHAVE PRIMÁRIA (PK)                        —
-PCCOBPLPAG DTMXSALTER         DATE                          Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCOB | VARCHAR2(4) | Código de cobrança | CHAVE PRIMÁRIA (PK) | — |
+| CODPLPAG | NUMBER(4,0) | Código do plano de pagamento | CHAVE PRIMÁRIA (PK) | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

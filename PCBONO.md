@@ -2,34 +2,35 @@
 
 ### Estrutura de Colunas e Restrições
 
-Tabela          Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBONO         NUMBONO  NUMBER(8,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCBONO            DATA         DATE                 Sem descrição            OPERACIONAL                        —
-PCBONO          NUMPED NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO      CODVEICULO  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO       CODFORNEC  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO       PESOBRUTO NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO       TIPOMASSA  VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCBONO     PERCINTEIRO  NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO    PERCQUEBRADO  NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO    PERCIMPUREZA  NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO    PERCVERMELHO  NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO     PERCUMIDADE  NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO            TARA NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO       CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCBONO CODFUNCULTALTER  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO          STATUS  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCBONO          NUMCAR  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO         CODOPER  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCBONO            OBS1 VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCBONO            OBS2 VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCBONO         NUMSILO  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO         DTSAIDA         DATE                 Sem descrição            OPERACIONAL                        —
-PCBONO            HORA  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO          MINUTO  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO       PERCRENDA  NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCBONO         CODPROD  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCBONO   CODROTINALANC  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMBONO | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODVEICULO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| TIPOMASSA | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| PERCINTEIRO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCQUEBRADO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCIMPUREZA | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCVERMELHO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCUMIDADE | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| TARA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODOPER | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| OBS1 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| NUMSILO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| HORA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| PERCRENDA | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODROTINALANC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

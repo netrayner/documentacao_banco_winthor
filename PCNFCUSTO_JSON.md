@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela       Coluna Tipo/Tamanho                                                          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCNFCUSTO_JSON         GUID VARCHAR2(37)                              Identificador único do registro da movimentacao            OPERACIONAL                        —
-PCNFCUSTO_JSON         JSON         CLOB JSON contento todos as variaveis, parametros e valores para calculo do custo            OPERACIONAL                        —
-PCNFCUSTO_JSON DETALHAMENTO         CLOB                                    Detalhamento completo do calculo do custo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| GUID | VARCHAR2(37) | Identificador único do registro da movimentacao | OPERACIONAL | — |
+| JSON | CLOB | JSON contento todos as variaveis, parametros e valores para calculo do custo | OPERACIONAL | — |
+| DETALHAMENTO | CLOB | Detalhamento completo do calculo do custo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

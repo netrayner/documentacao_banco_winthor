@@ -2,209 +2,210 @@
 
 ### Estrutura de Colunas e Restrições
 
-Tabela                   Coluna  Tipo/Tamanho                                                                                                                                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLANC                   RECNUM   NUMBER(8,0)                                                                                                                                                           Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCLANC                   DTLANC          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                 CODCONTA  NUMBER(10,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                CODFORNEC   NUMBER(9,0)                                                                                                                                    Descricao coluna CODFORNEC            OPERACIONAL                        —
-PCLANC                HISTORICO VARCHAR2(200)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                  NUMNOTA  NUMBER(10,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   DUPLIC   VARCHAR2(1)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                    VALOR  NUMBER(12,2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   DTVENC          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                    VPAGO  NUMBER(12,2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                  DTPAGTO          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC              LOCALIZACAO VARCHAR2(200)                                                                                                                                  Descricao coluna LOCALIZACAO            OPERACIONAL                        —
-PCLANC               NUMNOTADEV  NUMBER(10,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                 VALORDEV  NUMBER(12,2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                CODFILIAL   VARCHAR2(2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   INDICE   VARCHAR2(1)                                                                                                                                    Indice de risco do título.            OPERACIONAL                        —
-PCLANC                  PRORROG   NUMBER(4,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                NUMCHEQUE  VARCHAR2(20)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC               NUMBORDERO   NUMBER(6,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                 DTBORDER          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             VPAGOBORDERO  NUMBER(14,2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC            NUMSEQBORDERO   NUMBER(6,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC               NUMCHEQUE2   NUMBER(8,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                 NUMBANCO   NUMBER(4,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC              DESCONTOFIN  NUMBER(14,2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   TXPERM  NUMBER(14,2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                 TIPOLANC   VARCHAR2(1)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                DTEMISSAO          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   DTCHEQ          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   NUMVIA   NUMBER(2,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             TIPOPARCEIRO   VARCHAR2(1)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                 NOMEFUNC  VARCHAR2(40)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC               ASSINATURA  VARCHAR2(40)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             DTASSINATURA          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                TIPOPAGTO   VARCHAR2(3)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC            NUMBCODESTDOC   NUMBER(4,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             NUMAGDESTDOC   NUMBER(6,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             NUMCCDESTDOC  NUMBER(12,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             NUMDVDESTDOC   VARCHAR2(2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC              NUMCODBARRA  VARCHAR2(44)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC              NUMTRANSENT  NUMBER(10,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   NUMTAB   NUMBER(8,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC           CODFORNECPRINC   NUMBER(9,0)                                                                                                                               Descricao coluna CODFORNECPRINC            OPERACIONAL                        —
-PCLANC               HISTORICO2 VARCHAR2(200)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                    MOEDA   VARCHAR2(4)                                                                                                                                        Descricao coluna MOEDA            OPERACIONAL                        —
-PCLANC                  DTMOEDA   VARCHAR2(1)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                   VLIRRF   NUMBER(8,2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC              VLSESTSENAT  NUMBER(18,6)                                                                                                                                  Grava o valor do SEST/SENAT.            OPERACIONAL                        —
-PCLANC        NUMTRANSADIANTFOR  NUMBER(10,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             CODFUNCBAIXA   NUMBER(8,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC            NUMAGDESTDOC2   NUMBER(6,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC           NUMVIASFICHACP   NUMBER(4,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                     DVAG   VARCHAR2(2)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             CODFUNCAUTOR   NUMBER(8,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                  DTAUTOR          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC           CODROTINABAIXA   NUMBER(6,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                 NUMTRANS  NUMBER(10,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC           PORTADORCHEQUE  VARCHAR2(40)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC       CODFUNCRECLASSIFIC   NUMBER(8,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC            DTRECLASSIFIC          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC      CODFUNCESTORNOBAIXA   NUMBER(8,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC           DTESTORNOBAIXA          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                DTPRORROG          DATE                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC             CODCOMPRADOR   NUMBER(8,0)                  Comprador do produto. Na rotina de 1301 - Entrada de Mercadoria será pesquisado o código comprador do pedido de compra e gravar nesse campo.            OPERACIONAL                        —
-PCLANC         MOEDAESTRANGEIRA   NUMBER(6,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC                  COTACAO  NUMBER(18,6)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC              RECNUMPRINC   NUMBER(8,0) Armazena em cada lançamento de rateio, o número do primeiro lançamento gerado. Agrupara lançamentos gerados que foram rateados em diversas contas diferentes.            OPERACIONAL                        —
-PCLANC             COTACAOBAIXA  NUMBER(18,6)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC           FROTA_QTLITROS  NUMBER(20,6)                                                                                   Dados de Frota: quantidade de litros que foi abastecido (rotinas 631/749).             OPERACIONAL                        —
-PCLANC           FROTA_CODPRACA   NUMBER(4,0)                                    Dados de Frota: praça que foi feito o abastecimento, conserto, troca de pneu, travessia de balsa, etc. (rotinas 631/749).             OPERACIONAL                        —
-PCLANC             FROTA_NUMCAR   NUMBER(8,0)                                                                           Dados de Frota: carregamento (viagem) em que as despesas foram feitas (rotina 749).            OPERACIONAL                        —
-PCLANC         FROTA_CODVEICULO   NUMBER(4,0)                           Dados de Frota: código do veículo. Necessário para infomar despesas que não são feitas em viagem, como pintura de baú (rotina 749).            OPERACIONAL                        —
-PCLANC           FROTA_COMISSAO  NUMBER(14,2)                                                                                           Dados de Frota: valor da comissão paga ao motorista (rotina 1206).             OPERACIONAL                        —
-PCLANC            NUMTRANSVENDA  NUMBER(10,0)                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCLANC          NUMDIIMPORTACAO  VARCHAR2(40)                                                                                           Campo utilizado para armazenar o número do documento de importação             OPERACIONAL                        —
-PCLANC             ADIANTAMENTO   VARCHAR2(1)                                                     Campo para identificar se o lançamento de contas a pagar é proveniente de um adiantamento - (Rotina 745).            OPERACIONAL                        —
-PCLANC         FROTA_DTABASTECE          DATE                                                                                                             Dados de Frota: data e horário do abastecimento.             OPERACIONAL                        —
-PCLANC         FROTA_KMABASTECE  NUMBER(12,2)                                                                                                              Dados de Frota: quilometragem do abastecimento.             OPERACIONAL                        —
-PCLANC               FROTA_PESO   NUMBER(5,0)                                                                                                                  Dados de Frota: quantidade de peso do frete.            OPERACIONAL                        —
-PCLANC                DTCOTACAO          DATE                                                                                                   Campo para armazenar a data da cotação do pedido de compra.            OPERACIONAL                        —
-PCLANC    VALORMOEDAESTRANGEIRA  NUMBER(18,6)                                                                                              Campo para armazenar o valor do lançamento em moeda estrangeira.            OPERACIONAL                        —
-PCLANC          PERCDESCFINREAL  NUMBER(14,2)                                                                                                                   Indica o percentual de desconto financeiro.            OPERACIONAL                        —
-PCLANC                    PREST   VARCHAR2(2)                                                                                                                                    Ligação com PCPREST.PREST.            OPERACIONAL                        —
-PCLANC            NUMNEGOCIACAO  NUMBER(12,0)                                                                                                                           Numero da negociação de importação.            OPERACIONAL                        —
-PCLANC                NFSERVICO   VARCHAR2(1)                                                                               Campo para indicar se o título gerado é referente a uma nota fiscal de serviço.            OPERACIONAL                        —
-PCLANC           DTPAGADIANTFOR          DATE                                                                                         Data que o lancto. adiant. fornecedor foi pago (conciliado) pela 746.            OPERACIONAL                        —
-PCLANC               DTULTALTER          DATE                                                                                                       Data da última alteração do lançamento pela rotina 750.            OPERACIONAL                        —
-PCLANC          CODFUNCULTALTER   NUMBER(8,0)                                                                                      Código do funcionário da última alteração do lançamento pela rotina 750.            OPERACIONAL                        —
-PCLANC                   DTDESD          DATE                                                                                                           Indica a data de desdobramento dos títulos gerados.            OPERACIONAL                        —
-PCLANC       PAGTONOMEDOCLIENTE   VARCHAR2(1)                                                                                                   Indica se o responsável pela pagamento da GNRE é o cliente.            OPERACIONAL                        —
-PCLANC            DTCOMPETENCIA          DATE                                                                                                                                 Indica a data da competencia.            OPERACIONAL                        —
-PCLANC                   BOLETO   VARCHAR2(1)                                                                                                                                                             .            OPERACIONAL                        —
-PCLANC               CODPROJETO   NUMBER(6,0)                                                                                                Código de Projeto. Cadastrado na 607 e informado na 749 e 631.            OPERACIONAL                        —
-PCLANC                    VLISS  NUMBER(18,6)                                                                                                                        Grava o valor do ISS da NF de serviço.            OPERACIONAL                        —
-PCLANC                   VLINSS  NUMBER(18,6)                                                                                                                       Grava o valor do INSS da NF de serviço.            OPERACIONAL                        —
-PCLANC                   VLCSRF  NUMBER(18,6)                                                                                                                       Grava o valor do CSRF da NF de serviço.            OPERACIONAL                        —
-PCLANC                 FUNCBLOQ  NUMBER(10,0)                                                                                                                          Funcionário que realizou o bloqueio.            OPERACIONAL                        —
-PCLANC                   DTBLOQ          DATE                                                                                                                                             Data do bloqueio.            OPERACIONAL                        —
-PCLANC                  OBSBLOQ VARCHAR2(200)                                                                                                                                       Observação de bloqueio.            OPERACIONAL                        —
-PCLANC                    VLPIS  NUMBER(18,6)                                                                                                                                         Valor do imposto PIS.            OPERACIONAL                        —
-PCLANC                 VLCOFINS  NUMBER(18,6)                                                                                                                                      Valor do imposto COFINS.            OPERACIONAL                        —
-PCLANC        NUMCONTRATOCAMBIO  VARCHAR2(20)                                                                                                                                 Número do contrato de câmbio.            OPERACIONAL                        —
-PCLANC        VLVARIACAOCAMBIAL  NUMBER(18,6)                                                                                                                                    Valor da variação cambial.            OPERACIONAL                        —
-PCLANC                 VLOUTRAS  NUMBER(12,0)                                                                                                                                               Outros valores.            OPERACIONAL                        —
-PCLANC       IDCONTROLEEMBARQUE  VARCHAR2(20)                                                                                                                        Identificação do controle de embarque.            OPERACIONAL                        —
-PCLANC            NUMTRANSENTNF  NUMBER(10,0)                                                                                                                          Número de transação da NF de entrada            OPERACIONAL                        —
-PCLANC              AGENDAMENTO   VARCHAR2(1)                                                                                                   Indica se o lançamento foi enviado para agendamento S ou N.            OPERACIONAL                        —
-PCLANC            DTAGENDAMENTO          DATE                                                                                                                                          Data do agendamento.            OPERACIONAL                        —
-PCLANC             CODROTINACAD  VARCHAR2(40)                                                                                                                          Rotina de cadastro do contas a pagar            OPERACIONAL                        —
-PCLANC             CODROTINAALT  VARCHAR2(40)                                                                                                                         Rotina de alteração do contas a pagar            OPERACIONAL                        —
-PCLANC                FORMAPGTO   VARCHAR2(4)                                                                                                                                            Forma de pagamento            OPERACIONAL                        —
-PCLANC            VRECEITABRUTA  NUMBER(18,2)                                                                                                              Valor da Receita bruta utilizado no darf simples            OPERACIONAL                        —
-PCLANC         PERCRECEITABRUTA   NUMBER(4,2)                                                                                                         Percentual da receita bruta utilizado no darf simples            OPERACIONAL                        —
-PCLANC               CODRECEITA   NUMBER(4,0)                                                                                                                Código da Receita para Lançamentos de Tributos            OPERACIONAL                        —
-PCLANC          NUMPARCELAMENTO   NUMBER(6,0)                                                                                                                                  Número chave do parcelamento            OPERACIONAL                        —
-PCLANC       NUMSEQPARCELAMENTO  NUMBER(10,0)                                                                                                    Número sequencial de parcelamento utilizado para ordenação            OPERACIONAL                        —
-PCLANC                  PARCELA   VARCHAR2(6)                                                                                                                                           Número de prestação            OPERACIONAL                        —
-PCLANC                 DTCANCEL          DATE                                                                                                            Data cancelamento contas a pagar de entrada de NF.            OPERACIONAL                        —
-PCLANC              DTIMPRESSAO          DATE                                                                                                                           Data de impressão do Cheque/Boleto.            OPERACIONAL                        —
-PCLANC               FORNECEDOR  VARCHAR2(60)                                                                                                                                       Parceiro do lançamento.            OPERACIONAL                        —
-PCLANC         VLRPARIDADEMOEDA  NUMBER(14,2)                                                                                                                                   Valor da Paridade da Moeda.            OPERACIONAL                        —
-PCLANC            MOEDAPARIDADE   NUMBER(6,0)                                                                                                                                            Moeda da Paridade.            OPERACIONAL                        —
-PCLANC NUMSEQCONTRATOEMPRESTIMO  NUMBER(10,0)                                                                                                                                Número sequencial do contrato.            OPERACIONAL                        —
-PCLANC          CODLANCAMENTORM  VARCHAR2(30)                                                                                                                                       Código de lançamento RM            OPERACIONAL                        —
-PCLANC              RECNUMBAIXA   NUMBER(8,0)                                                                                                                      RecNum do lançamento principal da baixa.            OPERACIONAL                        —
-PCLANC          TIPOAUTORIZACAO   VARCHAR2(2)                                                                                                                  Tipo de autorização do pagamento do borderô.            OPERACIONAL                        —
-PCLANC VLRUTILIZADOADIANTFORNEC  NUMBER(12,2)                                                                                                     Valor que já foi utilizado pelo adiantamento a Fornecedor            OPERACIONAL                        —
-PCLANC         NUMBANCOCONTRATO  NUMBER(10,0)                                                                                                                         Número do banco do contrato de cambio            OPERACIONAL                        —
-PCLANC      LACREDIGCONECSOCIAL  NUMBER(11,0)                                                                                                                        Lacre + Digito de Conectividade Social            OPERACIONAL                        —
-PCLANC               OBSRETORNO VARCHAR2(200)                                                                                                               Observação do processamento do arquivo retorno.            OPERACIONAL                        —
-PCLANC                VLDESPFIN  NUMBER(18,6)                                                                                                                                  Valor Desp. financ. (Vendor)            OPERACIONAL                        —
-PCLANC            VLINSSTOMADOR  NUMBER(18,6)                                                                                                                  Grava o valor do INSS do tomador de serviço.            OPERACIONAL                        —
-PCLANC          DTPROCESSAMENTO          DATE                                                                                                                     Data de processamento do arquivo retorno.            OPERACIONAL                        —
-PCLANC                DTREMESSA          DATE                                                                                                                      Data de geração da remessa de pagamento.            OPERACIONAL                        —
-PCLANC        CODSERVICOSPEDEFD   NUMBER(8,0)                                                                                                                           Código do serviço da NF de serviço.            OPERACIONAL                        —
-PCLANC                    SERIE   VARCHAR2(5)                                                                                                                                                         Serie            OPERACIONAL                        —
-PCLANC                 CHAPA_RM  VARCHAR2(16)                                                                                                                                  Chapa de identificação da RM            OPERACIONAL                        —
-PCLANC                     GNRE   VARCHAR2(1)                                                                                                                     Informar se o titulo foi gerado pela GNRE            OPERACIONAL                        —
-PCLANC        IDENTIFICADORFGTS  VARCHAR2(16)                                                                                                                                         Identificador do FGTS            OPERACIONAL                        —
-PCLANC       CODROTINAVERSAOCAD VARCHAR2(100)                                                                                                                         Código e versão da rotina de cadastro            OPERACIONAL                        —
-PCLANC       CODROTINAVERSAOALT VARCHAR2(100)                                                                                                                        Código e versão da rotina de alteração            OPERACIONAL                        —
-PCLANC     CODROTINAVERSAOBAIXA VARCHAR2(100)                                                                                                                            Código e versão da rotina de baixa            OPERACIONAL                        —
-PCLANC      CODROTINAVERSAODESD VARCHAR2(100)                                                                                                                    Código e versão da rotina de desdobramento            OPERACIONAL                        —
-PCLANC             DTVENCORIGEM          DATE                                                                                                                                     Data de vencimento origem            OPERACIONAL                        —
-PCLANC              TIPOSERVICO   VARCHAR2(2)                                                              Tipo de Serviço (20 - Pag. Fornecedor, 30 - Pag. Salários, 22 - Pag. Tributos, 99 - Outros Pag.)            OPERACIONAL                        —
-PCLANC             DTENVIOFLUIG          DATE                                                                                                            Campo indicador de envio de documento para o Fluig            OPERACIONAL                        —
-PCLANC      NUMSOLICITACAOFLUIG  NUMBER(10,0)                                                      Campo com numero de solicitacao gerado pelo Fluig para indicacao de recebimento do documento pelo mesmo.            OPERACIONAL                        —
-PCLANC           QTDENVIOSFLUIG   NUMBER(4,0)                                                                                               Campo com a quantidade de vezes de envio do documento ao Fluig.            OPERACIONAL                        —
-PCLANC       OPCAOPAGAMENTOIPVA   NUMBER(1,0)                                                                                                                  Campo referente a opção de pagamento de IPVA            OPERACIONAL                        —
-PCLANC              CODCOBSEFAZ   VARCHAR2(4)                                                                                                                                   Código de cobrança da SEFAZ            OPERACIONAL                        —
-PCLANC           BANDEIRACARTAO   NUMBER(3,0)                                                                                                                       Bandeira do Cartão de Credito ou Debito            OPERACIONAL                        —
-PCLANC        CNPJCREDENCCARTAO  VARCHAR2(18)                                                                                                                               CNPJ da Credenciadora do Cartão            OPERACIONAL                        —
-PCLANC       RAZAOCREDENCCARTAO  VARCHAR2(60)                                                                                                                       Razão Social da Credenciadora do Cartão            OPERACIONAL                        —
-PCLANC                   NSUTEF  VARCHAR2(15)                                                                                                                               Número de autorização do Cartão            OPERACIONAL                        —
-PCLANC        CODFUNCAUTSUPLORC   NUMBER(8,0)                                                                                                     CODIGO FUNCIONARIO AUTORIZACAO SUPLEMENTACAO ORCAMENTARIA            OPERACIONAL                        —
-PCLANC           DATAAUTSUPLORC          DATE                                                                                                                   DATA AUTORIZACAO SUPLEMENTACAO ORCAMENTARIA            OPERACIONAL                        —
-PCLANC            CODMOEDABAIXA   VARCHAR2(4)                                                                                                             Código da moeda de baixa de movimentação bancária            OPERACIONAL                        —
-PCLANC        DTREJEICAOSUPLORC          DATE                                                                                                                Data da rejeição da suplementação orçamentária            OPERACIONAL                        —
-PCLANC   CODFUNCREJEICAOSUPLORC   NUMBER(8,0)                                                                                                        Funcionário que rejeitou a suplementqação orçamentária            OPERACIONAL                        —
-PCLANC HISTORICOREJEICAOSUPLORC VARCHAR2(200)                                                                                                           Histórico da rejeição da suplementação orçamentária            OPERACIONAL                        —
-PCLANC                 DTAUTOR2          DATE                                                                                                                                   Data da segunda autorização            OPERACIONAL                        —
-PCLANC            CODFUNCAUTOR2   NUMBER(8,0)                                                                                                                Código do segundo funcionário que atutorização            OPERACIONAL                        —
-PCLANC   DATACONSOLIDACAOPREFAT          DATE                                                                                                                             Data consolidação Pré-Faturamento            OPERACIONAL                        —
-PCLANC      UTILIZOURATEIOCONTA   VARCHAR2(1)                                                                                                                Definte se o lançamento usou o rateio de conta            OPERACIONAL                        —
-PCLANC       PRCRATEIOUTILIZADO  NUMBER(18,6)                                                                                                     Percentual do rateio que foi utilizado da conta gerencial            OPERACIONAL                        —
-PCLANC                 DTAUTOR1          DATE                                                                                                                                  Data da primeira autorização            OPERACIONAL                        —
-PCLANC            CODFUNCAUTOR1   NUMBER(8,0)                                                                                                               Código do primeiro funcionário que atutorização            OPERACIONAL                        —
-PCLANC             AUTENTICACAO  VARCHAR2(64)                                                                                                                              Autenticação bancária Segmento Z            OPERACIONAL                        —
-PCLANC        NUMPRESTACAOCONTA  NUMBER(10,0)                                                                                                                     Número da prestação de contas da rot. 782            OPERACIONAL                        —
-PCLANC          NUMADIANTAMENTO  NUMBER(10,0)                                                                                                                            Número do adiantamento da rot. 782            OPERACIONAL                        —
-PCLANC           DTCOTACAOBAIXA          DATE                                                                                         Data de cotação na quitação do título negociado em moeda estrangeira.            OPERACIONAL                        —
-PCLANC       CODSERVICOSPEDIRPF  NUMBER(10,0)                                                                                                              Código do serviço de rendimento de pessoa física            OPERACIONAL                        —
-PCLANC       CODSERVICOSPEDIRPJ  NUMBER(10,0)                                                                                                            Código do serviço de rendimento de pessoa jurídica            OPERACIONAL                        —
-PCLANC         REINFEVENTOR4040   VARCHAR2(1)                                                                                                        Definir se o lançamento se refere ao REINF Evento 4040            OPERACIONAL                        —
-PCLANC        CODSERVICOSPEDBNI  NUMBER(10,0)                                                                                              Código do serviço de rendimento de beneficiário não identificado            OPERACIONAL                        —
-PCLANC    DTCOMPETENCIAIRRETIDO          DATE                                                                                                             Informar o mês competência do IRRF para EFD-REINF            OPERACIONAL                        —
-PCLANC                 CHAVEPIX VARCHAR2(100)                                                                                                                                  Chave pix para transferência            OPERACIONAL                        —
-PCLANC             TIPOCHAVEPIX  VARCHAR2(20)                                                                                                                                Descrição do tipo da chave pix            OPERACIONAL                        —
-PCLANC          CODTIPOCHAVEPIX   VARCHAR2(2)                                                                                                                                   Código do tipo da chave pix            OPERACIONAL                        —
-PCLANC                QRCODEPIX VARCHAR2(500)                                                                                                                                Qr-code para pagamento com pix            OPERACIONAL                        —
-PCLANC                 VLBASEIR  NUMBER(18,6)                                                                                                                                                 Valor Base IR            OPERACIONAL                        —
-PCLANC                VLBASEPCC  NUMBER(18,6)                                                                                                                                    Valor Base PIS COFINS CSRF            OPERACIONAL                        —
-PCLANC                 RESCISAO   VARCHAR2(1)                                                                              Campo utilizado para informar se é contas a pagar de rescisão de contrato de RCA            OPERACIONAL                        —
-PCLANC           CODAGRUPAMENTO  NUMBER(10,0)                                                                                                            Código do agrupamento - Vínculo com PCLANCAGRUPADO            OPERACIONAL                        —
-PCLANC            DTAGRUPAMENTO          DATE                                                                                                                                           Data de agrupamento            OPERACIONAL                        —
-PCLANC      DTCANCELAGRUPAMENTO          DATE                                                                                                                           Data do cancelamento do agrupamento            OPERACIONAL                        —
-PCLANC       CODFUNCAGRUPAMENTO   NUMBER(8,0)                                                                                                                       Código funcionário que agrupou o título            OPERACIONAL                        —
-PCLANC CODFUNCCANCELAGRUPAMENTO   NUMBER(8,0)                                                                                                              Código do funcionário que cancelou o agrupamento            OPERACIONAL                        —
-PCLANC                 AGRUPADO   VARCHAR2(1)                                                                                                                                               Título agrupado            OPERACIONAL                        —
-PCLANC              PROVPARCEMP   VARCHAR2(1)                                                                                                     Parcelamento proveniente de empréstimo de contrato FINIMP            OPERACIONAL                        —
-PCLANC             LANCEXCLUIDO   VARCHAR2(1)                                           Campo utilizado pelo módulo contábil para identificar lançamentos que foram desdobrados e cancelados posteriormente            OPERACIONAL                        —
-PCLANC               LOGENVIOCP VARCHAR2(200)                                                                                                                                LOG DE ENVIO DE CONTAS A PAGAR            OPERACIONAL                        —
-PCLANC                DTENVIOCP          DATE                                                                                                                               Data de envio do contas a pagar            OPERACIONAL                        —
-PCLANC            STATUSENVIOCP  VARCHAR2(30)                                                                                                                             Status do envio de contas a pagar            OPERACIONAL                        —
-PCLANC             LOGRETORNOCP VARCHAR2(200)                                                                                                                              Log de retorno de contas a pagar            OPERACIONAL                        —
-PCLANC          STATUSRETORNOCP  VARCHAR2(30)                                                                                                                           Status do retorno do contas a pagar            OPERACIONAL                        —
-PCLANC              DTRETORNOCP          DATE                                                                                                                             Data de retorno do contas a pagar            OPERACIONAL                        —
-PCLANC              JSONENVIOCP          CLOB                                                                                                                               Json de envio do contas a pagar            OPERACIONAL                        —
-PCLANC            JSONRETORNOCP          CLOB                                                                                                                             Json de retorno do contas a pagar            OPERACIONAL                        —
-PCLANC    MOTIVONAOEFETIVACAOCP VARCHAR2(200)                                                                                          Descrição do motivo da não efetivação de pagamento do contas a pagar            OPERACIONAL                        —
-PCLANC           DTGERACAOTXTCP          DATE                                                                                                          Data de geração do arquivo remessa do contas a pagar            OPERACIONAL                        —
-PCLANC           NUMNOTASERVICO  VARCHAR2(60)                                                                                                                                     Número de Nota de Serviço            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| RECNUM | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DTLANC | DATE | Sem descrição | OPERACIONAL | — |
+| CODCONTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(9,0) | Descricao coluna CODFORNEC | OPERACIONAL | — |
+| HISTORICO | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DUPLIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| VPAGO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTPAGTO | DATE | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(200) | Descricao coluna LOCALIZACAO | OPERACIONAL | — |
+| NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VALORDEV | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| INDICE | VARCHAR2(1) | Indice de risco do título. | OPERACIONAL | — |
+| PRORROG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTBORDER | DATE | Sem descrição | OPERACIONAL | — |
+| VPAGOBORDERO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NUMSEQBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE2 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DESCONTOFIN | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TXPERM | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TIPOLANC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| DTCHEQ | DATE | Sem descrição | OPERACIONAL | — |
+| NUMVIA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPARCEIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NOMEFUNC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DTASSINATURA | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOPAGTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| NUMBCODESTDOC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGDESTDOC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCDESTDOC | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| NUMDVDESTDOC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMCODBARRA | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNECPRINC | NUMBER(9,0) | Descricao coluna CODFORNECPRINC | OPERACIONAL | — |
+| HISTORICO2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| MOEDA | VARCHAR2(4) | Descricao coluna MOEDA | OPERACIONAL | — |
+| DTMOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLIRRF | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| VLSESTSENAT | NUMBER(18,6) | Grava o valor do SEST/SENAT. | OPERACIONAL | — |
+| NUMTRANSADIANTFOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGDESTDOC2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASFICHACP | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DVAG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCAUTOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTAUTOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODROTINABAIXA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PORTADORCHEQUE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODFUNCRECLASSIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTRECLASSIFIC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCESTORNOBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTESTORNOBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| DTPRORROG | DATE | Sem descrição | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Comprador do produto. Na rotina de 1301 - Entrada de Mercadoria será pesquisado o código comprador do pedido de compra e gravar nesse campo. | OPERACIONAL | — |
+| MOEDAESTRANGEIRA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| COTACAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| RECNUMPRINC | NUMBER(8,0) | Armazena em cada lançamento de rateio, o número do primeiro lançamento gerado. Agrupara lançamentos gerados que foram rateados em diversas contas diferentes. | OPERACIONAL | — |
+| COTACAOBAIXA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| FROTA_QTLITROS | NUMBER(20,6) | Dados de Frota: quantidade de litros que foi abastecido (rotinas 631/749). | OPERACIONAL | — |
+| FROTA_CODPRACA | NUMBER(4,0) | Dados de Frota: praça que foi feito o abastecimento, conserto, troca de pneu, travessia de balsa, etc. (rotinas 631/749). | OPERACIONAL | — |
+| FROTA_NUMCAR | NUMBER(8,0) | Dados de Frota: carregamento (viagem) em que as despesas foram feitas (rotina 749). | OPERACIONAL | — |
+| FROTA_CODVEICULO | NUMBER(4,0) | Dados de Frota: código do veículo. Necessário para infomar despesas que não são feitas em viagem, como pintura de baú (rotina 749). | OPERACIONAL | — |
+| FROTA_COMISSAO | NUMBER(14,2) | Dados de Frota: valor da comissão paga ao motorista (rotina 1206). | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIIMPORTACAO | VARCHAR2(40) | Campo utilizado para armazenar o número do documento de importação | OPERACIONAL | — |
+| ADIANTAMENTO | VARCHAR2(1) | Campo para identificar se o lançamento de contas a pagar é proveniente de um adiantamento - (Rotina 745). | OPERACIONAL | — |
+| FROTA_DTABASTECE | DATE | Dados de Frota: data e horário do abastecimento. | OPERACIONAL | — |
+| FROTA_KMABASTECE | NUMBER(12,2) | Dados de Frota: quilometragem do abastecimento. | OPERACIONAL | — |
+| FROTA_PESO | NUMBER(5,0) | Dados de Frota: quantidade de peso do frete. | OPERACIONAL | — |
+| DTCOTACAO | DATE | Campo para armazenar a data da cotação do pedido de compra. | OPERACIONAL | — |
+| VALORMOEDAESTRANGEIRA | NUMBER(18,6) | Campo para armazenar o valor do lançamento em moeda estrangeira. | OPERACIONAL | — |
+| PERCDESCFINREAL | NUMBER(14,2) | Indica o percentual de desconto financeiro. | OPERACIONAL | — |
+| PREST | VARCHAR2(2) | Ligação com PCPREST.PREST. | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Numero da negociação de importação. | OPERACIONAL | — |
+| NFSERVICO | VARCHAR2(1) | Campo para indicar se o título gerado é referente a uma nota fiscal de serviço. | OPERACIONAL | — |
+| DTPAGADIANTFOR | DATE | Data que o lancto. adiant. fornecedor foi pago (conciliado) pela 746. | OPERACIONAL | — |
+| DTULTALTER | DATE | Data da última alteração do lançamento pela rotina 750. | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Código do funcionário da última alteração do lançamento pela rotina 750. | OPERACIONAL | — |
+| DTDESD | DATE | Indica a data de desdobramento dos títulos gerados. | OPERACIONAL | — |
+| PAGTONOMEDOCLIENTE | VARCHAR2(1) | Indica se o responsável pela pagamento da GNRE é o cliente. | OPERACIONAL | — |
+| DTCOMPETENCIA | DATE | Indica a data da competencia. | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | . | OPERACIONAL | — |
+| CODPROJETO | NUMBER(6,0) | Código de Projeto. Cadastrado na 607 e informado na 749 e 631. | OPERACIONAL | — |
+| VLISS | NUMBER(18,6) | Grava o valor do ISS da NF de serviço. | OPERACIONAL | — |
+| VLINSS | NUMBER(18,6) | Grava o valor do INSS da NF de serviço. | OPERACIONAL | — |
+| VLCSRF | NUMBER(18,6) | Grava o valor do CSRF da NF de serviço. | OPERACIONAL | — |
+| FUNCBLOQ | NUMBER(10,0) | Funcionário que realizou o bloqueio. | OPERACIONAL | — |
+| DTBLOQ | DATE | Data do bloqueio. | OPERACIONAL | — |
+| OBSBLOQ | VARCHAR2(200) | Observação de bloqueio. | OPERACIONAL | — |
+| VLPIS | NUMBER(18,6) | Valor do imposto PIS. | OPERACIONAL | — |
+| VLCOFINS | NUMBER(18,6) | Valor do imposto COFINS. | OPERACIONAL | — |
+| NUMCONTRATOCAMBIO | VARCHAR2(20) | Número do contrato de câmbio. | OPERACIONAL | — |
+| VLVARIACAOCAMBIAL | NUMBER(18,6) | Valor da variação cambial. | OPERACIONAL | — |
+| VLOUTRAS | NUMBER(12,0) | Outros valores. | OPERACIONAL | — |
+| IDCONTROLEEMBARQUE | VARCHAR2(20) | Identificação do controle de embarque. | OPERACIONAL | — |
+| NUMTRANSENTNF | NUMBER(10,0) | Número de transação da NF de entrada | OPERACIONAL | — |
+| AGENDAMENTO | VARCHAR2(1) | Indica se o lançamento foi enviado para agendamento S ou N. | OPERACIONAL | — |
+| DTAGENDAMENTO | DATE | Data do agendamento. | OPERACIONAL | — |
+| CODROTINACAD | VARCHAR2(40) | Rotina de cadastro do contas a pagar | OPERACIONAL | — |
+| CODROTINAALT | VARCHAR2(40) | Rotina de alteração do contas a pagar | OPERACIONAL | — |
+| FORMAPGTO | VARCHAR2(4) | Forma de pagamento | OPERACIONAL | — |
+| VRECEITABRUTA | NUMBER(18,2) | Valor da Receita bruta utilizado no darf simples | OPERACIONAL | — |
+| PERCRECEITABRUTA | NUMBER(4,2) | Percentual da receita bruta utilizado no darf simples | OPERACIONAL | — |
+| CODRECEITA | NUMBER(4,0) | Código da Receita para Lançamentos de Tributos | OPERACIONAL | — |
+| NUMPARCELAMENTO | NUMBER(6,0) | Número chave do parcelamento | OPERACIONAL | — |
+| NUMSEQPARCELAMENTO | NUMBER(10,0) | Número sequencial de parcelamento utilizado para ordenação | OPERACIONAL | — |
+| PARCELA | VARCHAR2(6) | Número de prestação | OPERACIONAL | — |
+| DTCANCEL | DATE | Data cancelamento contas a pagar de entrada de NF. | OPERACIONAL | — |
+| DTIMPRESSAO | DATE | Data de impressão do Cheque/Boleto. | OPERACIONAL | — |
+| FORNECEDOR | VARCHAR2(60) | Parceiro do lançamento. | OPERACIONAL | — |
+| VLRPARIDADEMOEDA | NUMBER(14,2) | Valor da Paridade da Moeda. | OPERACIONAL | — |
+| MOEDAPARIDADE | NUMBER(6,0) | Moeda da Paridade. | OPERACIONAL | — |
+| NUMSEQCONTRATOEMPRESTIMO | NUMBER(10,0) | Número sequencial do contrato. | OPERACIONAL | — |
+| CODLANCAMENTORM | VARCHAR2(30) | Código de lançamento RM | OPERACIONAL | — |
+| RECNUMBAIXA | NUMBER(8,0) | RecNum do lançamento principal da baixa. | OPERACIONAL | — |
+| TIPOAUTORIZACAO | VARCHAR2(2) | Tipo de autorização do pagamento do borderô. | OPERACIONAL | — |
+| VLRUTILIZADOADIANTFORNEC | NUMBER(12,2) | Valor que já foi utilizado pelo adiantamento a Fornecedor | OPERACIONAL | — |
+| NUMBANCOCONTRATO | NUMBER(10,0) | Número do banco do contrato de cambio | OPERACIONAL | — |
+| LACREDIGCONECSOCIAL | NUMBER(11,0) | Lacre + Digito de Conectividade Social | OPERACIONAL | — |
+| OBSRETORNO | VARCHAR2(200) | Observação do processamento do arquivo retorno. | OPERACIONAL | — |
+| VLDESPFIN | NUMBER(18,6) | Valor Desp. financ. (Vendor) | OPERACIONAL | — |
+| VLINSSTOMADOR | NUMBER(18,6) | Grava o valor do INSS do tomador de serviço. | OPERACIONAL | — |
+| DTPROCESSAMENTO | DATE | Data de processamento do arquivo retorno. | OPERACIONAL | — |
+| DTREMESSA | DATE | Data de geração da remessa de pagamento. | OPERACIONAL | — |
+| CODSERVICOSPEDEFD | NUMBER(8,0) | Código do serviço da NF de serviço. | OPERACIONAL | — |
+| SERIE | VARCHAR2(5) | Serie | OPERACIONAL | — |
+| CHAPA_RM | VARCHAR2(16) | Chapa de identificação da RM | OPERACIONAL | — |
+| GNRE | VARCHAR2(1) | Informar se o titulo foi gerado pela GNRE | OPERACIONAL | — |
+| IDENTIFICADORFGTS | VARCHAR2(16) | Identificador do FGTS | OPERACIONAL | — |
+| CODROTINAVERSAOCAD | VARCHAR2(100) | Código e versão da rotina de cadastro | OPERACIONAL | — |
+| CODROTINAVERSAOALT | VARCHAR2(100) | Código e versão da rotina de alteração | OPERACIONAL | — |
+| CODROTINAVERSAOBAIXA | VARCHAR2(100) | Código e versão da rotina de baixa | OPERACIONAL | — |
+| CODROTINAVERSAODESD | VARCHAR2(100) | Código e versão da rotina de desdobramento | OPERACIONAL | — |
+| DTVENCORIGEM | DATE | Data de vencimento origem | OPERACIONAL | — |
+| TIPOSERVICO | VARCHAR2(2) | Tipo de Serviço (20 - Pag. Fornecedor, 30 - Pag. Salários, 22 - Pag. Tributos, 99 - Outros Pag.) | OPERACIONAL | — |
+| DTENVIOFLUIG | DATE | Campo indicador de envio de documento para o Fluig | OPERACIONAL | — |
+| NUMSOLICITACAOFLUIG | NUMBER(10,0) | Campo com numero de solicitacao gerado pelo Fluig para indicacao de recebimento do documento pelo mesmo. | OPERACIONAL | — |
+| QTDENVIOSFLUIG | NUMBER(4,0) | Campo com a quantidade de vezes de envio do documento ao Fluig. | OPERACIONAL | — |
+| OPCAOPAGAMENTOIPVA | NUMBER(1,0) | Campo referente a opção de pagamento de IPVA | OPERACIONAL | — |
+| CODCOBSEFAZ | VARCHAR2(4) | Código de cobrança da SEFAZ | OPERACIONAL | — |
+| BANDEIRACARTAO | NUMBER(3,0) | Bandeira do Cartão de Credito ou Debito | OPERACIONAL | — |
+| CNPJCREDENCCARTAO | VARCHAR2(18) | CNPJ da Credenciadora do Cartão | OPERACIONAL | — |
+| RAZAOCREDENCCARTAO | VARCHAR2(60) | Razão Social da Credenciadora do Cartão | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(15) | Número de autorização do Cartão | OPERACIONAL | — |
+| CODFUNCAUTSUPLORC | NUMBER(8,0) | CODIGO FUNCIONARIO AUTORIZACAO SUPLEMENTACAO ORCAMENTARIA | OPERACIONAL | — |
+| DATAAUTSUPLORC | DATE | DATA AUTORIZACAO SUPLEMENTACAO ORCAMENTARIA | OPERACIONAL | — |
+| CODMOEDABAIXA | VARCHAR2(4) | Código da moeda de baixa de movimentação bancária | OPERACIONAL | — |
+| DTREJEICAOSUPLORC | DATE | Data da rejeição da suplementação orçamentária | OPERACIONAL | — |
+| CODFUNCREJEICAOSUPLORC | NUMBER(8,0) | Funcionário que rejeitou a suplementqação orçamentária | OPERACIONAL | — |
+| HISTORICOREJEICAOSUPLORC | VARCHAR2(200) | Histórico da rejeição da suplementação orçamentária | OPERACIONAL | — |
+| DTAUTOR2 | DATE | Data da segunda autorização | OPERACIONAL | — |
+| CODFUNCAUTOR2 | NUMBER(8,0) | Código do segundo funcionário que atutorização | OPERACIONAL | — |
+| DATACONSOLIDACAOPREFAT | DATE | Data consolidação Pré-Faturamento | OPERACIONAL | — |
+| UTILIZOURATEIOCONTA | VARCHAR2(1) | Definte se o lançamento usou o rateio de conta | OPERACIONAL | — |
+| PRCRATEIOUTILIZADO | NUMBER(18,6) | Percentual do rateio que foi utilizado da conta gerencial | OPERACIONAL | — |
+| DTAUTOR1 | DATE | Data da primeira autorização | OPERACIONAL | — |
+| CODFUNCAUTOR1 | NUMBER(8,0) | Código do primeiro funcionário que atutorização | OPERACIONAL | — |
+| AUTENTICACAO | VARCHAR2(64) | Autenticação bancária Segmento Z | OPERACIONAL | — |
+| NUMPRESTACAOCONTA | NUMBER(10,0) | Número da prestação de contas da rot. 782 | OPERACIONAL | — |
+| NUMADIANTAMENTO | NUMBER(10,0) | Número do adiantamento da rot. 782 | OPERACIONAL | — |
+| DTCOTACAOBAIXA | DATE | Data de cotação na quitação do título negociado em moeda estrangeira. | OPERACIONAL | — |
+| CODSERVICOSPEDIRPF | NUMBER(10,0) | Código do serviço de rendimento de pessoa física | OPERACIONAL | — |
+| CODSERVICOSPEDIRPJ | NUMBER(10,0) | Código do serviço de rendimento de pessoa jurídica | OPERACIONAL | — |
+| REINFEVENTOR4040 | VARCHAR2(1) | Definir se o lançamento se refere ao REINF Evento 4040 | OPERACIONAL | — |
+| CODSERVICOSPEDBNI | NUMBER(10,0) | Código do serviço de rendimento de beneficiário não identificado | OPERACIONAL | — |
+| DTCOMPETENCIAIRRETIDO | DATE | Informar o mês competência do IRRF para EFD-REINF | OPERACIONAL | — |
+| CHAVEPIX | VARCHAR2(100) | Chave pix para transferência | OPERACIONAL | — |
+| TIPOCHAVEPIX | VARCHAR2(20) | Descrição do tipo da chave pix | OPERACIONAL | — |
+| CODTIPOCHAVEPIX | VARCHAR2(2) | Código do tipo da chave pix | OPERACIONAL | — |
+| QRCODEPIX | VARCHAR2(500) | Qr-code para pagamento com pix | OPERACIONAL | — |
+| VLBASEIR | NUMBER(18,6) | Valor Base IR | OPERACIONAL | — |
+| VLBASEPCC | NUMBER(18,6) | Valor Base PIS COFINS CSRF | OPERACIONAL | — |
+| RESCISAO | VARCHAR2(1) | Campo utilizado para informar se é contas a pagar de rescisão de contrato de RCA | OPERACIONAL | — |
+| CODAGRUPAMENTO | NUMBER(10,0) | Código do agrupamento - Vínculo com PCLANCAGRUPADO | OPERACIONAL | — |
+| DTAGRUPAMENTO | DATE | Data de agrupamento | OPERACIONAL | — |
+| DTCANCELAGRUPAMENTO | DATE | Data do cancelamento do agrupamento | OPERACIONAL | — |
+| CODFUNCAGRUPAMENTO | NUMBER(8,0) | Código funcionário que agrupou o título | OPERACIONAL | — |
+| CODFUNCCANCELAGRUPAMENTO | NUMBER(8,0) | Código do funcionário que cancelou o agrupamento | OPERACIONAL | — |
+| AGRUPADO | VARCHAR2(1) | Título agrupado | OPERACIONAL | — |
+| PROVPARCEMP | VARCHAR2(1) | Parcelamento proveniente de empréstimo de contrato FINIMP | OPERACIONAL | — |
+| LANCEXCLUIDO | VARCHAR2(1) | Campo utilizado pelo módulo contábil para identificar lançamentos que foram desdobrados e cancelados posteriormente | OPERACIONAL | — |
+| LOGENVIOCP | VARCHAR2(200) | LOG DE ENVIO DE CONTAS A PAGAR | OPERACIONAL | — |
+| DTENVIOCP | DATE | Data de envio do contas a pagar | OPERACIONAL | — |
+| STATUSENVIOCP | VARCHAR2(30) | Status do envio de contas a pagar | OPERACIONAL | — |
+| LOGRETORNOCP | VARCHAR2(200) | Log de retorno de contas a pagar | OPERACIONAL | — |
+| STATUSRETORNOCP | VARCHAR2(30) | Status do retorno do contas a pagar | OPERACIONAL | — |
+| DTRETORNOCP | DATE | Data de retorno do contas a pagar | OPERACIONAL | — |
+| JSONENVIOCP | CLOB | Json de envio do contas a pagar | OPERACIONAL | — |
+| JSONRETORNOCP | CLOB | Json de retorno do contas a pagar | OPERACIONAL | — |
+| MOTIVONAOEFETIVACAOCP | VARCHAR2(200) | Descrição do motivo da não efetivação de pagamento do contas a pagar | OPERACIONAL | — |
+| DTGERACAOTXTCP | DATE | Data de geração do arquivo remessa do contas a pagar | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Número de Nota de Serviço | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

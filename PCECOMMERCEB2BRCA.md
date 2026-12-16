@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela         Coluna Tipo/Tamanho            Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCECOMMERCEB2BRCA        CODUSUR  NUMBER(4,0)              Código do usuário    CHAVE PRIMÁRIA (PK)                        —
-PCECOMMERCEB2BRCA TIPOINTEGRACAO  NUMBER(4,0)   Código do tipo de integração    CHAVE PRIMÁRIA (PK)                        —
-PCECOMMERCEB2BRCA      CODFILIAL  VARCHAR2(2)               Código da filial    CHAVE PRIMÁRIA (PK)                        —
-PCECOMMERCEB2BRCA      MATRICULA NUMBER(10,0) Código da matricula do usuário            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODUSUR | NUMBER(4,0) | Código do usuário | CHAVE PRIMÁRIA (PK) | — |
+| TIPOINTEGRACAO | NUMBER(4,0) | Código do tipo de integração | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | — |
+| MATRICULA | NUMBER(10,0) | Código da matricula do usuário | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,19 +2,20 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela                Coluna Tipo/Tamanho                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCSPEDECFM310                    ID  NUMBER(8,0)          Identificador único do registro (PK)    CHAVE PRIMÁRIA (PK)                        —
-PCSPEDECFM310          IDLANCAMENTO       NUMBER              ID da tabela PCSPEDECFLANCAMENTO CHAVE ESTRANGEIRA (FK)        PCSPEDECFLANCAMENTO
-PCSPEDECFM310         CODPLANOCONTA  NUMBER(5,0)                     Código do plano de contas CHAVE ESTRANGEIRA (FK)                 PCMODELOPC
-PCSPEDECFM310        CODREDUZIDO_PC VARCHAR2(12)                   Código da conta relacionada CHAVE ESTRANGEIRA (FK)                 PCMODELOPC
-PCSPEDECFM310            SALDOFINAL NUMBER(22,4)                         Saldo final calculado            OPERACIONAL                        —
-PCSPEDECFM310          SALDOFINALDC      CHAR(1)                    Sinal (D/C) do saldo final            OPERACIONAL                        —
-PCSPEDECFM310        SALDOUTILIZADO NUMBER(22,4)                     Saldo utilizado calculado            OPERACIONAL                        —
-PCSPEDECFM310      SALDOUTILIZADODC      CHAR(1)                Sinal (D/C) do saldo utilizado            OPERACIONAL                        —
-PCSPEDECFM310   SALDORELACIONAMENTO NUMBER(22,4)             Saldo do relacionamento calculado            OPERACIONAL                        —
-PCSPEDECFM310 SALDORELACIONAMENTODC      CHAR(1)        Sinal (D/C) do saldo do relacionamento            OPERACIONAL                        —
-PCSPEDECFM310                 LALUR      CHAR(1)                         S = LALUR ou N = LACS            OPERACIONAL                        —
-PCSPEDECFM310             DTCRIACAO         DATE Data de criação do registro no banco de dados            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(8,0) | Identificador único do registro (PK) | CHAVE PRIMÁRIA (PK) | — |
+| IDLANCAMENTO | NUMBER | ID da tabela PCSPEDECFLANCAMENTO | CHAVE ESTRANGEIRA (FK) | [PCSPEDECFLANCAMENTO](PCSPEDECFLANCAMENTO.md) |
+| CODPLANOCONTA | NUMBER(5,0) | Código do plano de contas | CHAVE ESTRANGEIRA (FK) | [PCMODELOPC](PCMODELOPC.md) |
+| CODREDUZIDO_PC | VARCHAR2(12) | Código da conta relacionada | CHAVE ESTRANGEIRA (FK) | [PCMODELOPC](PCMODELOPC.md) |
+| SALDOFINAL | NUMBER(22,4) | Saldo final calculado | OPERACIONAL | — |
+| SALDOFINALDC | CHAR(1) | Sinal (D/C) do saldo final | OPERACIONAL | — |
+| SALDOUTILIZADO | NUMBER(22,4) | Saldo utilizado calculado | OPERACIONAL | — |
+| SALDOUTILIZADODC | CHAR(1) | Sinal (D/C) do saldo utilizado | OPERACIONAL | — |
+| SALDORELACIONAMENTO | NUMBER(22,4) | Saldo do relacionamento calculado | OPERACIONAL | — |
+| SALDORELACIONAMENTODC | CHAR(1) | Sinal (D/C) do saldo do relacionamento | OPERACIONAL | — |
+| LALUR | CHAR(1) | S = LALUR ou N = LACS | OPERACIONAL | — |
+| DTCRIACAO | DATE | Data de criação do registro no banco de dados | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

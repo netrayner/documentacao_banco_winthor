@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela           Coluna Tipo/Tamanho             Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLIMITECOMPRADIAENT        CODFILIAL  VARCHAR2(2)                Código da filial    CHAVE PRIMÁRIA (PK)                        —
-PCLIMITECOMPRADIAENT             DATA         DATE                  Data do Limite    CHAVE PRIMÁRIA (PK)                        —
-PCLIMITECOMPRADIAENT       QTDELIMITE NUMBER(18,6)           Qtde do Limite diário            OPERACIONAL                        —
-PCLIMITECOMPRADIAENT QTDELIMITEVOLUME NUMBER(18,6) Quantidade limite compra volume            OPERACIONAL                        —
-PCLIMITECOMPRADIAENT   QTDELIMITEPESO NUMBER(18,6)   Quantidade limite compra Peso            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | — |
+| DATA | DATE | Data do Limite | CHAVE PRIMÁRIA (PK) | — |
+| QTDELIMITE | NUMBER(18,6) | Qtde do Limite diário | OPERACIONAL | — |
+| QTDELIMITEVOLUME | NUMBER(18,6) | Quantidade limite compra volume | OPERACIONAL | — |
+| QTDELIMITEPESO | NUMBER(18,6) | Quantidade limite compra Peso | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

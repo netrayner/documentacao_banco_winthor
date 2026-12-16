@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-     Tabela       Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCREINFCNAE      CODCNAE    VARCHAR2(8)      Código do CNAE    CHAVE PRIMÁRIA (PK)                        —
-PCREINFCNAE      DESCNAE VARCHAR2(2000)   Descrição do CNAE            OPERACIONAL                        —
-PCREINFCNAE ALIQUITACNAE    NUMBER(3,2)    Aliquota do CNAE            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCNAE | VARCHAR2(8) | Código do CNAE | CHAVE PRIMÁRIA (PK) | — |
+| DESCNAE | VARCHAR2(2000) | Descrição do CNAE | OPERACIONAL | — |
+| ALIQUITACNAE | NUMBER(3,2) | Aliquota do CNAE | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

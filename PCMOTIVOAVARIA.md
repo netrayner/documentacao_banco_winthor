@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela          Coluna Tipo/Tamanho        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMOTIVOAVARIA CODMOTIVOAVARIA  NUMBER(4,0) Código do Motivo da Avaria    CHAVE PRIMÁRIA (PK)                        —
-PCMOTIVOAVARIA       DESCRICAO VARCHAR2(60) Descricao motivo da Avaria            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODMOTIVOAVARIA | NUMBER(4,0) | Código do Motivo da Avaria | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(60) | Descricao motivo da Avaria | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

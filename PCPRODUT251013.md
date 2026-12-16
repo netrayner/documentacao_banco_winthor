@@ -2,632 +2,633 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela                       Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPRODUT251013                      CODPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    DESCRICAO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    EMBALAGEM  VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      UNIDADE   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      PESOLIQ  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PESOBRUTO  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      CODEPTO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       CODSEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PCOMINT1   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     TEMREPOS   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       QTUNIT   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                          OBS   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PCOMREP1   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PCOMEXT1   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CODFORNEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DTCADASTRO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       VOLUME  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CODAUXILIAR  NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       CLASSE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    LASTROPAL  NUMBER(10,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    ALTURAPAL  NUMBER(10,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     QTTOTPAL   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PRAZOVAL   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     QTUNITCX   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      REVENDA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    IMPORTADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   FOLHAROSTO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DTEXCLUSAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       MODULO   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                          RUA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       NUMERO   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                         APTO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  DTULTALTCOM          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CAMPANHA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODPRODPRINC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                         OBS2   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      PERCIPI  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                UNIDADEMASTER   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CORREDOR   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    LARGURAM3  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     ALTURAM3  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                COMPRIMENTOM3  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                TIPORESTRICAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 QTTOTPALFRAC   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                           DV   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CLASSEVENDA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CLASSEMC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CLASSEESTOQUE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CLASSECOMPRA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       PERICM  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PERCDESC  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       PERCST  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      PERCBON  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCFRETE  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        MOEDA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      DTDOLAR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DESCRICAO1  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DESCRICAO2  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DESCRICAO3  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DESCRICAO4  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CLASSIFICFISCAL  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CUSTOREP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             DTULTALTCUSTOREP          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                          NBM  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       CODFAB  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  TRIBFEDERAL  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCIPIVENDA  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC1  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC3  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC4  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            PERICMSANTECIPADO  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CODPRODSIMILAR   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODCATEGORIA   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODSUBCATEGORIA   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CODFILIAL   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 TIPODESCARGA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       STATUS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PERCOUTRASDESP  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCFRETEFOB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            PERCDESPADICIONAL  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERCDESPFIN  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    VLBONIFIC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PRECOFIXO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PISCOFINSRETIDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PERCCOMMOT   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   IVARESSARC  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  ICMSRESSARC  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           TIPOVOLUMEDESCARGA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 COMISSAOFIXA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             USACLASSIFICACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            PERCIVAICMANTECIP  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        PERCALIQINTICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        PERCALIQEXTICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PERCICMRED  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      PERCIVA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERCALIQINT  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERCALIQEXT  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODAUXILIAR2  NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VENDADIRETA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PASSELIVRE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      MODULO2   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                         RUA2   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      NUMERO2   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        APTO2   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CODPASSEFISCAL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             TIPOALTURAPALETE   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      NUMLOTE  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       DTVENC          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PERINDENIZ   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       PERPIS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     MULTIPLO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VLVENDATEMP  NUMBER(16,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     TIPOMERC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              NORMAFORNECEDOR  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   TIPOCALCST   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERICMFRETE   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                LOTEMINCOMPRA  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                TIPOSUGCOMPRA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                LOTEINCCOMPRA  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 LOTEPRODUCAO  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                AUTORIZATIPO4   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            ACEITAVENDAFRACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODFUNCCADASTRO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODFUNCULTALTER   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CODFISCAL  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    SITTRIBUT   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    MARGEMMIN   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        FLAGS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        FLAG0   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        FLAG1   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        FLAG2   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   LARGURAARM  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               COMPRIMENTOARM  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    ALTURAARM  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    VOLUMEARM  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CAMAPAPAL  NUMBER(10,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     TIPOPROD   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      TIPOPAL   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      TIPOARM   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            CAPACIDADEPICKING   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODCARACPROD   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CODTIPOESTRUTURA   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             RESTRICAOBLOCADO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PONTOREPOSICAO   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   TIPOPALPUL   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          CODTIPOESTRUTURAPUL   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODPRODMASTER   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     QTUNITCT   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        RUACT   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     NUMEROCT   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       APTOCT   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     MODULOCT   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        RUACX   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     NUMEROCX   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       APTOCX   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     MODULOCX   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    UNIDADECT   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      VLPAUTA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   VLPAUTAIPI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              EMBALAGEMMASTER  VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  EMBALAGEMCT  VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              NUMDIASMAXVENDA   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         USAALIQCREDICMSDIFER   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013     PERCALIQCREDICMSDIFEREST   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013   PERCALIQCREDICMSDIFERINTER   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PSICOTROPICO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODLINHAPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CUSTOREPTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PRECOMAXCONSUM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            PRECOMAXCONSUMTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC5  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            NUMLISTAINVENTROT   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              NUMSEQINVENTROT   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        MEDICAMENTOHOSPITALAR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PERCBONIFICVENDA   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PRINCIPIOATIVO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              TIPOTRIBUTMEDIC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     DEPOSITO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       PREDIO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        NIVEL   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CODEQUIPE   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERCSUFRAMA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               EXPORTABALANCA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CODINFNUTRI  NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   SOMENTETV3   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PCOMTLMKT   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  SEQTABPRECO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                QTPONTOPEDIDO  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                QTMINPRODUZIR  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           PRAZOMEDIOPRODUCAO   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                NOMECOMERCIAL VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              FRACAOSEPARACAO  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  FATORTRANSF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               TAMANHOLOTEFAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                VELOCIDADEESP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        VELOCIDADEOPERACIONAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        EFICIENCIAOPERACIONAL  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODFILIALPRODUTORA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  FATORUNFARM  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    VOLUMEREC  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        PRAZO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PRAZOENTR   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODPRINCIPATIVO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODPRODSINTEGRA  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             TIPORESTRICAOMED   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          INFORMACOESTECNICAS VARCHAR2(500)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                FRETEESPECIAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  DIRFOTOPROD VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   CUSTOREPMC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       TIPOMP   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PESOBRUTOMASTER  NUMBER(10,3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PESOLIQMASTER  NUMBER(10,3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PCKROTATIVO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PRAZOEXPURGO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                NUMULTEXPURGO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 DTULTEXPURGO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                DTPROXEXPURGO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC6  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC7  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC8  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCDESC9  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PERCDESC10  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  NUMORIGINAL  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DEPOSITOCX   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PREDIOCX   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      NIVELCX   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PONTOREPOSICAOCX   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          CAPACIDADEPICKINGCX   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013   DENOMINACAOCOMUNBRASILEIRA  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            PERCTOLERANCIAVAL   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DESCRICAO5  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DESCRICAO6  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DESCRICAO7  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CUSTOPROXIMACOMPRA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   CODDISTRIB   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 ABASTEPALETE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               ABASTEPALETECX   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   FRACIONADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           MEDCODFUNCLIBVENDA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                MEDDTLIBVENDA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODNESTLETERCEIROS  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         FATORCONVERSAONESTLE  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCVENDA   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       CONFAZ   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    MULTIPLO2  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              ANVISANUMREGMED  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            ANVISAQTEMBALAGEM   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              ANVISAFORMAFARM  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 ANVISAVIAADM  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        ANVISACLASTERAPEUTICA  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            ANVISAUSOCONTINUO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              ANVISACAPINSTAL  NUMBER(11,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 ANVISACONCEN  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                ANVISAUNDOSAG   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             ANVISANUMPRINCAT   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           ANVISADESCPRINCAT1 VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           ANVISADESCPRINCAT2 VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           ANVISADESCPRINCAT3 VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           ANVISADESCPRINCAT4 VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                ANVISACOEFTEC  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              ANVISAUNCOEFTEC   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PAISORIGEM  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          TIPOEMBALAGEMNESTLE   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODENDERECOAP  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODENDERECOCX  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CUSTOREPZFM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CUSTOREPZFMTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            PRECOMAXCONSUMZFM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         PRECOMAXCONSUMZFMTAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       MEXIVA  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      MEXIEPS  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      MEXFPGC  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     USACROSS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       USAWMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODGENEROFISCAL   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 QTMAXGONDULA   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 QTMINGONDULA   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            UTILIZARVASILHAME   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODVASILHAME   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    NUMSEQATU        NUMBER                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 TIPOEMBALAGE   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    TIPOCARGA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               ALIQAVULSADARE   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PERCBASEREDENT  NUMBER(10,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   VLIPIPORKG  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          TIPOPISCOFINSRETIDO   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        ESPECIFICOATIVIDADEPR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            CODROTINAULTALTER   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013     COMISSAOPORLUCRATIVIDADE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    VLIPIPESO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 TIPOCOMISSAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  TIPOESTOQUE   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PESOPECA  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              RESTRICAOTRANSP   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CODPRAZOENT   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     QTMETROS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PESOPALETE  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODENDERECOAL  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VALIDARLOTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CODGRADE  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       CODCOR  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  COLUNAGRADE   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  ISENTOREGMS   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        REGMS  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CODFISCALBONIFIC  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CODFISCALSR  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CUSTOREPANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               ESTOQUEPORLOTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PROXNUMLOTE   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       CONTROLAVALIDADEDOLOTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PREFIXOLOTE   VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PRAZOMEDIOVENDA   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         PERCCREDICMPRESUMIDO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PONTOREPOSICAOAL   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          CAPACIDADEPICKINGAL   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    TIPONORMA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    RECMINARM   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  NORMAPALETE  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   REDBASEIVA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               REDBASEALIQEXT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              QTMINIMAATACADO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             QTMINIMAATACADOF   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CONCILIAIMPORTACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PERCBONOUTRAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PERCIMPORTACAO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCOFINSIMP   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERPISIMP   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VLMAODEOBRA  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PCOMPROF1   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CODRISCO   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          CODACONDICIONAMENTO   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            CONFERENOCHECKOUT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   VLCALORICO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     PROTEINA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      LIPIDEO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      UMIDADE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        COL95 VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    SALMONELA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             BOLORESLEVEDURAS VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  ESTFAUREAUS VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       MOFADO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   TOTDEFEITO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODAGRUPMAPASEP   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERCPERDAKG  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            APROVEITACREDICMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       APROVEITACREDPISCOFINS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CUSTOFORNEC  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESCICMS  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCACRES  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PTABELAFORNEC  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       CHECARMULTIPLOVENDABNF   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             VLICMSANTECIPADO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CLASSECOMISSAO   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   FRACAOCIPA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  ANALISEDESC VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    VOLPESMED VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                           PH VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    DENSIDADE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DOSEAMENTO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CONTMICROBIANA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                IDENTIFICACAO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     IMPUREZA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 FRIABILIDADE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                DESINTEGRACAO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DISSOLUCAO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 UNIFORMIDADE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                DIRASSINATURA VARCHAR2(140)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VERSANALISE   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CONTLOGANALISE   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PESQPATOGENOS VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           USAPULMAOREGULADOR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            QTPULMAOREGULADOR   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODENDERECOPA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CAPACIDADEPA   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PONTOREPOSICAOPA   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CODPRODEMBALAGEM   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013   CONSIDERARICMSANTECIPCUSTO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PERCOFINS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERCREDICMS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           DTIMPORTINTEGRACAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   DTULTALTER          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               UMIDADEANALISE VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          PERCDIFERENCAKGFRIO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            REDBASEALIQEXTBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PERCALIQEXTBCR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PERCALIQINTBCR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           VLADICIONALBCSTBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   VLPAUTABCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                REDBASEIVABCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PERCIVABCR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CALCCREDIPI   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            ENVIARFORCAVENDAS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                DADOSTECNICOS          CLOB                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODFISCALENTTRANSF   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PRAZOMINVALIDADE   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PRAZOMAXVALIDADE   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013    UTILIZAPRECOMAXCONSUMIDOR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          PERCIMPPRODUTORURAL  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         DESTAQUEFICHATECNICA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       NUMPAG   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  LETRAPAGINA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    SEQPAGINA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       CODONU   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              NATUREZAPRODUTO   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                DATAVOCOLLECT          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           PERCICMSFRETEFOBST  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        PERCICMSFRETEFOBSTBCR  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PERCIPIVENDATAB  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              VLPAUTAIPIVENDA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           VLPAUTAIPIVENDATAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              VLIPIPORKGVENDA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           VLIPIPORKGVENDATAB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    IMUNETRIB   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODFORMATOPAPEL   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    GRAMATURA   NUMBER(7,3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODUNIDMEDIDANF   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             FATORCONVERSAOKG  NUMBER(14,3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    DESCPAPEL  VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODFISCALCONSIGFAT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PERCDIFALIQUOTAS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               VLDIFALIQUOTAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PESOVARIAVEL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VLPAUTAICMS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              VLADICIONALBCST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             COMPRACONSIGNADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODFISCALCONSIG  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PRAZOGARANTIA   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CONTROLANUMSERIE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           QTDEMAXSEPARPEDIDO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PERCDESPFORANF  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          PRAZOMAXINDENIZACAO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODFILIALRETIRA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CODMARCA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PESOEMBALAGEM  NUMBER(14,7)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                EX_DOSEAMENTO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  EX_IMPUREZA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        MARCA  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CONTROLANUMSERIA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       PVENDA  NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             DTULTALTERSRVPRC          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   EX_UMIDADE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     EX_COL95   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 EX_SALMONELA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          EX_BOLORESLEVEDURAS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               EX_ESTFAUREAUS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    EX_MOFADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                EX_TOTDEFEITO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                EX_VLCALORICO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  EX_PROTEINA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   EX_LIPIDEO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 EX_VOLPESMED   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               EX_ANALISEDESC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              EX_UNIFORMIDADE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                EX_DISSOLUCAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             EX_DESINTEGRACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              EX_FRIABILIDADE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             EX_IDENTIFICACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             EX_PESQPATOGENOS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            EX_CONTMICROBIANA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 EX_DENSIDADE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        EX_PH   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              UNDPOREMBALAGEM   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PERCICMSDIFERIDO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           NUMDIASVALIDADEMIN   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          PRECIFICESTRANGEIRA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PERCSEGURO  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             PERCDESPDENTRONF  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          QTDMAXSEPARARPEDIDO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   FUNDAPIANO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PERCDESCICMSDIF   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   CODPRODDNF   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CAPVOLDNF   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 FATORCONVDNF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PERCALIQEXTGUIA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODPRODRELEV  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             DTALTCUSTOFORNEC          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CONTROLAPATRIMONIO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        BASEPISCOFINSLITRAGEM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             VALORPISLITRAGEM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          VALORCOFINSLITRAGEM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    PISRETIDO   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 COFINSRETIDO   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     IRRETIDO   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   CSLLRETIDO   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       EXTIPI   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       ANVISA  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                       SIMPRO  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VLRAPLICINT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   SUBSTANCIA  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          CODEXCECAOPISCOFINS   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                NOMEECOMMERCE VARCHAR2(200)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              TITULOECOMMERCE VARCHAR2(200)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           SUBTITULOECOMMERCE VARCHAR2(200)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               DIRETORIOFOTOS VARCHAR2(200)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              DTEXPORTACAOWMS          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              DTIMPORTACAOWMS          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CODNCMEX  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CODLINHANESTLE   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              GTINCODAUXILIAR   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             GTINCODAUXILIAR2   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       CODSITTRIBPISCOFINSDEV   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 SITTRIBUTENT   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 SITTRIBUTDEV   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013 GERAICMSLIVROFISCALDEVFORNEC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODFISCALENTTV9   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     LITRAGEM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     SUGVENDA   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             VLPAUTAPISCOFINS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              USAPISCOFINSLIT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             BASEPISCOFINSLIT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     VLPISLIT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VLCOFINSLIT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          VLPAUTAPISCOFINSIMP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           USAPISCOFINSLITIMP   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          BASEPISCOFINSLITIMP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  VLPISLITIMP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               VLCOFINSLITIMP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          CODSITTRIBPISCOFINS   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   ROTINALANC  VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 VLFRETEPORKG  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CODTRIBPISCOFINS   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  PERCMVAORIG  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   ASSINATURA VARCHAR2(255)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          APLICREDBASEIVAPLIQ   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       APLICREDBASEIVAPLIQBCR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                DTINICONTLOTE          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   CLASSEFLOW   VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CONCENTRACAO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                        VLIPI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           SITTRIBUTDEVFORNEC   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODFISCALDEVFORNEC   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PRAZOMAXVENDA   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   CATERGORIA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                     CODLINHA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           PERCQUEBRAPRODUCAO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PERMITEPRODUCAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    LINHAPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   QTPRODUZIR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            APLICPERCIVAPAUTA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            INVENTARIOPARCIAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CODTABLIT   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    CODGRULIT   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  IPIPORVALOR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           PERCCARGATRIBMEDIA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODLINHAPRAZO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             VLPAUTAICMSANTEC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             ATUPESOMASTERENT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       NUMCASASDECREDUCAOICMS   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CODDEPTOWEB  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  CODSECAOWEB  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODCATEGORIAWEB  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODSUBCATEGORIAWEB  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CUSTOREPTABANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               CUSTOREPZFMANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         PRECOMAXCONSUMTABANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         PRECOMAXCONSUMZFMANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   OSCOMODATO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         OBRIGAPREENCCONTRATO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              GERAOSAUTOMATIC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   NUMSERVICO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             RESTRINGECOTACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              TIPOMEDICAMENTO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             GRUPOFATURAMENTO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 USAPMCBASEST   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   PERCREDPMC  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                VLIPISUSPENSO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              PERCIPISUSPENSO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                      MYFROTA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 CODSITTRIBST   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013   PERCICMSBASEICMSANTECIPADO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC1TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC2TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC3TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC4TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC5TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC6TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC7TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC8TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 PERCDESC9TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                PERCDESC10TAB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           DTVIGENCIAPOLITICA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013     GERABASEPISCOFINSSEMALIQ   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013         USALICENCAIMPORTACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              MULTIPLOCOMPRAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CALCCREDIPICONT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        APROVEITACREDICMSCONT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013   APROVEITACREDPISCOFINSCONT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   ENVIASNGPC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                REGISTROMSMED  VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               QTMINSUGCOMPRA  NUMBER(22,8)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           ENVIAINFTECNICANFE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CONTROLADOIBAMA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CESTABASICALEGIS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   CODINTERNO  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                   APLICACOES VARCHAR2(500)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              CODUSUULTALTCOM   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  UTILIZASELO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            SITTRIBUT_SERVICO   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            PERCOFINS_SERVICO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013               PERPIS_SERVICO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                FATORCONVTRIB  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                  UNIDADETRIB   VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                 STATUSSUCATA   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                    RETINOICO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013          IDINTEGRACAOMYFROTA           RAW                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              DTULTATUPCOMPRA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                          ANP   NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       CONSIISUSPENSOBASEICMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013      CONSIPISUSPENSOBASEICMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODUSUULTALTCOMTAB   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODROTINAULTALTCOM   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013        CODROTINAULTALTCOMTAB   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013      COMISSAOSERVICOPRESTADO  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013            CODFISCALCOCOMPRA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           CODFISCALCOREMESSA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODPRODFORNEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       PRECIFICACAOAUTOMATICA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODTIPOUSOMED   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013                CODTIPORECEIT   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013             CUSTOFORNECSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013      CUSTOPROXIMACOMPRASEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013              TIPOCUSTOTRANSF   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013       CODCLASSETERAPEUTSNGPC   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPRODUT251013           USOPROLONGADOSNGPC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| EMBALAGEM | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| UNIDADE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PESOLIQ | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PCOMINT1 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| TEMREPOS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QTUNIT | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PCOMREP1 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PCOMEXT1 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTCADASTRO | DATE | Sem descrição | OPERACIONAL | — |
+| VOLUME | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| CLASSE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LASTROPAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| ALTURAPAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| QTTOTPAL | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PRAZOVAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QTUNITCX | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| REVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FOLHAROSTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| MODULO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| RUA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMERO | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| APTO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTCOM | DATE | Sem descrição | OPERACIONAL | — |
+| CAMPANHA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPRODPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PERCIPI | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| UNIDADEMASTER | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CORREDOR | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| LARGURAM3 | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| ALTURAM3 | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| COMPRIMENTOM3 | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| TIPORESTRICAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTTOTPALFRAC | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| DV | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSECOMPRA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERICM | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCST | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCBON | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| PERCFRETE | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| MOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTDOLAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO1 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO2 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO3 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO4 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| CLASSIFICFISCAL | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CUSTOREP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTULTALTCUSTOREP | DATE | Sem descrição | OPERACIONAL | — |
+| NBM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODFAB | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| TRIBFEDERAL | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| PERCIPIVENDA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESC1 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC3 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC4 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERICMSANTECIPADO | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| CODPRODSIMILAR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCATEGORIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSUBCATEGORIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPODESCARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCOUTRASDESP | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| PERCFRETEFOB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESPADICIONAL | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRECOFIXO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PISCOFINSRETIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCCOMMOT | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| IVARESSARC | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| ICMSRESSARC | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| TIPOVOLUMEDESCARGA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| COMISSAOFIXA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USACLASSIFICACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCIVAICMANTECIP | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCALIQINTICMANTECIP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXTICMANTECIP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCICMRED | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCIVA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQINT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CODAUXILIAR2 | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| VENDADIRETA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PASSELIVRE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MODULO2 | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| RUA2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMERO2 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| APTO2 | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODPASSEFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| TIPOALTURAPALETE | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| PERINDENIZ | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERPIS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| MULTIPLO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLVENDATEMP | NUMBER(16,2) | Sem descrição | OPERACIONAL | — |
+| TIPOMERC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NORMAFORNECEDOR | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERICMFRETE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| LOTEMINCOMPRA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TIPOSUGCOMPRA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| LOTEINCCOMPRA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| LOTEPRODUCAO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| AUTORIZATIPO4 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ACEITAVENDAFRACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCADASTRO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCAL | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| MARGEMMIN | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| FLAGS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FLAG0 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| FLAG1 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| FLAG2 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| LARGURAARM | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| COMPRIMENTOARM | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| ALTURAARM | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VOLUMEARM | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| CAMAPAPAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| TIPOPROD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPAL | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| TIPOARM | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CAPACIDADEPICKING | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| CODCARACPROD | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODTIPOESTRUTURA | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| RESTRICAOBLOCADO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| PONTOREPOSICAO | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| TIPOPALPUL | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODTIPOESTRUTURAPUL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODPRODMASTER | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QTUNITCT | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| RUACT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMEROCT | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| APTOCT | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MODULOCT | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| RUACX | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMEROCX | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| APTOCX | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MODULOCX | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| UNIDADECT | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLPAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| EMBALAGEMMASTER | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| EMBALAGEMCT | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| NUMDIASMAXVENDA | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| USAALIQCREDICMSDIFER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCALIQCREDICMSDIFEREST | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERCALIQCREDICMSDIFERINTER | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PSICOTROPICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODLINHAPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRECOMAXCONSUM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRECOMAXCONSUMTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESC5 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| NUMLISTAINVENTROT | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQINVENTROT | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| MEDICAMENTOHOSPITALAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBONIFICVENDA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PRINCIPIOATIVO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| TIPOTRIBUTMEDIC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DEPOSITO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| PREDIO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NIVEL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODEQUIPE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCSUFRAMA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| EXPORTABALANCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODINFNUTRI | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| SOMENTETV3 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PCOMTLMKT | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| SEQTABPRECO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QTPONTOPEDIDO | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| QTMINPRODUZIR | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIOPRODUCAO | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| NOMECOMERCIAL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| FRACAOSEPARACAO | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| FATORTRANSF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TAMANHOLOTEFAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VELOCIDADEESP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VELOCIDADEOPERACIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| EFICIENCIAOPERACIONAL | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIALPRODUTORA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| FATORUNFARM | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VOLUMEREC | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| PRAZO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOENTR | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODPRINCIPATIVO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODPRODSINTEGRA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| TIPORESTRICAOMED | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| INFORMACOESTECNICAS | VARCHAR2(500) | Sem descrição | OPERACIONAL | — |
+| FRETEESPECIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DIRFOTOPROD | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPMC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOMP | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PESOBRUTOMASTER | NUMBER(10,3) | Sem descrição | OPERACIONAL | — |
+| PESOLIQMASTER | NUMBER(10,3) | Sem descrição | OPERACIONAL | — |
+| PCKROTATIVO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRAZOEXPURGO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMULTEXPURGO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTULTEXPURGO | DATE | Sem descrição | OPERACIONAL | — |
+| DTPROXEXPURGO | DATE | Sem descrição | OPERACIONAL | — |
+| PERCDESC6 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC7 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC8 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC9 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC10 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| NUMORIGINAL | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| DEPOSITOCX | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| PREDIOCX | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NIVELCX | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| PONTOREPOSICAOCX | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| CAPACIDADEPICKINGCX | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| DENOMINACAOCOMUNBRASILEIRA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PERCTOLERANCIAVAL | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO5 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO6 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO7 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| CUSTOPROXIMACOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| ABASTEPALETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ABASTEPALETECX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FRACIONADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MEDCODFUNCLIBVENDA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| MEDDTLIBVENDA | DATE | Sem descrição | OPERACIONAL | — |
+| CODNESTLETERCEIROS | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| FATORCONVERSAONESTLE | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PERCVENDA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CONFAZ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MULTIPLO2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ANVISANUMREGMED | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ANVISAQTEMBALAGEM | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| ANVISAFORMAFARM | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ANVISAVIAADM | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ANVISACLASTERAPEUTICA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ANVISAUSOCONTINUO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ANVISACAPINSTAL | NUMBER(11,0) | Sem descrição | OPERACIONAL | — |
+| ANVISACONCEN | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| ANVISAUNDOSAG | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ANVISANUMPRINCAT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ANVISADESCPRINCAT1 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ANVISADESCPRINCAT2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ANVISADESCPRINCAT3 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ANVISADESCPRINCAT4 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ANVISACOEFTEC | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ANVISAUNCOEFTEC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PAISORIGEM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| TIPOEMBALAGEMNESTLE | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODENDERECOAP | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODENDERECOCX | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPZFM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPZFMTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRECOMAXCONSUMZFM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRECOMAXCONSUMZFMTAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| MEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| MEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| MEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| USACROSS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAWMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODGENEROFISCAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QTMAXGONDULA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QTMINGONDULA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZARVASILHAME | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODVASILHAME | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
+| TIPOEMBALAGE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPOCARGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ALIQAVULSADARE | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDENT | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| VLIPIPORKG | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOPISCOFINSRETIDO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| ESPECIFICOATIVIDADEPR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODROTINAULTALTER | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| COMISSAOPORLUCRATIVIDADE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLIPIPESO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| TIPOCOMISSAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOESTOQUE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PESOPECA | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| RESTRICAOTRANSP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPRAZOENT | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| QTMETROS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PESOPALETE | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| CODENDERECOAL | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VALIDARLOTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODGRADE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| COLUNAGRADE | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| ISENTOREGMS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| REGMS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBONIFIC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ESTOQUEPORLOTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PROXNUMLOTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CONTROLAVALIDADEDOLOTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PREFIXOLOTE | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIOVENDA | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| PERCCREDICMPRESUMIDO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PONTOREPOSICAOAL | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| CAPACIDADEPICKINGAL | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| TIPONORMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RECMINARM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NORMAPALETE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| REDBASEIVA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| REDBASEALIQEXT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTMINIMAATACADO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QTMINIMAATACADOF | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CONCILIAIMPORTACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIMPORTACAO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCOFINSIMP | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERPISIMP | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| VLMAODEOBRA | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| PCOMPROF1 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODRISCO | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODACONDICIONAMENTO | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CONFERENOCHECKOUT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLCALORICO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PROTEINA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| LIPIDEO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| UMIDADE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| COL95 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| SALMONELA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| BOLORESLEVEDURAS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ESTFAUREAUS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MOFADO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| TOTDEFEITO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODAGRUPMAPASEP | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PERCPERDAKG | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| APROVEITACREDICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APROVEITACREDPISCOFINS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CUSTOFORNEC | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESCICMS | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| PERCACRES | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| PTABELAFORNEC | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| CHECARMULTIPLOVENDABNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLICMSANTECIPADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CLASSECOMISSAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| FRACAOCIPA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ANALISEDESC | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| VOLPESMED | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PH | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DENSIDADE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DOSEAMENTO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CONTMICROBIANA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| IDENTIFICACAO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| IMPUREZA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| FRIABILIDADE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DESINTEGRACAO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DISSOLUCAO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| UNIFORMIDADE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DIRASSINATURA | VARCHAR2(140) | Sem descrição | OPERACIONAL | — |
+| VERSANALISE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CONTLOGANALISE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PESQPATOGENOS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| USAPULMAOREGULADOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTPULMAOREGULADOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODENDERECOPA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CAPACIDADEPA | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PONTOREPOSICAOPA | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| CODPRODEMBALAGEM | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CONSIDERARICMSANTECIPCUSTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCOFINS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCREDICMS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTINTEGRACAO | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| UMIDADEANALISE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PERCDIFERENCAKGFRIO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| REDBASEALIQEXTBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXTBCR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| PERCALIQINTBCR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLADICIONALBCSTBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPAUTABCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| REDBASEIVABCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIVABCR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| CALCCREDIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENVIARFORCAVENDAS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DADOSTECNICOS | CLOB | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTTRANSF | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOMINVALIDADE | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PRAZOMAXVALIDADE | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPRECOMAXCONSUMIDOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCIMPPRODUTORURAL | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| DESTAQUEFICHATECNICA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| LETRAPAGINA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SEQPAGINA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODONU | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| NATUREZAPRODUTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DATAVOCOLLECT | DATE | Sem descrição | OPERACIONAL | — |
+| PERCICMSFRETEFOBST | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCICMSFRETEFOBSTBCR | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCIPIVENDATAB | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAIPIVENDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAIPIVENDATAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPIPORKGVENDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPIPORKGVENDATAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| IMUNETRIB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORMATOPAPEL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| GRAMATURA | NUMBER(7,3) | Sem descrição | OPERACIONAL | — |
+| CODUNIDMEDIDANF | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| FATORCONVERSAOKG | NUMBER(14,3) | Sem descrição | OPERACIONAL | — |
+| DESCPAPEL | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSIGFAT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERCDIFALIQUOTAS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDIFALIQUOTAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PESOVARIAVEL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLADICIONALBCST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| COMPRACONSIGNADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCONSIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOGARANTIA | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| CONTROLANUMSERIE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTDEMAXSEPARPEDIDO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCDESPFORANF | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PRAZOMAXINDENIZACAO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIALRETIRA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODMARCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PESOEMBALAGEM | NUMBER(14,7) | Sem descrição | OPERACIONAL | — |
+| EX_DOSEAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_IMPUREZA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MARCA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CONTROLANUMSERIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PVENDA | NUMBER(24,6) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERSRVPRC | DATE | Sem descrição | OPERACIONAL | — |
+| EX_UMIDADE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_COL95 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_SALMONELA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_BOLORESLEVEDURAS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_ESTFAUREAUS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_MOFADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_TOTDEFEITO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_VLCALORICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_PROTEINA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_LIPIDEO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_VOLPESMED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_ANALISEDESC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_UNIFORMIDADE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_DISSOLUCAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_DESINTEGRACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_FRIABILIDADE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_IDENTIFICACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_PESQPATOGENOS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_CONTMICROBIANA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_DENSIDADE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EX_PH | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UNDPOREMBALAGEM | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERCICMSDIFERIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| NUMDIASVALIDADEMIN | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PRECIFICESTRANGEIRA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCSEGURO | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESPDENTRONF | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| QTDMAXSEPARARPEDIDO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| FUNDAPIANO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCDESCICMSDIF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODPRODDNF | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CAPVOLDNF | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| FATORCONVDNF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXTGUIA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CODPRODRELEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTALTCUSTOFORNEC | DATE | Sem descrição | OPERACIONAL | — |
+| CONTROLAPATRIMONIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BASEPISCOFINSLITRAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORPISLITRAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORCOFINSLITRAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PISRETIDO | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| COFINSRETIDO | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| IRRETIDO | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CSLLRETIDO | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| EXTIPI | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ANVISA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| SIMPRO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| VLRAPLICINT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| SUBSTANCIA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| CODEXCECAOPISCOFINS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NOMEECOMMERCE | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| TITULOECOMMERCE | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| SUBTITULOECOMMERCE | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| DIRETORIOFOTOS | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOWMS | DATE | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOWMS | DATE | Sem descrição | OPERACIONAL | — |
+| CODNCMEX | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODLINHANESTLE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| GTINCODAUXILIAR | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| GTINCODAUXILIAR2 | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODSITTRIBPISCOFINSDEV | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTDEV | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| GERAICMSLIVROFISCALDEVFORNEC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALENTTV9 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| LITRAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| SUGVENDA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAPISCOFINS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| USAPISCOFINSLIT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BASEPISCOFINSLIT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPISLIT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCOFINSLIT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAPISCOFINSIMP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| USAPISCOFINSLITIMP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BASEPISCOFINSLITIMP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPISLITIMP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCOFINSLITIMP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODSITTRIBPISCOFINS | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| VLFRETEPORKG | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODTRIBPISCOFINS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCMVAORIG | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(255) | Sem descrição | OPERACIONAL | — |
+| APLICREDBASEIVAPLIQ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APLICREDBASEIVAPLIQBCR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTINICONTLOTE | DATE | Sem descrição | OPERACIONAL | — |
+| CLASSEFLOW | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| CONCENTRACAO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTDEVFORNEC | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVFORNEC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOMAXVENDA | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| CATERGORIA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODLINHA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCQUEBRAPRODUCAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERMITEPRODUCAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LINHAPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QTPRODUZIR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| APLICPERCIVAPAUTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| INVENTARIOPARCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODTABLIT | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODGRULIT | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| IPIPORVALOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCCARGATRIBMEDIA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODLINHAPRAZO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAICMSANTEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ATUPESOMASTERENT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCASASDECREDUCAOICMS | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODDEPTOWEB | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODSECAOWEB | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCATEGORIAWEB | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODSUBCATEGORIAWEB | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPTABANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPZFMANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRECOMAXCONSUMTABANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRECOMAXCONSUMZFMANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| OSCOMODATO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBRIGAPREENCCONTRATO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERAOSAUTOMATIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSERVICO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| RESTRINGECOTACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOMEDICAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GRUPOFATURAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPMCBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCREDPMC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLIPISUSPENSO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIPISUSPENSO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| MYFROTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODSITTRIBST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PERCICMSBASEICMSANTECIPADO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC1TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC2TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC3TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC4TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC5TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC6TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC7TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC8TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC9TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC10TAB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| DTVIGENCIAPOLITICA | DATE | Sem descrição | OPERACIONAL | — |
+| GERABASEPISCOFINSSEMALIQ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USALICENCAIMPORTACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MULTIPLOCOMPRAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CALCCREDIPICONT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APROVEITACREDICMSCONT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APROVEITACREDPISCOFINSCONT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENVIASNGPC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| REGISTROMSMED | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| QTMINSUGCOMPRA | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| ENVIAINFTECNICANFE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONTROLADOIBAMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CESTABASICALEGIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODINTERNO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| APLICACOES | VARCHAR2(500) | Sem descrição | OPERACIONAL | — |
+| CODUSUULTALTCOM | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZASELO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT_SERVICO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERCOFINS_SERVICO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERPIS_SERVICO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| FATORCONVTRIB | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| UNIDADETRIB | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| STATUSSUCATA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| RETINOICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW | Sem descrição | OPERACIONAL | — |
+| DTULTATUPCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
+| ANP | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| CONSIISUSPENSOBASEICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSIPISUSPENSOBASEICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSUULTALTCOMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODROTINAULTALTCOM | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODROTINAULTALTCOMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| COMISSAOSERVICOPRESTADO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCOCOMPRA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALCOREMESSA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODPRODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PRECIFICACAOAUTOMATICA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODTIPOUSOMED | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODTIPORECEIT | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOFORNECSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOPROXIMACOMPRASEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOCUSTOTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCLASSETERAPEUTSNGPC | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| USOPROLONGADOSNGPC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

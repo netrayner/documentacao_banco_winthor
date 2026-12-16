@@ -2,62 +2,63 @@
 
 ### Estrutura de Colunas e Restrições
 
-   Tabela                Coluna Tipo/Tamanho                                                                                                                                                      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCROTAEXP               CODROTA  NUMBER(4,0)                                                                                                                                                                      Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCROTAEXP             DESCRICAO VARCHAR2(40)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP             PERCOMMOT  NUMBER(6,3)                                                                                                                                               Descricao coluna PERCOMMOT            OPERACIONAL                        —
-PCROTAEXP              SITUACAO  VARCHAR2(1)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP         VLCOMVEICLEVE NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP        VLCOMVEICMEDIO NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP       VLCOMVEICPESADO NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP         VLKMADICIONAL NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP                KMROTA NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP            KMEXCLUIDO NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP           VLMINCARREG NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP            DTSITUACAO         DATE                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP            VLFRETETON NUMBER(10,4)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP        VLFRETEENTREGA NUMBER(10,4)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP            PERCOMMOT2  NUMBER(6,3)                                                                                                                                              Descricao coluna PERCOMMOT2            OPERACIONAL                        —
-PCROTAEXP            PERCOMMOT3  NUMBER(6,3)                                                                                                                                              Descricao coluna PERCOMMOT3            OPERACIONAL                        —
-PCROTAEXP                DIASEG  VARCHAR2(1)                                                                                                                                                  Descricao coluna DIASEG            OPERACIONAL                        —
-PCROTAEXP                DIATER  VARCHAR2(1)                                                                                                                                                  Descricao coluna DIATER            OPERACIONAL                        —
-PCROTAEXP                DIAQUA  VARCHAR2(1)                                                                                                                                                  Descricao coluna DIAQUA            OPERACIONAL                        —
-PCROTAEXP                DIAQUI  VARCHAR2(1)                                                                                                                                                  Descricao coluna DIAQUI            OPERACIONAL                        —
-PCROTAEXP                DIASEX  VARCHAR2(1)                                                                                                                                                  Descricao coluna DIASEX            OPERACIONAL                        —
-PCROTAEXP                DIASAB  VARCHAR2(1)                                                                                                                                                  Descricao coluna DIASAB            OPERACIONAL                        —
-PCROTAEXP                DIADOM  VARCHAR2(1)                                                                                                                                                  Descricao coluna DIADOM            OPERACIONAL                        —
-PCROTAEXP          PRAZOPREVENT  NUMBER(5,1)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP             QTENTREGA  NUMBER(4,0)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP         PERFRETEVALOR  NUMBER(5,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP         ALIQICMSFRETE  NUMBER(8,4)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP          TIPOCOMISSAO  VARCHAR2(1)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP           VALORCOMMOT NUMBER(10,2)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP            SEQENTREGA  NUMBER(4,0)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP              VLDIARIA NUMBER(10,4)                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP             NUMDIARIA  NUMBER(5,1)                                                                                                                                               Descricao coluna NUMDIARIA            OPERACIONAL                        —
-PCROTAEXP             RASTREADA  VARCHAR2(1) Indica se a rota possui rastreamento, caso a carga possua pelo menos uma rota rastreada, será exibida mensagem de alerta caso o veículo selecionado não seja rastreado.             OPERACIONAL                        —
-PCROTAEXP      CODROTAPRINCIPAL  NUMBER(4,0)                                                                                                                                     Indica o código da rotina principal.            OPERACIONAL                        —
-PCROTAEXP UTILIZAVLDESCARGAFIXO  VARCHAR2(1)                                                                                                                                Define se utiliza valor fixo da descarga.            OPERACIONAL                        —
-PCROTAEXP        VLDESCARGAFIXO NUMBER(18,6)                                                                                                                                      Define so valor fixo para descarga.            OPERACIONAL                        —
-PCROTAEXP            PERCDIARIA  NUMBER(5,2)                                                                                                                                     Indica o percentual comissão diária.            OPERACIONAL                        —
-PCROTAEXP            TIPODIARIA  VARCHAR2(1)                                                                                                                 Indica o tipo de comissão diária (P)percentual (V)valor.            OPERACIONAL                        —
-PCROTAEXP               VLAJUDA  NUMBER(6,2)                                                                                                                Campo referente ao valor de ajuda de custo com motorista.            OPERACIONAL                        —
-PCROTAEXP             PERCAJUDA  NUMBER(5,2)                                                                                                                                            Percentual de ajuda de custo.            OPERACIONAL                        —
-PCROTAEXP         PERCMINCARREG NUMBER(10,2)                                                                                                                                        Variação do valor minimo de carga            OPERACIONAL                        —
-PCROTAEXP           DIASENTREGA  NUMBER(5,1)                                                                                                                                                          Dias de entrega            OPERACIONAL                        —
-PCROTAEXP        PROXNUMNFETV14  NUMBER(9,0)                                                                                                                                                   Próximo número de NF-e            OPERACIONAL                        —
-PCROTAEXP          SERIENFETV14  NUMBER(3,0)                                                                                                                                                                Série NFe            OPERACIONAL                        —
-PCROTAEXP    PROXNUMNFESCANTV14  NUMBER(9,0)                                                                                                                                                   Próximo número de NF-e            OPERACIONAL                        —
-PCROTAEXP      SERIENFESCANTV14  NUMBER(3,0)                                                                                                                                                                Série NFe            OPERACIONAL                        —
-PCROTAEXP            CODESTEIRA  NUMBER(6,0)                                                                                                                                   Relação com código tabela pcesteirawms            OPERACIONAL                        —
-PCROTAEXP           IDSOFITVIEW VARCHAR2(10)                                                                                                                                     Indica o código da rota na SofitView            OPERACIONAL                        —
-PCROTAEXP   DTULTALTERSOFITVIEW TIMESTAMP(6)                                                                                                                   Indica a data que a rota foi integrado com a SofitView            OPERACIONAL                        —
-PCROTAEXP            DTMXSALTER         DATE                                                                                                                                                                      Sem descrição            OPERACIONAL                        —
-PCROTAEXP        DESP_CAFEMANHA  NUMBER(6,2)                                                                                                                                                Despesa com café da manhã            OPERACIONAL                        —
-PCROTAEXP           DESP_ALMOCO  NUMBER(6,2)                                                                                                                                                       Despesa com almoço            OPERACIONAL                        —
-PCROTAEXP           DESP_JANTAR  NUMBER(6,2)                                                                                                                                                       Despesa com jantar            OPERACIONAL                        —
-PCROTAEXP         DESP_PERNOITE  NUMBER(6,2)                                                                                                                                                     Despesa com pernoite            OPERACIONAL                        —
-PCROTAEXP            DESP_EXTRA  NUMBER(6,2)                                                                                                                                                        \tOutras despesas            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODROTA | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| PERCOMMOT | NUMBER(6,3) | Descricao coluna PERCOMMOT | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLCOMVEICLEVE | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLCOMVEICMEDIO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLCOMVEICPESADO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLKMADICIONAL | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| KMROTA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| KMEXCLUIDO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLMINCARREG | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTSITUACAO | DATE | Sem descrição | OPERACIONAL | — |
+| VLFRETETON | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| VLFRETEENTREGA | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| PERCOMMOT2 | NUMBER(6,3) | Descricao coluna PERCOMMOT2 | OPERACIONAL | — |
+| PERCOMMOT3 | NUMBER(6,3) | Descricao coluna PERCOMMOT3 | OPERACIONAL | — |
+| DIASEG | VARCHAR2(1) | Descricao coluna DIASEG | OPERACIONAL | — |
+| DIATER | VARCHAR2(1) | Descricao coluna DIATER | OPERACIONAL | — |
+| DIAQUA | VARCHAR2(1) | Descricao coluna DIAQUA | OPERACIONAL | — |
+| DIAQUI | VARCHAR2(1) | Descricao coluna DIAQUI | OPERACIONAL | — |
+| DIASEX | VARCHAR2(1) | Descricao coluna DIASEX | OPERACIONAL | — |
+| DIASAB | VARCHAR2(1) | Descricao coluna DIASAB | OPERACIONAL | — |
+| DIADOM | VARCHAR2(1) | Descricao coluna DIADOM | OPERACIONAL | — |
+| PRAZOPREVENT | NUMBER(5,1) | Sem descrição | OPERACIONAL | — |
+| QTENTREGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERFRETEVALOR | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSFRETE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TIPOCOMISSAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALORCOMMOT | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| SEQENTREGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLDIARIA | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| NUMDIARIA | NUMBER(5,1) | Descricao coluna NUMDIARIA | OPERACIONAL | — |
+| RASTREADA | VARCHAR2(1) | Indica se a rota possui rastreamento, caso a carga possua pelo menos uma rota rastreada, será exibida mensagem de alerta caso o veículo selecionado não seja rastreado. | OPERACIONAL | — |
+| CODROTAPRINCIPAL | NUMBER(4,0) | Indica o código da rotina principal. | OPERACIONAL | — |
+| UTILIZAVLDESCARGAFIXO | VARCHAR2(1) | Define se utiliza valor fixo da descarga. | OPERACIONAL | — |
+| VLDESCARGAFIXO | NUMBER(18,6) | Define so valor fixo para descarga. | OPERACIONAL | — |
+| PERCDIARIA | NUMBER(5,2) | Indica o percentual comissão diária. | OPERACIONAL | — |
+| TIPODIARIA | VARCHAR2(1) | Indica o tipo de comissão diária (P)percentual (V)valor. | OPERACIONAL | — |
+| VLAJUDA | NUMBER(6,2) | Campo referente ao valor de ajuda de custo com motorista. | OPERACIONAL | — |
+| PERCAJUDA | NUMBER(5,2) | Percentual de ajuda de custo. | OPERACIONAL | — |
+| PERCMINCARREG | NUMBER(10,2) | Variação do valor minimo de carga | OPERACIONAL | — |
+| DIASENTREGA | NUMBER(5,1) | Dias de entrega | OPERACIONAL | — |
+| PROXNUMNFETV14 | NUMBER(9,0) | Próximo número de NF-e | OPERACIONAL | — |
+| SERIENFETV14 | NUMBER(3,0) | Série NFe | OPERACIONAL | — |
+| PROXNUMNFESCANTV14 | NUMBER(9,0) | Próximo número de NF-e | OPERACIONAL | — |
+| SERIENFESCANTV14 | NUMBER(3,0) | Série NFe | OPERACIONAL | — |
+| CODESTEIRA | NUMBER(6,0) | Relação com código tabela pcesteirawms | OPERACIONAL | — |
+| IDSOFITVIEW | VARCHAR2(10) | Indica o código da rota na SofitView | OPERACIONAL | — |
+| DTULTALTERSOFITVIEW | TIMESTAMP(6) | Indica a data que a rota foi integrado com a SofitView | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| DESP_CAFEMANHA | NUMBER(6,2) | Despesa com café da manhã | OPERACIONAL | — |
+| DESP_ALMOCO | NUMBER(6,2) | Despesa com almoço | OPERACIONAL | — |
+| DESP_JANTAR | NUMBER(6,2) | Despesa com jantar | OPERACIONAL | — |
+| DESP_PERNOITE | NUMBER(6,2) | Despesa com pernoite | OPERACIONAL | — |
+| DESP_EXTRA | NUMBER(6,2) | \tOutras despesas | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

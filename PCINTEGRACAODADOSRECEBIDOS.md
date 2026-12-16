@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                    Tabela         Coluna Tipo/Tamanho                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINTEGRACAODADOSRECEBIDOS             ID NUMBER(10,0)                            Chave primária da tabela.    CHAVE PRIMÁRIA (PK)                        —
-PCINTEGRACAODADOSRECEBIDOS  IDROTASERVICO NUMBER(10,0) Chave extrangeira referente a tabela de rota serviço CHAVE ESTRANGEIRA (FK)    PCINTEGRACAOROTASERVICO
-PCINTEGRACAODADOSRECEBIDOS DADOSRECEBIDOS         CLOB            Armazera os dados recebidos da requisição            OPERACIONAL                        —
-PCINTEGRACAODADOSRECEBIDOS    DATACRIACAO         DATE                          Armazeda a data de criação             OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(10,0) | Chave primária da tabela. | CHAVE PRIMÁRIA (PK) | — |
+| IDROTASERVICO | NUMBER(10,0) | Chave extrangeira referente a tabela de rota serviço | CHAVE ESTRANGEIRA (FK) | [PCINTEGRACAOROTASERVICO](PCINTEGRACAOROTASERVICO.md) |
+| DADOSRECEBIDOS | CLOB | Armazera os dados recebidos da requisição | OPERACIONAL | — |
+| DATACRIACAO | DATE | Armazeda a data de criação | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

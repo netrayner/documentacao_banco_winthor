@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela          Coluna Tipo/Tamanho         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPLANOPAGINTEGRACAO              ID NUMBER(10,0)   Identificador de registro    CHAVE PRIMÁRIA (PK)                        —
-PCPLANOPAGINTEGRACAO CODIGOECOMMERCE NUMBER(10,0)        Código do ecommerce            OPERACIONAL                        —
-PCPLANOPAGINTEGRACAO   CODIGOWINTHOR NUMBER(10,0)          Código no winthor CHAVE ESTRANGEIRA (FK)                    PCPLPAG
-PCPLANOPAGINTEGRACAO        FILIALID NUMBER(10,0) Código da filial ecommerce CHAVE ESTRANGEIRA (FK)          PCFILIALECOMMERCE
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(10,0) | Identificador de registro | CHAVE PRIMÁRIA (PK) | — |
+| CODIGOECOMMERCE | NUMBER(10,0) | Código do ecommerce | OPERACIONAL | — |
+| CODIGOWINTHOR | NUMBER(10,0) | Código no winthor | CHAVE ESTRANGEIRA (FK) | [PCPLPAG](PCPLPAG.md) |
+| FILIALID | NUMBER(10,0) | Código da filial ecommerce | CHAVE ESTRANGEIRA (FK) | [PCFILIALECOMMERCE](PCFILIALECOMMERCE.md) |
 
 ---
 *Documentação gerada automaticamente.*

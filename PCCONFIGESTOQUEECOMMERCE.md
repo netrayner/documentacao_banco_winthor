@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-                  Tabela            Coluna Tipo/Tamanho                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCONFIGESTOQUEECOMMERCE                ID NUMBER(22,0) Identificador gerado automaticamente            OPERACIONAL                        —
-PCCONFIGESTOQUEECOMMERCE         CODFILIAL  VARCHAR2(2)               ID da filial ecommerce CHAVE ESTRANGEIRA (FK)                   PCFILIAL
-PCCONFIGESTOQUEECOMMERCE      FAIXAINICIAL NUMBER(18,3)               Faixa de preço inicial            OPERACIONAL                        —
-PCCONFIGESTOQUEECOMMERCE        FAIXAFINAL NUMBER(18,3)                 Faixa de preço final            OPERACIONAL                        —
-PCCONFIGESTOQUEECOMMERCE PERCENTUALESTOQUE  NUMBER(6,3)   Percentual de estoque para a faixa            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(22,0) | Identificador gerado automaticamente | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | ID da filial ecommerce | CHAVE ESTRANGEIRA (FK) | [PCFILIAL](PCFILIAL.md) |
+| FAIXAINICIAL | NUMBER(18,3) | Faixa de preço inicial | OPERACIONAL | — |
+| FAIXAFINAL | NUMBER(18,3) | Faixa de preço final | OPERACIONAL | — |
+| PERCENTUALESTOQUE | NUMBER(6,3) | Percentual de estoque para a faixa | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

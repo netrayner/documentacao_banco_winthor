@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela Coluna  Tipo/Tamanho                                               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFALHAMENSAGEMIARA     ID  VARCHAR2(40)                      Indica o número de identificação do registro            OPERACIONAL                        —
-PCFALHAMENSAGEMIARA   JSON          CLOB                              Campo para armazenar um arquivo JSON            OPERACIONAL                        —
-PCFALHAMENSAGEMIARA   FILA VARCHAR2(100) Indica para qual painel será direcionado as informações coletadas            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | VARCHAR2(40) | Indica o número de identificação do registro | OPERACIONAL | — |
+| JSON | CLOB | Campo para armazenar um arquivo JSON | OPERACIONAL | — |
+| FILA | VARCHAR2(100) | Indica para qual painel será direcionado as informações coletadas | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

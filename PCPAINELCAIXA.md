@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela    Coluna Tipo/Tamanho               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPAINELCAIXA      DATA         DATE Data e hora da liberação do caixa            OPERACIONAL                        —
-PCPAINELCAIXA     CAIXA  NUMBER(8,0)                   Código do Caixa            OPERACIONAL                        —
-PCPAINELCAIXA CODFILIAL  VARCHAR2(2)                  Código da filial            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DATA | DATE | Data e hora da liberação do caixa | OPERACIONAL | — |
+| CAIXA | NUMBER(8,0) | Código do Caixa | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

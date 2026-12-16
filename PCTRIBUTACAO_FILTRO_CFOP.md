@@ -2,14 +2,15 @@
 
 ### Estrutura de Colunas e Restrições
 
-                  Tabela            Coluna Tipo/Tamanho                                          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTRIBUTACAO_FILTRO_CFOP CODIGO_TRIBUTACAO NUMBER(10,0)          Código da tributação que vem da tabela PCTRIBUTACAO            OPERACIONAL                        —
-PCTRIBUTACAO_FILTRO_CFOP         CODFISCAL VARCHAR2(15)                                           Informação do CFOP            OPERACIONAL                        —
-PCTRIBUTACAO_FILTRO_CFOP         DTCRIACAO         DATE                       Data de criação do registro na tabela.            OPERACIONAL                        —
-PCTRIBUTACAO_FILTRO_CFOP        DTULTALTER         DATE              Data da última alteração do registro na tabela.            OPERACIONAL                        —
-PCTRIBUTACAO_FILTRO_CFOP      DTINATIVACAO         DATE                              Data de inativação do registro.            OPERACIONAL                        —
-PCTRIBUTACAO_FILTRO_CFOP        DTEXCLUSAO         DATE                              Data de exclusão do lançamento.            OPERACIONAL                        —
-PCTRIBUTACAO_FILTRO_CFOP           EXCECAO  VARCHAR2(1) Define se o filtro se tata de uma exceção Sim (S) ou Não (N)            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO_TRIBUTACAO | NUMBER(10,0) | Código da tributação que vem da tabela PCTRIBUTACAO | OPERACIONAL | — |
+| CODFISCAL | VARCHAR2(15) | Informação do CFOP | OPERACIONAL | — |
+| DTCRIACAO | DATE | Data de criação do registro na tabela. | OPERACIONAL | — |
+| DTULTALTER | DATE | Data da última alteração do registro na tabela. | OPERACIONAL | — |
+| DTINATIVACAO | DATE | Data de inativação do registro. | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Data de exclusão do lançamento. | OPERACIONAL | — |
+| EXCECAO | VARCHAR2(1) | Define se o filtro se tata de uma exceção Sim (S) ou Não (N) | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

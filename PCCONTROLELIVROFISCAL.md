@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela    Coluna Tipo/Tamanho       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCONTROLELIVROFISCAL CODFILIAL  VARCHAR2(2)         Código da filial.    CHAVE PRIMÁRIA (PK)                        —
-PCCONTROLELIVROFISCAL       MES  NUMBER(2,0)      Mês de encerramento.    CHAVE PRIMÁRIA (PK)                        —
-PCCONTROLELIVROFISCAL       ANO  NUMBER(4,0)      Ano de encerramento.    CHAVE PRIMÁRIA (PK)                        —
-PCCONTROLELIVROFISCAL ENCERRADO  VARCHAR2(1) Indica se está encerrado.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da filial. | CHAVE PRIMÁRIA (PK) | — |
+| MES | NUMBER(2,0) | Mês de encerramento. | CHAVE PRIMÁRIA (PK) | — |
+| ANO | NUMBER(4,0) | Ano de encerramento. | CHAVE PRIMÁRIA (PK) | — |
+| ENCERRADO | VARCHAR2(1) | Indica se está encerrado. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela       Coluna Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCSUBMARCA  CODSUBMARCA  NUMBER(6,0)    Código da submarca do produto    CHAVE PRIMÁRIA (PK)                        —
-PCSUBMARCA DESCSUBMARCA VARCHAR2(40) Descrição da submarca do produto            OPERACIONAL                        —
-PCSUBMARCA     CODMARCA  NUMBER(8,0)                 Marca do Produto            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODSUBMARCA | NUMBER(6,0) | Código da submarca do produto | CHAVE PRIMÁRIA (PK) | — |
+| DESCSUBMARCA | VARCHAR2(40) | Descrição da submarca do produto | OPERACIONAL | — |
+| CODMARCA | NUMBER(8,0) | Marca do Produto | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

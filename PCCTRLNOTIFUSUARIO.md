@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela      Coluna Tipo/Tamanho          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCTRLNOTIFUSUARIO          ID NUMBER(20,0) Identificador da notificação    CHAVE PRIMÁRIA (PK)                PCCTRLNOTIF
-PCCTRLNOTIFUSUARIO   MATRICULA NUMBER(22,0)         Matrícula do usuário    CHAVE PRIMÁRIA (PK)                        —
-PCCTRLNOTIFUSUARIO DATALEITURA         DATE  Data de leitura da mensagem            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(20,0) | Identificador da notificação | CHAVE PRIMÁRIA (PK) | [PCCTRLNOTIF](PCCTRLNOTIF.md) |
+| MATRICULA | NUMBER(22,0) | Matrícula do usuário | CHAVE PRIMÁRIA (PK) | — |
+| DATALEITURA | DATE | Data de leitura da mensagem | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

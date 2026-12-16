@@ -2,17 +2,18 @@
 
 ### Estrutura de Colunas e Restrições
 
- Tabela     Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCAMPO  CODTABELA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO   CODCAMPO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO   NOMCAMPO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO   DESCAMPO   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO   TIPCAMPO   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO CAMPOCHAVE    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO    TAMANHO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO   DECIMAIS    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO   DETALHES VARCHAR2(1000)                 Sem descrição            OPERACIONAL                        —
-PCCAMPO ESPECIFICO    VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODTABELA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODCAMPO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NOMCAMPO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DESCAMPO | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| TIPCAMPO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| CAMPOCHAVE | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| TAMANHO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DECIMAIS | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DETALHES | VARCHAR2(1000) | Sem descrição | OPERACIONAL | — |
+| ESPECIFICO | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,462 +2,463 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela                        Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCLIENT251013                        CODCLI    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       CLIENTE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      ENDERCOB   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     BAIRROCOB   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        TELCOB   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      MUNICCOB   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        ESTCOB    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        CEPCOB    VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      ENDERENT   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     BAIRROENT   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        TELENT   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      MUNICENT   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        ESTENT    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        CEPENT    VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        CGCENT   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                         IEENT   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     DTULTCOMP           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       CODATV1    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      BLOQUEIO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CODUSUR1    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CODUSUR2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        FAXCLI   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       LIMCRED   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                           OBS   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  DTPRIMCOMPRA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CODCLIPRINC    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        CODCOB    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      DTREGLIM           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 DTVENCLIMCRED           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        DTBLOQ           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DTCADASTRO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CODPRACA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      FANTASIA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      EMITEDUP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          OBS2   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                           VIP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    PONTOREFER   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  HORARIORECEB    VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 PREDIOPROPRIO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    INICIOATIV           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DTULTALTER           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  TIPOULTALTER    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    OBSCREDITO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        TIPOFJ    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ISENTAJUROS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       TELENT1   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                         EMAIL  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     SENHA_WEB   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DTEXCLUSAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    FREQVISITA    NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CODPLPAG    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                PRAZOADICIONAL    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          OBS3   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          OBS4   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       PERDESC    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        NUMSEQ   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      PLPAGNEG    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       PAISENT   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CAIXAPOSTAL    NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CEPCXPOSTAL    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             REGJUNTACOMERCIAL   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  MICROEMPRESA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DDDINTERNACIONAL    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CLASSEVENDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CLASSEMC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      ENDERCOM   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     BAIRROCOM   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      MUNICCOM   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        ESTCOM    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        CEPCOM    VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        TELCOM   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        FAXCOM   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      SULFRAMA   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CODBARRA   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ICMSANTECIP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                         CACEX   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   OBSENTREGA1   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   OBSENTREGA2   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   OBSENTREGA3   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      PERDESC2    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      PERDESC3    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      PERDESC4    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      PERDESC5    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    PERDESCFIN    NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    ISENTOICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             PERDESCISENTOICMS    NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODNILSEN    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                         IMENT   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CODFILIALNF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                ISENTOTXBOLETO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             NUMTRANSVENDADESC   NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA1    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA2    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA3    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA4    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA5    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA6    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               DTCAPITALSOCIAL           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 CAPITALSOCIAL   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     NUMBANCO1    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   NUMAGENCIA1    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 NUMCCORRENTE1   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     NUMBANCO2    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   NUMAGENCIA2    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 NUMCCORRENTE2   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   DTULTVISITA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               CODFUNCCADASTRO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       EMPFIXA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  LIMITEAUTORI   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     PERCOMCLI    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 NUMSEQROTARCA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     DIASEMANA   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   PERBASEVEND    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                            RG   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       ORGAORG    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   DESCPRODUTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CODFUNCCAD    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               CODFUNCULTALTER    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     VLESTOQUE   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        VLMEDIACOMPRAMESFORNEC   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          OBS5   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           DTULTCONSULTASERASA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DTULTCONSULTASCI           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               CONSUMIDORFINAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CODCANAL    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               CLASSECOMERCIAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    EMITENTECH   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   EMITENTECH2   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  VALORALUGUEL   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       EMPRESA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     ENDEREMPR   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     MUNICEMPR   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       ESTEMPR    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       TELEMPR   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                         CARGO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DTADMISSAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   RENDAMENSAL   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   NOMECONJUGE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CPFCONJUGE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                EMPRESACONJUGE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  ENDERCONJUGE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  MUNICCONJUGE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    ESTCONJUGE    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    TELCONJUGE   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CARGOCONJUGE   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             DTADMISSAOCONJUGE           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            RENDAMENSALCONJUGE   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                VLOUTRASRENDAS   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 CLIENTEELETRO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 GERENCIAMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CALCULAST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               DTULTCONTATOCOB           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013          CODFUNCULTCONTATOCOB    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DTPROXCONTATOCOB           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             ACEITACHTERCEIROS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                CLIENTEFONTEST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     RATINGSCI    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 OBSTESOURARIA VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 OBSCALLCENTER VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   OBSRECEPCAO VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    LISTAPLPAG   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     TELCELENT   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  NUMCONCESSAO   VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ULTCODPLPAG    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  NUMREGIAOCLI    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    EANENTREGA   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   EANCOBRANCA   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    QTCHECKOUT    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 FREQDIAVISITA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          SITE   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA7    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA8    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CONDVENDA9    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA10    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA11    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA12    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA13    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA14    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   PERCBONIFIC    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CODSUFRAMA   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODPLPAG2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               TIPOCUSTOTRANSF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                PERACRESTRANSF    NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ANALISECRED    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     PLPAGNEG2    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013         CODFUNCULTALTERCLIESP    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DTULTALTERCLIESP           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  DESTACAFRETE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                PERCBASEVENDQT    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              CODFILIALESTOQUE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              TIPOCONVERSAOTV4    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  APLICADESCNF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CODBARRACOB   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CODBARRAENT   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               USAVLMINVENDABK    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013         UTILIZAIESIMPLIFICADA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PRAZOADICIONAL2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PRAZOADICIONAL3    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PRAZOADICIONAL4    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PRAZOADICIONAL5    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PRAZOADICIONAL6    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PRAZOADICIONAL7    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DTABERTCC1           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DTABERTCC2           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA20    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             CLIENTEMONITORADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     NUMALVARA   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  DTVENCALVARA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   TIPOEMPRESA    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CGCENTREGA   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CODUSUR3    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    PARAIBASIM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013   DTENQUADRAMENTOMICROEMPRESA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     ALIQICMS1    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 DTVENCSUFRAMA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CONTRIBUINTE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ORIGEMPRECO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             ACEITAVENDAFRACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                CODPLPAGPADRAO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      EMITEDAE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA98    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CONDVENDA99    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     ISENTOIPI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    OBSERVACAO VARCHAR2(2000)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        DTNASC           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   FILIACAOPAI   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   FILIACAOMAE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          SEXO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DTNASCCONJ           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               FILIACAOPAICONJ   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               FILIACAOMAECONJ   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        RGCONJ   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ORGAORGCONJ    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CODMUNICIPIO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                INCLUINOARQSCI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 OBSGERENCIAL1   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 OBSGERENCIAL2   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 OBSGERENCIAL3   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    TIPOCLIMED    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               HORAPROXCONTATO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             MINUTOPROXCONTATO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              EXPORTARDADOSIMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                COMPLEMENTOENT   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               RESSARCIMENTOST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       REPASSE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013         DTULTCONSULTASINTEGRA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                MEDDTLIBTRIBUT           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           MEDCODFUNCLIBTRIBUT    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    RATINGSCI1    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    RATINGSCI2    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 PRAZOVALIDADE    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               DTULTCOMPNESTLE           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DIRETORIOCLIENTE  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CODCLIPALM    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 NUMALVARAFUNC   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DTVENCALVARAFUNC           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013          DTVENCPRAZOADICIONAL           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CLIENTEDAN    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          IEST   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       NUMTARE   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CODSTATUSCOB    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      USACROSS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              VALIDAMAXVENDAPF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   DIGAGENCIA1    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   DIGAGENCIA2    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              CODCONDICAOVENDA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            ROTEIROMASTERFOODS   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODCIDADE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      ORGAOPUB    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     NUMSEQATU         NUMBER                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          UFRG    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              PRAZOMAXVALIDADE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013          VALIDARMULTIPLOVENDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                CLIENTPROTESTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                           RFC   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                           IVA    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          IEPS    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        EDOENT    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        EDOCOB    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        EDOCOM    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      SIGLADEC    VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013   CODFUNCLANCPOTENCIALLIMCRED    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            VLPOTENCIALLIMCRED   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        DTLANCPOTENCIALLIMCRED           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013         VALIDARCAMPANHABRINDE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                MOTIVOEXCLUSAO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013          USABKCNPJCODCLIPRINC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 DTDESBLOQUEIO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           ACEITATROCANEGATIVA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CLIENTE2  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     MUNICENT2  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     MUNICCOB2  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     MUNICCOM2  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     QTESTRELA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                GRUPORAMOATIVI    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           DTCLASSIFICAESTRELA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             DTCLASSIFICAGRUPO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  INSCESTADUAL   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               TIPODESCISENCAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     SUPRIMIDO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CGEENTAUX   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              ENVIADADOSSERASA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 BLOQUEIOSEFAZ    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 DTVALIDASEFAZ           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013       USAIVAFONTEDIFERENCIADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      IVAFONTE    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   CODPRACACOB    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                CODFORNECFRETE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                GEOTIPOPRECOST    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              GEOTIPOEMBALAGEM    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               ORGAOPUBFEDERAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       CODHIST    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODCOBTV1    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODCOBTV3    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 TIPODOCUMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            DTIMPORTINTEGRACAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            ISENTODIFALIQUOTAS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 FRETEDESPACHO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    OBSSUFRAMA   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       CODCNAE   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       VLFRETE   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 VLMAXCOBFRETE   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       CODREDE    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013       TIPOCUSTOTRANSF_FILIAIS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        ATUALIZASALDOCCDESCFIN    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      OBS_ADIC           CLOB                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    LIMCREDCPF   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            BLOQUEIODEFINITIVO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              NUMREGISTROIMUNE   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  INVESTIMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          FOCO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             FOTOGRAFIASUCESSO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PDVINVESTIMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               CONTAGEMESTOQUE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PARTICIPAFUNCEP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               CODPROFISSIONAL    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 ATENDEDOMINGO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 ATENDESEGUNDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ATENDETERCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  ATENDEQUARTA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  ATENDEQUINTA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ATENDESEXTA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  ATENDESABADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013          EMITEPVENDANFSEMDESC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODCLIWEB   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DTULTALTERSRVPRC           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  USACRECLIFAT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            PERCOMFILIALBROKER    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                PERFRETEBROKER    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   BLOQVENDAPF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    AREALOJAM2    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        PERMITEALTERCOBRANCACR    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                DTVALIDADECONV           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              BLOQUEIODATACHEQ    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                COMPLEMENTOCOM   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     NUMEROCOM    VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                COMPLEMENTOCOB   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     NUMEROENT    VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     NUMEROCOB    VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        STATUSCONSULTASINTEGRA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013          DATACONSULTASINTEGRA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                PERMINVALIDADE    NUMBER(7,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      EMAILNFE  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    DATACOLETA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     LONGITUDE   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      LATITUDE   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              SACADOELETRONICO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        PERCTOLVALIDADEPRODWMS   NUMBER(10,4)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        ANVISA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                           CRF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                           SUS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013 TIPOCUSTOTRANSF_FILIALVIRTUAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            GERARCREDITODEVCLI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   RETENCAOISS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  HORACADASTRO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODCLIINT   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               PRAZOMEDIOPLPAG    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        UTILIZAPRAZOMEDIOPLPAG    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  NUMALVARASUS   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               DTVENCALVARASUS           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   OBSENTREGA4   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  IMPORTADOCRM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               SIMPLESNACIONAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              BLOQUEIOSEFAZPED    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                          ZONA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CODBAIRROENT    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CODBAIRROCOM    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CODBAIRROCOB    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           NUMCARTAOFIDELIDADE   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                      CNPJCISP    VARCHAR2(8)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           PISCOFINSCUMULATIVO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              ENVIONFEEMAILCOM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    VLMINIMOST   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013         TIPOTRATAMENTODESCFIN    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           QTDDIASAPLICDESCFIN    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 ACEITASIMILAR    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            DTVENCALVARAANVISA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     DTVENCCRF           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               NUMALVARAANVISA   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        NUMCRF   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  GERATITULOST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   PRAZOVENCST    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013         AGREGARVALORSTDESCFIN    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   ENVIOPDFNFE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                       CODPAIS    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013     USADESCFINSEPARADODESCCOM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              UTILIZAPEDCLINFE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     CODCONTAB   VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             DIRETORIOCONTRATO  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 DTINIVISTORIA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                PERIODVISTORIA    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                DTPROXVISTORIA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 CODPLPAGETICO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              CODPLPAGGENERICO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013       UTILIZAPLPAGMEDICAMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             PRECOUTILIZADONFE    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        NUMCRM   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            NUMALVARARETINOICO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013         DTVENCALVARARETINOICO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            USAVENDAEXPORTACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    BLOQREMCOB    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                    CLIATACADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  SENHACONVECF      NVARCHAR2                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                ISENCAOSUFRAMA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 REGISTROIBAMA   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               DTVALIDADEIBAMA           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013               USADESCONTOICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                        CODGLN   NUMBER(13,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                   TIPOATIVCLI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        CODPLPAGAGRUPAUTOMATIC    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            PERIODICIDADEAGRUP    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DTULTAGRUPAMENTO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                     TIPOVENDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  TAXABOLETONF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  TURNOENTREGA    VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              NOMEFARMACEUTICO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                NUMALVARAESPEC   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           IDINTEGRACAOMYFROTA            RAW                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            PERDESMAXPONDERADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             EMPRESACONVENIADA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DIAFECHACONVENIO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            QTDIASCARENCIACONV    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            DTPROXDESDAGENDADO           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013        APLICREDBASEICMSTRANSP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            UTILIZACALCULOSTMT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            TPCOMUNICADOSERASA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                SERASAGERENCIE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013              DTSERASAGERENCIE           DATE                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013           PRAZOSERASAGERENCIE    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013            DESCONSVALIDASEFAZ    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                 USADEBCREDRCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013             ORGAOPUBMUNICIPAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                CODBAIRRODELIV    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                  CODCIDADECOM    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCCLIENT251013                CODPROMOCAOMED    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CLIENTE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ENDERCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIRROCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| TELCOB | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| MUNICCOB | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTCOB | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEPCOB | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| ENDERENT | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIRROENT | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| TELENT | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| MUNICENT | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTENT | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEPENT | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| CGCENT | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| IEENT | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTULTCOMP | DATE | Sem descrição | OPERACIONAL | — |
+| CODATV1 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSUR1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| FAXCLI | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| LIMCRED | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DTPRIMCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
+| CODCLIPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DTREGLIM | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCLIMCRED | DATE | Sem descrição | OPERACIONAL | — |
+| DTBLOQ | DATE | Sem descrição | OPERACIONAL | — |
+| DTCADASTRO | DATE | Sem descrição | OPERACIONAL | — |
+| CODPRACA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| FANTASIA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| EMITEDUP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PONTOREFER | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| HORARIORECEB | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| PREDIOPROPRIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| INICIOATIV | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOULTALTER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSCREDITO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| TIPOFJ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTAJUROS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TELENT1 | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| SENHA_WEB | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| FREQVISITA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBS3 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| OBS4 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| NUMSEQ | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PLPAGNEG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAISENT | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| CAIXAPOSTAL | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| CEPCXPOSTAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| REGJUNTACOMERCIAL | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| MICROEMPRESA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DDDINTERNACIONAL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENDERCOM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIRROCOM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MUNICCOM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTCOM | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEPCOM | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| TELCOM | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| FAXCOM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| SULFRAMA | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODBARRA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| ICMSANTECIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CACEX | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA1 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA2 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA3 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| PERDESC2 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC3 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC4 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC5 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| ISENTOICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCISENTOICMS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| CODNILSEN | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| IMENT | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ISENTOTXBOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDADESC | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA3 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA4 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA5 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA6 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCAPITALSOCIAL | DATE | Sem descrição | OPERACIONAL | — |
+| CAPITALSOCIAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO1 | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIA1 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCORRENTE1 | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO2 | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIA2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCORRENTE2 | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTULTVISITA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCADASTRO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| EMPFIXA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LIMITEAUTORI | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| PERCOMCLI | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| NUMSEQROTARCA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DIASEMANA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PERBASEVEND | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| RG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ORGAORG | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DESCPRODUTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCAD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLESTOQUE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLMEDIACOMPRAMESFORNEC | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| OBS5 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| DTULTCONSULTASERASA | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTCONSULTASCI | DATE | Sem descrição | OPERACIONAL | — |
+| CONSUMIDORFINAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCANAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CLASSECOMERCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMITENTECH | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| EMITENTECH2 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VALORALUGUEL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| EMPRESA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ENDEREMPR | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MUNICEMPR | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTEMPR | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TELEMPR | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| CARGO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTADMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| RENDAMENSAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NOMECONJUGE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CPFCONJUGE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| EMPRESACONJUGE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ENDERCONJUGE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MUNICCONJUGE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTCONJUGE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TELCONJUGE | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| CARGOCONJUGE | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTADMISSAOCONJUGE | DATE | Sem descrição | OPERACIONAL | — |
+| RENDAMENSALCONJUGE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASRENDAS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CLIENTEELETRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERENCIAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCULAST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTULTCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTCONTATOCOB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTPROXCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| ACEITACHTERCEIROS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIENTEFONTEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RATINGSCI | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| OBSTESOURARIA | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| OBSCALLCENTER | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| OBSRECEPCAO | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| LISTAPLPAG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| TELCELENT | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| NUMCONCESSAO | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| ULTCODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAOCLI | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EANENTREGA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| EANCOBRANCA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| QTCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| FREQDIAVISITA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| SITE | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA7 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA8 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA9 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA10 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA11 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA12 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA13 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA14 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBONIFIC | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODSUFRAMA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCUSTOTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERACRESTRANSF | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| ANALISECRED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PLPAGNEG2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTERCLIESP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERCLIESP | DATE | Sem descrição | OPERACIONAL | — |
+| DESTACAFRETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBASEVENDQT | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIALESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCONVERSAOTV4 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| APLICADESCNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBARRACOB | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| CODBARRAENT | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| USAVLMINVENDABK | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAIESIMPLIFICADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL7 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTABERTCC1 | DATE | Sem descrição | OPERACIONAL | — |
+| DTABERTCC2 | DATE | Sem descrição | OPERACIONAL | — |
+| CONDVENDA20 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIENTEMONITORADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMALVARA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARA | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOEMPRESA | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CGCENTREGA | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PARAIBASIM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTENQUADRAMENTOMICROEMPRESA | DATE | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DTVENCSUFRAMA | DATE | Sem descrição | OPERACIONAL | — |
+| CONTRIBUINTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ORIGEMPRECO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ACEITAVENDAFRACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGPADRAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EMITEDAE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA98 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA99 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTOIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| DTNASC | DATE | Sem descrição | OPERACIONAL | — |
+| FILIACAOPAI | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| FILIACAOMAE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| SEXO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTNASCCONJ | DATE | Sem descrição | OPERACIONAL | — |
+| FILIACAOPAICONJ | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| FILIACAOMAECONJ | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| RGCONJ | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| ORGAORGCONJ | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODMUNICIPIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| INCLUINOARQSCI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSGERENCIAL1 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| OBSGERENCIAL2 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| OBSGERENCIAL3 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| TIPOCLIMED | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| HORAPROXCONTATO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOPROXCONTATO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| EXPORTARDADOSIMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTOENT | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| RESSARCIMENTOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| REPASSE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTULTCONSULTASINTEGRA | DATE | Sem descrição | OPERACIONAL | — |
+| MEDDTLIBTRIBUT | DATE | Sem descrição | OPERACIONAL | — |
+| MEDCODFUNCLIBTRIBUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| RATINGSCI1 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| RATINGSCI2 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PRAZOVALIDADE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTULTCOMPNESTLE | DATE | Sem descrição | OPERACIONAL | — |
+| DIRETORIOCLIENTE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODCLIPALM | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMALVARAFUNC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARAFUNC | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCPRAZOADICIONAL | DATE | Sem descrição | OPERACIONAL | — |
+| CLIENTEDAN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IEST | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMTARE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODSTATUSCOB | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| USACROSS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALIDAMAXVENDAPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DIGAGENCIA1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DIGAGENCIA2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCONDICAOVENDA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ROTEIROMASTERFOODS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ORGAOPUB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
+| UFRG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PRAZOMAXVALIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VALIDARMULTIPLOVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIENTPROTESTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RFC | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IEPS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| EDOENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| EDOCOB | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| EDOCOM | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SIGLADEC | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLANCPOTENCIALLIMCRED | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLPOTENCIALLIMCRED | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTLANCPOTENCIALLIMCRED | DATE | Sem descrição | OPERACIONAL | — |
+| VALIDARCAMPANHABRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MOTIVOEXCLUSAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| USABKCNPJCODCLIPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTDESBLOQUEIO | DATE | Sem descrição | OPERACIONAL | — |
+| ACEITATROCANEGATIVA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIENTE2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICENT2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICCOB2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICCOM2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| QTESTRELA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| GRUPORAMOATIVI | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTCLASSIFICAESTRELA | DATE | Sem descrição | OPERACIONAL | — |
+| DTCLASSIFICAGRUPO | DATE | Sem descrição | OPERACIONAL | — |
+| INSCESTADUAL | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| TIPODESCISENCAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SUPRIMIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CGEENTAUX | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| ENVIADADOSSERASA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIOSEFAZ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTVALIDASEFAZ | DATE | Sem descrição | OPERACIONAL | — |
+| USAIVAFONTEDIFERENCIADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IVAFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODPRACACOB | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNECFRETE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| GEOTIPOPRECOST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| GEOTIPOEMBALAGEM | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ORGAOPUBFEDERAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODHIST | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBTV1 | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODCOBTV3 | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| TIPODOCUMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTINTEGRACAO | DATE | Sem descrição | OPERACIONAL | — |
+| ISENTODIFALIQUOTAS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FRETEDESPACHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSSUFRAMA | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| CODCNAE | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLMAXCOBFRETE | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODREDE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCUSTOTRANSF_FILIAIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATUALIZASALDOCCDESCFIN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBS_ADIC | CLOB | Sem descrição | OPERACIONAL | — |
+| LIMCREDCPF | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIODEFINITIVO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMREGISTROIMUNE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| INVESTIMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FOCO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FOTOGRAFIASUCESSO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PDVINVESTIMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONTAGEMESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PARTICIPAFUNCEP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ATENDEDOMINGO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATENDESEGUNDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATENDETERCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATENDEQUARTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATENDEQUINTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATENDESEXTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATENDESABADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMITEPVENDANFSEMDESC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCLIWEB | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERSRVPRC | DATE | Sem descrição | OPERACIONAL | — |
+| USACRECLIFAT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCOMFILIALBROKER | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERFRETEBROKER | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| BLOQVENDAPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AREALOJAM2 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERMITEALTERCOBRANCACR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTVALIDADECONV | DATE | Sem descrição | OPERACIONAL | — |
+| BLOQUEIODATACHEQ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTOCOM | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| NUMEROCOM | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTOCOB | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| NUMEROENT | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| NUMEROCOB | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| STATUSCONSULTASINTEGRA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DATACONSULTASINTEGRA | DATE | Sem descrição | OPERACIONAL | — |
+| PERMINVALIDADE | NUMBER(7,4) | Sem descrição | OPERACIONAL | — |
+| EMAILNFE | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DATACOLETA | DATE | Sem descrição | OPERACIONAL | — |
+| LONGITUDE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| LATITUDE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| SACADOELETRONICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCTOLVALIDADEPRODWMS | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| ANVISA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CRF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SUS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCUSTOTRANSF_FILIALVIRTUAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERARCREDITODEVCLI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RETENCAOISS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| HORACADASTRO | DATE | Sem descrição | OPERACIONAL | — |
+| CODCLIINT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIOPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPRAZOMEDIOPLPAG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMALVARASUS | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARASUS | DATE | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA4 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOCRM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SIMPLESNACIONAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIOSEFAZPED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ZONA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODBAIRROENT | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODBAIRROCOM | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODBAIRROCOB | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARTAOFIDELIDADE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CNPJCISP | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| PISCOFINSCUMULATIVO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENVIONFEEMAILCOM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLMINIMOST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOTRATAMENTODESCFIN | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| QTDDIASAPLICDESCFIN | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ACEITASIMILAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARAANVISA | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCCRF | DATE | Sem descrição | OPERACIONAL | — |
+| NUMALVARAANVISA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMCRF | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| GERATITULOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRAZOVENCST | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| AGREGARVALORSTDESCFIN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENVIOPDFNFE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPAIS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| USADESCFINSEPARADODESCCOM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPEDCLINFE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCONTAB | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| DIRETORIOCONTRATO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DTINIVISTORIA | DATE | Sem descrição | OPERACIONAL | — |
+| PERIODVISTORIA | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| DTPROXVISTORIA | DATE | Sem descrição | OPERACIONAL | — |
+| CODPLPAGETICO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGGENERICO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPLPAGMEDICAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRECOUTILIZADONFE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMCRM | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| NUMALVARARETINOICO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARARETINOICO | DATE | Sem descrição | OPERACIONAL | — |
+| USAVENDAEXPORTACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQREMCOB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLIATACADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SENHACONVECF | NVARCHAR2 | Sem descrição | OPERACIONAL | — |
+| ISENCAOSUFRAMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| REGISTROIBAMA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVALIDADEIBAMA | DATE | Sem descrição | OPERACIONAL | — |
+| USADESCONTOICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODGLN | NUMBER(13,0) | Sem descrição | OPERACIONAL | — |
+| TIPOATIVCLI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGAGRUPAUTOMATIC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERIODICIDADEAGRUP | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTULTAGRUPAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TAXABOLETONF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TURNOENTREGA | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| NOMEFARMACEUTICO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| NUMALVARAESPEC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW | Sem descrição | OPERACIONAL | — |
+| PERDESMAXPONDERADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| EMPRESACONVENIADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DIAFECHACONVENIO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| QTDIASCARENCIACONV | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DTPROXDESDAGENDADO | DATE | Sem descrição | OPERACIONAL | — |
+| APLICREDBASEICMSTRANSP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZACALCULOSTMT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TPCOMUNICADOSERASA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SERASAGERENCIE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTSERASAGERENCIE | DATE | Sem descrição | OPERACIONAL | — |
+| PRAZOSERASAGERENCIE | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| DESCONSVALIDASEFAZ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USADEBCREDRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ORGAOPUBMUNICIPAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBAIRRODELIV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCIDADECOM | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

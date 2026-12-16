@@ -2,184 +2,185 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela                   Coluna  Tipo/Tamanho                                              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLANCBLOQ                   RECNUM   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   DTLANC          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 CODCONTA  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                CODFORNEC   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                HISTORICO VARCHAR2(200)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  NUMNOTA  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   DUPLIC   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                    VALOR  NUMBER(12,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   DTVENC          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                    VPAGO  NUMBER(12,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  DTPAGTO          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              LOCALIZACAO  VARCHAR2(20)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               NUMNOTADEV  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 VALORDEV  NUMBER(12,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                CODFILIAL   VARCHAR2(2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   INDICE   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  PRORROG   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                NUMCHEQUE  VARCHAR2(20)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               NUMBORDERO   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 DTBORDER          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             VPAGOBORDERO  NUMBER(14,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            NUMSEQBORDERO   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               NUMCHEQUE2   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 NUMBANCO   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              DESCONTOFIN  NUMBER(14,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   TXPERM  NUMBER(14,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 TIPOLANC   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                DTEMISSAO          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   DTCHEQ          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   NUMVIA   NUMBER(2,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             TIPOPARCEIRO   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 NOMEFUNC  VARCHAR2(40)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               ASSINATURA  VARCHAR2(40)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             DTASSINATURA          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                TIPOPAGTO   VARCHAR2(3)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            NUMBCODESTDOC   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             NUMAGDESTDOC   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             NUMCCDESTDOC  NUMBER(12,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             NUMDVDESTDOC   VARCHAR2(2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              NUMCODBARRA  VARCHAR2(44)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              NUMTRANSENT  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   NUMTAB   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           CODFORNECPRINC   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               HISTORICO2 VARCHAR2(200)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                    MOEDA   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  DTMOEDA   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   VLIRRF   NUMBER(8,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              VLSESTSENAT  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ        NUMTRANSADIANTFOR  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             CODFUNCBAIXA   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            NUMAGDESTDOC2   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           NUMVIASFICHACP   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                     DVAG   VARCHAR2(2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             CODFUNCAUTOR   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  DTAUTOR          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           CODROTINABAIXA   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 NUMTRANS  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           PORTADORCHEQUE  VARCHAR2(40)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       CODFUNCRECLASSIFIC   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            DTRECLASSIFIC          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ      CODFUNCESTORNOBAIXA   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           DTESTORNOBAIXA          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                DTPRORROG          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             CODCOMPRADOR   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ         MOEDAESTRANGEIRA   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  COTACAO  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              RECNUMPRINC   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             COTACAOBAIXA  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           FROTA_QTLITROS  NUMBER(20,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           FROTA_CODPRACA   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             FROTA_NUMCAR   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ         FROTA_CODVEICULO   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           FROTA_COMISSAO  NUMBER(14,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            NUMTRANSVENDA  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ          NUMDIIMPORTACAO  VARCHAR2(40)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             ADIANTAMENTO   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ         FROTA_DTABASTECE          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ         FROTA_KMABASTECE  NUMBER(12,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               FROTA_PESO   NUMBER(5,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                DTCOTACAO          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ    VALORMOEDAESTRANGEIRA  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ          PERCDESCFINREAL  NUMBER(14,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                    PREST   VARCHAR2(2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            NUMNEGOCIACAO  NUMBER(12,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                NFSERVICO   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           DTPAGADIANTFOR          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               DTULTALTER          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ          CODFUNCULTALTER   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   DTDESD          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       PAGTONOMEDOCLIENTE   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            DTCOMPETENCIA          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   BOLETO   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               CODPROJETO   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                    VLISS  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   VLINSS  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   VLCSRF  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 FUNCBLOQ  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   DTBLOQ          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  OBSBLOQ VARCHAR2(200)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                    VLPIS  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 VLCOFINS  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ        NUMCONTRATOCAMBIO  VARCHAR2(20)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ        VLVARIACAOCAMBIAL  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 VLOUTRAS  NUMBER(12,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       IDCONTROLEEMBARQUE  VARCHAR2(20)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            NUMTRANSENTNF  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              AGENDAMENTO   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            DTAGENDAMENTO          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             CODROTINACAD  VARCHAR2(40)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             CODROTINAALT  VARCHAR2(40)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                FORMAPGTO   VARCHAR2(4)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            VRECEITABRUTA  NUMBER(18,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ         PERCRECEITABRUTA   NUMBER(4,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               CODRECEITA   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ          NUMPARCELAMENTO   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       NUMSEQPARCELAMENTO  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                  PARCELA   VARCHAR2(6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 DTCANCEL          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              DTIMPRESSAO          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               FORNECEDOR  VARCHAR2(60)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ         VLRPARIDADEMOEDA  NUMBER(14,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            MOEDAPARIDADE   NUMBER(6,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ NUMSEQCONTRATOEMPRESTIMO  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ          CODLANCAMENTORM  VARCHAR2(30)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              RECNUMBAIXA   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ          TIPOAUTORIZACAO   VARCHAR2(2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ VLRUTILIZADOADIANTFORNEC  NUMBER(12,2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ         NUMBANCOCONTRATO  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ      LACREDIGCONECSOCIAL  NUMBER(11,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ               OBSRETORNO VARCHAR2(200)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                VLDESPFIN  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            VLINSSTOMADOR  NUMBER(18,6)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ          DTPROCESSAMENTO          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                DTREMESSA          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ        CODSERVICOSPEDEFD   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                    SERIE   VARCHAR2(5)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                 CHAPA_RM  VARCHAR2(16)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                     GNRE   VARCHAR2(1)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ        IDENTIFICADORFGTS  VARCHAR2(16)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       CODROTINAVERSAOCAD VARCHAR2(100)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       CODROTINAVERSAOALT VARCHAR2(100)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ     CODROTINAVERSAOBAIXA VARCHAR2(100)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ      CODROTINAVERSAODESD VARCHAR2(100)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             DTVENCORIGEM          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              TIPOSERVICO   VARCHAR2(2)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ             DTENVIOFLUIG          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ      NUMSOLICITACAOFLUIG  NUMBER(10,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           QTDENVIOSFLUIG   NUMBER(4,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       OPCAOPAGAMENTOIPVA   NUMBER(1,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ              CODCOBSEFAZ   VARCHAR2(4)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           BANDEIRACARTAO   NUMBER(3,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ        CNPJCREDENCCARTAO  VARCHAR2(18)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ       RAZAOCREDENCCARTAO  VARCHAR2(60)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ                   NSUTEF  VARCHAR2(15)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ        CODFUNCAUTSUPLORC   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ           DATAAUTSUPLORC          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ            CODMOEDABAIXA   VARCHAR2(4)                Código da moeda de baixa de movimentação bancária            OPERACIONAL                        —
-PCLANCBLOQ        DTREJEICAOSUPLORC          DATE                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ   CODFUNCREJEICAOSUPLORC   NUMBER(8,0)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ HISTORICOREJEICAOSUPLORC VARCHAR2(200)                                                              Sem descrição            OPERACIONAL                        —
-PCLANCBLOQ   DATACONSOLIDACAOPREFAT          DATE                                Data consolidação Pré-Faturamento            OPERACIONAL                        —
-PCLANCBLOQ      UTILIZOURATEIOCONTA   VARCHAR2(1)                   Definte se o lançamento usou o rateio de conta            OPERACIONAL                        —
-PCLANCBLOQ       PRCRATEIOUTILIZADO  NUMBER(18,6)        Percentual do rateio que foi utilizado da conta gerencial            OPERACIONAL                        —
-PCLANCBLOQ                 DTAUTOR1          DATE                                     Data da primeira autorização            OPERACIONAL                        —
-PCLANCBLOQ            CODFUNCAUTOR1   NUMBER(8,0)                  Código do primeiro funcionário que atutorização            OPERACIONAL                        —
-PCLANCBLOQ             AUTENTICACAO  VARCHAR2(64)                                 Autenticação bancária Segmento Z            OPERACIONAL                        —
-PCLANCBLOQ       CODSERVICOSPEDIRPF  NUMBER(10,0)                 Código do serviço de rendimento de pessoa física            OPERACIONAL                        —
-PCLANCBLOQ       CODSERVICOSPEDIRPJ  NUMBER(10,0)               Código do serviço de rendimento de pessoa jurídica            OPERACIONAL                        —
-PCLANCBLOQ         REINFEVENTOR4040   VARCHAR2(1)           Definir se o lançamento se refere ao REINF Evento 4040            OPERACIONAL                        —
-PCLANCBLOQ        CODSERVICOSPEDBNI  NUMBER(10,0) Código do serviço de rendimento de beneficiário não identificado            OPERACIONAL                        —
-PCLANCBLOQ    DTCOMPETENCIAIRRETIDO          DATE                Informar o mês competência do IRRF para EFD-REINF            OPERACIONAL                        —
-PCLANCBLOQ                 CHAVEPIX VARCHAR2(100)                                     Chave pix para transferência            OPERACIONAL                        —
-PCLANCBLOQ             TIPOCHAVEPIX  VARCHAR2(20)                                   Descrição do tipo da chave pix            OPERACIONAL                        —
-PCLANCBLOQ          CODTIPOCHAVEPIX   VARCHAR2(2)                                      Código do tipo da chave pix            OPERACIONAL                        —
-PCLANCBLOQ                QRCODEPIX VARCHAR2(500)                                   Qr-code para pagamento com pix            OPERACIONAL                        —
-PCLANCBLOQ                 VLBASEIR  NUMBER(18,6)                                                    Valor Base IR            OPERACIONAL                        —
-PCLANCBLOQ                VLBASEPCC  NUMBER(18,6)                                       Valor Base PIS COFINS CSRF            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| RECNUM | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTLANC | DATE | Sem descrição | OPERACIONAL | — |
+| CODCONTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| HISTORICO | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DUPLIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| VPAGO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTPAGTO | DATE | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VALORDEV | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| INDICE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRORROG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTBORDER | DATE | Sem descrição | OPERACIONAL | — |
+| VPAGOBORDERO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NUMSEQBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE2 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DESCONTOFIN | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TXPERM | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TIPOLANC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| DTCHEQ | DATE | Sem descrição | OPERACIONAL | — |
+| NUMVIA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPARCEIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NOMEFUNC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DTASSINATURA | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOPAGTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| NUMBCODESTDOC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGDESTDOC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCDESTDOC | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| NUMDVDESTDOC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMCODBARRA | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNECPRINC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| HISTORICO2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| MOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTMOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLIRRF | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| VLSESTSENAT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSADIANTFOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGDESTDOC2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASFICHACP | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DVAG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCAUTOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTAUTOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODROTINABAIXA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PORTADORCHEQUE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODFUNCRECLASSIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTRECLASSIFIC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCESTORNOBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTESTORNOBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| DTPRORROG | DATE | Sem descrição | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| MOEDAESTRANGEIRA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| COTACAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| RECNUMPRINC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| COTACAOBAIXA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| FROTA_QTLITROS | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| FROTA_CODPRACA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| FROTA_NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| FROTA_CODVEICULO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| FROTA_COMISSAO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIIMPORTACAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ADIANTAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FROTA_DTABASTECE | DATE | Sem descrição | OPERACIONAL | — |
+| FROTA_KMABASTECE | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| FROTA_PESO | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| DTCOTACAO | DATE | Sem descrição | OPERACIONAL | — |
+| VALORMOEDAESTRANGEIRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESCFINREAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| PREST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| NFSERVICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTPAGADIANTFOR | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDESD | DATE | Sem descrição | OPERACIONAL | — |
+| PAGTONOMEDOCLIENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCOMPETENCIA | DATE | Sem descrição | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPROJETO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLINSS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCSRF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| FUNCBLOQ | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTBLOQ | DATE | Sem descrição | OPERACIONAL | — |
+| OBSBLOQ | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| VLPIS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCOFINS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMCONTRATOCAMBIO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| VLVARIACAOCAMBIAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTRAS | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| IDCONTROLEEMBARQUE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTNF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| AGENDAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTAGENDAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| CODROTINACAD | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODROTINAALT | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| FORMAPGTO | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VRECEITABRUTA | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| PERCRECEITABRUTA | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| CODRECEITA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMPARCELAMENTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQPARCELAMENTO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PARCELA | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| DTIMPRESSAO | DATE | Sem descrição | OPERACIONAL | — |
+| FORNECEDOR | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| VLRPARIDADEMOEDA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| MOEDAPARIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQCONTRATOEMPRESTIMO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODLANCAMENTORM | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| RECNUMBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| TIPOAUTORIZACAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLRUTILIZADOADIANTFORNEC | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| NUMBANCOCONTRATO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| LACREDIGCONECSOCIAL | NUMBER(11,0) | Sem descrição | OPERACIONAL | — |
+| OBSRETORNO | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| VLDESPFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLINSSTOMADOR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTPROCESSAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| DTREMESSA | DATE | Sem descrição | OPERACIONAL | — |
+| CODSERVICOSPEDEFD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SERIE | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| CHAPA_RM | VARCHAR2(16) | Sem descrição | OPERACIONAL | — |
+| GNRE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IDENTIFICADORFGTS | VARCHAR2(16) | Sem descrição | OPERACIONAL | — |
+| CODROTINAVERSAOCAD | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODROTINAVERSAOALT | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODROTINAVERSAOBAIXA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODROTINAVERSAODESD | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DTVENCORIGEM | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOSERVICO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTENVIOFLUIG | DATE | Sem descrição | OPERACIONAL | — |
+| NUMSOLICITACAOFLUIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| QTDENVIOSFLUIG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OPCAOPAGAMENTOIPVA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBSEFAZ | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| BANDEIRACARTAO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CNPJCREDENCCARTAO | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| RAZAOCREDENCCARTAO | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODFUNCAUTSUPLORC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAAUTSUPLORC | DATE | Sem descrição | OPERACIONAL | — |
+| CODMOEDABAIXA | VARCHAR2(4) | Código da moeda de baixa de movimentação bancária | OPERACIONAL | — |
+| DTREJEICAOSUPLORC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCREJEICAOSUPLORC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| HISTORICOREJEICAOSUPLORC | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| DATACONSOLIDACAOPREFAT | DATE | Data consolidação Pré-Faturamento | OPERACIONAL | — |
+| UTILIZOURATEIOCONTA | VARCHAR2(1) | Definte se o lançamento usou o rateio de conta | OPERACIONAL | — |
+| PRCRATEIOUTILIZADO | NUMBER(18,6) | Percentual do rateio que foi utilizado da conta gerencial | OPERACIONAL | — |
+| DTAUTOR1 | DATE | Data da primeira autorização | OPERACIONAL | — |
+| CODFUNCAUTOR1 | NUMBER(8,0) | Código do primeiro funcionário que atutorização | OPERACIONAL | — |
+| AUTENTICACAO | VARCHAR2(64) | Autenticação bancária Segmento Z | OPERACIONAL | — |
+| CODSERVICOSPEDIRPF | NUMBER(10,0) | Código do serviço de rendimento de pessoa física | OPERACIONAL | — |
+| CODSERVICOSPEDIRPJ | NUMBER(10,0) | Código do serviço de rendimento de pessoa jurídica | OPERACIONAL | — |
+| REINFEVENTOR4040 | VARCHAR2(1) | Definir se o lançamento se refere ao REINF Evento 4040 | OPERACIONAL | — |
+| CODSERVICOSPEDBNI | NUMBER(10,0) | Código do serviço de rendimento de beneficiário não identificado | OPERACIONAL | — |
+| DTCOMPETENCIAIRRETIDO | DATE | Informar o mês competência do IRRF para EFD-REINF | OPERACIONAL | — |
+| CHAVEPIX | VARCHAR2(100) | Chave pix para transferência | OPERACIONAL | — |
+| TIPOCHAVEPIX | VARCHAR2(20) | Descrição do tipo da chave pix | OPERACIONAL | — |
+| CODTIPOCHAVEPIX | VARCHAR2(2) | Código do tipo da chave pix | OPERACIONAL | — |
+| QRCODEPIX | VARCHAR2(500) | Qr-code para pagamento com pix | OPERACIONAL | — |
+| VLBASEIR | NUMBER(18,6) | Valor Base IR | OPERACIONAL | — |
+| VLBASEPCC | NUMBER(18,6) | Valor Base PIS COFINS CSRF | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

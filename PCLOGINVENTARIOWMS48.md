@@ -2,19 +2,20 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela         Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGINVENTARIOWMS48      CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48 CODPARAMINVENT NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48      NUMINVENT NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48    CODENDERECO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48          QTANT NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48       QTINVENT NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48       DTVALANT         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48    DTVALINVENT         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48        CODPROD NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48        NUMLOTE VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48         VERSAO    NVARCHAR2                 Sem descrição            OPERACIONAL                        —
-PCLOGINVENTARIOWMS48      CODROTINA  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODPARAMINVENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMINVENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODENDERECO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| QTANT | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| QTINVENT | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| DTVALANT | DATE | Sem descrição | OPERACIONAL | — |
+| DTVALINVENT | DATE | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| VERSAO | NVARCHAR2 | Sem descrição | OPERACIONAL | — |
+| CODROTINA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

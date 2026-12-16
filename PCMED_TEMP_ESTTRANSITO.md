@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                Tabela       Coluna Tipo/Tamanho      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMED_TEMP_ESTTRANSITO  CODFILIAL_O  VARCHAR2(2)  Código da Filial Origem            OPERACIONAL                        —
-PCMED_TEMP_ESTTRANSITO    CODPROD_O  NUMBER(6,0) Código do Produto Origem            OPERACIONAL                        —
-PCMED_TEMP_ESTTRANSITO QTTRANSITO_O NUMBER(22,6)  Estoque Trânsito Origem            OPERACIONAL                        —
-PCMED_TEMP_ESTTRANSITO  CODFILIAL_D  VARCHAR2(2) Código da Filial Destino            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL_O | VARCHAR2(2) | Código da Filial Origem | OPERACIONAL | — |
+| CODPROD_O | NUMBER(6,0) | Código do Produto Origem | OPERACIONAL | — |
+| QTTRANSITO_O | NUMBER(22,6) | Estoque Trânsito Origem | OPERACIONAL | — |
+| CODFILIAL_D | VARCHAR2(2) | Código da Filial Destino | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

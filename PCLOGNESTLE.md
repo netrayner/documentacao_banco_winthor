@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-     Tabela  Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGNESTLE    DATA          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGNESTLE CODFUNC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGNESTLE ARQUIVO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCLOGNESTLE    HORA          DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ARQUIVO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| HORA | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

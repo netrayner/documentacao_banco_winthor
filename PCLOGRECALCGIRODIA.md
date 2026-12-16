@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela     Coluna   Tipo/Tamanho      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGRECALCGIRODIA  CODFILIAL    VARCHAR2(2)         Código da filial    CHAVE PRIMÁRIA (PK)                        —
-PCLOGRECALCGIRODIA    CODPROD    NUMBER(6,0)        Códido do produto    CHAVE PRIMÁRIA (PK)                        —
-PCLOGRECALCGIRODIA       DATA           DATE    Data do processamento    CHAVE PRIMÁRIA (PK)                        —
-PCLOGRECALCGIRODIA OBSERVACAO VARCHAR2(3000) Observação Processamento            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | — |
+| CODPROD | NUMBER(6,0) | Códido do produto | CHAVE PRIMÁRIA (PK) | — |
+| DATA | DATE | Data do processamento | CHAVE PRIMÁRIA (PK) | — |
+| OBSERVACAO | VARCHAR2(3000) | Observação Processamento | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

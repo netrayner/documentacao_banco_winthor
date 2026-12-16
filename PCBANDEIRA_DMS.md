@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela          Coluna  Tipo/Tamanho                        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBANDEIRA_DMS   CODHOLDIN_DMS  VARCHAR2(20)         Codigo da Holding - DMS - Unilever    CHAVE PRIMÁRIA (PK)                        —
-PCBANDEIRA_DMS CODBANDEIRA_DMS  VARCHAR2(20)        Codigo da bandeira - DMS - Unilever    CHAVE PRIMÁRIA (PK)                        —
-PCBANDEIRA_DMS    NOMEBANDEIRA VARCHAR2(100)          Nome da bandeira - DMS - Unilever            OPERACIONAL                        —
-PCBANDEIRA_DMS        SITUACAO   VARCHAR2(1) Indica se o registro está ativo oi inativo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODHOLDIN_DMS | VARCHAR2(20) | Codigo da Holding - DMS - Unilever | CHAVE PRIMÁRIA (PK) | — |
+| CODBANDEIRA_DMS | VARCHAR2(20) | Codigo da bandeira - DMS - Unilever | CHAVE PRIMÁRIA (PK) | — |
+| NOMEBANDEIRA | VARCHAR2(100) | Nome da bandeira - DMS - Unilever | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Indica se o registro está ativo oi inativo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

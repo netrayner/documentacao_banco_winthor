@@ -2,520 +2,521 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela                       Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPEDC_BKP2202                       NUMPED   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         DATA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      VLTOTAL   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       CODCLI    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      CODUSUR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    DTENTREGA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     VLTABELA   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODFILIAL    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   VLDESCONTO   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    TIPOVENDA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                          OBS   VARCHAR2(25)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  VLCUSTOREAL   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   VLCUSTOFIN   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      VLFRETE   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 VLOUTRASDESP   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      TOTPESO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    TOTVOLUME   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CODPRACA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     NUMITENS    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  CODEMITENTE    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     DTCANCEL           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      POSICAO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      VLATEND   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     OPERACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       NUMCAR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       CODCOB    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         HORA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       MINUTO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMSEQENTREGA   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 CUSTOENTREGA   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                CODSUPERVISOR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CAMPANHA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPEDCLI   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CONDVENDA    NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    PERCVENDA    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         OBS1   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         OBS2   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      PERDESC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NEGOCIADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CODPLPAG    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                CODFUNCCANCEL    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMTRANSVENDA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     MONTANDO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPEDRCA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                FRETEDESPACHO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              FRETEREDESPACHO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODFORNECFRETE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    TIPOCARGA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO1    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO3    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO4    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO5    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO6    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO7    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO8    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       PRAZO9    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      PRAZO10    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      PRAZO11    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      PRAZO12    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   PRAZOMEDIO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  OBSENTREGA1   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  OBSENTREGA2   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  OBSENTREGA3   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      CODEPTO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                TIPOEMBALAGEM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     DTLIBERA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 CODMOTORISTA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  CODFILIALNF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   DTNFTRANSF           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMNFTRANSF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     NUMCUPOM   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     SERIEECF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODMOTBLOQUEIO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 CODMOTCANCEL    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     TIPOOPER    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CODDISTRIB    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMVIASMAPASEP    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMVOLUME    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   NUMSEQENTR    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODFUNCCX    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     NUMCAIXA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      NUMNOTA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   VLCUSTOREP   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  VLCUSTOCONT   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    VLDESCNEG   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                PERCDESCCANAL    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  PERCDESCABC    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  PERCDESCCLI    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  PERCDESCNEG    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 NUMNOTAMANIF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   SERIEMANIF    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    ORIGEMPED    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODFORNECVDIRETO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              CODFUNCEXPARQOL    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 DATAEXPARQOL           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMSEQMONTAGEM    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    EXPORTADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 ESPECIEMANIF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   EANENTREGA   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  EANCOBRANCA   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  CODFUNCCONF    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  CODCONTRATO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 NUMPEDENTFUT   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                        DTFAT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                CODFUNCLIBERA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMVIASPEDIDO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      HORAFAT    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    MINUTOFAT    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPEDTV3   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 NUMPEDORIGEM   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODFUNCEMBALADOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMNOTACONSIG   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               PEDIDOEMBALADO    VARCHAR2(8)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMSERIEEQUIP   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      NUMORCA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMCARMANIF    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CODUSUR2    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CODUSUR3    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               HORAINICIALSEP    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             MINUTOINICIALSEP    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 HORAFINALSEP    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               MINUTOFINALSEP    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                        DTWMS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      DTVENC1           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      DTVENC2           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      DTVENC3           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   NUMEMPENHO   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMPROCESSO   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              NUMFONTERECURSO   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODFUNCCALCFRETE    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  DTCALCFRETE           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    VLFRETENF   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               PRAZOADICIONAL    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   HORALIBERA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 MINUTOLIBERA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            CODCLICONSIGNACAO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  BAIXAESTCLI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODSUPERVISOR2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODSUPERVISOR3    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMTRANSWMS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  TIPOCFOPTV4    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               PRAZOPONDERADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                DTEMISSAOMAPA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              HORAEMISSAOMAPA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            MINUTOEMISSAOMAPA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                DATAPROTOCOLO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                HORAPROTOCOLO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              MINUTOPROTOCOLO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODFUNCPROTOCOLO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMSEQCORREIO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           NUMCONTRATOCORREIO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    VLBONIFIC   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMORDEMCARGA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  OBSFRETENF1   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  OBSFRETENF2   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  OBSFRETENF3   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              ALIQICMSFRETENF    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              BASEICMSFRETENF   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                VLICMSFRETENF   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            DTINICIALCHECKOUT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              DTFINALCHECKOUT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           CODFUNCEMISSAOMAPA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   DTVALIDADE           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CODCLINF    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   NUMPEDVALE   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   DATAPEDCLI           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            DTABERTURAPEDPALM           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          DTFECHAMENTOPEDPALM           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMCARAUX    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             NUMNOTATRANSFDEP   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODCONDICAOVENDA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 TOTVLDESCFIN   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 TOTVLDESCCOM   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 TOTVLBONIFIC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                TOTVLDESCFLEX   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               TOTVLREDCOMISS   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 IMPORTACUPOM    NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              DTAGENDAENTREGA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 EANCOMPRADOR   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              EANLOCALENTREGA   NUMBER(14,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPEDECF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPEDBNF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            TOTVLREDCOMISSSUP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CONFERINDOPEDIDO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODATENDIMENTO    NUMBER(7,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202       TRIBUTAPORREGIAOFILIAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              RESTRICAOTRANSP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   NUMSEQROTA   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    IMPORTADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  DTEXPORTADO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  DTIMPORTADO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMCARFAB    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMTABELA   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           CODESTABELECIMENTO    VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       BROKER    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                PRONTAENTREGA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                MOTIVOPOSICAO   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMCAIXAFISCAL    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           CONCILIAIMPORTACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              PAGTOANTECIPADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   PERDESCFIN   NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              CODCLIRECEBEDOR    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMREGIAO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              CODPROFISSIONAL    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMORCAFILIAL   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             TIPOFORMULARIONF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPEDWEB   NUMBER(15,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             RESERVARITENSTV7    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMPREVENDA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CODVEICULO   VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       NUMECF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       GERACP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           IMPORTADOSERVPRINC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202        DTIMPORTACAOSERVPRINC           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          DTEXPORTACAOSERVINT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             EXPORTADOSERVINT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NOMEARQUIVOFV  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          PERCCOMPROFISSIONAL    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 DTINICIALSEP           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   DTFINALSEP           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 TIPORETIRADA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              GEONUMLICITACAO    VARCHAR2(7)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 NUMORCAPRINC   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODENDENT    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           USACFOPVENDANATV10    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202         GERARDADOSNFPAULISTA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODMOTIVO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               BLOQUEIOEDICAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 DTEXPORTACAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMSEQENVIO    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMSEQRETORNO1    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMSEQRETORNO2    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             USAINTEGRACAOWMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODFUNCEXPINTWMS    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODFUNCIMPINTWMS    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 DTIMPORTACAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          CODFORNECREDESPACHO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMLOTEINTWMS    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          RESTRICAOTRANSPORTE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             DTCHEGADACLIENTE           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               VENDAASSISTIDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                DTINICIALPEND           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  DTFINALPEND           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   TOTPESOLIQ   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               VENDAASSISTIVA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 VERSAOROTINA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 PEDDUPLICADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202        TIPOPRIORIDADEENTREGA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           TOTPESOLIQAGRUPADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              TOTPESOAGRUPADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            TOTVOLUMEAGRUPADO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            NUMPEDORIGEMFRETE   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            LOCALIZACAOPEDIDO  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     SUBSERIE    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    PERCFRETE    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       BRINDE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   USACREDRCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                USADEBCREDRCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202         BONIFICALTDEBCREDRCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           TROCAALTDEBCREDRCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          BROKERALTDEBCREDRCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CRMALTDEBCREDRCA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 TIPOMOVCCRCA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            NUMVOLUMEAGRUPADO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                ESPECIEVOLUME  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  MARCAVOLUME  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               DTCONFGARANTIA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          CODFUNCCONFGARANTIA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPEDTV1   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      RECARGA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            CODAUTORIZACAOTEF    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       NSUTEF   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 CODADMCARTAO    VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODTRANSP    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           CODIGOSAZONALIDADE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       ROTINA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CODUSUR4    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              CODPRACADESTINO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202       GERARCONTROLEDEENTREGA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMCARANTERIOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202 USASALDOCONTACORRENTEDESCFIN    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202       BLOQUEIOSALDOCCDESCFIN    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CODFUNCSEP    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      NUMPESO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 PROTOCOLONFP   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CODMOTIVO2    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               BLOQFINANCEIRO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                BLOQCOMERCIAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    VLENTRADA   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              NUMVIASETIQUETA    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VENDATRIANGULAR    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODVISITA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  INTEGRADORA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 VALORDESCFIN   NUMBER(18,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                TIPODOCUMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                VLFRETERETIDO   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VLSTFRETERETIDO   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              PERCFRETERETIDO    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            PERCSTFRETERETIDO    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              PRAZOMEDIOPLPAG    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    DTLIBERA2           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODFUNCLIBERA2    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                UFDESEMBARACO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             LOCALDESEMBARACO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CUSTOBONIFICACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODFORNECBONIFIC    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       CODBNF    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  OBSENTREGA4   VARCHAR2(75)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          PERCSALDORESERVARCA    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 PLACAVEICULO   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  SOFTNUMLANC   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CFOPBNFDEGUSTA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                FORNECENTREGA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   ROTINALANC   VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             ROTINALANCULTALT   VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            RESERVAESTOQUETV7    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              DTEXPORTACAOWMS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              DTIMPORTACAOWMS           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODFUNCLIBDESC    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   PERDESCLIB   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  DTLIMITEFAT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           NUMTRANSACAOTRANSF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       NUMCCF    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  DATAEMPENHO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          CODUNIDADEEXECUTORA   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CONTAORDEM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                          LOG VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         LOG1 VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         LOG2 VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         LOG3 VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         LOG4 VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  CODPOSTAGEM   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202      DTINICIODIGITACAOPEDIDO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202         DTFIMDIGITACAOPEDIDO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                       TIPOFV    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             MOTORISTAVEICULO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    UFVEICULO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               ALTAPOSMAPASEP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                CODPLPAGETICO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CODPLPAGGENERICO    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODCLITV8    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VENDAEXPORTACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 PEDIDOAVARIA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                IDAGRUPAMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     NUMLISTA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 DEVSIMBOLICA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202         CODAUTORIZACAOTEFWEB  VARCHAR2(128)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             VLDESCABATIMENTO   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  AGRUPAMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 TURNOENTREGA    VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            NUMTRANSVENDATV13   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                PERDESCAVISTA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  PLPAGAVISTA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMPEDAGRUPADO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           NUMVIASPEDAGRUPADO    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 NUMPEDVANXML   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 CODENDENTCLI    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  TIPOEMISSAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             CONTINGENCIATV14    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CHAVENFE   VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   NUMPEDTV14   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                ENVIADOCOMPRA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 ENVIADOVENDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202     JUSTIFICATIVACONTIGENCIA  VARCHAR2(256)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202    DTAHORAENTRADACONTIGENCIA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   VLTRIBUTOS   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CARTAODOTZ   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  HORAEMISSAO    VARCHAR2(8)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202     UTILIZAVENDAPOREMBALAGEM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CONSUMIUNUMNFE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VLDESCONTOCUPOM   NUMBER(16,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             NSUSOCIOTORCEDOR   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          VLDESCSOCIOTORCEDOR   NUMBER(18,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               IDTIPOPRESENCA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     LATITUDE   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    LONGITUDE   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               PRECISAOLATLNG    NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODPROMOCAOMED    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   VLSUBTOTAL   NUMBER(18,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMREGEXP   NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMCHAVEEXP   VARCHAR2(44)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMDRAWBACK   NUMBER(11,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CODCONTATO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            LIBERA_RETAGUARDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            CODFUNCLIBEROURET    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               DATALIBEROURET           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          CODMOEDAESTRANGEIRA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          VLRMOEDAESTRANGEIRA   NUMBER(18,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            TAXACASOMOEDAREAL    NUMBER(8,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 AMBIENTENFCE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            VERSAOFATURAMENTO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   DOCEMISSAO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   QRCODENFCE  VARCHAR2(400)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CHAVENFCE   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CODFRETE   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  COLUNAFRETE    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                NUMFORMULARIO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      NUMSELO   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202  CODMOEDAESTRANGEIRAORIGINAL    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          PEDIDOPAGOECOMMERCE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMCIRURGIA   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           NUMFECHAMENTOMOVCX   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                DTMOVIMENTOCX           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CODBANCOCM    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                VENDANFSERIED    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            EMITIRCUPOMFISCAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  NUMSERIESAT   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           DATAHORAEMISSAOSAT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CHAVESAT  VARCHAR2(400)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    QRCODESAT VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 NUMSESSAOSAT   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  CODSEFAZSAT   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                CODRETORNOSAT   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                PROTOCOLONFCE   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  COLETAFRETE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                VLFRETETRANSP   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            VLFRETEEMPENTREGA   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      OBSNFCE VARCHAR2(4000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VLTOTALCOMTROCO   NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VENDALOCESTRANG    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               TRANSPORTADORA   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     CGCFRETE   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      IEFRETE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      UFFRETE    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  SITUACAOSAT    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 CODSTATUSSAT   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            MELDATAEMISSAOPED           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          VILDTSEPARACOMPLFIM           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          VILDTSEPARACOMPLINI           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            USACREDRCATIPOBNF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  UIDREGISTRO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   IDPARCEIRO   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   ASSINATURA  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMCOLETA   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   EXPORTACRM   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                DATAEXPEDICAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  DATARETORNO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    DATASAIDA           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          TRIBVENDATRIANGULAR    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                        NUMOS    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VLOPERACAOFRETE   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                VLBASESTFRETE   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                VLICMSSTFRETE   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            PERCENTUALSTFRETE   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      CODDISP    NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              VENDALOCALCLIEX    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          MULTIPLICADORDUPLIC   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          COPIAIDENTICAPEDDUP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      VLTXENT   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    CODEDITAL    NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CONDFINANC    VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  PLANOSUPPLI    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             PAGCHEQUEMORADIA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   QTPARCELAS    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                          NSU   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODAUTORIZACAO   NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              TIPOOPERACAOTEF    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               CODBANDEIRATEF    VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    NUMPRECAR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                      CODBREX    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            VLFRETEOUTRASDESP   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          STATUSPEDIDOCIASHOP   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               DERRUBADACARGA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     MENSAGEM VARCHAR2(3000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     ORDEMSEP    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                    ORDEMCONF    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202     PAGAMENTOAPROVADOCIASHOP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                  CODPLPAGANT    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           RECALPRECOALTPLPAG    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            TIPOCONTACORRENTE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202         MATERIALDECONSTRUCAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202               NUMPEDMKTPLACE  VARCHAR2(150)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   CODGERENTE    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   VLVERBACMV   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                VLVERBACMVCLI   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202    DATAEFETIVAENTREGACIASHOP           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202        SITUACAOPROCESSAMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              TIPOCALCVLATEND    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202       CODFUNCLIBERADTENTREGA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202              USACORTECIASHOP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            INDICADORDESCONTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           INDICADORACRESCIMO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202   PERMITEPRODSEMDISTRIBUICAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                 IDREMESSAWEB   NUMBER(22,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                SISTEMALEGADO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             NUMVIASMAPASEPRI    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           ULTIMASITUACAOCFAT  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202       DATAULTIMASITUACAOCFAT           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202         NUMTRANSENTCROSSDOCK   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202        NUMTRANSENTORIGCONSIG   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          NUMTRANSENTORIGTV10   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202          VLJUROSPARCELAMENTO   NUMBER(18,2)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     QTPALETE   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                TOTPESOPALETE   NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202        DATAHORAPROCESSAMENTO           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   NUMPEDHUBE   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                        DTNSU           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                     NUMFICHA    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            DESCINTERMEDIADOR   VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            CNPJINTERMEDIADOR   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202         OPERVENDAEXPINDIRETA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            DTINITRANSACAODIG           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202       DTITERACAOTRANSACAODIG           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202           STATUSTRANSACAODIG   VARCHAR2(25)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202            JSONTPD_PAGAMENTO           BLOB                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                DESFEZKITCANC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             BLOQUEIOSUPPLIER    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                   DTMXSALTER           DATE                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202                         VLST   NUMBER(20,4)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202     DESTACARICMSDEVSIMBOLICA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202     CODIGORASTREIOFRETEVENDA VARCHAR2(2000)                 Sem descrição            OPERACIONAL                        —
-PCPEDC_BKP2202             ORIGEMINTEGRACAO   VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| VLTOTAL | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTENTREGA | DATE | Sem descrição | OPERACIONAL | — |
+| VLTABELA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLDESCONTO | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOREAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOFIN | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESP | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| TOTPESO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVOLUME | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODPRACA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMITENS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODEMITENTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| POSICAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLATEND | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| OPERACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| HORA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQENTREGA | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOENTREGA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CAMPANHA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMPEDCLI | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| PERCVENDA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| OBS1 | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NEGOCIADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCANCEL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| MONTANDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPEDRCA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| FRETEDESPACHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FRETEREDESPACHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORNECFRETE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRAZO1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO7 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO8 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO9 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO10 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO11 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO12 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA1 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA2 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA3 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOEMBALAGEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTLIBERA | DATE | Sem descrição | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTNFTRANSF | DATE | Sem descrição | OPERACIONAL | — |
+| NUMNFTRANSF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMCUPOM | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| SERIEECF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODMOTBLOQUEIO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODMOTCANCEL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOOPER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| NUMVIASMAPASEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMVOLUME | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQENTR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCX | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCAIXA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOREP | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOCONT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLDESCNEG | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCCANAL | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCABC | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCCLI | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERCDESCNEG | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| NUMNOTAMANIF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| SERIEMANIF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| ORIGEMPED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORNECVDIRETO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCEXPARQOL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAEXPARQOL | DATE | Sem descrição | OPERACIONAL | — |
+| NUMSEQMONTAGEM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EXPORTADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ESPECIEMANIF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| EANENTREGA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| EANCOBRANCA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTRATO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDENTFUT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTFAT | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBERA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASPEDIDO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| HORAFAT | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFAT | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDTV3 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDORIGEM | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCEMBALADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTACONSIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PEDIDOEMBALADO | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| NUMSERIEEQUIP | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMORCA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARMANIF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| HORAINICIALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOINICIALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| HORAFINALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFINALSEP | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DTWMS | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENC1 | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENC2 | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENC3 | DATE | Sem descrição | OPERACIONAL | — |
+| NUMEMPENHO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMPROCESSO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMFONTERECURSO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCALCFRETE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCALCFRETE | DATE | Sem descrição | OPERACIONAL | — |
+| VLFRETENF | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| HORALIBERA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOLIBERA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODCLICONSIGNACAO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| BAIXAESTCLI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSWMS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCFOPTV4 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PRAZOPONDERADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAOMAPA | DATE | Sem descrição | OPERACIONAL | — |
+| HORAEMISSAOMAPA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOEMISSAOMAPA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DATAPROTOCOLO | DATE | Sem descrição | OPERACIONAL | — |
+| HORAPROTOCOLO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOPROTOCOLO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCPROTOCOLO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQCORREIO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCONTRATOCORREIO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| NUMORDEMCARGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBSFRETENF1 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSFRETENF2 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| OBSFRETENF3 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSFRETENF | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| BASEICMSFRETENF | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLICMSFRETENF | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTINICIALCHECKOUT | DATE | Sem descrição | OPERACIONAL | — |
+| DTFINALCHECKOUT | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCEMISSAOMAPA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| CODCLINF | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDVALE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATAPEDCLI | DATE | Sem descrição | OPERACIONAL | — |
+| DTABERTURAPEDPALM | DATE | Sem descrição | OPERACIONAL | — |
+| DTFECHAMENTOPEDPALM | DATE | Sem descrição | OPERACIONAL | — |
+| NUMCARAUX | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTATRANSFDEP | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCONDICAOVENDA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TOTVLDESCFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLDESCCOM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVLREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| IMPORTACUPOM | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DTAGENDAENTREGA | DATE | Sem descrição | OPERACIONAL | — |
+| EANCOMPRADOR | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| EANLOCALENTREGA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDBNF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| TOTVLREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CONFERINDOPEDIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODATENDIMENTO | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| TRIBUTAPORREGIAOFILIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RESTRICAOTRANSP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSEQROTA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| IMPORTADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTADO | DATE | Sem descrição | OPERACIONAL | — |
+| DTIMPORTADO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMCARFAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTABELA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODESTABELECIMENTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| BROKER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRONTAENTREGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MOTIVOPOSICAO | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| NUMCAIXAFISCAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CONCILIAIMPORTACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PAGTOANTECIPADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| CODCLIRECEBEDOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMORCAFILIAL | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| TIPOFORMULARIONF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPEDWEB | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| RESERVARITENSTV7 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPREVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODVEICULO | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| NUMECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| GERACP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NOMEARQUIVOFV | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PERCCOMPROFISSIONAL | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DTINICIALSEP | DATE | Sem descrição | OPERACIONAL | — |
+| DTFINALSEP | DATE | Sem descrição | OPERACIONAL | — |
+| TIPORETIRADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GEONUMLICITACAO | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
+| NUMORCAPRINC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODENDENT | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| USACFOPVENDANATV10 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERARDADOSNFPAULISTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODMOTIVO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIOEDICAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMSEQENVIO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQRETORNO1 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQRETORNO2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| USAINTEGRACAOWMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCEXPINTWMS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCIMPINTWMS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFORNECREDESPACHO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMLOTEINTWMS | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| RESTRICAOTRANSPORTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCHEGADACLIENTE | DATE | Sem descrição | OPERACIONAL | — |
+| VENDAASSISTIDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTINICIALPEND | DATE | Sem descrição | OPERACIONAL | — |
+| DTFINALPEND | DATE | Sem descrição | OPERACIONAL | — |
+| TOTPESOLIQ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VENDAASSISTIVA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VERSAOROTINA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| PEDDUPLICADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOPRIORIDADEENTREGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TOTPESOLIQAGRUPADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTPESOAGRUPADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TOTVOLUMEAGRUPADO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMPEDORIGEMFRETE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAOPEDIDO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| SUBSERIE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PERCFRETE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| BRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USACREDRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USADEBCREDRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BONIFICALTDEBCREDRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TROCAALTDEBCREDRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BROKERALTDEBCREDRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CRMALTDEBCREDRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOMOVCCRCA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMVOLUMEAGRUPADO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ESPECIEVOLUME | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MARCAVOLUME | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DTCONFGARANTIA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONFGARANTIA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDTV1 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| RECARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODADMCARTAO | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| CODTRANSP | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODIGOSAZONALIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ROTINA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODUSUR4 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPRACADESTINO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| GERARCONTROLEDEENTREGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCARANTERIOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USASALDOCONTACORRENTEDESCFIN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIOSALDOCCDESCFIN | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCSEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMPESO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PROTOCOLONFP | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODMOTIVO2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| BLOQFINANCEIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQCOMERCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLENTRADA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| NUMVIASETIQUETA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| VENDATRIANGULAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODVISITA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| INTEGRADORA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VALORDESCFIN | NUMBER(18,3) | Sem descrição | OPERACIONAL | — |
+| TIPODOCUMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLFRETERETIDO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLSTFRETERETIDO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| PERCFRETERETIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCSTFRETERETIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIOPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTLIBERA2 | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBERA2 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| UFDESEMBARACO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| LOCALDESEMBARACO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CUSTOBONIFICACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORNECBONIFIC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODBNF | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBSENTREGA4 | VARCHAR2(75) | Sem descrição | OPERACIONAL | — |
+| PERCSALDORESERVARCA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PLACAVEICULO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| SOFTNUMLANC | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CFOPBNFDEGUSTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| FORNECENTREGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| ROTINALANCULTALT | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| RESERVAESTOQUETV7 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOWMS | DATE | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOWMS | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBDESC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCLIB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTLIMITEFAT | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSACAOTRANSF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAEMPENHO | DATE | Sem descrição | OPERACIONAL | — |
+| CODUNIDADEEXECUTORA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CONTAORDEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LOG | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| LOG1 | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| LOG2 | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| LOG3 | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| LOG4 | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| CODPOSTAGEM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTINICIODIGITACAOPEDIDO | DATE | Sem descrição | OPERACIONAL | — |
+| DTFIMDIGITACAOPEDIDO | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOFV | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| MOTORISTAVEICULO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| UFVEICULO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ALTAPOSMAPASEP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGETICO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGGENERICO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODCLITV8 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VENDAEXPORTACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PEDIDOAVARIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IDAGRUPAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMLISTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DEVSIMBOLICA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODAUTORIZACAOTEFWEB | VARCHAR2(128) | Sem descrição | OPERACIONAL | — |
+| VLDESCABATIMENTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| AGRUPAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TURNOENTREGA | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDATV13 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCAVISTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PLPAGAVISTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPEDAGRUPADO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASPEDAGRUPADO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMPEDVANXML | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODENDENTCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOEMISSAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONTINGENCIATV14 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CHAVENFE | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| NUMPEDTV14 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| ENVIADOCOMPRA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENVIADOVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| JUSTIFICATIVACONTIGENCIA | VARCHAR2(256) | Sem descrição | OPERACIONAL | — |
+| DTAHORAENTRADACONTIGENCIA | DATE | Sem descrição | OPERACIONAL | — |
+| VLTRIBUTOS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CARTAODOTZ | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| HORAEMISSAO | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| UTILIZAVENDAPOREMBALAGEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSUMIUNUMNFE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLDESCONTOCUPOM | NUMBER(16,2) | Sem descrição | OPERACIONAL | — |
+| NSUSOCIOTORCEDOR | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| VLDESCSOCIOTORCEDOR | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| IDTIPOPRESENCA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| LATITUDE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| LONGITUDE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| PRECISAOLATLNG | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| VLSUBTOTAL | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| NUMREGEXP | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHAVEEXP | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| NUMDRAWBACK | NUMBER(11,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTATO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| LIBERA_RETAGUARDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBEROURET | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATALIBEROURET | DATE | Sem descrição | OPERACIONAL | — |
+| CODMOEDAESTRANGEIRA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLRMOEDAESTRANGEIRA | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| TAXACASOMOEDAREAL | NUMBER(8,6) | Sem descrição | OPERACIONAL | — |
+| AMBIENTENFCE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VERSAOFATURAMENTO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DOCEMISSAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| QRCODENFCE | VARCHAR2(400) | Sem descrição | OPERACIONAL | — |
+| CHAVENFCE | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| CODFRETE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| COLUNAFRETE | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMFORMULARIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMSELO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODMOEDAESTRANGEIRAORIGINAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PEDIDOPAGOECOMMERCE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCIRURGIA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMFECHAMENTOMOVCX | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTMOVIMENTOCX | DATE | Sem descrição | OPERACIONAL | — |
+| CODBANCOCM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VENDANFSERIED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMITIRCUPOMFISCAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSERIESAT | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| DATAHORAEMISSAOSAT | DATE | Sem descrição | OPERACIONAL | — |
+| CHAVESAT | VARCHAR2(400) | Sem descrição | OPERACIONAL | — |
+| QRCODESAT | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| NUMSESSAOSAT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODSEFAZSAT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODRETORNOSAT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PROTOCOLONFCE | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| COLETAFRETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLFRETETRANSP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETEEMPENTREGA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| OBSNFCE | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| VLTOTALCOMTROCO | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VENDALOCESTRANG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TRANSPORTADORA | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| CGCFRETE | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| IEFRETE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| UFFRETE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| SITUACAOSAT | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODSTATUSSAT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| MELDATAEMISSAOPED | DATE | Sem descrição | OPERACIONAL | — |
+| VILDTSEPARACOMPLFIM | DATE | Sem descrição | OPERACIONAL | — |
+| VILDTSEPARACOMPLINI | DATE | Sem descrição | OPERACIONAL | — |
+| USACREDRCATIPOBNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UIDREGISTRO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| IDPARCEIRO | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| NUMCOLETA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| EXPORTACRM | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATAEXPEDICAO | DATE | Sem descrição | OPERACIONAL | — |
+| DATARETORNO | DATE | Sem descrição | OPERACIONAL | — |
+| DATASAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| TRIBVENDATRIANGULAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMOS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLOPERACAOFRETE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLBASESTFRETE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLICMSSTFRETE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| PERCENTUALSTFRETE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CODDISP | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| VENDALOCALCLIEX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MULTIPLICADORDUPLIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| COPIAIDENTICAPEDDUP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLTXENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODEDITAL | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| CONDFINANC | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| PLANOSUPPLI | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| PAGCHEQUEMORADIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTPARCELAS | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NSU | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODAUTORIZACAO | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| TIPOOPERACAOTEF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODBANDEIRATEF | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| NUMPRECAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODBREX | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLFRETEOUTRASDESP | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| STATUSPEDIDOCIASHOP | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| DERRUBADACARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MENSAGEM | VARCHAR2(3000) | Sem descrição | OPERACIONAL | — |
+| ORDEMSEP | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ORDEMCONF | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PAGAMENTOAPROVADOCIASHOP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGANT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| RECALPRECOALTPLPAG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCONTACORRENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MATERIALDECONSTRUCAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMPEDMKTPLACE | VARCHAR2(150) | Sem descrição | OPERACIONAL | — |
+| CODGERENTE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLVERBACMV | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLVERBACMVCLI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DATAEFETIVAENTREGACIASHOP | DATE | Sem descrição | OPERACIONAL | — |
+| SITUACAOPROCESSAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCVLATEND | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBERADTENTREGA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USACORTECIASHOP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| INDICADORDESCONTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| INDICADORACRESCIMO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERMITEPRODSEMDISTRIBUICAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IDREMESSAWEB | NUMBER(22,0) | Sem descrição | OPERACIONAL | — |
+| SISTEMALEGADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMVIASMAPASEPRI | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| ULTIMASITUACAOCFAT | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DATAULTIMASITUACAOCFAT | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTCROSSDOCK | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTORIGCONSIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTORIGTV10 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLJUROSPARCELAMENTO | NUMBER(18,2) | Sem descrição | OPERACIONAL | — |
+| QTPALETE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| TOTPESOPALETE | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| DATAHORAPROCESSAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMPEDHUBE | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| DTNSU | DATE | Sem descrição | OPERACIONAL | — |
+| NUMFICHA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DESCINTERMEDIADOR | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| CNPJINTERMEDIADOR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| OPERVENDAEXPINDIRETA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTINITRANSACAODIG | DATE | Sem descrição | OPERACIONAL | — |
+| DTITERACAOTRANSACAODIG | DATE | Sem descrição | OPERACIONAL | — |
+| STATUSTRANSACAODIG | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
+| JSONTPD_PAGAMENTO | BLOB | Sem descrição | OPERACIONAL | — |
+| DESFEZKITCANC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIOSUPPLIER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| VLST | NUMBER(20,4) | Sem descrição | OPERACIONAL | — |
+| DESTACARICMSDEVSIMBOLICA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODIGORASTREIOFRETEVENDA | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| ORIGEMINTEGRACAO | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-                Tabela           Coluna Tipo/Tamanho         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCONDVENDAINTEGRADORA CODCONDICAOVENDA  NUMBER(6,0) Código da condição de venda    CHAVE PRIMÁRIA (PK)                        —
-PCCONDVENDAINTEGRADORA      INTEGRADORA  NUMBER(6,0)       Código da integradora    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCONDICAOVENDA | NUMBER(6,0) | Código da condição de venda | CHAVE PRIMÁRIA (PK) | — |
+| INTEGRADORA | NUMBER(6,0) | Código da integradora | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

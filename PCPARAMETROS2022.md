@@ -2,14 +2,15 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela                         Coluna Tipo/Tamanho                                                                          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPARAMETROS2022             DTINICIOALTPTABELA         DATE                                               Data Inicio de intervalo de alteração de preço            OPERACIONAL                        —
-PCPARAMETROS2022                DTFIMALTPTABELA         DATE                                                Data Fim do periodo de atualização do PTABELA            OPERACIONAL                        —
-PCPARAMETROS2022     SOMENTE_PTABELA_DIF_PVENDA  VARCHAR2(1)           Flag para informar se será feito apenas a atualização dos campos PTABELA <> PVENDA            OPERACIONAL                        —
-PCPARAMETROS2022 SO_DTALTPTABELA_DIF_DTALTPVEND  VARCHAR2(1) Flag para informar se será feito apenas a atualização dos campos DTALTPTABELA <> DTALTPVENDA            OPERACIONAL                        —
-PCPARAMETROS2022                      CODFILIAL  VARCHAR2(2)                                                                             Codigo da Filial            OPERACIONAL                        —
-PCPARAMETROS2022                     ATUALIZADO  VARCHAR2(1)                                                    Flag para indicar se opção foi atualizada            OPERACIONAL                        —
-PCPARAMETROS2022              CODIGOATUALIZACAO  NUMBER(9,0)                                          Codigo sequencial para controle de chave da tabela.    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DTINICIOALTPTABELA | DATE | Data Inicio de intervalo de alteração de preço | OPERACIONAL | — |
+| DTFIMALTPTABELA | DATE | Data Fim do periodo de atualização do PTABELA | OPERACIONAL | — |
+| SOMENTE_PTABELA_DIF_PVENDA | VARCHAR2(1) | Flag para informar se será feito apenas a atualização dos campos PTABELA <> PVENDA | OPERACIONAL | — |
+| SO_DTALTPTABELA_DIF_DTALTPVEND | VARCHAR2(1) | Flag para informar se será feito apenas a atualização dos campos DTALTPTABELA <> DTALTPVENDA | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Codigo da Filial | OPERACIONAL | — |
+| ATUALIZADO | VARCHAR2(1) | Flag para indicar se opção foi atualizada | OPERACIONAL | — |
+| CODIGOATUALIZACAO | NUMBER(9,0) | Codigo sequencial para controle de chave da tabela. | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

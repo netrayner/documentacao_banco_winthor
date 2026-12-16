@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela    Coluna  Tipo/Tamanho                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTABELASMD5PAF    TABELA  VARCHAR2(50)        Tabela que a linha registra    CHAVE PRIMÁRIA (PK)                        —
-PCTABELASMD5PAF      DATA          DATE                     Data dos dados    CHAVE PRIMÁRIA (PK)                        —
-PCTABELASMD5PAF CODFILIAL   VARCHAR2(2)                   Codigo da filial    CHAVE PRIMÁRIA (PK)                        —
-PCTABELASMD5PAF  NUMCAIXA   NUMBER(4,0)                    Numero do caixa    CHAVE PRIMÁRIA (PK)                        —
-PCTABELASMD5PAF    MD5PAF VARCHAR2(100)     Md5 da quantidade de registros            OPERACIONAL                        —
-PCTABELASMD5PAF EXPORTADO   VARCHAR2(1) Define se o registro foi exportado            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| TABELA | VARCHAR2(50) | Tabela que a linha registra | CHAVE PRIMÁRIA (PK) | — |
+| DATA | DATE | Data dos dados | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIAL | VARCHAR2(2) | Codigo da filial | CHAVE PRIMÁRIA (PK) | — |
+| NUMCAIXA | NUMBER(4,0) | Numero do caixa | CHAVE PRIMÁRIA (PK) | — |
+| MD5PAF | VARCHAR2(100) | Md5 da quantidade de registros | OPERACIONAL | — |
+| EXPORTADO | VARCHAR2(1) | Define se o registro foi exportado | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

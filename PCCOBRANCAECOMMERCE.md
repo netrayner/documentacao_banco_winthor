@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela    Coluna  Tipo/Tamanho       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCOBRANCAECOMMERCE        ID  NUMBER(10,0) Identificador de registro    CHAVE PRIMÁRIA (PK)                        —
-PCCOBRANCAECOMMERCE      NOME  VARCHAR2(40)         Nome da cobrança            OPERACIONAL                        —
-PCCOBRANCAECOMMERCE DESCRICAO VARCHAR2(150)  Descrição da cobrança            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(10,0) | Identificador de registro | CHAVE PRIMÁRIA (PK) | — |
+| NOME | VARCHAR2(40) | Nome da cobrança | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(150) | Descrição da cobrança | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

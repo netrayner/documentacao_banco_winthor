@@ -4,11 +4,13 @@
 
 ## Diretrizes de Uso para Agentes de IA
 - **Tecnologia de Banco**: Oracle Database.
-- **Estrutura de Tabelas**: O ERP utiliza o prefixo `PC` em suas tabelas relacionais.
+- **Estrutura de Tabelas**: O ERP utiliza o prefixo `PC` em suas tabelas relacionais (2.505 tabelas e 52.188 colunas documentadas em tabelas Markdown).
 - **Índice Semântico Detalhado**: Para navegação por módulos operacionais (Vendas, Compras, Estoque, Precificação, Financeiro), consulte o arquivo `llms.txt`.
 - **Dicionário Consolidado (Full Context)**: Para carregar todo o schema do banco de dados em um único arquivo de texto de contexto contínuo, consulte `llms-full.txt`.
+- **Metadados da Extração**: Para versão do WinThor, data da extração e contagens exatas, consulte `schema_metadata.json`.
 
 ## Links Rápidos de Documentação
-- [llms.txt](llms.txt) - Índice Semântico e Mapeamento de Tabelas por Mapeamento Funcional.
-- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (149.476 linhas de definições de tabelas e colunas).
-- [README.md](README.md) - Guia de Ingestão de Prompts, Módulos do ERP e Configuração de GitHub Pages.
+- [llms.txt](llms.txt) - Índice Semântico e Mapeamento de Tabelas por Módulo Funcional.
+- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (77.289 linhas, 4,62 MB de definições de tabelas e colunas em Markdown).
+- [schema_metadata.json](schema_metadata.json) - Metadados da extração e versão do WinThor.
+- [README.md](README.md) - Guia de Ingestão de Prompts, Módulos do ERP, Manutenção e Configuração de GitHub Pages.

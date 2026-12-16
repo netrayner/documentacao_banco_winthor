@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela    Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTABELA CODTABELA  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCTABELA NOMTABELA VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCTABELA DESTABELA VARCHAR2(50)                 Sem descrição            OPERACIONAL                        —
-PCTABELA    STATUS  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCTABELA APETABELA VARCHAR2(25)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODTABELA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NOMTABELA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| DESTABELA | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| APETABELA | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

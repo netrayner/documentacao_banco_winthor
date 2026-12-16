@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela            Coluna Tipo/Tamanho   Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINTEGRADORACONDCOMERC       INTEGRADORA  NUMBER(6,0) Código da Integradora    CHAVE PRIMÁRIA (PK)                        —
-PCINTEGRADORACONDCOMERC      TIPOCADASTRO  VARCHAR2(1)      Tipo de Cadastro    CHAVE PRIMÁRIA (PK)                        —
-PCINTEGRADORACONDCOMERC    CODIGOCADASTRO VARCHAR2(10)    Código do Cadastro    CHAVE PRIMÁRIA (PK)                        —
-PCINTEGRADORACONDCOMERC CONDICAOCOMERCIAL VARCHAR2(20)    Condição Comercial            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| INTEGRADORA | NUMBER(6,0) | Código da Integradora | CHAVE PRIMÁRIA (PK) | — |
+| TIPOCADASTRO | VARCHAR2(1) | Tipo de Cadastro | CHAVE PRIMÁRIA (PK) | — |
+| CODIGOCADASTRO | VARCHAR2(10) | Código do Cadastro | CHAVE PRIMÁRIA (PK) | — |
+| CONDICAOCOMERCIAL | VARCHAR2(20) | Condição Comercial | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

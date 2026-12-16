@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela          Coluna  Tipo/Tamanho                      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCSPEDCONTABILI053          CODIGO   NUMBER(5,0)           Codigo da natureza da subconta    CHAVE PRIMÁRIA (PK)                        —
-PCSPEDCONTABILI053       DESCRICAO VARCHAR2(200)        Descrição da natureza da subconta            OPERACIONAL                        —
-PCSPEDCONTABILI053 FUNDAMENTOLEGAL VARCHAR2(200) Fundamento legal da natureza da subconta            OPERACIONAL                        —
-PCSPEDCONTABILI053  CONTAPRINCIPAL VARCHAR2(200)  Conta principal da natureza da subconta            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(5,0) | Codigo da natureza da subconta | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(200) | Descrição da natureza da subconta | OPERACIONAL | — |
+| FUNDAMENTOLEGAL | VARCHAR2(200) | Fundamento legal da natureza da subconta | OPERACIONAL | — |
+| CONTAPRINCIPAL | VARCHAR2(200) | Conta principal da natureza da subconta | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

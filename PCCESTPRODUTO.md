@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela      Coluna Tipo/Tamanho                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCESTPRODUTO CODCESTPROD NUMBER(10,0)              Código identificador do registro    CHAVE PRIMÁRIA (PK)                        —
-PCCESTPRODUTO  CODSEQCEST  NUMBER(6,0)                    Código do cadastro do CEST CHAVE ESTRANGEIRA (FK)                     PCCEST
-PCCESTPRODUTO     CODPROD  NUMBER(6,0)                             Código do produto            OPERACIONAL                        —
-PCCESTPRODUTO    TIPOPROD  VARCHAR2(1) Tipo do produto (Normal(N) ou Patrimonial(P))            OPERACIONAL                        —
-PCCESTPRODUTO  DTULTALTER         DATE                      Data de última alteração            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCESTPROD | NUMBER(10,0) | Código identificador do registro | CHAVE PRIMÁRIA (PK) | — |
+| CODSEQCEST | NUMBER(6,0) | Código do cadastro do CEST | CHAVE ESTRANGEIRA (FK) | [PCCEST](PCCEST.md) |
+| CODPROD | NUMBER(6,0) | Código do produto | OPERACIONAL | — |
+| TIPOPROD | VARCHAR2(1) | Tipo do produto (Normal(N) ou Patrimonial(P)) | OPERACIONAL | — |
+| DTULTALTER | DATE | Data de última alteração | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

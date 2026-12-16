@@ -2,29 +2,30 @@
 
 ### Estrutura de Colunas e Restrições
 
-                    Tabela            Coluna  Tipo/Tamanho                                                                                                                                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINT_ENVIO_FATURAMENTODET     CODIGOINTERNO  VARCHAR2(20)                                                                                                                                                Número da Nota Fiscal            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET         NUMPEDIDO  VARCHAR2(20)                                                                                                                                                     Número do Pedido            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET  CNPJ_DEPOSITANTE  VARCHAR2(20)                                                                                                                                                     CNPJ Depositante            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET     CNPJ_EMITENTE  VARCHAR2(20)                                                                                                                     Saída=CNPJ Depositante / Entrada=CNPJ Fornecedor            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET         SEQUENCIA  VARCHAR2(20)                                                                                                                                                 Série da Nota Fiscal            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET              TIPO   VARCHAR2(1)                                                                                                                                              Entrada = E / Saida = S            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET             IDSEQ  NUMBER(12,0)                                                                                                                     Sequencia do Item (Ordem de impressão dos itens)            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET             BARRA  VARCHAR2(20)                                                                                                                                          Código de Barras do Produto            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET              QTDE  NUMBER(12,0)                                                                                                                                                           Quantidade            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET      QTDEATENDIDA  NUMBER(12,0)                                                                                                   Quantidade Atendida para este Item na Liberação para Roteirização.            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET IDENFICADORPEDIDO  VARCHAR2(12)                                                                                                                                   Identificador do Pedido do Packing            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET     CODIGOPRODUTO  VARCHAR2(20)                                                                                                                              Código do Produto - Sistema Corporativo            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET          NUMSERIE  VARCHAR2(20)                                                                                                                   Para informar qual foi o número de série separado.            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET   QTDECORTEFISICO  NUMBER(20,0)                                                                                      Indica a quantidade que foi reportado falta do item da nota durante a separação            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET           VOLUMES VARCHAR2(200)                                                                                                     Indica em qual ou em quais volumes está o produto da nota fiscal            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET        NUMEROLOTE  VARCHAR2(20)                                                                                                                                     Identificador do lote do produto            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET            STATUS   VARCHAR2(1) Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração.            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET        OBSERVACAO VARCHAR2(500)                                                                                                       Observação a ser gravada quando a integração resultar em erro.            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET        DTVALIDADE          DATE                                                                                                                                             Data de validade do lote            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET      DTFABRICACAO          DATE                                                                                                                                           Data de fabricação do lote            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET     IDENTIFICADOR  VARCHAR2(60)                                                                                                                                    Identificador interno do registro            OPERACIONAL                        —
-PCINT_ENVIO_FATURAMENTODET          QTAVARIA  NUMBER(22,6)                                                                                                                                          Quantidade de item avariado            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGOINTERNO | VARCHAR2(20) | Número da Nota Fiscal | OPERACIONAL | — |
+| NUMPEDIDO | VARCHAR2(20) | Número do Pedido | OPERACIONAL | — |
+| CNPJ_DEPOSITANTE | VARCHAR2(20) | CNPJ Depositante | OPERACIONAL | — |
+| CNPJ_EMITENTE | VARCHAR2(20) | Saída=CNPJ Depositante / Entrada=CNPJ Fornecedor | OPERACIONAL | — |
+| SEQUENCIA | VARCHAR2(20) | Série da Nota Fiscal | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Entrada = E / Saida = S | OPERACIONAL | — |
+| IDSEQ | NUMBER(12,0) | Sequencia do Item (Ordem de impressão dos itens) | OPERACIONAL | — |
+| BARRA | VARCHAR2(20) | Código de Barras do Produto | OPERACIONAL | — |
+| QTDE | NUMBER(12,0) | Quantidade | OPERACIONAL | — |
+| QTDEATENDIDA | NUMBER(12,0) | Quantidade Atendida para este Item na Liberação para Roteirização. | OPERACIONAL | — |
+| IDENFICADORPEDIDO | VARCHAR2(12) | Identificador do Pedido do Packing | OPERACIONAL | — |
+| CODIGOPRODUTO | VARCHAR2(20) | Código do Produto - Sistema Corporativo | OPERACIONAL | — |
+| NUMSERIE | VARCHAR2(20) | Para informar qual foi o número de série separado. | OPERACIONAL | — |
+| QTDECORTEFISICO | NUMBER(20,0) | Indica a quantidade que foi reportado falta do item da nota durante a separação | OPERACIONAL | — |
+| VOLUMES | VARCHAR2(200) | Indica em qual ou em quais volumes está o produto da nota fiscal | OPERACIONAL | — |
+| NUMEROLOTE | VARCHAR2(20) | Identificador do lote do produto | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração. | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(500) | Observação a ser gravada quando a integração resultar em erro. | OPERACIONAL | — |
+| DTVALIDADE | DATE | Data de validade do lote | OPERACIONAL | — |
+| DTFABRICACAO | DATE | Data de fabricação do lote | OPERACIONAL | — |
+| IDENTIFICADOR | VARCHAR2(60) | Identificador interno do registro | OPERACIONAL | — |
+| QTAVARIA | NUMBER(22,6) | Quantidade de item avariado | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,21 +2,22 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela      Coluna Tipo/Tamanho                    Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMOVENDPENDVOLUME NUMTRANSWMS NUMBER(10,0)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME       NUMOS NUMBER(10,0)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME     CODOPER      CHAR(1)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME CODENDERECO  NUMBER(8,0)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME     CODPROD  NUMBER(8,0)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME  DTVALIDADE         DATE                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME   SEQUENCIA  NUMBER(6,0)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME          QT NUMBER(18,6)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME     NUMLOTE VARCHAR2(15)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME  CONFIRMADO      CHAR(1)                                    Sem descrição            OPERACIONAL                        —
-PCMOVENDPENDVOLUME     QTPECAS  NUMBER(6,0)                    Quantidade de peças            OPERACIONAL                        —
-PCMOVENDPENDVOLUME     CODFUNC  NUMBER(8,0)                      Código conferente            OPERACIONAL                        —
-PCMOVENDPENDVOLUME        DATA         DATE                        Data Lançamento            OPERACIONAL                        —
-PCMOVENDPENDVOLUME   TIPOINPUT  VARCHAR2(1) Tipo de Input manual (P) ou bipado (B)            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMTRANSWMS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMOS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODOPER | CHAR(1) | Sem descrição | OPERACIONAL | — |
+| CODENDERECO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| SEQUENCIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| QT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CONFIRMADO | CHAR(1) | Sem descrição | OPERACIONAL | — |
+| QTPECAS | NUMBER(6,0) | Quantidade de peças | OPERACIONAL | — |
+| CODFUNC | NUMBER(8,0) | Código conferente | OPERACIONAL | — |
+| DATA | DATE | Data Lançamento | OPERACIONAL | — |
+| TIPOINPUT | VARCHAR2(1) | Tipo de Input manual (P) ou bipado (B) | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

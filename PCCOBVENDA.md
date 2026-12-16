@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela  Coluna Tipo/Tamanho                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCOBVENDA   IDCOB  NUMBER(6,0) Recebe o identificador da cobrança.    CHAVE PRIMÁRIA (PK)                        —
-PCCOBVENDA IDVENDA  NUMBER(6,0)    Recebe o identificador da venda.    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| IDCOB | NUMBER(6,0) | Recebe o identificador da cobrança. | CHAVE PRIMÁRIA (PK) | — |
+| IDVENDA | NUMBER(6,0) | Recebe o identificador da venda. | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,231 +2,232 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela                         Coluna  Tipo/Tamanho                                                                                                                                   Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPRODFILIAL                        CODPROD  NUMBER(10,0)                                                                                                                                   Código do Produto.     CHAVE PRIMÁRIA (PK)                        —
-PCPRODFILIAL                      CODFILIAL   VARCHAR2(2)                                                                                                                                    Código da Filial.     CHAVE PRIMÁRIA (PK)                        —
-PCPRODFILIAL                   CODCOMPRADOR   NUMBER(8,0)                                                                                               Código do Comprador responsável pelo produto na filial.            OPERACIONAL                        —
-PCPRODFILIAL                  PROIBIDAVENDA   VARCHAR2(1)                                                                                                Indica se o produto está com venda proibida na filial.            OPERACIONAL                        —
-PCPRODFILIAL                      FORALINHA   VARCHAR2(1)                                                                                                     Indica se o produto está fora de linha na filial.            OPERACIONAL                        —
-PCPRODFILIAL                        REVENDA   VARCHAR2(1)                                                                                                         Indica se o produto é para revenda na filial.            OPERACIONAL                        —
-PCPRODFILIAL                   ESTOQUEIDEAL   NUMBER(4,0)                                                                                                          Valor do Estoque Ideal do produto na filial.            OPERACIONAL                        —
-PCPRODFILIAL                       MULTIPLO  NUMBER(18,6)                                                                                                                                                    .             OPERACIONAL                        —
-PCPRODFILIAL         CHECARMULTIPLOVENDABNF   VARCHAR2(1)                                                                                                                         Verificar Multiplo na Venda.             OPERACIONAL                        —
-PCPRODFILIAL              ACEITAVENDAFRACAO   VARCHAR2(1)                                                                                                                             Aceita venda fracionada.             OPERACIONAL                        —
-PCPRODFILIAL                  QTMINAUTOSERV  NUMBER(22,8)                                                                                                                            Qtde mínima Auto-Serviço.             OPERACIONAL                        —
-PCPRODFILIAL                QTMINIMAATACADO  NUMBER(18,6)                                                                                                                                 Qtde mínima Atacado.             OPERACIONAL                        —
-PCPRODFILIAL               QTMINIMAATACADOF  NUMBER(22,8)                                                                                                                          Qtde mínima Atacado futuro.             OPERACIONAL                        —
-PCPRODFILIAL               CODDISPESTRUTURA   NUMBER(3,0)                                                                                                                        Código dispositivo estrutura.             OPERACIONAL                        —
-PCPRODFILIAL                          ATIVO   VARCHAR2(1)                                                                                                                    Indica o produto ativo na filial.             OPERACIONAL                        —
-PCPRODFILIAL         UTILIZAQTDESUPMULTIPLA   VARCHAR2(1)                                                                                                                   Indica se utiliza integracao WMS?.             OPERACIONAL                        —
-PCPRODFILIAL                PISCOFINSRETIDO   VARCHAR2(1)                                                                                                                            Indica o Pis/Cofins Retido            OPERACIONAL                        —
-PCPRODFILIAL                         PERPIS  NUMBER(12,4)                                                                                                                                   Indica o % do Pis.             OPERACIONAL                        —
-PCPRODFILIAL                      PERCOFINS  NUMBER(12,4)                                                                                                                                Indica o % de Cofins.             OPERACIONAL                        —
-PCPRODFILIAL                    CALCCREDIPI   VARCHAR2(1)                                                                                           Informa se o produto fará parte do cálculo do valor de IPI.            OPERACIONAL                        —
-PCPRODFILIAL                    CLASSEVENDA   VARCHAR2(1)                                                                                Informa a classificação de acordo com o volume de venda (A, B, C) etc.            OPERACIONAL                        —
-PCPRODFILIAL                         CLASSE   VARCHAR2(1)                                                                                                                                   Classe do produto.             OPERACIONAL                        —
-PCPRODFILIAL                  CLASSEESTOQUE   VARCHAR2(1)                                                                                                                                      Classe Estoque.             OPERACIONAL                        —
-PCPRODFILIAL                PERDESCRETENCAO   NUMBER(8,4)                                                                                                             Indica o percentual de desconto retenção.            OPERACIONAL                        —
-PCPRODFILIAL             CONSIDERASTNFCUSTO   VARCHAR2(1)                                                                                                           Indica se considera ST no custo do produto.            OPERACIONAL                        —
-PCPRODFILIAL                   ABASTEPALETE   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                 ABASTEPALETECX   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                   CODCARACPROD   NUMBER(6,0)                                                                                                                         Descricao coluna CODCARACPROD            OPERACIONAL                        —
-PCPRODFILIAL                CODFUNCULTALTER   NUMBER(8,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL              CODROTINAULTALTER   NUMBER(4,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL            CODTIPOESTRUTURAPUL   NUMBER(3,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                     FRACIONADO   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                      LASTROPAL  NUMBER(10,4)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                 NIVELMAXIMOARM   NUMBER(4,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                 NIVELMINIMOARM   NUMBER(4,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                    NORMAPALETE   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                    PCKROTATIVO   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL              PERCTOLERANCIAVAL   NUMBER(6,3)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                     PESOPALETE  NUMBER(10,6)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                       PRAZOVAL   NUMBER(4,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL              QTPULMAOREGULADOR   NUMBER(4,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL               RESTRICAOBLOCADO   NUMBER(3,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                      TIPOCARGA   NUMBER(4,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                     TIPOPALPUL   NUMBER(2,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                       TIPOPROD   NUMBER(2,0)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL             USAPULMAOREGULADOR   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                       QTTOTPAL   NUMBER(8,2)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                      ALTURAPAL  NUMBER(10,4)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                ESTOQUEPORSERIE   VARCHAR2(1)                                                                                                                Indica o estoque do produto por série.            OPERACIONAL                        —
-PCPRODFILIAL                 USANUMEROSERIE   VARCHAR2(1)                                                                                Utilizado para informar se irá controlar número de série na expedição.            OPERACIONAL                        —
-PCPRODFILIAL            PERCTOLERANCIACORTE   NUMBER(3,0)                                                                                                           Indica o percentual de tolerância de corte.            OPERACIONAL                        —
-PCPRODFILIAL            GERAICMSLIVROFISCAL   VARCHAR2(1)                                                                                                                                Gera ICMS livro fiscal            OPERACIONAL                        —
-PCPRODFILIAL         GERAICMSLIVROFISCALENT   VARCHAR2(1)                                                                                                                        Gera ICMS livro fiscal entrada            OPERACIONAL                        —
-PCPRODFILIAL   GERAICMSLIVROFISCALDEVFORNEC   VARCHAR2(1)                                                                                                          Gera livro fiscal de devolução a fornecedor.            OPERACIONAL                        —
-PCPRODFILIAL                       PCOMREP1   NUMBER(6,2)                                                                                                        Indica o percentual de comissão representante.            OPERACIONAL                        —
-PCPRODFILIAL                       PCOMINT1   NUMBER(6,2)                                                                                                              Indica o percentual de comissão interno.            OPERACIONAL                        —
-PCPRODFILIAL                       PCOMEXT1   NUMBER(6,2)                                                                                                              Indica o percentual de comissão externo.            OPERACIONAL                        —
-PCPRODFILIAL              NOVACAIXAFLOWRACK   VARCHAR2(1)                                                                                                                Indica a geração ou não de nova caixa.            OPERACIONAL                        —
-PCPRODFILIAL            CODSITTRIBPISCOFINS   NUMBER(3,0)                                                                                       Indica o código da situação tributária refêrente ao PIS/COFINS.            OPERACIONAL                        —
-PCPRODFILIAL             CONTROLEDEVALIDADE   VARCHAR2(1)                                                                                                               Indica se controla validade do produto.            OPERACIONAL                        —
-PCPRODFILIAL                      CODFIGURA   NUMBER(8,0)                                                                                                                          Código da figura tributária.            OPERACIONAL                        —
-PCPRODFILIAL                 PERCALIQVIGINT  NUMBER(18,6)                                                                                                             Alíquota de ICMS para operações internas.            OPERACIONAL                        —
-PCPRODFILIAL     PERCTOLERANCIADEPURATRANSF   NUMBER(6,3)                                                                                                 CAMPO PARA PODER CONTEMPLAR CÁLCULOS DE PESO VARIÁVEL            OPERACIONAL                        —
-PCPRODFILIAL               VLPAUTAPISCOFINS  NUMBER(18,6)                                                                                                                                Valor pauta PIS/COFINS            OPERACIONAL                        —
-PCPRODFILIAL                USAPISCOFINSLIT   VARCHAR2(1)                                                                                                                           Usa PIS/COFINS por litragem            OPERACIONAL                        —
-PCPRODFILIAL               BASEPISCOFINSLIT  NUMBER(18,6)                                                                                                                          Base PIS/COFINS por litragem            OPERACIONAL                        —
-PCPRODFILIAL                       VLPISLIT  NUMBER(18,6)                                                                                                                                Valor PIS por litragem            OPERACIONAL                        —
-PCPRODFILIAL                    VLCOFINSLIT  NUMBER(18,6)                                                                                                                             Valor COFINS por litragem            OPERACIONAL                        —
-PCPRODFILIAL                  QTMAXPEDVENDA  NUMBER(18,6)                                                                                                                        Quantidade máxima pedido venda            OPERACIONAL                        —
-PCPRODFILIAL         CODSITTRIBPISCOFINSDEV   NUMBER(3,0)                                                                                                       Código Situação Tributaria PIS/COFINS devolução            OPERACIONAL                        —
-PCPRODFILIAL              PERCALTERCUSTOENT   NUMBER(6,2)                                                                                                                                % Acrecimo preço custo            OPERACIONAL                        —
-PCPRODFILIAL            CODEXCECAOPISCOFINS   NUMBER(6,0)                                                                                                                          Código da exceção PIS/COFINS CHAVE ESTRANGEIRA (FK)              PCEXPISCOFINS
-PCPRODFILIAL                   TIPOVARIACAO   VARCHAR2(1)                                           Informa se o produto é hibrido, ou seja, utiliza o processo peso variável apenas para quantidade fracionada            OPERACIONAL                        —
-PCPRODFILIAL        ATUALIZAFILIALGESTAOWMS   VARCHAR2(1)                                                                              Informa se o produto deve  ter a filial gestão atualizada no inventário.            OPERACIONAL                        —
-PCPRODFILIAL                FILIALGESTAOWMS   VARCHAR2(2)                                                                                                      Filial gestão que será atualizada no inventário.            OPERACIONAL                        —
-PCPRODFILIAL                DIGITARQTMASTER   VARCHAR2(1)                                                                                                            Conversor para Unidade de Venda CX para UN            OPERACIONAL                        —
-PCPRODFILIAL               PERCMAXVARPVENDA   NUMBER(8,4)                                                                                                      Percentual máximo de variação do preço de compra            OPERACIONAL                        —
-PCPRODFILIAL            TIPOARREDUNIDMASTER   VARCHAR2(1)                                                                                                                        Arredondamento, Unidade Master            OPERACIONAL                        —
-PCPRODFILIAL                     ESTOQUEMIN  NUMBER(16,3)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL              TIPOESTOQUEMINIMO   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL              TIPOESTOQUEMAXIMO   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                      SUBCLASSE   VARCHAR2(2)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                  PERCARREDONDA   NUMBER(5,2)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                   TIPOSUGESTAO   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                     ESTOQUEMAX  NUMBER(16,3)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                     USARQTOSUN   VARCHAR2(2)                                                                                                                            Usar Qtd. da Os em Unidade            OPERACIONAL                        —
-PCPRODFILIAL                 CODAUXILIARFAV VARCHAR2(250)                                                                                                                              Código Auxiliar Favorito            OPERACIONAL                        —
-PCPRODFILIAL                   EMITIRETQENT       CHAR(1)                                                                                                                            Emitir Etiqueta na Entrada            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC1  NUMBER(12,4)                                                                                                                               1º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC2  NUMBER(12,4)                                                                                                                               2º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC3  NUMBER(12,4)                                                                                                                               3º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC4  NUMBER(12,4)                                                                                                                               4º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC5  NUMBER(12,4)                                                                                                                               5º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC6  NUMBER(12,4)                                                                                                                               6º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC7  NUMBER(12,4)                                                                                                                               7º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC8  NUMBER(12,4)                                                                                                                               8º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                      PERCDESC9  NUMBER(12,4)                                                                                                                               9º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                     PERCDESC10  NUMBER(12,4)                                                                                                                              10º Desconto progressivo            OPERACIONAL                        —
-PCPRODFILIAL                       PERCDESC  NUMBER(12,4)                                                                                                                                  Desconto pregressivo            OPERACIONAL                        —
-PCPRODFILIAL                       CUSTOREP  NUMBER(18,6)                                                                                                                                       Custo reposição            OPERACIONAL                        —
-PCPRODFILIAL                      PERCACRES  NUMBER(12,6)                                                                                                                               Percentual de acrescimo            OPERACIONAL                        —
-PCPRODFILIAL                  PTABELAFORNEC  NUMBER(12,6)                                                                                                                                      Preço fornecedor            OPERACIONAL                        —
-PCPRODFILIAL                     PERCREDPMC  NUMBER(12,4)                                                                                                                          Percentual de redução do PMC            OPERACIONAL                        —
-PCPRODFILIAL                CODUSUULTALTCOM   NUMBER(8,0)                                                                                                                                        Usuário altera            OPERACIONAL                        —
-PCPRODFILIAL              ENVIARFORCAVENDAS   VARCHAR2(1)                                                                                                                           Enviar para Força de Vendas            OPERACIONAL                        —
-PCPRODFILIAL                 QTMINSUGCOMPRA  NUMBER(22,8)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                   USAPMCBASEST   VARCHAR2(1)                                                                                                                       Indica se usa PMC na base do ST            OPERACIONAL                        —
-PCPRODFILIAL       GERABASEPISCOFINSSEMALIQ   VARCHAR2(1)                                                      Defina se deve gerar base de PIS/CONFINS mesmo quando não for informado aliquotas de PIS/CONFINS            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC1TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC2TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC3TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC4TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC5TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC6TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC7TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC8TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                   PERCDESC9TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL                  PERCDESC10TAB  NUMBER(12,4)                                                                                                             Percentual de desconto comercial 1 futuro            OPERACIONAL                        —
-PCPRODFILIAL             DTVIGENCIAPOLITICA          DATE                                                                                                               Data de virgência da política comercial            OPERACIONAL                        —
-PCPRODFILIAL                    CUSTOREPANT  NUMBER(18,6)                                                                                                                              Preço de compra anterior            OPERACIONAL                        —
-PCPRODFILIAL                    CUSTOREPTAB  NUMBER(18,6)                                                                                                                                Preço de compra futuro            OPERACIONAL                        —
-PCPRODFILIAL                DTULTATUPCOMPRA          DATE                                                                                                         Data da última atualização do preço de compra            OPERACIONAL                        —
-PCPRODFILIAL                MULTIPLOCOMPRAS  NUMBER(18,6) Essa informação será utilizada nos botões aumentar e diminuir a quantidade pedida para compra do produto na rotina de pedido de compra de auto-peças.            OPERACIONAL                        —
-PCPRODFILIAL             CODUSUULTALTCOMTAB   NUMBER(8,0)                                                                                       Código do último usuário que fez ateração comercial no produto.            OPERACIONAL                        —
-PCPRODFILIAL             CODROTINAULTALTCOM   NUMBER(8,0)                                                                                        Código da última rotina que fez ateração comercial no produto.            OPERACIONAL                        —
-PCPRODFILIAL          CODROTINAULTALTCOMTAB   NUMBER(8,0)                                                                                    código da última rotina que fez ateração comercial no produto tab.            OPERACIONAL                        —
-PCPRODFILIAL                    DTULTALTCOM          DATE                                                                                                                   Data da últuma alteração comercial.            OPERACIONAL                        —
-PCPRODFILIAL           CONSIDERASTGUIACUSTO   VARCHAR2(1)                                                                                                                           Considera ST Guia no Custo.            OPERACIONAL                        —
-PCPRODFILIAL         CONSIDERASTNFCUSTOCONT   VARCHAR2(1)                                                                                                                    Considera ST NF no Custo Contábil.            OPERACIONAL                        —
-PCPRODFILIAL       CONSIDERASTGUIACUSTOCONT   VARCHAR2(1)                                                                                                                  Considera ST Guia no Custo Contábil.            OPERACIONAL                        —
-PCPRODFILIAL                   ORIGMERCTRIB   VARCHAR2(1)                                                                                                 Código de origem da mercadoria na situação tributária            OPERACIONAL                        —
-PCPRODFILIAL                 REGIMEESPECIAL   VARCHAR2(1)                                                                                                                                       Regime especial            OPERACIONAL                        —
-PCPRODFILIAL                   CODTRIBSEFAZ   VARCHAR2(5)                                                                                                                        Código de Tributação da Sefaz.            OPERACIONAL                        —
-PCPRODFILIAL                   CONTROLARFCI   VARCHAR2(1)                                                                                                                                         CONTROLARFCI.            OPERACIONAL                        —
-PCPRODFILIAL        VALIDACAPACIDADEPICKING   VARCHAR2(1)                                                                                                          Validar capacidade do picking ao gerar abast            OPERACIONAL                        —
-PCPRODFILIAL                   ICMSDIFERIDO   VARCHAR2(1)                                                                                                              Indica se o produto possui ICMS Diferido            OPERACIONAL                        —
-PCPRODFILIAL                 SUJDESONERACAO   VARCHAR2(1)                                                                               Este parâmetro ira dizer se o produto esta ou não sujeito a desoneração            OPERACIONAL                        —
-PCPRODFILIAL                CNAEDESONERACAO  VARCHAR2(60)                                                                                    Código CNAE sera utilizado no recálculo desoneração na rotina 1000            OPERACIONAL                        —
-PCPRODFILIAL                PERCDESONERACAO  NUMBER(10,2)                                                                   Percentual de desoneração será utilizado no recálculo de desoneração na rotina 1000            OPERACIONAL                        —
-PCPRODFILIAL              PROTOCOLOICMS1785   VARCHAR2(1)                                                                Regulamento de ICMS do Estado de São Paulo a ser utilizado nas transferência via 1124.            OPERACIONAL                        —
-PCPRODFILIAL          DTINICODPRODANTUTICAD          DATE                                                                                    Data início código produto antes utilizar cadastro produto Winthor            OPERACIONAL                        —
-PCPRODFILIAL             DTPRIMOVNOVCODPROD          DATE                                                                                                Data primeira Movimentação novo código produto Winthor            OPERACIONAL                        —
-PCPRODFILIAL               CODPRODANTUTICAD  VARCHAR2(20)                                                                                                Código produto antes utilizar cadastro produto Winthor            OPERACIONAL                        —
-PCPRODFILIAL               DSCPRODANTUTICAD  VARCHAR2(60)                                                                                             Descrição produto antes utilizar cadastro produto Winthor            OPERACIONAL                        —
-PCPRODFILIAL       DTFINUTICODPRODANTUTICAD          DATE                                                                          Data final utilização código produto antes utilizar cadastro produto Winthor            OPERACIONAL                        —
-PCPRODFILIAL        NUMEROSSERIECONTROLADOS  NUMBER(10,0)                                                                                                              Quantidade de Número de serie vinculados            OPERACIONAL                        —
-PCPRODFILIAL               CONTROLANUMSERIE   VARCHAR2(1)                                                                                                       Indica que o produtco controla número de série.            OPERACIONAL                        —
-PCPRODFILIAL                  TIPOESTAGENDA   VARCHAR2(2)                                                                                                                    Tipo limite agendamento de entrega            OPERACIONAL                        —
-PCPRODFILIAL                        PERCBON  NUMBER(14,4)                                                                                                                              % Bonificação Mercadoria            OPERACIONAL                        —
-PCPRODFILIAL                      VLBONIFIC  NUMBER(18,6)                                                                                                                         Valor Bonificação em Dinheiro            OPERACIONAL                        —
-PCPRODFILIAL                    PERCBONIFIC  NUMBER(18,6)                                                                                                                                % Bonificação Dinheiro            OPERACIONAL                        —
-PCPRODFILIAL                VERBADINPORPERC   VARCHAR2(1)                                                                                                                Calcular verba dinheiro por percentual            OPERACIONAL                        —
-PCPRODFILIAL                  PERCBONOUTRAS  NUMBER(18,6)                                                                                                                           % Bonificação Outras Verbas            OPERACIONAL                        —
-PCPRODFILIAL                     PERCBONTAB  NUMBER(14,4)                                                                                                                       % Bonificação Mercadoria Futuro            OPERACIONAL                        —
-PCPRODFILIAL                   VLBONIFICTAB  NUMBER(18,6)                                                                                                                  Valor Bonificação em Dinheiro Futuro            OPERACIONAL                        —
-PCPRODFILIAL                 PERCBONIFICTAB  NUMBER(18,6)                                                                                                                         % Bonificação Dinheiro Futuro            OPERACIONAL                        —
-PCPRODFILIAL               PERCBONOUTRASTAB  NUMBER(18,6)                                                                                                                    % Bonificação Outras Verbas Futuro            OPERACIONAL                        —
-PCPRODFILIAL              PRECOUTILIZADONFE   VARCHAR2(2)                                                                                                                              Preço a utilizar na NF-e            OPERACIONAL                        —
-PCPRODFILIAL                 PERCALIQVIGEXT  NUMBER(18,6)                                                                                                             Alíquota de ICMS para operações externas.            OPERACIONAL                        —
-PCPRODFILIAL                     CALCULAIPI   VARCHAR2(1)                                                                                                   Define se irá calcular IPI para o produto na filial            OPERACIONAL                        —
-PCPRODFILIAL                 PERCCARGEFETIV   NUMBER(6,2)                                                                                                                                      %  Carga Efetiva            OPERACIONAL                        —
-PCPRODFILIAL                       CFOPORIG   NUMBER(8,0)                                                                                                                          Cód. Fiscal original da nota            OPERACIONAL                        —
-PCPRODFILIAL                        MODBCST   NUMBER(1,0)                                                                                                                     Modalidade da base st nota fiscal            OPERACIONAL                        —
-PCPRODFILIAL                    MODBCSTGUIA   NUMBER(1,0)                                                                                                                            Modalidade da base st guia            OPERACIONAL                        —
-PCPRODFILIAL                 PRECOMAXCONSUM  NUMBER(18,6)                                                                                                                               Preço máximo consumidor            OPERACIONAL                        —
-PCPRODFILIAL          CODFILIALRETIRABRINDE   VARCHAR2(2)                                                                                                                   Filial retira para itens de BRINDE.            OPERACIONAL                        —
-PCPRODFILIAL                PERCARGAEFETIVA  NUMBER(18,6)                                                                                                                           Percentual de Carga Efetiva            OPERACIONAL                        —
-PCPRODFILIAL                  PERCMARGEMMIN  NUMBER(18,2)                                                                                                                        Margem de lucratividade mínima            OPERACIONAL                        —
-PCPRODFILIAL                   SEPARARPORET       CHAR(1)                                                                                                            Produto separa por Equipamento Transitável            OPERACIONAL                        —
-PCPRODFILIAL              DESCONSIDERARCEST   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL            CODLOCALARMAZENAGEM  NUMBER(10,0)                                                                                                                        Codigo do Local de armazenagem            OPERACIONAL                        —
-PCPRODFILIAL                 GERARPCHISTEST   VARCHAR2(1)                                                                                                            Verificar se o produto irá gerar PCHISTEST            OPERACIONAL                        —
-PCPRODFILIAL                     CONFPEDPDV   VARCHAR2(1)                                                                                                             CONFERIR PRODUTO NA IMPORTAÇÃO PEDIDO PDV            OPERACIONAL                        —
-PCPRODFILIAL                 CNPJFABRICANTE  VARCHAR2(18)                                                                                                           Informar o CNPJ do Fabricante da mercadoria            OPERACIONAL                        —
-PCPRODFILIAL             INDESCALARELEVANTE   VARCHAR2(1)                                Indicador de Produção em escala relevante (S/N) S- Produzido em escala relevante, N- Produzido em escala não relevante            OPERACIONAL                        —
-PCPRODFILIAL                     FABRICANTE  VARCHAR2(60)                                                                                                           Informar o Nome do Fabricante da mercadoria            OPERACIONAL                        —
-PCPRODFILIAL                  USAFORMULACAO       CHAR(1)                                                                                                                            Produto utiliza formulação            OPERACIONAL                        —
-PCPRODFILIAL              PERMITIRBROKERTV5   VARCHAR2(1)                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                PERACRESBASEIPI  NUMBER(18,6)                                              Percentual que será acrescido na base de calculo da IPI nas operações de transferência (316 TV10/ 1124).            OPERACIONAL                        —
-PCPRODFILIAL                   QTMINGONDOLA   NUMBER(6,0)                                                                                                             Qtde minima para abastecimento da gondola            OPERACIONAL                        —
-PCPRODFILIAL                   QTMAXGONDOLA   NUMBER(6,0)                                                                                                             Qtde máxima para abastecimento da gondola            OPERACIONAL                        —
-PCPRODFILIAL               CODCADPRIORIDADE  NUMBER(10,0)                                                                                                Código do cadastro do grupo de prioridade(rotina 4009)            OPERACIONAL                        —
-PCPRODFILIAL             EXPEDECAIXAFECHADA       CHAR(1)                                                                                                              Define se o produto expede caixa fechada            OPERACIONAL                        —
-PCPRODFILIAL                CODFILIALRETIRA   VARCHAR2(2)                                                                                                                               Código da filial retira            OPERACIONAL                        —
-PCPRODFILIAL                PESOBRUTOMASTER  NUMBER(10,3)                                                                                                                        Peso bruto da embalagem master            OPERACIONAL                        —
-PCPRODFILIAL                       PESOPECA  NUMBER(20,8)                                                                                                                                    peso bruto da peça            OPERACIONAL                        —
-PCPRODFILIAL CONSIDERACREDSTFCPBCRCUSTOCONT   VARCHAR2(1)                                                                                                         Considera Crédito ST e FCP BCR custo contábil            OPERACIONAL                        —
-PCPRODFILIAL  CONSIDERACREDSTFCPBCRCUSTOGER   VARCHAR2(1)                                                                                                        Considera Crédito ST e FCP BCR custo gerencial            OPERACIONAL                        —
-PCPRODFILIAL  CONSIDERACREDICMSBCRCUSTOCONT   VARCHAR2(1)                                                                                                             Considera Crédito ICMS BCR custo contábil            OPERACIONAL                        —
-PCPRODFILIAL   CONSIDERACREDICMSBCRCUSTOGER   VARCHAR2(1)                                                                                                            Considera Crédito ICMS BCR custo gerencial            OPERACIONAL                        —
-PCPRODFILIAL        PERMITECREDITOPRESUMIDO       CHAR(1)                                                                                        Identifica os produtos que podem calcular o crédito presumido.            OPERACIONAL                        —
-PCPRODFILIAL                  CLASSEVENDAQT   VARCHAR2(1)                                                                                                                              Classe de Venda em Qtde.            OPERACIONAL                        —
-PCPRODFILIAL         ESTOQUEPORDTVALIDADEPK       CHAR(1)                                                                                                               Permitir controlar validades no picking            OPERACIONAL                        —
-PCPRODFILIAL          USAIDENTIFICADORUNICO   VARCHAR2(2)                                                                                                                                   Identificador único            OPERACIONAL                        —
-PCPRODFILIAL          ENVIAPRODUTOECOMMERCE   VARCHAR2(1)                                              Campo para informar se será o produtos  será enviado para o ecommerce, uso exclusido para operações WEB.            OPERACIONAL                        —
-PCPRODFILIAL                   CHAVENATURAL  VARCHAR2(44)                                                                                                                                         Chave Natural            OPERACIONAL                        —
-PCPRODFILIAL                PMPFMEDICAMENTO  NUMBER(18,6)                                                                                                                                   PMPF do Medicamento            OPERACIONAL                        —
-PCPRODFILIAL                   PRECOFABRICA  NUMBER(18,6)                                                                                                                          Preço Fábrica do Medicamento            OPERACIONAL                        —
-PCPRODFILIAL                  USAPMPFBASEST   VARCHAR2(1)                                                                                                        Usa Preço Máximo Pessoa Física como Base de ST            OPERACIONAL                        —
-PCPRODFILIAL                  USAPFABBASEST   VARCHAR2(1)                                                                                                                  Usa Preço de Fábrica como Base de ST            OPERACIONAL                        —
-PCPRODFILIAL                    PERCREDPMPF  NUMBER(12,4)                                                                                                     Alíquota de redução do Preço Máximo Pessoa Física            OPERACIONAL                        —
-PCPRODFILIAL                    PERCREDPFAB  NUMBER(12,4)                                                                                                               Alíquota de redução do Preço de Fábrica            OPERACIONAL                        —
-PCPRODFILIAL                     DTMXSALTER          DATE                                                                                                                                                   Sem descrição            OPERACIONAL                        —
-PCPRODFILIAL                 CODGRUPOSEQNFE  NUMBER(10,0)                                                                                                                            Grupo de Produto por Série            OPERACIONAL                        —
-PCPRODFILIAL                     INFTECNICA VARCHAR2(500)                                                    A mensagem inserida nesse campo será gerada no xml/danfe na tag infADprod para atender legislação.            OPERACIONAL                        —
-PCPRODFILIAL         CALCULAPISCOFINSCOMIPI   VARCHAR2(1)                                                                                                                 Considera IPI para cálculo PIS/COFINS            OPERACIONAL                        —
-PCPRODFILIAL                        PERCFCP  NUMBER(12,4)                                                                                                                   ALIQUOTA FUNDO DE COMBATE A POBREZA            OPERACIONAL                        —
-PCPRODFILIAL                         SUJFCP   VARCHAR2(1)                                                                                                         Produto sujeito ao Fundo de Combate à Pobreza            OPERACIONAL                        —
-PCPRODFILIAL            CODFILIALINTEGRACAO   NUMBER(3,0)                                                                                                                        Código da Filial de Integração            OPERACIONAL                        —
-PCPRODFILIAL               USASISTEMATICAPE   VARCHAR2(1)                                                                                                              Produto utiliza Sistemática Pernambucana            OPERACIONAL                        —
-PCPRODFILIAL             CONSIMPSUSPOUTDESP   VARCHAR2(1)                                                                                                    Considerar impostos suspensos como outras despesas            OPERACIONAL                        —
-PCPRODFILIAL       SOMACREDCUSTOICMSVLUTENT   VARCHAR2(1)                                                                                           Somar CredCusto ICMS ao vlultent em nota de importação 3010            OPERACIONAL                        —
-PCPRODFILIAL                      DTALTERC5  TIMESTAMP(6)                                                                                                                                     Data de alteração            OPERACIONAL                        —
-PCPRODFILIAL                     QTMULTIPLA  NUMBER(18,6)                                                                                                                        Quantidade múltipla do atacado            OPERACIONAL                        —
-PCPRODFILIAL                   CUSTOREPANT2  NUMBER(18,6)                                                                                                                               Preço Tabela anterior 2            OPERACIONAL                        —
-PCPRODFILIAL                   CUSTOREPANT3  NUMBER(18,6)                                                                                                                               Preço tabela anterior 3            OPERACIONAL                        —
-PCPRODFILIAL               REGIMEESPECIALBA   VARCHAR2(1)                                                                                                                                    Regime Especial BA            OPERACIONAL                        —
-PCPRODFILIAL            REGIMEESPECIALPBMED   VARCHAR2(1)                                                                                                                                Regime Especial PB Med            OPERACIONAL                        —
-PCPRODFILIAL                USAPMPFBASESTMG   VARCHAR2(1)                                                                                                                                   USA PMPF BASE ST MG            OPERACIONAL                        —
-PCPRODFILIAL                  CODFIGURAFEEF   NUMBER(8,0)                                                                                                                                      Cód. Figura Feef            OPERACIONAL                        —
-PCPRODFILIAL                      MVAADRCST  NUMBER(12,4)                    MVA usada no cálculo do ICMS ST a recuperar/ressarcir em saídas internas p/ contribuintes do Simples (Manual ADRCST ¿ Rotina 4011)            OPERACIONAL                        —
-PCPRODFILIAL                PERCICMBKPDIFPR  NUMBER(22,4)                                                                                              Aliquota de ICMS para destaque no XML Diferimento Paraná            OPERACIONAL                        —
-PCPRODFILIAL                UTILIZAPMPFSTMG   VARCHAR2(1)                                                                                                                                        Usa PMPF ST MG            OPERACIONAL                        —
-PCPRODFILIAL                        CODROTA  NUMBER(10,0)                                                                                       Código da rota de abastecimento de compra PCROTACOMPRAC.CODROTA CHAVE ESTRANGEIRA (FK)              PCROTACOMPRAC
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPROD | NUMBER(10,0) | Código do Produto. | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIAL | VARCHAR2(2) | Código da Filial. | CHAVE PRIMÁRIA (PK) | — |
+| CODCOMPRADOR | NUMBER(8,0) | Código do Comprador responsável pelo produto na filial. | OPERACIONAL | — |
+| PROIBIDAVENDA | VARCHAR2(1) | Indica se o produto está com venda proibida na filial. | OPERACIONAL | — |
+| FORALINHA | VARCHAR2(1) | Indica se o produto está fora de linha na filial. | OPERACIONAL | — |
+| REVENDA | VARCHAR2(1) | Indica se o produto é para revenda na filial. | OPERACIONAL | — |
+| ESTOQUEIDEAL | NUMBER(4,0) | Valor do Estoque Ideal do produto na filial. | OPERACIONAL | — |
+| MULTIPLO | NUMBER(18,6) | . | OPERACIONAL | — |
+| CHECARMULTIPLOVENDABNF | VARCHAR2(1) | Verificar Multiplo na Venda. | OPERACIONAL | — |
+| ACEITAVENDAFRACAO | VARCHAR2(1) | Aceita venda fracionada. | OPERACIONAL | — |
+| QTMINAUTOSERV | NUMBER(22,8) | Qtde mínima Auto-Serviço. | OPERACIONAL | — |
+| QTMINIMAATACADO | NUMBER(18,6) | Qtde mínima Atacado. | OPERACIONAL | — |
+| QTMINIMAATACADOF | NUMBER(22,8) | Qtde mínima Atacado futuro. | OPERACIONAL | — |
+| CODDISPESTRUTURA | NUMBER(3,0) | Código dispositivo estrutura. | OPERACIONAL | — |
+| ATIVO | VARCHAR2(1) | Indica o produto ativo na filial. | OPERACIONAL | — |
+| UTILIZAQTDESUPMULTIPLA | VARCHAR2(1) | Indica se utiliza integracao WMS?. | OPERACIONAL | — |
+| PISCOFINSRETIDO | VARCHAR2(1) | Indica o Pis/Cofins Retido | OPERACIONAL | — |
+| PERPIS | NUMBER(12,4) | Indica o % do Pis. | OPERACIONAL | — |
+| PERCOFINS | NUMBER(12,4) | Indica o % de Cofins. | OPERACIONAL | — |
+| CALCCREDIPI | VARCHAR2(1) | Informa se o produto fará parte do cálculo do valor de IPI. | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Informa a classificação de acordo com o volume de venda (A, B, C) etc. | OPERACIONAL | — |
+| CLASSE | VARCHAR2(1) | Classe do produto. | OPERACIONAL | — |
+| CLASSEESTOQUE | VARCHAR2(1) | Classe Estoque. | OPERACIONAL | — |
+| PERDESCRETENCAO | NUMBER(8,4) | Indica o percentual de desconto retenção. | OPERACIONAL | — |
+| CONSIDERASTNFCUSTO | VARCHAR2(1) | Indica se considera ST no custo do produto. | OPERACIONAL | — |
+| ABASTEPALETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ABASTEPALETECX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCARACPROD | NUMBER(6,0) | Descricao coluna CODCARACPROD | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODROTINAULTALTER | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODTIPOESTRUTURAPUL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| FRACIONADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LASTROPAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| NIVELMAXIMOARM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NIVELMINIMOARM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NORMAPALETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PCKROTATIVO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCTOLERANCIAVAL | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PESOPALETE | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PRAZOVAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| QTPULMAOREGULADOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| RESTRICAOBLOCADO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCARGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPALPUL | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPROD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| USAPULMAOREGULADOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| QTTOTPAL | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| ALTURAPAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| ESTOQUEPORSERIE | VARCHAR2(1) | Indica o estoque do produto por série. | OPERACIONAL | — |
+| USANUMEROSERIE | VARCHAR2(1) | Utilizado para informar se irá controlar número de série na expedição. | OPERACIONAL | — |
+| PERCTOLERANCIACORTE | NUMBER(3,0) | Indica o percentual de tolerância de corte. | OPERACIONAL | — |
+| GERAICMSLIVROFISCAL | VARCHAR2(1) | Gera ICMS livro fiscal | OPERACIONAL | — |
+| GERAICMSLIVROFISCALENT | VARCHAR2(1) | Gera ICMS livro fiscal entrada | OPERACIONAL | — |
+| GERAICMSLIVROFISCALDEVFORNEC | VARCHAR2(1) | Gera livro fiscal de devolução a fornecedor. | OPERACIONAL | — |
+| PCOMREP1 | NUMBER(6,2) | Indica o percentual de comissão representante. | OPERACIONAL | — |
+| PCOMINT1 | NUMBER(6,2) | Indica o percentual de comissão interno. | OPERACIONAL | — |
+| PCOMEXT1 | NUMBER(6,2) | Indica o percentual de comissão externo. | OPERACIONAL | — |
+| NOVACAIXAFLOWRACK | VARCHAR2(1) | Indica a geração ou não de nova caixa. | OPERACIONAL | — |
+| CODSITTRIBPISCOFINS | NUMBER(3,0) | Indica o código da situação tributária refêrente ao PIS/COFINS. | OPERACIONAL | — |
+| CONTROLEDEVALIDADE | VARCHAR2(1) | Indica se controla validade do produto. | OPERACIONAL | — |
+| CODFIGURA | NUMBER(8,0) | Código da figura tributária. | OPERACIONAL | — |
+| PERCALIQVIGINT | NUMBER(18,6) | Alíquota de ICMS para operações internas. | OPERACIONAL | — |
+| PERCTOLERANCIADEPURATRANSF | NUMBER(6,3) | CAMPO PARA PODER CONTEMPLAR CÁLCULOS DE PESO VARIÁVEL | OPERACIONAL | — |
+| VLPAUTAPISCOFINS | NUMBER(18,6) | Valor pauta PIS/COFINS | OPERACIONAL | — |
+| USAPISCOFINSLIT | VARCHAR2(1) | Usa PIS/COFINS por litragem | OPERACIONAL | — |
+| BASEPISCOFINSLIT | NUMBER(18,6) | Base PIS/COFINS por litragem | OPERACIONAL | — |
+| VLPISLIT | NUMBER(18,6) | Valor PIS por litragem | OPERACIONAL | — |
+| VLCOFINSLIT | NUMBER(18,6) | Valor COFINS por litragem | OPERACIONAL | — |
+| QTMAXPEDVENDA | NUMBER(18,6) | Quantidade máxima pedido venda | OPERACIONAL | — |
+| CODSITTRIBPISCOFINSDEV | NUMBER(3,0) | Código Situação Tributaria PIS/COFINS devolução | OPERACIONAL | — |
+| PERCALTERCUSTOENT | NUMBER(6,2) | % Acrecimo preço custo | OPERACIONAL | — |
+| CODEXCECAOPISCOFINS | NUMBER(6,0) | Código da exceção PIS/COFINS | CHAVE ESTRANGEIRA (FK) | [PCEXPISCOFINS](PCEXPISCOFINS.md) |
+| TIPOVARIACAO | VARCHAR2(1) | Informa se o produto é hibrido, ou seja, utiliza o processo peso variável apenas para quantidade fracionada | OPERACIONAL | — |
+| ATUALIZAFILIALGESTAOWMS | VARCHAR2(1) | Informa se o produto deve  ter a filial gestão atualizada no inventário. | OPERACIONAL | — |
+| FILIALGESTAOWMS | VARCHAR2(2) | Filial gestão que será atualizada no inventário. | OPERACIONAL | — |
+| DIGITARQTMASTER | VARCHAR2(1) | Conversor para Unidade de Venda CX para UN | OPERACIONAL | — |
+| PERCMAXVARPVENDA | NUMBER(8,4) | Percentual máximo de variação do preço de compra | OPERACIONAL | — |
+| TIPOARREDUNIDMASTER | VARCHAR2(1) | Arredondamento, Unidade Master | OPERACIONAL | — |
+| ESTOQUEMIN | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| TIPOESTOQUEMINIMO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOESTOQUEMAXIMO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SUBCLASSE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PERCARREDONDA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| TIPOSUGESTAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ESTOQUEMAX | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| USARQTOSUN | VARCHAR2(2) | Usar Qtd. da Os em Unidade | OPERACIONAL | — |
+| CODAUXILIARFAV | VARCHAR2(250) | Código Auxiliar Favorito | OPERACIONAL | — |
+| EMITIRETQENT | CHAR(1) | Emitir Etiqueta na Entrada | OPERACIONAL | — |
+| PERCDESC1 | NUMBER(12,4) | 1º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC2 | NUMBER(12,4) | 2º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC3 | NUMBER(12,4) | 3º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC4 | NUMBER(12,4) | 4º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC5 | NUMBER(12,4) | 5º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC6 | NUMBER(12,4) | 6º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC7 | NUMBER(12,4) | 7º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC8 | NUMBER(12,4) | 8º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC9 | NUMBER(12,4) | 9º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC10 | NUMBER(12,4) | 10º Desconto progressivo | OPERACIONAL | — |
+| PERCDESC | NUMBER(12,4) | Desconto pregressivo | OPERACIONAL | — |
+| CUSTOREP | NUMBER(18,6) | Custo reposição | OPERACIONAL | — |
+| PERCACRES | NUMBER(12,6) | Percentual de acrescimo | OPERACIONAL | — |
+| PTABELAFORNEC | NUMBER(12,6) | Preço fornecedor | OPERACIONAL | — |
+| PERCREDPMC | NUMBER(12,4) | Percentual de redução do PMC | OPERACIONAL | — |
+| CODUSUULTALTCOM | NUMBER(8,0) | Usuário altera | OPERACIONAL | — |
+| ENVIARFORCAVENDAS | VARCHAR2(1) | Enviar para Força de Vendas | OPERACIONAL | — |
+| QTMINSUGCOMPRA | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| USAPMCBASEST | VARCHAR2(1) | Indica se usa PMC na base do ST | OPERACIONAL | — |
+| GERABASEPISCOFINSSEMALIQ | VARCHAR2(1) | Defina se deve gerar base de PIS/CONFINS mesmo quando não for informado aliquotas de PIS/CONFINS | OPERACIONAL | — |
+| PERCDESC1TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC2TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC3TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC4TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC5TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC6TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC7TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC8TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC9TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| PERCDESC10TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
+| DTVIGENCIAPOLITICA | DATE | Data de virgência da política comercial | OPERACIONAL | — |
+| CUSTOREPANT | NUMBER(18,6) | Preço de compra anterior | OPERACIONAL | — |
+| CUSTOREPTAB | NUMBER(18,6) | Preço de compra futuro | OPERACIONAL | — |
+| DTULTATUPCOMPRA | DATE | Data da última atualização do preço de compra | OPERACIONAL | — |
+| MULTIPLOCOMPRAS | NUMBER(18,6) | Essa informação será utilizada nos botões aumentar e diminuir a quantidade pedida para compra do produto na rotina de pedido de compra de auto-peças. | OPERACIONAL | — |
+| CODUSUULTALTCOMTAB | NUMBER(8,0) | Código do último usuário que fez ateração comercial no produto. | OPERACIONAL | — |
+| CODROTINAULTALTCOM | NUMBER(8,0) | Código da última rotina que fez ateração comercial no produto. | OPERACIONAL | — |
+| CODROTINAULTALTCOMTAB | NUMBER(8,0) | código da última rotina que fez ateração comercial no produto tab. | OPERACIONAL | — |
+| DTULTALTCOM | DATE | Data da últuma alteração comercial. | OPERACIONAL | — |
+| CONSIDERASTGUIACUSTO | VARCHAR2(1) | Considera ST Guia no Custo. | OPERACIONAL | — |
+| CONSIDERASTNFCUSTOCONT | VARCHAR2(1) | Considera ST NF no Custo Contábil. | OPERACIONAL | — |
+| CONSIDERASTGUIACUSTOCONT | VARCHAR2(1) | Considera ST Guia no Custo Contábil. | OPERACIONAL | — |
+| ORIGMERCTRIB | VARCHAR2(1) | Código de origem da mercadoria na situação tributária | OPERACIONAL | — |
+| REGIMEESPECIAL | VARCHAR2(1) | Regime especial | OPERACIONAL | — |
+| CODTRIBSEFAZ | VARCHAR2(5) | Código de Tributação da Sefaz. | OPERACIONAL | — |
+| CONTROLARFCI | VARCHAR2(1) | CONTROLARFCI. | OPERACIONAL | — |
+| VALIDACAPACIDADEPICKING | VARCHAR2(1) | Validar capacidade do picking ao gerar abast | OPERACIONAL | — |
+| ICMSDIFERIDO | VARCHAR2(1) | Indica se o produto possui ICMS Diferido | OPERACIONAL | — |
+| SUJDESONERACAO | VARCHAR2(1) | Este parâmetro ira dizer se o produto esta ou não sujeito a desoneração | OPERACIONAL | — |
+| CNAEDESONERACAO | VARCHAR2(60) | Código CNAE sera utilizado no recálculo desoneração na rotina 1000 | OPERACIONAL | — |
+| PERCDESONERACAO | NUMBER(10,2) | Percentual de desoneração será utilizado no recálculo de desoneração na rotina 1000 | OPERACIONAL | — |
+| PROTOCOLOICMS1785 | VARCHAR2(1) | Regulamento de ICMS do Estado de São Paulo a ser utilizado nas transferência via 1124. | OPERACIONAL | — |
+| DTINICODPRODANTUTICAD | DATE | Data início código produto antes utilizar cadastro produto Winthor | OPERACIONAL | — |
+| DTPRIMOVNOVCODPROD | DATE | Data primeira Movimentação novo código produto Winthor | OPERACIONAL | — |
+| CODPRODANTUTICAD | VARCHAR2(20) | Código produto antes utilizar cadastro produto Winthor | OPERACIONAL | — |
+| DSCPRODANTUTICAD | VARCHAR2(60) | Descrição produto antes utilizar cadastro produto Winthor | OPERACIONAL | — |
+| DTFINUTICODPRODANTUTICAD | DATE | Data final utilização código produto antes utilizar cadastro produto Winthor | OPERACIONAL | — |
+| NUMEROSSERIECONTROLADOS | NUMBER(10,0) | Quantidade de Número de serie vinculados | OPERACIONAL | — |
+| CONTROLANUMSERIE | VARCHAR2(1) | Indica que o produtco controla número de série. | OPERACIONAL | — |
+| TIPOESTAGENDA | VARCHAR2(2) | Tipo limite agendamento de entrega | OPERACIONAL | — |
+| PERCBON | NUMBER(14,4) | % Bonificação Mercadoria | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Valor Bonificação em Dinheiro | OPERACIONAL | — |
+| PERCBONIFIC | NUMBER(18,6) | % Bonificação Dinheiro | OPERACIONAL | — |
+| VERBADINPORPERC | VARCHAR2(1) | Calcular verba dinheiro por percentual | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(18,6) | % Bonificação Outras Verbas | OPERACIONAL | — |
+| PERCBONTAB | NUMBER(14,4) | % Bonificação Mercadoria Futuro | OPERACIONAL | — |
+| VLBONIFICTAB | NUMBER(18,6) | Valor Bonificação em Dinheiro Futuro | OPERACIONAL | — |
+| PERCBONIFICTAB | NUMBER(18,6) | % Bonificação Dinheiro Futuro | OPERACIONAL | — |
+| PERCBONOUTRASTAB | NUMBER(18,6) | % Bonificação Outras Verbas Futuro | OPERACIONAL | — |
+| PRECOUTILIZADONFE | VARCHAR2(2) | Preço a utilizar na NF-e | OPERACIONAL | — |
+| PERCALIQVIGEXT | NUMBER(18,6) | Alíquota de ICMS para operações externas. | OPERACIONAL | — |
+| CALCULAIPI | VARCHAR2(1) | Define se irá calcular IPI para o produto na filial | OPERACIONAL | — |
+| PERCCARGEFETIV | NUMBER(6,2) | %  Carga Efetiva | OPERACIONAL | — |
+| CFOPORIG | NUMBER(8,0) | Cód. Fiscal original da nota | OPERACIONAL | — |
+| MODBCST | NUMBER(1,0) | Modalidade da base st nota fiscal | OPERACIONAL | — |
+| MODBCSTGUIA | NUMBER(1,0) | Modalidade da base st guia | OPERACIONAL | — |
+| PRECOMAXCONSUM | NUMBER(18,6) | Preço máximo consumidor | OPERACIONAL | — |
+| CODFILIALRETIRABRINDE | VARCHAR2(2) | Filial retira para itens de BRINDE. | OPERACIONAL | — |
+| PERCARGAEFETIVA | NUMBER(18,6) | Percentual de Carga Efetiva | OPERACIONAL | — |
+| PERCMARGEMMIN | NUMBER(18,2) | Margem de lucratividade mínima | OPERACIONAL | — |
+| SEPARARPORET | CHAR(1) | Produto separa por Equipamento Transitável | OPERACIONAL | — |
+| DESCONSIDERARCEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODLOCALARMAZENAGEM | NUMBER(10,0) | Codigo do Local de armazenagem | OPERACIONAL | — |
+| GERARPCHISTEST | VARCHAR2(1) | Verificar se o produto irá gerar PCHISTEST | OPERACIONAL | — |
+| CONFPEDPDV | VARCHAR2(1) | CONFERIR PRODUTO NA IMPORTAÇÃO PEDIDO PDV | OPERACIONAL | — |
+| CNPJFABRICANTE | VARCHAR2(18) | Informar o CNPJ do Fabricante da mercadoria | OPERACIONAL | — |
+| INDESCALARELEVANTE | VARCHAR2(1) | Indicador de Produção em escala relevante (S/N) S- Produzido em escala relevante, N- Produzido em escala não relevante | OPERACIONAL | — |
+| FABRICANTE | VARCHAR2(60) | Informar o Nome do Fabricante da mercadoria | OPERACIONAL | — |
+| USAFORMULACAO | CHAR(1) | Produto utiliza formulação | OPERACIONAL | — |
+| PERMITIRBROKERTV5 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERACRESBASEIPI | NUMBER(18,6) | Percentual que será acrescido na base de calculo da IPI nas operações de transferência (316 TV10/ 1124). | OPERACIONAL | — |
+| QTMINGONDOLA | NUMBER(6,0) | Qtde minima para abastecimento da gondola | OPERACIONAL | — |
+| QTMAXGONDOLA | NUMBER(6,0) | Qtde máxima para abastecimento da gondola | OPERACIONAL | — |
+| CODCADPRIORIDADE | NUMBER(10,0) | Código do cadastro do grupo de prioridade(rotina 4009) | OPERACIONAL | — |
+| EXPEDECAIXAFECHADA | CHAR(1) | Define se o produto expede caixa fechada | OPERACIONAL | — |
+| CODFILIALRETIRA | VARCHAR2(2) | Código da filial retira | OPERACIONAL | — |
+| PESOBRUTOMASTER | NUMBER(10,3) | Peso bruto da embalagem master | OPERACIONAL | — |
+| PESOPECA | NUMBER(20,8) | peso bruto da peça | OPERACIONAL | — |
+| CONSIDERACREDSTFCPBCRCUSTOCONT | VARCHAR2(1) | Considera Crédito ST e FCP BCR custo contábil | OPERACIONAL | — |
+| CONSIDERACREDSTFCPBCRCUSTOGER | VARCHAR2(1) | Considera Crédito ST e FCP BCR custo gerencial | OPERACIONAL | — |
+| CONSIDERACREDICMSBCRCUSTOCONT | VARCHAR2(1) | Considera Crédito ICMS BCR custo contábil | OPERACIONAL | — |
+| CONSIDERACREDICMSBCRCUSTOGER | VARCHAR2(1) | Considera Crédito ICMS BCR custo gerencial | OPERACIONAL | — |
+| PERMITECREDITOPRESUMIDO | CHAR(1) | Identifica os produtos que podem calcular o crédito presumido. | OPERACIONAL | — |
+| CLASSEVENDAQT | VARCHAR2(1) | Classe de Venda em Qtde. | OPERACIONAL | — |
+| ESTOQUEPORDTVALIDADEPK | CHAR(1) | Permitir controlar validades no picking | OPERACIONAL | — |
+| USAIDENTIFICADORUNICO | VARCHAR2(2) | Identificador único | OPERACIONAL | — |
+| ENVIAPRODUTOECOMMERCE | VARCHAR2(1) | Campo para informar se será o produtos  será enviado para o ecommerce, uso exclusido para operações WEB. | OPERACIONAL | — |
+| CHAVENATURAL | VARCHAR2(44) | Chave Natural | OPERACIONAL | — |
+| PMPFMEDICAMENTO | NUMBER(18,6) | PMPF do Medicamento | OPERACIONAL | — |
+| PRECOFABRICA | NUMBER(18,6) | Preço Fábrica do Medicamento | OPERACIONAL | — |
+| USAPMPFBASEST | VARCHAR2(1) | Usa Preço Máximo Pessoa Física como Base de ST | OPERACIONAL | — |
+| USAPFABBASEST | VARCHAR2(1) | Usa Preço de Fábrica como Base de ST | OPERACIONAL | — |
+| PERCREDPMPF | NUMBER(12,4) | Alíquota de redução do Preço Máximo Pessoa Física | OPERACIONAL | — |
+| PERCREDPFAB | NUMBER(12,4) | Alíquota de redução do Preço de Fábrica | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODGRUPOSEQNFE | NUMBER(10,0) | Grupo de Produto por Série | OPERACIONAL | — |
+| INFTECNICA | VARCHAR2(500) | A mensagem inserida nesse campo será gerada no xml/danfe na tag infADprod para atender legislação. | OPERACIONAL | — |
+| CALCULAPISCOFINSCOMIPI | VARCHAR2(1) | Considera IPI para cálculo PIS/COFINS | OPERACIONAL | — |
+| PERCFCP | NUMBER(12,4) | ALIQUOTA FUNDO DE COMBATE A POBREZA | OPERACIONAL | — |
+| SUJFCP | VARCHAR2(1) | Produto sujeito ao Fundo de Combate à Pobreza | OPERACIONAL | — |
+| CODFILIALINTEGRACAO | NUMBER(3,0) | Código da Filial de Integração | OPERACIONAL | — |
+| USASISTEMATICAPE | VARCHAR2(1) | Produto utiliza Sistemática Pernambucana | OPERACIONAL | — |
+| CONSIMPSUSPOUTDESP | VARCHAR2(1) | Considerar impostos suspensos como outras despesas | OPERACIONAL | — |
+| SOMACREDCUSTOICMSVLUTENT | VARCHAR2(1) | Somar CredCusto ICMS ao vlultent em nota de importação 3010 | OPERACIONAL | — |
+| DTALTERC5 | TIMESTAMP(6) | Data de alteração | OPERACIONAL | — |
+| QTMULTIPLA | NUMBER(18,6) | Quantidade múltipla do atacado | OPERACIONAL | — |
+| CUSTOREPANT2 | NUMBER(18,6) | Preço Tabela anterior 2 | OPERACIONAL | — |
+| CUSTOREPANT3 | NUMBER(18,6) | Preço tabela anterior 3 | OPERACIONAL | — |
+| REGIMEESPECIALBA | VARCHAR2(1) | Regime Especial BA | OPERACIONAL | — |
+| REGIMEESPECIALPBMED | VARCHAR2(1) | Regime Especial PB Med | OPERACIONAL | — |
+| USAPMPFBASESTMG | VARCHAR2(1) | USA PMPF BASE ST MG | OPERACIONAL | — |
+| CODFIGURAFEEF | NUMBER(8,0) | Cód. Figura Feef | OPERACIONAL | — |
+| MVAADRCST | NUMBER(12,4) | MVA usada no cálculo do ICMS ST a recuperar/ressarcir em saídas internas p/ contribuintes do Simples (Manual ADRCST ¿ Rotina 4011) | OPERACIONAL | — |
+| PERCICMBKPDIFPR | NUMBER(22,4) | Aliquota de ICMS para destaque no XML Diferimento Paraná | OPERACIONAL | — |
+| UTILIZAPMPFSTMG | VARCHAR2(1) | Usa PMPF ST MG | OPERACIONAL | — |
+| CODROTA | NUMBER(10,0) | Código da rota de abastecimento de compra PCROTACOMPRAC.CODROTA | CHAVE ESTRANGEIRA (FK) | [PCROTACOMPRAC](PCROTACOMPRAC.md) |
 
 ---
 *Documentação gerada automaticamente.*

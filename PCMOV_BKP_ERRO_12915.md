@@ -2,435 +2,436 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela                    Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMOV_BKP_ERRO_12915                     DTMOV          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   CODPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   NUMNOTA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   CODOPER   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                        QT  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     PUNIT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 CODFILIAL   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    STATUS   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    CODCLI   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   CODUSUR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  CUSTOFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    NUMCAR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    NUMPED  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PTABELA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 NUMREGIAO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 CUSTOCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                        ST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 SITTRIBUT   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  BASEICMS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  BASEICST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  ALIQICST   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    QTCONT  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PUNITCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 CUSTOREAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                NUMNOTADEV  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             NUMTRANSVENDA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   CODEPTO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    CODSEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   VLFRETE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  VLOUTROS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CUSTOCONTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CUSTOREALANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CUSTOFINANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  NUMBONUS  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               NUMTRANSENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 CODFORNEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  CODPLPAG   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCIPI  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCICM  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    PERCST  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCBON  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PERCFRETE  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  PERCDESC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               NUMTRANSDEV  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            CUSTOULTENTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VALORULTENTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CUSTOULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               VALORULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               QTESTGERANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  QTESTANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             QTSALDOESTGER  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                QTSALDOEST  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLBASEIPI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     VLIPI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CODMOTORISTA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         PERICMSANTECIPADO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 NUMLANCCP   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 CODFISCAL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     CODST   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PUNITNF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    PERCOM   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODFILIALNF   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                VLDESCONTO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  CODDEVOL   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       ESTOQUEDESBLOQUEADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLBONIFIC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         PERCDESPADICIONAL  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCDESPFIN  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERCFRETEFOB  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            PERCOUTRASDESP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              VLOUTRASDESP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCDESCFIN  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLDESCCUSTOCMV  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCIVA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCINTEIRO   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERCQUEBRADO   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERCIMPUREZA   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERCVERMELHO   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCUMIDADE   NUMBER(6,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   NUMBONO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PERCICMRED  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                QTVENDAEMB  NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PVENDAEMB  NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    NUMSEQ  NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               QTEMBALAGEM  NUMBER(12,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PVENDAEMBALAGEM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  CUSTOREP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    NUMIDF  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             NUMFORMULARIO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODCERTIFIC   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODAUXILIAR  NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  DTCANCEL          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  DTMOVLOG          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CODPRODPRINC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    PERPIS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLCREDPIS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                VLCREDICMS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERICMFRETE   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLCREDICMSFRETE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               QTULTENTANT  NUMBER(16,3)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               DTULTENTANT          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            CUSTOULTENTMED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VALORULTENTMED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         CUSTOULTENTMEDANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         VALORULTENTMEDANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  PTABELA2  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  QTAVARIA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              HORAPRODUCAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             VLDESCSUFRAMA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          PERCOUTROSCUSTOS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                CODFUNCREQ   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            DATAFABRICACAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              DATAVALIDADE          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    REFCOR  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODFUNCLANC   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         DATALIBQUARENTENA          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         CODFUNCQUARENTENA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   QTHORAS   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   QTDEVOL  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          VLDESCICMISENCAO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   NUMLOTE  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     NUMOP   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                NUMTRANSOP  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         CUSTOREALSEMSTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            CUSTOREALSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLINDENIZ  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCSUFRAMA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLSUFRAMA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   TIPOTIS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               ALIQUOTATIS   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  INDLOCAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         PERICMGUIAPROPRIA   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CUSTOREPANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PERCICMCP  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            NUMTRANSAVULSA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                       IVA   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 ALIQICMS1  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 ALIQICMS2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     PAUTA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCBASERED   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLDESCCOM  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PERDESCCOM  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLDESCFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PERDESCFIN  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PERBONIFIC  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  HORALANC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                MINUTOLANC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                ROTINALANC  VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 EQUIPLANC  VARCHAR2(64)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  FUNCLANC  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERFRETECMV   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              VLDESCRODAPE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             STCLIENTEGNRE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               COMPLEMENTO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CUSTOFINEST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        PERCBASEREDSTFONTE   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             PERCBASEREDST   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERDESCCUSTO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 CODICMTAB   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   TXVENDA   NUMBER(8,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            NUMFORMULARIO2  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCOM2   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCOM3   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCISS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     VLISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      PERCCREDICMPRESUMIDO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            CUSTOULTENTFIN  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         CUSTOULTENTFINANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   BASEBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     STBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODPROMOCAO  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PRAZOMEDIO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               LOCALIZACAO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLCREDPRESUMIDO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLREPASSE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  PBONIFIC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PERCVENDA   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         NUMTRANSENTULTENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      NUMTRANSENTULTENTANT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  PERCIVA2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERCALIQINT2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  VLPAUTA2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERCALIQEXT2  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                VLBASEGNRE  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          VLDESCPISSUFRAMA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               QTBLOQUEADA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    BRINDE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            ITEMDIVERGENTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PVENDABASE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           QUALDIVERGENCIA   VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           CUSTOULTENTANT2  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            PRODBONIFICADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PERCMEXIVA  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCMEXIEPS  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCMEXFPGC  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  VLMEXIVA  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLMEXIEPS  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLMEXFPGC  NUMBER(10,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLADICIONALBCST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERDESCFLEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                VLDESCFLEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PERREDCOMISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               VLREDCOMISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          TIPODESCAPLICADO   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  PBASERCA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PESOBRUTO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              VLFRETEPORKG  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             VLFRETECONHEC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                VLVERBACMV  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            NUMVERBAREBCMV   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            CODEQUIPAMENTO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               BASEICMSBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLICMSBCR  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PERCOMSUP   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PERREDCOMISSSUP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLREDCOMISSSUP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  PERCICM2  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               ALIQSTSAIDA   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               BASESTSAIDA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   STSAIDA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                      QTCX  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   QTPECAS  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    CODECF   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PERCIVAMEX   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                BASEIVAMEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  VLIVAMEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 BASEICMS2  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 NUMSEQPED   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            PERACRESCIMOPF   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           BASEACRESCIMOPF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             VLACRESCIMOPF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                REDBASEIVA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            REDBASEALIQEXT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             NUMNEGOCIACAO  NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           CODFILIALRETIRA   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            NUMVERBAOUTRAS   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             PERCBONOUTRAS  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLBONIFICOUTRAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            PERCIMPORTACAO   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                VLSISCOMEX  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               VLADUANEIRA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              VLIMPORTACAO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PERCOFINS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              VLCREDCOFINS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLOUTRASDESPIMP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLACRESCRODAPE  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     VLPIS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            NUMTRANSDEVFOR  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         PERDESCISENTOICMS   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PLIQPED  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              PROMOCAOBIRO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915    CODFISCALOUTRASDESPENT   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      ALIQICMOUTRASDESPENT   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         CODFISCALFRETEENT   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           ALIQICMFRETEENT   NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        FATORCUSTONATRANSF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  TIPOITEM   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLBASESTFORANF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLDESPADICIONAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PVENDA1  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PERCAGREGADORST   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PRECOPAUTA  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      PERCBASEREDADICIONAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         BASEICMSADICIONAL  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             VLVERBACMVCLI  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PERCICMORIGINAL  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 VLPERCBON  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             PERCVLBONIFIC  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         APROVEITACREDICMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       DTEXPORTACAOSERVINT          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          EXPORTADOSERVINT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        IMPORTADOSERVPRINC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915     DTIMPORTACAOSERVPRINC          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CODVASILHAME   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915    APROVEITACREDPISCOFINS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         VLULTENTCONTSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      VLULTENTCONTSEMSTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               TRUNCARITEM   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           DTEXPORTACAOWMS          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      CODFUNCEXPORTACAOWMS   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           DTIMPORTACAOWMS          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      CODFUNCIMPORTACAOWMS   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915     PRODDESCRICAOCONTRATO VARCHAR2(300)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915    PERCDIREITOSADUANEIROS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        PERCIMPOSTOCONSUMO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PERCIMPOSTOSELO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915   VALORDIREITOSADUANEIROS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       VALORIMPOSTOCONSUMO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          VALORIMPOSTOSELO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                VLIPIPORKG  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCREDICMS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLDIFALIQUOTAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          BASEDIFALIQUOTAS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          PERCDIFALIQUOTAS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      GERAGNRE_CNPJCLIENTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                DTAPURACAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       PERCIMPPRODUTORURAL  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLBASEPISCOFINS  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    QTCONF  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              DTINICIOCONF          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 DTFIMCONF          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODFUNCCONF   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CODFUNCEMBAL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 QTUNITEMB  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLFRETE_RATEIO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           VLOUTRAS_RATEIO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                NUMLOTEFAB  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       GERAICMSLIVROFISCAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 TRGPCLOTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 DESCRICAO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    PERICM  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           ALIQICMSVIGENTE   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   UNIDADE   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             TIPOMERCDEPTO   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                       NBM  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                        DV   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 IVATRIBUT   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           CODPRODSINTEGRA  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 IMPORTADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 EMBALAGEM  VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           CLASSIFICFISCAL  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PESOLIQ  NUMBER(12,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                       RUA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  UFFORNEC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 HISTORICO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PISCOFINSRETIDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        PERCICMSFRETEFOBST  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         PERACRESCIMOCUSTO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               VLPAUTAICMS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     BCISS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          COMPRACONSIGNADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          CONTROLANUMSERIE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             TIPOSEPARACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915     NUMVOLUMESCONFERENCIA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            PERCDESPFORANF  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              VLDESPFORANF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CUSTOFORNEC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                     DTWMS          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        PERCOMFILIALBROKER   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PERCOMMOT   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      TRANSACAOTRANSFERIDA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  VLCOFINS  NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PERCDESCPIS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            PERCDESCCOFINS  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          VLDESCREDUCAOPIS  NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       VLDESCREDUCAOCOFINS  NUMBER(24,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   PERCOM4   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                TIPOFORNEC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    VOLUME  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                DESCRICAO1  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                IVARESSARC  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               ICMSRESSARC  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CALCCREDIPI   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            ALIQAVULSADARE   NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          VLPAUTAICMSANTEC  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         PERCIVAICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915     PERCALIQINTICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915     PERCALIQEXTICMANTECIP  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               TRIBFEDERAL  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    QTUNIT   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  QTUNITCX   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            CODPASSEFISCAL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PASSELIVRE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           TIPOTRIBUTMEDIC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             CODFORNECPROD   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           CODGENEROFISCAL   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  TIPOMERC   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  PERCINSS   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    VLINSS  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            NUMCARANTERIOR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          PERCICMSDIFERIDO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLICMSDIFERIDO  NUMBER(14,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915  PAGTOGNRENOMEDOREMETENTE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                PERCSEGURO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  VLSEGURO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915          PERCDESPDENTRONF  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLDESPDENTRONF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                FUNDAPIANO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CUSTONFSEMST  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            BASEICMSULTENT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           CUSTONFSEMSTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         BASEICMSULTENTANT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PERCDESCICMSDIF   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             VLDESCICMSDIF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               ALTERNATIVO  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            SIGLAQUALIDADE  VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VOLUMEDESEJADO  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                   CODBASE  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                CODFORMULA  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        USADEBCREDRCABRIND   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 PERCICMOP  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODDESCONTO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 ISSRETIDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915           PERCALIQEXTGUIA  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            VLDIFPUNITCONT  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 NUMADICAO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              NUMSEQADICAO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              CODPRODRELEV  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       CODSITTRIBPISCOFINS   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                CODPRODDNF   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 CAPVOLDNF   NUMBER(5,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              FATORCONVDNF  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            PERCIISUSPENSO   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915 MOVIMENTACONTACORRENTERCA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              NUMTRANSITEM  NUMBER(18,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                 ROTINACAD  VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         APLICPERCIVAPAUTA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                    SEQMOV  NUMBER(18,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       TIPOEMBALAGEMPEDIDO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915      APROVEITACREDITOICMS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915             CALCBCRMANUAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                DTDENEGADA          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                CODINTERNO  VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       MOVESTOQUEGERENCIAL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915        MOVESTOQUECONTABIL   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915       NUMTRANSENTDESDLOTE  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915   NUMTRANSENTORIGDESDLOTE  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         NUMTRANSHISTORICO  NUMBER(18,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915    DATACONSOLIDACAOPREFAT          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               CODDEPOSITO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915            CODPROMOCAOMED   NUMBER(9,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               PCT_ESTOQUE   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               DATAESTOQUE          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915               QTINDUSTRIA  NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915              DEVSIMBOLICA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                DTMXSALTER          DATE                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915                  CODMARCA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCMOV_BKP_ERRO_12915         CUSTOULTENTFISCAL  NUMBER(18,3)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DTMOV | DATE | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODOPER | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| QT | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| PUNIT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| BASEICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALIQICST | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| QTCONT | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| PUNITCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTROS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOCONTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOFINANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMBONUS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCIPI | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCICM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCST | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCBON | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCFRETE | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSDEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTESTGERANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTESTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTSALDOESTGER | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTSALDOEST | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| VLBASEIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERICMSANTECIPADO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| NUMLANCCP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODST | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PUNITNF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLDESCONTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODDEVOL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ESTOQUEDESBLOQUEADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESPADICIONAL | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCFRETEFOB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCOUTRASDESP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCCUSTOCMV | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCIVA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCINTEIRO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCQUEBRADO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCIMPUREZA | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCVERMELHO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| PERCUMIDADE | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
+| NUMBONO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCICMRED | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| QTVENDAEMB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| PVENDAEMB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| NUMSEQ | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| QTEMBALAGEM | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| PVENDAEMBALAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMIDF | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMFORMULARIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCERTIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| DTMOVLOG | DATE | Sem descrição | OPERACIONAL | — |
+| CODPRODPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERPIS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLCREDPIS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCREDICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERICMFRETE | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| VLCREDICMSFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTULTENTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| DTULTENTANT | DATE | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTMEDANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORULTENTMEDANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PTABELA2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTAVARIA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| HORAPRODUCAO | DATE | Sem descrição | OPERACIONAL | — |
+| VLDESCSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOUTROSCUSTOS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CODFUNCREQ | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATAFABRICACAO | DATE | Sem descrição | OPERACIONAL | — |
+| DATAVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| REFCOR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DATALIBQUARENTENA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCQUARENTENA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| QTHORAS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| QTDEVOL | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCICMISENCAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NUMOP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSOP | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALSEMSTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLINDENIZ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCSUFRAMA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOTIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ALIQUOTATIS | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| INDLOCAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERICMGUIAPROPRIA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CUSTOREPANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICMCP | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSAVULSA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASERED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCCOM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCCOM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERBONIFIC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| HORALANC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| MINUTOLANC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| EQUIPLANC | VARCHAR2(64) | Sem descrição | OPERACIONAL | — |
+| FUNCLANC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| PERFRETECMV | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STCLIENTEGNRE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CUSTOFINEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESCCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TXVENDA | NUMBER(8,6) | Sem descrição | OPERACIONAL | — |
+| NUMFORMULARIO2 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCOM3 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCCREDICMPRESUMIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFINANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PRAZOMEDIO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VLCREDPRESUMIDO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREPASSE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCVENDA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTULTENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTULTENTANT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERCIVA2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQINT2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLPAUTA2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXT2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLBASEGNRE | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCPISSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTBLOQUEADA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| BRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ITEMDIVERGENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PVENDABASE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QUALDIVERGENCIA | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTANT2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PRODBONIFICADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PERCMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| PERCMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
+| VLADICIONALBCST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPODESCAPLICADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PBASERCA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETEPORKG | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETECONHEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLVERBACMV | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMVERBAREBCMV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODEQUIPAMENTO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| BASEICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICM2 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| ALIQSTSAIDA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| BASESTSAIDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| STSAIDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| QTCX | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| QTPECAS | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| CODECF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| PERCIVAMEX | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| BASEIVAMEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIVAMEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICMS2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMSEQPED | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| BASEACRESCIMOPF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESCIMOPF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| REDBASEIVA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| REDBASEALIQEXT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIALRETIRA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMVERBAOUTRAS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| VLBONIFICOUTRAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIMPORTACAO | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| VLSISCOMEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLADUANEIRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIMPORTACAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCOFINS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLCREDCOFINS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTRASDESPIMP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLACRESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLPIS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSDEVFOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCISENTOICMS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| PLIQPED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PROMOCAOBIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALOUTRASDESPENT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ALIQICMOUTRASDESPENT | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| CODFISCALFRETEENT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ALIQICMFRETEENT | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| FATORCUSTONATRANSF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TIPOITEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLBASESTFORANF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESPADICIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PVENDA1 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCAGREGADORST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PRECOPAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDADICIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICMSADICIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLVERBACMVCLI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCICMORIGINAL | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLPERCBON | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCVLBONIFIC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| APROVEITACREDICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| CODVASILHAME | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| APROVEITACREDPISCOFINS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLULTENTCONTSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLULTENTCONTSEMSTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| TRUNCARITEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOWMS | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCEXPORTACAOWMS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOWMS | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCIMPORTACAOWMS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PRODDESCRICAOCONTRATO | VARCHAR2(300) | Sem descrição | OPERACIONAL | — |
+| PERCDIREITOSADUANEIROS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCIMPOSTOCONSUMO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCIMPOSTOSELO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VALORDIREITOSADUANEIROS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORIMPOSTOCONSUMO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VALORIMPOSTOSELO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLIPIPORKG | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCREDICMS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDIFALIQUOTAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEDIFALIQUOTAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDIFALIQUOTAS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| GERAGNRE_CNPJCLIENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTAPURACAO | DATE | Sem descrição | OPERACIONAL | — |
+| PERCIMPPRODUTORURAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLBASEPISCOFINS | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| QTCONF | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| DTINICIOCONF | DATE | Sem descrição | OPERACIONAL | — |
+| DTFIMCONF | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCEMBAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| QTUNITEMB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLFRETE_RATEIO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLOUTRAS_RATEIO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMLOTEFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| GERAICMSLIVROFISCAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TRGPCLOTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| PERICM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMSVIGENTE | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| UNIDADE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPOMERCDEPTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NBM | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DV | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| IVATRIBUT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODPRODSINTEGRA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| IMPORTADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMBALAGEM | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| CLASSIFICFISCAL | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| PESOLIQ | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
+| RUA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| UFFORNEC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| HISTORICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PISCOFINSRETIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCICMSFRETEFOBST | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BCISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| COMPRACONSIGNADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONTROLANUMSERIE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOSEPARACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMVOLUMESCONFERENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCDESPFORANF | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESPFORANF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOFORNEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTWMS | DATE | Sem descrição | OPERACIONAL | — |
+| PERCOMFILIALBROKER | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCOMMOT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TRANSACAOTRANSFERIDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLCOFINS | NUMBER(24,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESCPIS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESCCOFINS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCREDUCAOPIS | NUMBER(24,6) | Sem descrição | OPERACIONAL | — |
+| VLDESCREDUCAOCOFINS | NUMBER(24,6) | Sem descrição | OPERACIONAL | — |
+| PERCOM4 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TIPOFORNEC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VOLUME | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| DESCRICAO1 | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| IVARESSARC | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| ICMSRESSARC | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| CALCCREDIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ALIQAVULSADARE | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| VLPAUTAICMSANTEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIVAICMANTECIP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQINTICMANTECIP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXTICMANTECIP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| TRIBFEDERAL | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| QTUNIT | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| QTUNITCX | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| CODPASSEFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PASSELIVRE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOTRIBUTMEDIC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFORNECPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODGENEROFISCAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPOMERC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| PERCINSS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLINSS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMCARANTERIOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCICMSDIFERIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLICMSDIFERIDO | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
+| PAGTOGNRENOMEDOREMETENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCSEGURO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLSEGURO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESPDENTRONF | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDESPDENTRONF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| FUNDAPIANO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CUSTONFSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICMSULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTONFSEMSTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICMSULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCDESCICMSDIF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VLDESCICMSDIF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| ALTERNATIVO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| SIGLAQUALIDADE | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| VOLUMEDESEJADO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CODBASE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODFORMULA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| USADEBCREDRCABRIND | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCICMOP | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| CODDESCONTO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ISSRETIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCALIQEXTGUIA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLDIFPUNITCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMADICAO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQADICAO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODPRODRELEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODSITTRIBPISCOFINS | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODPRODDNF | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CAPVOLDNF | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| FATORCONVDNF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCIISUSPENSO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| MOVIMENTACONTACORRENTERCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSITEM | NUMBER(18,0) | Sem descrição | OPERACIONAL | — |
+| ROTINACAD | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| APLICPERCIVAPAUTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SEQMOV | NUMBER(18,0) | Sem descrição | OPERACIONAL | — |
+| TIPOEMBALAGEMPEDIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APROVEITACREDITOICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCBCRMANUAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTDENEGADA | DATE | Sem descrição | OPERACIONAL | — |
+| CODINTERNO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| MOVESTOQUEGERENCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MOVESTOQUECONTABIL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTDESDLOTE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTORIGDESDLOTE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSHISTORICO | NUMBER(18,0) | Sem descrição | OPERACIONAL | — |
+| DATACONSOLIDACAOPREFAT | DATE | Sem descrição | OPERACIONAL | — |
+| CODDEPOSITO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
+| PCT_ESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DATAESTOQUE | DATE | Sem descrição | OPERACIONAL | — |
+| QTINDUSTRIA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| DEVSIMBOLICA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODMARCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTENTFISCAL | NUMBER(18,3) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

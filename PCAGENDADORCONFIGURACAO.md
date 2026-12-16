@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela                   Coluna Tipo/Tamanho                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCAGENDADORCONFIGURACAO CODAGENDADORCONFIGURACAO NUMBER(10,0)                             Identificador da tabela.    CHAVE PRIMÁRIA (PK)                        —
-PCAGENDADORCONFIGURACAO        CODAGENDADORMALHA NUMBER(10,0)                       Código da malha de agendamento            OPERACIONAL                        —
-PCAGENDADORCONFIGURACAO                     CRON VARCHAR2(20)                        Configuração de periodicidade            OPERACIONAL                        —
-PCAGENDADORCONFIGURACAO                 SITUACAO  VARCHAR2(1)              Situação da configuração do agendamento            OPERACIONAL                        —
-PCAGENDADORCONFIGURACAO           EXECUCAOMANUAL  VARCHAR2(1) Configuração para executar manualmente o agendamento            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODAGENDADORCONFIGURACAO | NUMBER(10,0) | Identificador da tabela. | CHAVE PRIMÁRIA (PK) | — |
+| CODAGENDADORMALHA | NUMBER(10,0) | Código da malha de agendamento | OPERACIONAL | — |
+| CRON | VARCHAR2(20) | Configuração de periodicidade | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Situação da configuração do agendamento | OPERACIONAL | — |
+| EXECUCAOMANUAL | VARCHAR2(1) | Configuração para executar manualmente o agendamento | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

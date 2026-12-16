@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela        Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGFATUR        NUMPED  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGFATUR       NUMNOTA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGFATUR DTFATURAMENTO          DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGFATUR         DSLOG VARCHAR2(500)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTFATURAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| DSLOG | VARCHAR2(500) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

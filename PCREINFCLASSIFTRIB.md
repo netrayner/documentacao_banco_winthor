@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela    Coluna  Tipo/Tamanho                   Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCREINFCLASSIFTRIB    CODIGO       CHAR(2)    Código da classificação tributária    CHAVE PRIMÁRIA (PK)                        —
-PCREINFCLASSIFTRIB DESCRICAO VARCHAR2(200) Descrição da classificação tributária            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | CHAR(2) | Código da classificação tributária | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(200) | Descrição da classificação tributária | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

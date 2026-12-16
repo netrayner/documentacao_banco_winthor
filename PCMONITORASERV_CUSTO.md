@@ -2,18 +2,19 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela            Coluna   Tipo/Tamanho                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMONITORASERV_CUSTO         DTGERACAO           DATE          Data e hora da movimentação            OPERACIONAL                        —
-PCMONITORASERV_CUSTO         TRANSACAO   VARCHAR2(15)   Numero da transação de movimentada            OPERACIONAL                        —
-PCMONITORASERV_CUSTO  TIPOMOVIMENTACAO    VARCHAR2(1)                 Tipo da movimentação            OPERACIONAL                        —
-PCMONITORASERV_CUSTO         CODFILIAL    VARCHAR2(2)                     Código da filial            OPERACIONAL                        —
-PCMONITORASERV_CUSTO           CODPROD   NUMBER(10,0)                    Código do produto            OPERACIONAL                        —
-PCMONITORASERV_CUSTO            NUMSEQ    NUMBER(6,0)                Sequencial do produto            OPERACIONAL                        —
-PCMONITORASERV_CUSTO            ROTINA   VARCHAR2(60) Rotina que chamou o serviço de custo            OPERACIONAL                        —
-PCMONITORASERV_CUSTO CALCULA_GERENCIAL    VARCHAR2(1)              Calcula custo gerencial            OPERACIONAL                        —
-PCMONITORASERV_CUSTO  CALCULA_CONTABIL    VARCHAR2(1)               Calcula custo contabil            OPERACIONAL                        —
-PCMONITORASERV_CUSTO       INFORMACOES  VARCHAR2(400)           Passos do serviço de custo            OPERACIONAL                        —
-PCMONITORASERV_CUSTO       MSG_RETORNO VARCHAR2(4000)         Mensagens de retorno de erro            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DTGERACAO | DATE | Data e hora da movimentação | OPERACIONAL | — |
+| TRANSACAO | VARCHAR2(15) | Numero da transação de movimentada | OPERACIONAL | — |
+| TIPOMOVIMENTACAO | VARCHAR2(1) | Tipo da movimentação | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | — |
+| CODPROD | NUMBER(10,0) | Código do produto | OPERACIONAL | — |
+| NUMSEQ | NUMBER(6,0) | Sequencial do produto | OPERACIONAL | — |
+| ROTINA | VARCHAR2(60) | Rotina que chamou o serviço de custo | OPERACIONAL | — |
+| CALCULA_GERENCIAL | VARCHAR2(1) | Calcula custo gerencial | OPERACIONAL | — |
+| CALCULA_CONTABIL | VARCHAR2(1) | Calcula custo contabil | OPERACIONAL | — |
+| INFORMACOES | VARCHAR2(400) | Passos do serviço de custo | OPERACIONAL | — |
+| MSG_RETORNO | VARCHAR2(4000) | Mensagens de retorno de erro | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

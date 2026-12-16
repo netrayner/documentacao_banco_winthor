@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-                   Tabela    Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCAGRUPAREPOSICAOLOJASDET     IDSEQ  NUMBER(6,0)          Sequencial    CHAVE PRIMÁRIA (PK)                        —
-PCAGRUPAREPOSICAOLOJASDET CODEVENTO  VARCHAR2(6)    Código do Evento    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| IDSEQ | NUMBER(6,0) | Sequencial | CHAVE PRIMÁRIA (PK) | — |
+| CODEVENTO | VARCHAR2(6) | Código do Evento | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

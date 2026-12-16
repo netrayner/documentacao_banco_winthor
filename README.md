@@ -6,7 +6,7 @@
 ![LLM Ready](https://img.shields.io/badge/AI-LLM%20Ready-green?style=for-the-badge&logo=openai&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-Documentação técnica aberta do modelo relacional e do dicionário de dados do ERP **TOTVS WinThor** (Oracle Database), em arquivos Markdown — um arquivo por tabela — pensada para engenheiros de dados, desenvolvedores e assistentes de IA.
+Documentação técnica aberta do modelo relacional e do dicionário de dados do ERP **TOTVS WinThor** (Oracle Database), em tabelas Markdown — um arquivo por tabela — pensada para engenheiros de dados, desenvolvedores e assistentes de IA.
 
 > **Não é um produto oficial da TOTVS.** TOTVS e WinThor são marcas registradas da TOTVS S.A. Este repositório documenta apenas a **estrutura** do banco (nomes de tabelas e colunas, tipos, chaves e descrições). Não contém dados de negócio, senhas, credenciais nem dados de clientes.
 
@@ -16,14 +16,14 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 
 | Item | Quantidade / tamanho |
 | :--- | :--- |
-| Tabelas documentadas | **2.505** arquivos `PC*.md` |
-| Colunas documentadas (aprox.) | **~51.175** |
+| Tabelas documentadas | **2.505** arquivos `PC*.md` em tabelas Markdown |
+| Colunas documentadas | **52.188** |
 | Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.505 tabelas |
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
-| Contexto completo para IA | [`llms-full.txt`](llms-full.txt) — 149.476 linhas, 10,9 MB |
-| Dicionário consolidado | [`DICIONARIO_WINTHOR_COMPLETO.md`](DICIONARIO_WINTHOR_COMPLETO.md) — mesmo conteúdo do `llms-full.txt` |
+| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 77.289 linhas, 4,62 MB |
+| Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
 
-Última atualização do conteúdo: **07/10/2026**. Versão do WinThor de origem não registrada — veja [Limitações conhecidas](#limitações-conhecidas).
+Última atualização do repositório: **16/12/2026** (última extração conhecida do schema: **07/10/2026**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
 
 ---
 
@@ -33,9 +33,9 @@ O WinThor é muito usado no atacado-distribuidor e no varejo, e seu banco Oracle
 
 Este repositório serve para:
 
-- **Entender o schema sem abrir o banco** — estrutura de colunas, tipos (`NUMBER`, `VARCHAR2`, `DATE`), chaves primárias (PK) e estrangeiras (FK).
+- **Entender o schema sem abrir o banco** — estrutura de colunas, tipos (`NUMBER`, `VARCHAR2`, `DATE`), chaves primárias (PK) e estrangeiras (FK) com links clicáveis entre tabelas.
 - **Escrever SQL e rotinas de ETL/BI** — com o contexto certo de vendas, compras, estoque, precificação e financeiro.
-- **Alimentar assistentes de IA** — o formato `llms.txt` / `llms-full.txt` segue a convenção moderna de contexto para LLMs.
+- **Alimentar assistentes de IA** — o formato `llms.txt` / `llms-full.txt` segue a convenção moderna de contexto para LLMs, em Markdown compacto.
 
 ---
 
@@ -60,7 +60,7 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ### No ChatGPT / Claude / Gemini (web)
 
 - Cole o conteúdo de `llms.txt` para contextualizar a IA sobre as regras do WinThor.
-- Ou anexe `llms-full.txt` (10,9 MB) para análises sobre o schema inteiro.
+- Ou anexe `llms-full.txt` (4,62 MB) para análises sobre o schema inteiro.
 
 ---
 
@@ -68,8 +68,8 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 
 | Módulo | Tabelas principais | Descrição |
 | :--- | :--- | :--- |
-| **Vendas & Faturamento** | [`PCPEDC`](PCPEDC.md), [`PCPEDI`](PCPEDI.md), [`PCNFSAID`](PCNFSAID.md), [`PCMOV`](PCMOV.md), [`PCCARREG`](PCCARREG.md), [`PCCLIENT`](PCCLIENT.md), [`PCCOB`](PCCOB.md) | Pedidos de venda, NFe de saída, movimentação de estoque de vendas, montagem de carga e clientes. |
-| **Compras & Entradas** | [`PCPEDCOMPRAOPERLOGCAB`](PCPEDCOMPRAOPERLOGCAB.md), [`PCNFENT`](PCNFENT.md), [`PCFORNEC`](PCFORNEC.md), [`PCBONUSC`](PCBONUSC.md) | Ordens de compra, notas fiscais de entrada, bonificações e divergências de recebimento. |
+| **Vendas & Faturamento** | [`PCPEDC`](PCPEDC.md), [`PCPEDI`](PCPEDI.md), [`PCNFSAID`](PCNFSAID.md), [`PCMOV`](PCMOV.md), [`PCCARREG`](PCCARREG.md), [`PCCLIENT`](PCCLIENT.md), [`PCCOB`](PCCOB.md), [`PCUSUARI`](PCUSUARI.md) | Pedidos de venda, NFe de saída, movimentação de estoque de vendas, montagem de carga, clientes e RCAs. |
+| **Compras & Entradas** | [`PCPEDIDO`](PCPEDIDO.md), [`PCITEM`](PCITEM.md), [`PCNFENT`](PCNFENT.md), [`PCFORNEC`](PCFORNEC.md), [`PCBONUSC`](PCBONUSC.md) | Pedidos de compra, itens de compra, notas fiscais de entrada, bonificações e divergências de recebimento. |
 | **Estoque & WMS** | [`PCEST`](PCEST.md), [`PCHISTEST`](PCHISTEST.md), [`PCESTEND`](PCESTEND.md), [`PCENDERECO`](PCENDERECO.md), [`PCMOVEND`](PCMOVEND.md), [`PCABSTECEWMS`](PCABSTECEWMS.md) | Saldo de estoque por filial, histórico diário, saldo por endereço WMS e reabastecimento. |
 | **Precificação & Produtos** | [`PCPRODUT`](PCPRODUT.md), [`PCTABPR`](PCTABPR.md), [`PCPRODFILIAL`](PCPRODFILIAL.md), [`PCFILIAL`](PCFILIAL.md), [`PCEMBALAGEM`](PCEMBALAGEM.md), [`PCCATEGORIA`](PCCATEGORIA.md) | Cadastro mestre de itens, tabelas de preço por região/ST, parâmetros por filial e estrutura mercadológica. |
 | **Financeiro & Fiscal** | [`PCPREST`](PCPREST.md), [`PCLANC`](PCLANC.md), [`PCBANCO`](PCBANCO.md), [`PCCONTA`](PCCONTA.md), [`PCCONTABIL`](PCCONTABIL.md), [`PCTRIBUT`](PCTRIBUT.md) | Títulos a receber, contas a pagar, tesouraria, DRE gerencial e figuras tributárias. |
@@ -86,11 +86,14 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ├── LICENSE                            # Licença MIT
 ├── CONTRIBUTING.md                    # Como contribuir
 ├── CHANGELOG.md                       # Histórico de mudanças
+├── schema_metadata.json               # Metadados (versão WinThor, datas e contagens)
 ├── _INDICE_GERAL.md                   # Índice navegável das 2.505 tabelas
 ├── llms.txt                           # Índice semântico por módulo (para IAs)
 ├── ai.txt                             # Instruções de contexto para agentes de IA
-├── llms-full.txt                      # Dicionário completo em texto corrido
-├── DICIONARIO_WINTHOR_COMPLETO.md     # Mesmo conteúdo do llms-full.txt (ver nota abaixo)
+├── llms-full.txt                      # Dicionário consolidado canônico (Markdown)
+├── scripts/
+│   ├── normalize_dictionary.py        # Normaliza NaN/LF e converte para Markdown
+│   └── build_dictionary.py            # Regenera llms-full.txt, _INDICE_GERAL.md e valida integridade
 ├── PCPEDC.md                          # Exemplo: uma tabela por arquivo
 ├── PCPRODUT.md
 └── ... (2.505 arquivos PC*.md)
@@ -98,12 +101,30 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 
 ---
 
+## 🛠️ Manutenção e novas extrações
+
+Ao importar novas tabelas ou atualizar o dicionário a partir do Oracle WinThor:
+
+```bash
+# 1. Normaliza quebras de linha, remove NaN e converte tabelas para Markdown
+python3 scripts/normalize_dictionary.py
+
+# 2. Regenera llms-full.txt, _INDICE_GERAL.md e registra versão/data em schema_metadata.json
+python3 scripts/build_dictionary.py \
+  --winthor-version "31.0.x" \
+  --extracted-at "2026-12-16" \
+  --extraction-routine "Consulta Oracle ALL_TAB_COLUMNS / ALL_CONSTRAINTS"
+
+# 3. Valida integridade (0 NaN, 0 links quebrados, contagens sincronizadas)
+python3 scripts/build_dictionary.py --check
+```
+
+---
+
 ## ⚠️ Limitações conhecidas
 
-- **Descrições ausentes (`NaN`)**: cerca de 51.700 linhas, em 2.496 dos arquivos de tabela, trazem `NaN` no lugar da descrição da coluna — resíduo da exportação original. `NaN` aqui significa **"descrição não disponível"**, não um valor do banco. O script [`scripts/normalize_dictionary.py`](scripts/normalize_dictionary.py) troca esse marcador por `Sem descrição` (e por `—` quando é a coluna de tabela relacionada, sem FK) e normaliza as quebras de linha.
-- **Tabelas em largura fixa, não em tabelas Markdown**: o conteúdo de cada arquivo está em texto de largura fixa, e não em tabelas Markdown (`| coluna | tipo | ... |`). Funciona bem como contexto para IA, mas renderiza mal no GitHub. Converter para tabelas Markdown é um próximo passo (ver `CHANGELOG.md`).
-- **Arquivo duplicado**: `llms-full.txt` e `DICIONARIO_WINTHOR_COMPLETO.md` têm conteúdo idêntico (10,9 MB cada). Mantidos por compatibilidade; a intenção é manter só o `llms-full.txt` no futuro.
-- **Versão do WinThor não registrada**: a versão do ERP e a data exata da extração do schema não foram anotadas na geração. Ao regenerar o dicionário, registre versão, data e rotina de extração no `CHANGELOG.md`.
+- **Descrições ausentes (`Sem descrição`)**: colunas que não possuíam comentário no dicionário Oracle original estão marcadas como `Sem descrição` (os antigos marcadores `NaN` foram totalmente removidos em 06/12/2026). Contribuições com descrições reais conferidas no WinThor são bem-vindas.
+- **Versão do WinThor da extração atual não registrada**: a versão exata do ERP na extração original de 07/10/2026 não foi anotada. A partir desta versão, o campo `winthor_version` em [`schema_metadata.json`](schema_metadata.json) deve ser preenchido via `scripts/build_dictionary.py --winthor-version ...` a cada regeneração.
 - **Sem dados de negócio**: este repositório documenta o schema, não os dados. Nenhuma linha de pedido, cliente ou título está aqui.
 
 ---

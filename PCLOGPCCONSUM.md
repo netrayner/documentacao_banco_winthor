@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela       Coluna  Tipo/Tamanho          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGPCCONSUM      DTALTER          DATE                          Sem descrição            OPERACIONAL                        —
-PCLOGPCCONSUM CODFUNCALTER   NUMBER(8,0)                          Sem descrição            OPERACIONAL                        —
-PCLOGPCCONSUM        CAMPO VARCHAR2(100)                          Sem descrição            OPERACIONAL                        —
-PCLOGPCCONSUM   VALORATUAL VARCHAR2(200)  Descricao coluna VALORATUAL            OPERACIONAL                        —
-PCLOGPCCONSUM  VALORANTIGO VARCHAR2(200) Descricao coluna VALORANTIGO            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CAMPO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| VALORATUAL | VARCHAR2(200) | Descricao coluna VALORATUAL | OPERACIONAL | — |
+| VALORANTIGO | VARCHAR2(200) | Descricao coluna VALORANTIGO | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

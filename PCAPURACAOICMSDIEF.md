@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela     Coluna Tipo/Tamanho                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCAPURACAOICMSDIEF  CODFILIAL  VARCHAR2(2) Código da filial apuração da DIEF.    CHAVE PRIMÁRIA (PK)                        —
-PCAPURACAOICMSDIEF        MES  NUMBER(2,0)           Mês de apuração da DIEF.    CHAVE PRIMÁRIA (PK)                        —
-PCAPURACAOICMSDIEF        ANO  NUMBER(4,0)           Ano de apuração da DIEF.    CHAVE PRIMÁRIA (PK)                        —
-PCAPURACAOICMSDIEF  NOMECAMPO VARCHAR2(20)       Nome do campo no formulário.    CHAVE PRIMÁRIA (PK)                        —
-PCAPURACAOICMSDIEF VALORCAMPO VARCHAR2(80)         Valor do campo formulário.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da filial apuração da DIEF. | CHAVE PRIMÁRIA (PK) | — |
+| MES | NUMBER(2,0) | Mês de apuração da DIEF. | CHAVE PRIMÁRIA (PK) | — |
+| ANO | NUMBER(4,0) | Ano de apuração da DIEF. | CHAVE PRIMÁRIA (PK) | — |
+| NOMECAMPO | VARCHAR2(20) | Nome do campo no formulário. | CHAVE PRIMÁRIA (PK) | — |
+| VALORCAMPO | VARCHAR2(80) | Valor do campo formulário. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

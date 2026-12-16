@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela   Coluna Tipo/Tamanho                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINVENTMAPA DEPOSITO      CHAR(1) Informar se o local do inventário é depósito.            OPERACIONAL                        —
-PCINVENTMAPA     NOME VARCHAR2(50)                                           Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DEPOSITO | CHAR(1) | Informar se o local do inventário é depósito. | OPERACIONAL | — |
+| NOME | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

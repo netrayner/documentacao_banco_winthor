@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela       Coluna Tipo/Tamanho                                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFUNDOMULTIFILIAL     CODFUNDO  NUMBER(6,0) codigo gerado pela nova rotina de cadastro para identificar o fundo.            OPERACIONAL                        —
-PCFUNDOMULTIFILIAL    CODFORNEC  NUMBER(6,0)              Código do fornecedor para identificar o saldo do fundo.            OPERACIONAL                        —
-PCFUNDOMULTIFILIAL CODCOMPRADOR  NUMBER(8,0)               Código do comprador para identificar o saldo do fundo.            OPERACIONAL                        —
-PCFUNDOMULTIFILIAL        VALOR NUMBER(18,6)                                              Valor do saldo do fundo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFUNDO | NUMBER(6,0) | codigo gerado pela nova rotina de cadastro para identificar o fundo. | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Código do fornecedor para identificar o saldo do fundo. | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Código do comprador para identificar o saldo do fundo. | OPERACIONAL | — |
+| VALOR | NUMBER(18,6) | Valor do saldo do fundo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

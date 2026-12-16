@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela          Coluna Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEMPRPERFIL       MATRICULA  NUMBER(8,0)                Código do Usuário    CHAVE PRIMÁRIA (PK)                        —
-PCEMPRPERFIL CODPERFILACESSO  NUMBER(8,0) Código do Perfil/Grupo Associado    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| MATRICULA | NUMBER(8,0) | Código do Usuário | CHAVE PRIMÁRIA (PK) | — |
+| CODPERFILACESSO | NUMBER(8,0) | Código do Perfil/Grupo Associado | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

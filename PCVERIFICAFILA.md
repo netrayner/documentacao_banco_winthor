@@ -2,8 +2,9 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela       Coluna Tipo/Tamanho        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCVERIFICAFILA VERIFICAFILA VARCHAR2(50) Descreve a situação do JOB            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| VERIFICAFILA | VARCHAR2(50) | Descreve a situação do JOB | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

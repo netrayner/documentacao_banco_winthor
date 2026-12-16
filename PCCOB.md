@@ -2,120 +2,121 @@
 
 ### Estrutura de Colunas e Restrições
 
-Tabela                         Coluna  Tipo/Tamanho                                                                                                                                                                                   Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
- PCCOB                         CODCOB   VARCHAR2(4)                                                                                                                                                                                                   Sem descrição    CHAVE PRIMÁRIA (PK)                        —
- PCCOB                       COBRANCA  VARCHAR2(30)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                    PAGCOMISSAO   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                        TXJUROS   NUMBER(6,2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       CODMOEDA   VARCHAR2(4)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                   BAIXACXBANCO   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                     NIVELVENDA   NUMBER(2,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                        FLUXOCX   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                  COLUNAFLUXOCX   NUMBER(2,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB             NUMDIASVENCFLUXOCX   NUMBER(2,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                 BLOQAUTOMATICO   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB           NUMDIASBLOQAUTOMATIC   NUMBER(4,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                    EXIBIRCXMOT   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       EXIBIRBK   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                 PERCACRESVENDA   NUMBER(6,2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB               PRAZOMAXIMOVENDA   NUMBER(4,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       LETRACOB   VARCHAR2(2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                         BOLETO   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       CUSTODIA   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB              PERMITEALTCOBDESD   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                         PERCOM   NUMBER(6,2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       VLTARIFA  NUMBER(14,2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                         CODECF   VARCHAR2(6)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                         CARTAO   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                          OBSNF VARCHAR2(100)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB        NUMDIASLIBERACAOCREDITO   NUMBER(2,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       CODCLICC   NUMBER(6,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                        PRAZOCC   NUMBER(4,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                  PERCTXADMINCC   NUMBER(5,2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                     CODCONTACC  NUMBER(10,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       CODCOBCC   VARCHAR2(4)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                ENVIACOBRANCAFV   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB               VALIDALIMCREDECF   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                   DIASCARENCIA   NUMBER(4,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                ACERTOAUTOCXMOT   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                CODPARAPROTESTO   VARCHAR2(2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB              ENVIOPARAPROTESTO   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                NUMDIASPROTESTO   VARCHAR2(2)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                       NUMBANCO   NUMBER(4,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB              PERMITEDESCDEVCLI   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                      PERCOMMOT   NUMBER(5,2)          Percentual de Comissão da Cobrança para Motorista. Serão verificadas as cobranças existentes nos carregamento do Motorista, e aplicado este percentual sobre o valor dos títulos da cobrança            OPERACIONAL                        —
- PCCOB                 COBRANCABROKER   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                    VLMINPEDIDO  NUMBER(12,2)                                                                                                                                                     Valor minimo de venda permitido para a cobrança.             OPERACIONAL                        —
- PCCOB               DEPOSITOBANCARIO   VARCHAR2(1) Indica se a cobrança é relativa a Depósito Bancário. Caso positivo, no desdobramento das rotinas 1210 e 402, será obrigatório informar (Banco, Agência, Conta), seguindo o mesmo conceito de Cheques.            OPERACIONAL                        —
- PCCOB                   TIPOCOMISSAO   VARCHAR2(1)                                           Indica qual o tipo de comissão da cobrança usado na apuração, que podem ser: [V] Vendas (1249, 1266), [L] Liquidez (1248) ou [A] Ambas (1248, 1249, 1266).             OPERACIONAL                        —
- PCCOB                 CODBANCOTARIFA   NUMBER(4,0)                                                                                                              Código do Banco associado a cobrança no qual será utilizado o valor da tarifa bancária.             OPERACIONAL                        —
- PCCOB                      CODFILIAL   VARCHAR2(2)                                                                          Indica qual filial a cobrança poderá ser usada. É opcional, logo, se estiver vazio, pode ser utilizado em todas as filiais.             OPERACIONAL                        —
- PCCOB                    EXPORTARECF   VARCHAR2(1)                                                                                                                   Indica se a cobrança é exporta para o Auto-Serviço. Será usado na rotina PCAUX2075.            OPERACIONAL                        —
- PCCOB                       CODBANCO   NUMBER(4,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB           SOMATARIFABANCDUPLIC   VARCHAR2(1)                                                                                                      Indica se a se a taxa de boleto da cobrança bancária será somada ao Contas a Receber (PCPREST).             OPERACIONAL                        —
- PCCOB               SOMATARIFABANCNF   VARCHAR2(1)                                                                                             Indica se a se a taxa de boleto da cobrança bancária será somada ao Cabeçalho da Nota Fiscal (PCNFSAID).             OPERACIONAL                        —
- PCCOB             CODOPERADORACARTAO   VARCHAR2(6)                                                                                                                            Campo para armazenar o código da operadora de cartão associada à cobrança.            OPERACIONAL                        —
- PCCOB                TIPOOPERACAOTEF   VARCHAR2(4)                                                                                                                                                                       Tipo de Operação de Cartão Tef.            OPERACIONAL                        —
- PCCOB                   TIPOPAGTOECF   VARCHAR2(1)                                                                                                                                                                           Indica o tipo de pagamento.            OPERACIONAL                        —
- PCCOB                 NUMMAXPARCELAS   NUMBER(4,0)                                                                                                                                                                   Indica o número maximo de parcelas.            OPERACIONAL                        —
- PCCOB             CODPARANAOPROTESTO   VARCHAR2(2)                                                                                                                                                                    Indica o código para não protesto.            OPERACIONAL                        —
- PCCOB             PERMITEBAIXAMANUAL   VARCHAR2(1)                                                                                                                                            Indica se retringe ou permite a baixa manual por cobrança.            OPERACIONAL                        —
- PCCOB             NUMVIASCPADICIONAL   VARCHAR2(3)                                                                                                                                           Indica o números de vias para cupons de convenio e entrega.            OPERACIONAL                        —
- PCCOB                    CODBANDEIRA   NUMBER(6,0)                                                                                                                                                                          Código da Bandeira do Sitef.            OPERACIONAL                        —
- PCCOB            SELECIONACLIENTEECF   VARCHAR2(1)                                                                                                                                                             Permite seleção de cliente para cobrança.            OPERACIONAL                        —
- PCCOB          AUTENTICARACERTOCX402   VARCHAR2(1)                                                                                                                                                            Autenticação mecânica no acerto de carga .            OPERACIONAL                        —
- PCCOB                  UTILIZACHDESC   VARCHAR2(1)                                                                                                                                                                  Utiliza Cobrança desconto de cheque.            OPERACIONAL                        —
- PCCOB                   CODCOBCHDESC   VARCHAR2(4)                                                                                                                                                                Código de Cobrança desconto de cheque.            OPERACIONAL                        —
- PCCOB                CODCOBDEVCHDESC   VARCHAR2(4)                                                                                                                                                      Código de Cobrança devolução desconto de cheque.            OPERACIONAL                        —
- PCCOB              PERMITECONTRAVALE   VARCHAR2(1)                                                                                                                                                                                   PERMITE CONTRA VALE            OPERACIONAL                        —
- PCCOB             COBRANCAEMTRANSITO   VARCHAR2(1)                                                                                                                                    Utilizado para validação do pedido no momento do acerto realizado.            OPERACIONAL                        —
- PCCOB              CALCJUROSCOBRANCA   VARCHAR2(1)                                                                                                                                                                  Utilizar taxa cadastrada na cobrança            OPERACIONAL                        —
- PCCOB                 CODIGOBANDEIRA   VARCHAR2(6)                                                                                                                                                 Código da bandeira do cartão de crédito para cobrança            OPERACIONAL                        —
- PCCOB                       CONVENIO   VARCHAR2(1)                                                                                                                                                                  Verificar se a empresa e conveniada.            OPERACIONAL                        —
- PCCOB                     MXDIASINAD   NUMBER(3,0)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                         MXINAD   VARCHAR2(1)                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB                 RECARGACELULAR   VARCHAR2(1)                                                                                                                                                                       Restringir a recarga de celular            OPERACIONAL                        —
- PCCOB                        CODREDE   NUMBER(6,0)                                                                                                                                                                                        Código de rede            OPERACIONAL                        —
- PCCOB              TXPRIMEIRAPARCELA   VARCHAR2(1)                                                                                                                        Define se a taxa da administradora do cartão será debitada na primeira parcela            OPERACIONAL                        —
- PCCOB            NAOVALIDAPRAZOMEDIO   VARCHAR2(1)                                                                                                                                                               Não validar prazo médio no ato na venda            OPERACIONAL                        —
- PCCOB                         CHEQUE   VARCHAR2(1)                                                                                                                                                                         Indica se a cobrança é cheque            OPERACIONAL                        —
- PCCOB                       FLEXIVEL   VARCHAR2(1)                                                                                                                                                       identificar que é uma cobrança do tipo flexível            OPERACIONAL                        —
- PCCOB                      PERCMULTA   NUMBER(7,4)                                                                                                                                                                       Percentual de multa da cobrança            OPERACIONAL                        —
- PCCOB                COBSUPPLIERCARD   VARCHAR2(1)                                                                                                                                                                           É uma cobrança suppliercard            OPERACIONAL                        —
- PCCOB                    CODCOBSEFAZ   VARCHAR2(4)                                                                                                                                                                           Código de cobrança da SEFAZ            OPERACIONAL                        —
- PCCOB     CODBANDEIRAOPERADORACARTAO   VARCHAR2(4)                                                                                                                                                             Código da bandeira da operadora do cartão            OPERACIONAL                        —
- PCCOB                 BANDEIRACARTAO   NUMBER(3,0)                                                                                                                                                               Bandeira do Cartão de Credito ou Debito            OPERACIONAL                        —
- PCCOB                         INDPAG   NUMBER(1,0)                                                                                                                           Indicador da Forma de Pagamento(0= Pagamento à Vista/ 1= Pagamento à Prazo)            OPERACIONAL                        —
- PCCOB                CARTEIRADIGITAL   VARCHAR2(1)                                                                                                                                                                      Se é ou não uma carteira digital            OPERACIONAL                        —
- PCCOB            NOMECARTEIRADIGITAL  VARCHAR2(50)                                                                                                                                                                              Nome da carteira digital            OPERACIONAL                        —
- PCCOB            DESCRICAOFORMAPAGTO  VARCHAR2(60)                                                                                                             Descrição da forma de pagamento quando escolhido a opção 99 - Outros da tabela PCCOBSEFAZ            OPERACIONAL                        —
- PCCOB            VALIDALIMITECREDITO   VARCHAR2(1)                                                                                                                                                Define se a cobrança valida limite de crédito na venda            OPERACIONAL                        —
- PCCOB                     DTMXSALTER          DATE                                                                                                                                                                                                   Sem descrição            OPERACIONAL                        —
- PCCOB QTDEHORASEXPIRALINKPGTODIGITAL   NUMBER(4,0)                                                                                                                         Quantidade de horas para expirar o link de pagamento (Cobrança Digital - PIX)            OPERACIONAL                        —
- PCCOB                     DTULTALTER          DATE                                                                                                                                                                  Data da última alteração do registro            OPERACIONAL                        —
- PCCOB                     DTCADASTRO          DATE                                                                                                                                                                           Data de criação do registro            OPERACIONAL                        —
- PCCOB            CODCLIINTERMEDIADOR   NUMBER(9,0)                                                                                                                                                                       Código de cliente intermediador            OPERACIONAL                        —
- PCCOB                 NUMDIASVENCPIX   NUMBER(2,0)                                                                                                                                              Numero de dias de vencimento do link de pagamento do PIX            OPERACIONAL                        —
- PCCOB               NAOBLOQPEDCOBDIG   VARCHAR2(1)                                                                                                                                Não bloquear pedido cuja cobrança seja Digital(Cobrança Digital - PIX)            OPERACIONAL                        —
- PCCOB                    CARTEIRAPIX   VARCHAR2(1)                                                                                                                                                                         Identificação do PIX Cobrança            OPERACIONAL                        —
- PCCOB         NAOVALIDARCLIBLOQVENDA   VARCHAR2(1)                                                                                                                                             Não validar cliente bloqueado em vendas com essa cobrança            OPERACIONAL                        —
- PCCOB                  MODALIDADETEF   VARCHAR2(4)                                                                                                                                                        Coluna referente ao valor retornado pelo Sitef            OPERACIONAL                        —
- PCCOB             REALIZACONFCEGAPDV   VARCHAR2(1)                                                                                                                    Permite digitar os valores da cobrança no fechamento de caixa cego da rotina 2075.            OPERACIONAL                        —
- PCCOB                      DTALTERC5  TIMESTAMP(6)                                                                                                                                                                                        Data alteracao            OPERACIONAL                        —
- PCCOB                   CHAVEBOLEPIX VARCHAR2(260)                                                                                                                          Chave PIX vinculada a conta bancária utilizada para o recebimento do Bolepix            OPERACIONAL                        —
- PCCOB                        BOLEPIX   VARCHAR2(1)                                                                                                                                                                Indica se a cobrança é do tipo bolepix            OPERACIONAL                        —
- PCCOB                CODBANCOBOLEPIX   NUMBER(4,0)                                                                                                                     Código do banco associado a cobrança no qual será utilizado para emitir o bolepix            OPERACIONAL                        —
- PCCOB      PERMITEBAIXABOLEPIXAMAIOR   VARCHAR2(1)                                                                                                                                          Indica se permite baixa à maior gerando receita da diferença            OPERACIONAL                        —
- PCCOB      PERMITEBAIXABOLEPIXAMENOR   VARCHAR2(1)                                                                                                                                          Indica se permite baixa à menor gerando despesa da diferença            OPERACIONAL                        —
- PCCOB                      CREDIARIO   VARCHAR2(1)                                                                                                                                                                            Cobrança do tipo Crediário            OPERACIONAL                        —
- PCCOB           PERCTAXAADMCREDIARIO   NUMBER(6,2)                                                                                                                                                      Percentual da taxa de administração do crediário            OPERACIONAL                        —
- PCCOB                   GERACASHBACK   VARCHAR2(1)                                                                                                                                      Flag para armazenar se Cobrança gerará cashback ao ser utilizada            OPERACIONAL                        —
- PCCOB                   PERCCASHBACK   NUMBER(5,2)                                                                                                                              Armazena o percentual de cashback que a cobrança gerará ao ser utilizada            OPERACIONAL                        —
- PCCOB                  COBANTECIPADA   VARCHAR2(1)                                                                                                                                     CAMPO QUE IDENTIFICA SE A COBRANÇA É DO TIPO PAGAMENTO ANTECIPADO            OPERACIONAL                        —
- PCCOB                   QUITAPCPREST   VARCHAR2(1)                                                                                                                            CAMPO QUE IDENTIFICA SE A PCPREST DEVERÁ SER QUITADA NO ATO DO FATURAMENTO            OPERACIONAL                        —
- PCCOB            CODBCOCOBANTECIPADA   NUMBER(4,0)                                                                                               CAMPO QUE IDENTIFICA EM QUE BANCO GERA NUMERÁRIOS NO CASO DE QUITAÇÃO DA PCPREST NA COBRANÇA ANTECIPADA            OPERACIONAL                        —
- PCCOB          CODMOEDACOBANTECIPADA   VARCHAR2(4)                                                                                               CAMPO QUE IDENTIFICA EM QUE MOEDA GERA NUMERÁRIOS NO CASO DE QUITAÇÃO DA PCPREST NA COBRANÇA ANTECIPADA            OPERACIONAL                        —
- PCCOB                  LAYOUTBOLEPIX   NUMBER(1,0)                                                                                                                                                   Campo que indica o layout para impressão de bolepix            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCOB | VARCHAR2(4) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| COBRANCA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| PAGCOMISSAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TXJUROS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODMOEDA | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| BAIXACXBANCO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NIVELVENDA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| FLUXOCX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COLUNAFLUXOCX | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIASVENCFLUXOCX | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| BLOQAUTOMATICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMDIASBLOQAUTOMATIC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EXIBIRCXMOT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EXIBIRBK | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCACRESVENDA | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PRAZOMAXIMOVENDA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| LETRACOB | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CUSTODIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERMITEALTCOBDESD | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| VLTARIFA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CODECF | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| CARTAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSNF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| NUMDIASLIBERACAOCREDITO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODCLICC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOCC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCTXADMINCC | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODCONTACC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBCC | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| ENVIACOBRANCAFV | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALIDALIMCREDECF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DIASCARENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ACERTOAUTOCXMOT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPARAPROTESTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ENVIOPARAPROTESTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMDIASPROTESTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERMITEDESCDEVCLI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCOMMOT | NUMBER(5,2) | Percentual de Comissão da Cobrança para Motorista. Serão verificadas as cobranças existentes nos carregamento do Motorista, e aplicado este percentual sobre o valor dos títulos da cobrança | OPERACIONAL | — |
+| COBRANCABROKER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLMINPEDIDO | NUMBER(12,2) | Valor minimo de venda permitido para a cobrança. | OPERACIONAL | — |
+| DEPOSITOBANCARIO | VARCHAR2(1) | Indica se a cobrança é relativa a Depósito Bancário. Caso positivo, no desdobramento das rotinas 1210 e 402, será obrigatório informar (Banco, Agência, Conta), seguindo o mesmo conceito de Cheques. | OPERACIONAL | — |
+| TIPOCOMISSAO | VARCHAR2(1) | Indica qual o tipo de comissão da cobrança usado na apuração, que podem ser: [V] Vendas (1249, 1266), [L] Liquidez (1248) ou [A] Ambas (1248, 1249, 1266). | OPERACIONAL | — |
+| CODBANCOTARIFA | NUMBER(4,0) | Código do Banco associado a cobrança no qual será utilizado o valor da tarifa bancária. | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Indica qual filial a cobrança poderá ser usada. É opcional, logo, se estiver vazio, pode ser utilizado em todas as filiais. | OPERACIONAL | — |
+| EXPORTARECF | VARCHAR2(1) | Indica se a cobrança é exporta para o Auto-Serviço. Será usado na rotina PCAUX2075. | OPERACIONAL | — |
+| CODBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| SOMATARIFABANCDUPLIC | VARCHAR2(1) | Indica se a se a taxa de boleto da cobrança bancária será somada ao Contas a Receber (PCPREST). | OPERACIONAL | — |
+| SOMATARIFABANCNF | VARCHAR2(1) | Indica se a se a taxa de boleto da cobrança bancária será somada ao Cabeçalho da Nota Fiscal (PCNFSAID). | OPERACIONAL | — |
+| CODOPERADORACARTAO | VARCHAR2(6) | Campo para armazenar o código da operadora de cartão associada à cobrança. | OPERACIONAL | — |
+| TIPOOPERACAOTEF | VARCHAR2(4) | Tipo de Operação de Cartão Tef. | OPERACIONAL | — |
+| TIPOPAGTOECF | VARCHAR2(1) | Indica o tipo de pagamento. | OPERACIONAL | — |
+| NUMMAXPARCELAS | NUMBER(4,0) | Indica o número maximo de parcelas. | OPERACIONAL | — |
+| CODPARANAOPROTESTO | VARCHAR2(2) | Indica o código para não protesto. | OPERACIONAL | — |
+| PERMITEBAIXAMANUAL | VARCHAR2(1) | Indica se retringe ou permite a baixa manual por cobrança. | OPERACIONAL | — |
+| NUMVIASCPADICIONAL | VARCHAR2(3) | Indica o números de vias para cupons de convenio e entrega. | OPERACIONAL | — |
+| CODBANDEIRA | NUMBER(6,0) | Código da Bandeira do Sitef. | OPERACIONAL | — |
+| SELECIONACLIENTEECF | VARCHAR2(1) | Permite seleção de cliente para cobrança. | OPERACIONAL | — |
+| AUTENTICARACERTOCX402 | VARCHAR2(1) | Autenticação mecânica no acerto de carga . | OPERACIONAL | — |
+| UTILIZACHDESC | VARCHAR2(1) | Utiliza Cobrança desconto de cheque. | OPERACIONAL | — |
+| CODCOBCHDESC | VARCHAR2(4) | Código de Cobrança desconto de cheque. | OPERACIONAL | — |
+| CODCOBDEVCHDESC | VARCHAR2(4) | Código de Cobrança devolução desconto de cheque. | OPERACIONAL | — |
+| PERMITECONTRAVALE | VARCHAR2(1) | PERMITE CONTRA VALE | OPERACIONAL | — |
+| COBRANCAEMTRANSITO | VARCHAR2(1) | Utilizado para validação do pedido no momento do acerto realizado. | OPERACIONAL | — |
+| CALCJUROSCOBRANCA | VARCHAR2(1) | Utilizar taxa cadastrada na cobrança | OPERACIONAL | — |
+| CODIGOBANDEIRA | VARCHAR2(6) | Código da bandeira do cartão de crédito para cobrança | OPERACIONAL | — |
+| CONVENIO | VARCHAR2(1) | Verificar se a empresa e conveniada. | OPERACIONAL | — |
+| MXDIASINAD | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| MXINAD | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RECARGACELULAR | VARCHAR2(1) | Restringir a recarga de celular | OPERACIONAL | — |
+| CODREDE | NUMBER(6,0) | Código de rede | OPERACIONAL | — |
+| TXPRIMEIRAPARCELA | VARCHAR2(1) | Define se a taxa da administradora do cartão será debitada na primeira parcela | OPERACIONAL | — |
+| NAOVALIDAPRAZOMEDIO | VARCHAR2(1) | Não validar prazo médio no ato na venda | OPERACIONAL | — |
+| CHEQUE | VARCHAR2(1) | Indica se a cobrança é cheque | OPERACIONAL | — |
+| FLEXIVEL | VARCHAR2(1) | identificar que é uma cobrança do tipo flexível | OPERACIONAL | — |
+| PERCMULTA | NUMBER(7,4) | Percentual de multa da cobrança | OPERACIONAL | — |
+| COBSUPPLIERCARD | VARCHAR2(1) | É uma cobrança suppliercard | OPERACIONAL | — |
+| CODCOBSEFAZ | VARCHAR2(4) | Código de cobrança da SEFAZ | OPERACIONAL | — |
+| CODBANDEIRAOPERADORACARTAO | VARCHAR2(4) | Código da bandeira da operadora do cartão | OPERACIONAL | — |
+| BANDEIRACARTAO | NUMBER(3,0) | Bandeira do Cartão de Credito ou Debito | OPERACIONAL | — |
+| INDPAG | NUMBER(1,0) | Indicador da Forma de Pagamento(0= Pagamento à Vista/ 1= Pagamento à Prazo) | OPERACIONAL | — |
+| CARTEIRADIGITAL | VARCHAR2(1) | Se é ou não uma carteira digital | OPERACIONAL | — |
+| NOMECARTEIRADIGITAL | VARCHAR2(50) | Nome da carteira digital | OPERACIONAL | — |
+| DESCRICAOFORMAPAGTO | VARCHAR2(60) | Descrição da forma de pagamento quando escolhido a opção 99 - Outros da tabela PCCOBSEFAZ | OPERACIONAL | — |
+| VALIDALIMITECREDITO | VARCHAR2(1) | Define se a cobrança valida limite de crédito na venda | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| QTDEHORASEXPIRALINKPGTODIGITAL | NUMBER(4,0) | Quantidade de horas para expirar o link de pagamento (Cobrança Digital - PIX) | OPERACIONAL | — |
+| DTULTALTER | DATE | Data da última alteração do registro | OPERACIONAL | — |
+| DTCADASTRO | DATE | Data de criação do registro | OPERACIONAL | — |
+| CODCLIINTERMEDIADOR | NUMBER(9,0) | Código de cliente intermediador | OPERACIONAL | — |
+| NUMDIASVENCPIX | NUMBER(2,0) | Numero de dias de vencimento do link de pagamento do PIX | OPERACIONAL | — |
+| NAOBLOQPEDCOBDIG | VARCHAR2(1) | Não bloquear pedido cuja cobrança seja Digital(Cobrança Digital - PIX) | OPERACIONAL | — |
+| CARTEIRAPIX | VARCHAR2(1) | Identificação do PIX Cobrança | OPERACIONAL | — |
+| NAOVALIDARCLIBLOQVENDA | VARCHAR2(1) | Não validar cliente bloqueado em vendas com essa cobrança | OPERACIONAL | — |
+| MODALIDADETEF | VARCHAR2(4) | Coluna referente ao valor retornado pelo Sitef | OPERACIONAL | — |
+| REALIZACONFCEGAPDV | VARCHAR2(1) | Permite digitar os valores da cobrança no fechamento de caixa cego da rotina 2075. | OPERACIONAL | — |
+| DTALTERC5 | TIMESTAMP(6) | Data alteracao | OPERACIONAL | — |
+| CHAVEBOLEPIX | VARCHAR2(260) | Chave PIX vinculada a conta bancária utilizada para o recebimento do Bolepix | OPERACIONAL | — |
+| BOLEPIX | VARCHAR2(1) | Indica se a cobrança é do tipo bolepix | OPERACIONAL | — |
+| CODBANCOBOLEPIX | NUMBER(4,0) | Código do banco associado a cobrança no qual será utilizado para emitir o bolepix | OPERACIONAL | — |
+| PERMITEBAIXABOLEPIXAMAIOR | VARCHAR2(1) | Indica se permite baixa à maior gerando receita da diferença | OPERACIONAL | — |
+| PERMITEBAIXABOLEPIXAMENOR | VARCHAR2(1) | Indica se permite baixa à menor gerando despesa da diferença | OPERACIONAL | — |
+| CREDIARIO | VARCHAR2(1) | Cobrança do tipo Crediário | OPERACIONAL | — |
+| PERCTAXAADMCREDIARIO | NUMBER(6,2) | Percentual da taxa de administração do crediário | OPERACIONAL | — |
+| GERACASHBACK | VARCHAR2(1) | Flag para armazenar se Cobrança gerará cashback ao ser utilizada | OPERACIONAL | — |
+| PERCCASHBACK | NUMBER(5,2) | Armazena o percentual de cashback que a cobrança gerará ao ser utilizada | OPERACIONAL | — |
+| COBANTECIPADA | VARCHAR2(1) | CAMPO QUE IDENTIFICA SE A COBRANÇA É DO TIPO PAGAMENTO ANTECIPADO | OPERACIONAL | — |
+| QUITAPCPREST | VARCHAR2(1) | CAMPO QUE IDENTIFICA SE A PCPREST DEVERÁ SER QUITADA NO ATO DO FATURAMENTO | OPERACIONAL | — |
+| CODBCOCOBANTECIPADA | NUMBER(4,0) | CAMPO QUE IDENTIFICA EM QUE BANCO GERA NUMERÁRIOS NO CASO DE QUITAÇÃO DA PCPREST NA COBRANÇA ANTECIPADA | OPERACIONAL | — |
+| CODMOEDACOBANTECIPADA | VARCHAR2(4) | CAMPO QUE IDENTIFICA EM QUE MOEDA GERA NUMERÁRIOS NO CASO DE QUITAÇÃO DA PCPREST NA COBRANÇA ANTECIPADA | OPERACIONAL | — |
+| LAYOUTBOLEPIX | NUMBER(1,0) | Campo que indica o layout para impressão de bolepix | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

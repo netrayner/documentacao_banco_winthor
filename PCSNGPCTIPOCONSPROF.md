@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela       Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCSNGPCTIPOCONSPROF TIPOCONSPROF   VARCHAR2(6) Tipo Conselho Prof.    CHAVE PRIMÁRIA (PK)                        —
-PCSNGPCTIPOCONSPROF    DESCRICAO VARCHAR2(100)           Descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| TIPOCONSPROF | VARCHAR2(6) | Tipo Conselho Prof. | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(100) | Descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

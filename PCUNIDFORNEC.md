@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela        Coluna Tipo/Tamanho                                         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCUNIDFORNEC     CODFORNEC  NUMBER(6,0)                           Indica o código do fornecedoreso.    CHAVE PRIMÁRIA (PK)                        —
-PCUNIDFORNEC       UNIDADE  VARCHAR2(2)                       Indica a unidade de venda do produto.    CHAVE PRIMÁRIA (PK)                        —
-PCUNIDFORNEC CODUNIDFORNEC VARCHAR2(20) Indica a unidade de venda do produto usado pelo fornecedor.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFORNEC | NUMBER(6,0) | Indica o código do fornecedoreso. | CHAVE PRIMÁRIA (PK) | — |
+| UNIDADE | VARCHAR2(2) | Indica a unidade de venda do produto. | CHAVE PRIMÁRIA (PK) | — |
+| CODUNIDFORNEC | VARCHAR2(20) | Indica a unidade de venda do produto usado pelo fornecedor. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

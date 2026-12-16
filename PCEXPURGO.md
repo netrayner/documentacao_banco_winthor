@@ -2,25 +2,26 @@
 
 ### Estrutura de Colunas e Restrições
 
-   Tabela            Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEXPURGO       NUMTRANSWMS  NUMBER(10,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCEXPURGO           CODPROD   NUMBER(6,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCEXPURGO                QT  NUMBER(20,8)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO              TIPO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO           OBSTIPO VARCHAR2(400)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO  INTENSIDADEPRAGA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO              DATA          DATE                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO      DTFECHAMENTO          DATE                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO    EVIDENCIAPRAGA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO OBSEVIDENCIAPRAGA VARCHAR2(400)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO    PRODUTOEXPURGO  VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO     PARTICIPANTES VARCHAR2(400)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO CONDICOESAMBIENTE VARCHAR2(400)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO          EXECUTOR  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO       COORDENADOR  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO        SUPERVISOR  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO    ACOMPANHAMENTO  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCEXPURGO     DTVERIFICACAO          DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMTRANSWMS | NUMBER(10,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODPROD | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| QT | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSTIPO | VARCHAR2(400) | Sem descrição | OPERACIONAL | — |
+| INTENSIDADEPRAGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| DTFECHAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| EVIDENCIAPRAGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSEVIDENCIAPRAGA | VARCHAR2(400) | Sem descrição | OPERACIONAL | — |
+| PRODUTOEXPURGO | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| PARTICIPANTES | VARCHAR2(400) | Sem descrição | OPERACIONAL | — |
+| CONDICOESAMBIENTE | VARCHAR2(400) | Sem descrição | OPERACIONAL | — |
+| EXECUTOR | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| COORDENADOR | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| SUPERVISOR | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ACOMPANHAMENTO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DTVERIFICACAO | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

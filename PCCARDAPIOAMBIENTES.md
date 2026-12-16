@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela      Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCARDAPIOAMBIENTES CODAMBIENTE  NUMBER(6,0)        Codigo Grupo    CHAVE PRIMÁRIA (PK)                        —
-PCCARDAPIOAMBIENTES   DESCRICAO VARCHAR2(60)   Descição do Grupo            OPERACIONAL                        —
-PCCARDAPIOAMBIENTES   CODFILIAL  VARCHAR2(2)        Cor do Grupo CHAVE ESTRANGEIRA (FK)                   PCFILIAL
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODAMBIENTE | NUMBER(6,0) | Codigo Grupo | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(60) | Descição do Grupo | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Cor do Grupo | CHAVE ESTRANGEIRA (FK) | [PCFILIAL](PCFILIAL.md) |
 
 ---
 *Documentação gerada automaticamente.*

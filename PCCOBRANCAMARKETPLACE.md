@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela               Coluna Tipo/Tamanho                                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCOBRANCAMARKETPLACE                   ID NUMBER(22,0)               Identificador gerado automaticamente    CHAVE PRIMÁRIA (PK)                        —
-PCCOBRANCAMARKETPLACE    IDFILIALECOMMERCE NUMBER(22,0) Id da filial e-commerce (tabela pcfilialecommerce) CHAVE ESTRANGEIRA (FK)          PCFILIALECOMMERCE
-PCCOBRANCAMARKETPLACE IDCIASHOPMARKETPLACE NUMBER(22,0)     ID do marketplace(tabela PCCIASHOPMARKETPLACE) CHAVE ESTRANGEIRA (FK)       PCCIASHOPMARKETPLACE
-PCCOBRANCAMARKETPLACE        CODCOBWINTHOR  VARCHAR2(4)          Código da cobrança winthor (tabela PCCOB) CHAVE ESTRANGEIRA (FK)                      PCCOB
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(22,0) | Identificador gerado automaticamente | CHAVE PRIMÁRIA (PK) | — |
+| IDFILIALECOMMERCE | NUMBER(22,0) | Id da filial e-commerce (tabela pcfilialecommerce) | CHAVE ESTRANGEIRA (FK) | [PCFILIALECOMMERCE](PCFILIALECOMMERCE.md) |
+| IDCIASHOPMARKETPLACE | NUMBER(22,0) | ID do marketplace(tabela PCCIASHOPMARKETPLACE) | CHAVE ESTRANGEIRA (FK) | [PCCIASHOPMARKETPLACE](PCCIASHOPMARKETPLACE.md) |
+| CODCOBWINTHOR | VARCHAR2(4) | Código da cobrança winthor (tabela PCCOB) | CHAVE ESTRANGEIRA (FK) | [PCCOB](PCCOB.md) |
 
 ---
 *Documentação gerada automaticamente.*

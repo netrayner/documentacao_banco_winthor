@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela       Coluna Tipo/Tamanho                             Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEXCECAODOCFISCAL       CODIGO NUMBER(10,0)     Código sequencial identificador do registro    CHAVE PRIMÁRIA (PK)                        —
-PCEXCECAODOCFISCAL CODCATEGORIA NUMBER(10,0) Código de identificação da categoria da exceção CHAVE ESTRANGEIRA (FK)     PCEXCECAOCATEGORIZACAO
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(10,0) | Código sequencial identificador do registro | CHAVE PRIMÁRIA (PK) | — |
+| CODCATEGORIA | NUMBER(10,0) | Código de identificação da categoria da exceção | CHAVE ESTRANGEIRA (FK) | [PCEXCECAOCATEGORIZACAO](PCEXCECAOCATEGORIZACAO.md) |
 
 ---
 *Documentação gerada automaticamente.*

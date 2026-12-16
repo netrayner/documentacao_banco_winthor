@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-                        Tabela    Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPARAMINTEGRACAOWMSSAASROTULO PARAMETRO VARCHAR2(100)   NOME DO PARAMETRO            OPERACIONAL                        —
-PCPARAMINTEGRACAOWMSSAASROTULO DESCRICAO VARCHAR2(400)   NOME DA DESCRICAO            OPERACIONAL                        —
-PCPARAMINTEGRACAOWMSSAASROTULO     VALOR VARCHAR2(400)       NOME DO VALOR            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| PARAMETRO | VARCHAR2(100) | NOME DO PARAMETRO | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(400) | NOME DA DESCRICAO | OPERACIONAL | — |
+| VALOR | VARCHAR2(400) | NOME DO VALOR | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

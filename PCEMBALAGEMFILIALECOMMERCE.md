@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-                    Tabela                Coluna Tipo/Tamanho        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEMBALAGEMFILIALECOMMERCE                    ID NUMBER(10,0)  Identificador de registro    CHAVE PRIMÁRIA (PK)                        —
-PCEMBALAGEMFILIALECOMMERCE           EMBALAGEMID NUMBER(10,0) Identificador da embalagem            OPERACIONAL                        —
-PCEMBALAGEMFILIALECOMMERCE             CODFILIAL  VARCHAR2(2)           Código da filial            OPERACIONAL                        —
-PCEMBALAGEMFILIALECOMMERCE       CODIGOECOMMERCE NUMBER(10,0)           Código ecommerce            OPERACIONAL                        —
-PCEMBALAGEMFILIALECOMMERCE           CODAUXILIAR NUMBER(20,0)            Código auxiliar            OPERACIONAL                        —
-PCEMBALAGEMFILIALECOMMERCE DATAULTIMAATUALIZACAO         DATE Data da última atualização            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(10,0) | Identificador de registro | CHAVE PRIMÁRIA (PK) | — |
+| EMBALAGEMID | NUMBER(10,0) | Identificador da embalagem | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | — |
+| CODIGOECOMMERCE | NUMBER(10,0) | Código ecommerce | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Código auxiliar | OPERACIONAL | — |
+| DATAULTIMAATUALIZACAO | DATE | Data da última atualização | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

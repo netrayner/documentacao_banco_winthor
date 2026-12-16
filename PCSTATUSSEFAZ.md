@@ -2,14 +2,15 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela              Coluna  Tipo/Tamanho                                      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCSTATUSSEFAZ             SIGLAUF   VARCHAR2(5)                                       Sigla UF da filial            OPERACIONAL                        —
-PCSTATUSSEFAZ         TIPOSERVICO   VARCHAR2(7) Tipo do serviço (NFE, NFCE, MDFE, CTE, CCE_NFE, CCE_CTE)            OPERACIONAL                        —
-PCSTATUSSEFAZ            AMBIENTE   VARCHAR2(1)         Tipo do ambiente (homologação = H, produção = P)            OPERACIONAL                        —
-PCSTATUSSEFAZ              STATUS   VARCHAR2(3)                          Status da consulta, 135 = ativo            OPERACIONAL                        —
-PCSTATUSSEFAZ     DESCRICAOSTATUS VARCHAR2(120)                                      Descrição do status            OPERACIONAL                        —
-PCSTATUSSEFAZ     TEMPORESPOSTAMS  NUMBER(18,8)                        Tempo de resposta em milisegundos            OPERACIONAL                        —
-PCSTATUSSEFAZ DATAHORAULTCONSULTA          DATE                           Data e hora da ultima consulta            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| SIGLAUF | VARCHAR2(5) | Sigla UF da filial | OPERACIONAL | — |
+| TIPOSERVICO | VARCHAR2(7) | Tipo do serviço (NFE, NFCE, MDFE, CTE, CCE_NFE, CCE_CTE) | OPERACIONAL | — |
+| AMBIENTE | VARCHAR2(1) | Tipo do ambiente (homologação = H, produção = P) | OPERACIONAL | — |
+| STATUS | VARCHAR2(3) | Status da consulta, 135 = ativo | OPERACIONAL | — |
+| DESCRICAOSTATUS | VARCHAR2(120) | Descrição do status | OPERACIONAL | — |
+| TEMPORESPOSTAMS | NUMBER(18,8) | Tempo de resposta em milisegundos | OPERACIONAL | — |
+| DATAHORAULTCONSULTA | DATE | Data e hora da ultima consulta | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

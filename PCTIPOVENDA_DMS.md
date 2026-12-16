@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela           Coluna  Tipo/Tamanho                        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTIPOVENDA_DMS CODTIPOVENDA_DMS  VARCHAR2(20)   Codigo do tipo de venda - DMS - Unilever    CHAVE PRIMÁRIA (PK)                        —
-PCTIPOVENDA_DMS    NOMETIPOVENDA VARCHAR2(100)     nome do tipo de venda - DMS - Unilever            OPERACIONAL                        —
-PCTIPOVENDA_DMS         SITUACAO   VARCHAR2(1) Indica se o registro está ativo oi inativo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODTIPOVENDA_DMS | VARCHAR2(20) | Codigo do tipo de venda - DMS - Unilever | CHAVE PRIMÁRIA (PK) | — |
+| NOMETIPOVENDA | VARCHAR2(100) | nome do tipo de venda - DMS - Unilever | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Indica se o registro está ativo oi inativo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

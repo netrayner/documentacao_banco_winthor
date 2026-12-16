@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCROTINADISPONIVEL ROTINA VARCHAR2(40)      Nome da Rotina    CHAVE PRIMÁRIA (PK)                        —
-PCROTINADISPONIVEL VERSAO VARCHAR2(15)    Versão da Rotina    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ROTINA | VARCHAR2(40) | Nome da Rotina | CHAVE PRIMÁRIA (PK) | — |
+| VERSAO | VARCHAR2(15) | Versão da Rotina | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

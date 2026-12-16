@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela        Coluna  Tipo/Tamanho           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCSNGPCTIPORECEIT CODTIPORECEIT   NUMBER(1,0) Código do Tipo de Receituário    CHAVE PRIMÁRIA (PK)                        —
-PCSNGPCTIPORECEIT     DESCRICAO VARCHAR2(100)                     Descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODTIPORECEIT | NUMBER(1,0) | Código do Tipo de Receituário | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(100) | Descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

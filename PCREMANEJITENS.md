@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela      Coluna Tipo/Tamanho                                                                                                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCREMANEJITENS CODREMANEJI NUMBER(10,0) Código que identifica a combinação: nº pedido, cod. Filial origem, cod. Filial destino e nº remessa remanejamento.    CHAVE PRIMÁRIA (PK)                 PCREMANEJD
-PCREMANEJITENS     CODPROD  NUMBER(6,0)                                                                                                 Código do produto.    CHAVE PRIMÁRIA (PK)                        —
-PCREMANEJITENS          QT NUMBER(14,4)                                                                                             Quantidade remanejada.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODREMANEJI | NUMBER(10,0) | Código que identifica a combinação: nº pedido, cod. Filial origem, cod. Filial destino e nº remessa remanejamento. | CHAVE PRIMÁRIA (PK) | [PCREMANEJD](PCREMANEJD.md) |
+| CODPROD | NUMBER(6,0) | Código do produto. | CHAVE PRIMÁRIA (PK) | — |
+| QT | NUMBER(14,4) | Quantidade remanejada. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

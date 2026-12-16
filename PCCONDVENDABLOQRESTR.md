@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela           Coluna Tipo/Tamanho                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCONDVENDABLOQRESTR CODCONDICAOVENDA  NUMBER(6,0)          Código da condição de venda    CHAVE PRIMÁRIA (PK)                        —
-PCCONDVENDABLOQRESTR       TIPOEVENTO  VARCHAR2(1) Tipo de eveto, bloqueio ou restrição    CHAVE PRIMÁRIA (PK)                        —
-PCCONDVENDABLOQRESTR     TIPOUNIVERSO  NUMBER(1,0)                     Tipo de universo    CHAVE PRIMÁRIA (PK)                        —
-PCCONDVENDABLOQRESTR      CODUNIVERSO VARCHAR2(20)                   Código do universo    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCONDICAOVENDA | NUMBER(6,0) | Código da condição de venda | CHAVE PRIMÁRIA (PK) | — |
+| TIPOEVENTO | VARCHAR2(1) | Tipo de eveto, bloqueio ou restrição | CHAVE PRIMÁRIA (PK) | — |
+| TIPOUNIVERSO | NUMBER(1,0) | Tipo de universo | CHAVE PRIMÁRIA (PK) | — |
+| CODUNIVERSO | VARCHAR2(20) | Código do universo | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

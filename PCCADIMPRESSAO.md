@@ -2,24 +2,25 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela            Coluna  Tipo/Tamanho                       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCADIMPRESSAO            CODIMP   NUMBER(6,0)                CÓD. CADASTRO DE IMPRESSAO            OPERACIONAL                        —
-PCCADIMPRESSAO         CODFILIAL   VARCHAR2(2)                            CÓD. DA FILIAL            OPERACIONAL                        —
-PCCADIMPRESSAO          CODDEPTO   NUMBER(6,0)                      CÓD. DO DEPARTAMENTO            OPERACIONAL                        —
-PCCADIMPRESSAO            CODSEC   NUMBER(6,0)                                CÓD. SEÇÃO            OPERACIONAL                        —
-PCCADIMPRESSAO      CODCATEGORIA   NUMBER(6,0)                            CÓD. CATEGORIA            OPERACIONAL                        —
-PCCADIMPRESSAO   CODSUBCATEGORIA   NUMBER(6,0)                         CÓD. SUBCATEGORIA            OPERACIONAL                        —
-PCCADIMPRESSAO           CODPROD   NUMBER(6,0)                              CÓD. PRODUTO            OPERACIONAL                        —
-PCCADIMPRESSAO            STATUS   VARCHAR2(1)                          STATUS IMPRESSÃO            OPERACIONAL                        —
-PCCADIMPRESSAO CODFUNCINATIVACAO   NUMBER(6,0)                     CÓD. FUNC. INATIVAÇÃO            OPERACIONAL                        —
-PCCADIMPRESSAO      DTINATIVACAO          DATE                           DATA INATIVAÇÃO            OPERACIONAL                        —
-PCCADIMPRESSAO  MOTIVOINATIVACAO  VARCHAR2(90)                         MOTIVO INATIVAÇÃO            OPERACIONAL                        —
-PCCADIMPRESSAO       CODAUXILIAR  NUMBER(20,0)                            CÓD. EMBALAGEM            OPERACIONAL                        —
-PCCADIMPRESSAO        IMPRESSORA VARCHAR2(150)                      DESCRIÇÃO IMPRESSORA            OPERACIONAL                        —
-PCCADIMPRESSAO     IMPRESSORAANT VARCHAR2(150)                       Impressora Anterior            OPERACIONAL                        —
-PCCADIMPRESSAO               RUA   NUMBER(4,0)      Rua para qual se define a impressão.            OPERACIONAL                        —
-PCCADIMPRESSAO            MODULO   NUMBER(2,0)   Módulo para qual se define a impressão.            OPERACIONAL                        —
-PCCADIMPRESSAO       CODDEPOSITO  NUMBER(10,0) Depósito para qual se define a impressão.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIMP | NUMBER(6,0) | CÓD. CADASTRO DE IMPRESSAO | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | CÓD. DA FILIAL | OPERACIONAL | — |
+| CODDEPTO | NUMBER(6,0) | CÓD. DO DEPARTAMENTO | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | CÓD. SEÇÃO | OPERACIONAL | — |
+| CODCATEGORIA | NUMBER(6,0) | CÓD. CATEGORIA | OPERACIONAL | — |
+| CODSUBCATEGORIA | NUMBER(6,0) | CÓD. SUBCATEGORIA | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | CÓD. PRODUTO | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | STATUS IMPRESSÃO | OPERACIONAL | — |
+| CODFUNCINATIVACAO | NUMBER(6,0) | CÓD. FUNC. INATIVAÇÃO | OPERACIONAL | — |
+| DTINATIVACAO | DATE | DATA INATIVAÇÃO | OPERACIONAL | — |
+| MOTIVOINATIVACAO | VARCHAR2(90) | MOTIVO INATIVAÇÃO | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | CÓD. EMBALAGEM | OPERACIONAL | — |
+| IMPRESSORA | VARCHAR2(150) | DESCRIÇÃO IMPRESSORA | OPERACIONAL | — |
+| IMPRESSORAANT | VARCHAR2(150) | Impressora Anterior | OPERACIONAL | — |
+| RUA | NUMBER(4,0) | Rua para qual se define a impressão. | OPERACIONAL | — |
+| MODULO | NUMBER(2,0) | Módulo para qual se define a impressão. | OPERACIONAL | — |
+| CODDEPOSITO | NUMBER(10,0) | Depósito para qual se define a impressão. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela         Coluna Tipo/Tamanho           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGPROCESSAMENTOCLE         CODCLE NUMBER(10,0)   Código da Carta de Correção    CHAVE PRIMÁRIA (PK)                        —
-PCLOGPROCESSAMENTOCLE            LOG         CLOB              Descrição do Log            OPERACIONAL                        —
-PCLOGPROCESSAMENTOCLE DTAHORAGERACAO         DATE Data e hora da geração do log            OPERACIONAL                        —
-PCLOGPROCESSAMENTOCLE          ORDEM  NUMBER(6,0)        Ordem do Processamento    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLE | NUMBER(10,0) | Código da Carta de Correção | CHAVE PRIMÁRIA (PK) | — |
+| LOG | CLOB | Descrição do Log | OPERACIONAL | — |
+| DTAHORAGERACAO | DATE | Data e hora da geração do log | OPERACIONAL | — |
+| ORDEM | NUMBER(6,0) | Ordem do Processamento | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

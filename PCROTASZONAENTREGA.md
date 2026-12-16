@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela         Coluna Tipo/Tamanho       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCROTASZONAENTREGA CODZONAENTREGA  NUMBER(3,0) Código da Zona de Entrega CHAVE ESTRANGEIRA (FK)             PCZONASENTREGA
-PCROTASZONAENTREGA        CODROTA  NUMBER(4,0)            Código da Rota    CHAVE PRIMÁRIA (PK)                  PCROTAEXP
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODZONAENTREGA | NUMBER(3,0) | Código da Zona de Entrega | CHAVE ESTRANGEIRA (FK) | [PCZONASENTREGA](PCZONASENTREGA.md) |
+| CODROTA | NUMBER(4,0) | Código da Rota | CHAVE PRIMÁRIA (PK) | [PCROTAEXP](PCROTAEXP.md) |
 
 ---
 *Documentação gerada automaticamente.*

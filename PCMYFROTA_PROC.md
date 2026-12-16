@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela       Coluna Tipo/Tamanho        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMYFROTA_PROC DATAINCLFILA TIMESTAMP(6)  Data de inclusão na fila.            OPERACIONAL                        —
-PCMYFROTA_PROC        CHAVE          RAW    Chave de identificação.            OPERACIONAL                        —
-PCMYFROTA_PROC     OPERACAO VARCHAR2(50)        Operação realizada.            OPERACIONAL                        —
-PCMYFROTA_PROC        DADOS         CLOB         Valores alterados.            OPERACIONAL                        —
-PCMYFROTA_PROC    DATAENVIO TIMESTAMP(6) Data de envio dos valores.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DATAINCLFILA | TIMESTAMP(6) | Data de inclusão na fila. | OPERACIONAL | — |
+| CHAVE | RAW | Chave de identificação. | OPERACIONAL | — |
+| OPERACAO | VARCHAR2(50) | Operação realizada. | OPERACIONAL | — |
+| DADOS | CLOB | Valores alterados. | OPERACIONAL | — |
+| DATAENVIO | TIMESTAMP(6) | Data de envio dos valores. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

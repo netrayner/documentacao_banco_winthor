@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela    Coluna  Tipo/Tamanho                                                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINTEGRACAODEPARA    TABELA  VARCHAR2(50)                                          Nome da tabela no Winthor            OPERACIONAL                        —
-PCINTEGRACAODEPARA     CAMPO  VARCHAR2(50)                        Campo chave primária da tabela especificada            OPERACIONAL                        —
-PCINTEGRACAODEPARA IDINTERNO VARCHAR2(100) ID Interno do Winhor para comparação e que equivale ao ID Externo             OPERACIONAL                        —
-PCINTEGRACAODEPARA IDEXTERNO VARCHAR2(100) ID Externo para comparação e que equivale ao ID Interno do Winhor             OPERACIONAL                        —
-PCINTEGRACAODEPARA        ID  NUMBER(10,0)                                            Identificador da tabela    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| TABELA | VARCHAR2(50) | Nome da tabela no Winthor | OPERACIONAL | — |
+| CAMPO | VARCHAR2(50) | Campo chave primária da tabela especificada | OPERACIONAL | — |
+| IDINTERNO | VARCHAR2(100) | ID Interno do Winhor para comparação e que equivale ao ID Externo | OPERACIONAL | — |
+| IDEXTERNO | VARCHAR2(100) | ID Externo para comparação e que equivale ao ID Interno do Winhor | OPERACIONAL | — |
+| ID | NUMBER(10,0) | Identificador da tabela | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

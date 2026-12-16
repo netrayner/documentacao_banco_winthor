@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela    Coluna Tipo/Tamanho         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCBIONEXOFATMINUF        UF  VARCHAR2(2)          Unidade Federativa    CHAVE PRIMÁRIA (PK)                        —
-PCBIONEXOFATMINUF VLRFATMIN NUMBER(12,6) Valor do Faturamento Mìnimo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| UF | VARCHAR2(2) | Unidade Federativa | CHAVE PRIMÁRIA (PK) | — |
+| VLRFATMIN | NUMBER(12,6) | Valor do Faturamento Mìnimo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

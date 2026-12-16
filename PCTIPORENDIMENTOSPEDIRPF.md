@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-                  Tabela            Coluna   Tipo/Tamanho                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTIPORENDIMENTOSPEDIRPF CODTIPORENDIMENTO   NUMBER(10,0)        Código natureza do rendimento    CHAVE PRIMÁRIA (PK)                        —
-PCTIPORENDIMENTOSPEDIRPF         DESCRICAO VARCHAR2(1000)  Descrição da natureza de rendimento            OPERACIONAL                        —
-PCTIPORENDIMENTOSPEDIRPF               FCI    VARCHAR2(1)       Fundo ou Clube de Investimento            OPERACIONAL                        —
-PCTIPORENDIMENTOSPEDIRPF    DECIMOTERCEIRO    VARCHAR2(1)                          13° salário            OPERACIONAL                        —
-PCTIPORENDIMENTOSPEDIRPF               RRA    VARCHAR2(1) Rendimentos Recebidos Acumuladamente            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODTIPORENDIMENTO | NUMBER(10,0) | Código natureza do rendimento | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(1000) | Descrição da natureza de rendimento | OPERACIONAL | — |
+| FCI | VARCHAR2(1) | Fundo ou Clube de Investimento | OPERACIONAL | — |
+| DECIMOTERCEIRO | VARCHAR2(1) | 13° salário | OPERACIONAL | — |
+| RRA | VARCHAR2(1) | Rendimentos Recebidos Acumuladamente | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

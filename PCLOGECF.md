@@ -2,25 +2,26 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela          Coluna  Tipo/Tamanho                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGECF            DATA          DATE                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF       NUMPEDECF  NUMBER(10,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF       CODFUNCCX   NUMBER(8,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF        NUMCAIXA   NUMBER(4,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF   NUMSERIEEQUIP  VARCHAR2(30)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF          NUMPED  NUMBER(10,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF         POSICAO   VARCHAR2(1)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF          NUMCAR   NUMBER(8,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF   NUMTRANSVENDA  NUMBER(10,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF  DATAIMPORTACAO          DATE                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF  HORAIMPORTACAO   NUMBER(2,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF MINUTOIMPORTCAO   NUMBER(2,0)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF       IMPORTADO   VARCHAR2(1)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF     OBSERVACOES VARCHAR2(255)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF       CODFILIAL   VARCHAR2(2)                                           Sem descrição            OPERACIONAL                        —
-PCLOGECF       EXPORTADO   VARCHAR2(1)                 Flag se a exportação ocorreu.            OPERACIONAL                        —
-PCLOGECF    DTEXPORTACAO          DATE Data em que a exportação do BD local ocorreu.            OPERACIONAL                        —
-PCLOGECF           DTLOG          DATE                                  Data do log.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMPEDECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCX | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCAIXA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMSERIEEQUIP | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| POSICAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATAIMPORTACAO | DATE | Sem descrição | OPERACIONAL | — |
+| HORAIMPORTACAO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOIMPORTCAO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| IMPORTADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSERVACOES | VARCHAR2(255) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| EXPORTADO | VARCHAR2(1) | Flag se a exportação ocorreu. | OPERACIONAL | — |
+| DTEXPORTACAO | DATE | Data em que a exportação do BD local ocorreu. | OPERACIONAL | — |
+| DTLOG | DATE | Data do log. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

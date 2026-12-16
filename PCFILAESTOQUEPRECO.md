@@ -2,14 +2,15 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela         Coluna Tipo/Tamanho        Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFILAESTOQUEPRECO             ID NUMBER(10,0) Identifcação de registro            OPERACIONAL                        —
-PCFILAESTOQUEPRECO    TIPOPRODUTO VARCHAR2(50)            Tipo de produto            OPERACIONAL                        —
-PCFILAESTOQUEPRECO TIPOINTEGRACAO VARCHAR2(50)       Tipo de integração            OPERACIONAL                        —
-PCFILAESTOQUEPRECO         CODIGO NUMBER(10,0)     Código filial estoque            OPERACIONAL                        —
-PCFILAESTOQUEPRECO           ACAO VARCHAR2(50)                     Ação            OPERACIONAL                        —
-PCFILAESTOQUEPRECO   CODIGOFILIAL NUMBER(10,0)          Código da filial            OPERACIONAL                        —
-PCFILAESTOQUEPRECO           DATA         DATE          Data de inclusão            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(10,0) | Identifcação de registro | OPERACIONAL | — |
+| TIPOPRODUTO | VARCHAR2(50) | Tipo de produto | OPERACIONAL | — |
+| TIPOINTEGRACAO | VARCHAR2(50) | Tipo de integração | OPERACIONAL | — |
+| CODIGO | NUMBER(10,0) | Código filial estoque | OPERACIONAL | — |
+| ACAO | VARCHAR2(50) | Ação | OPERACIONAL | — |
+| CODIGOFILIAL | NUMBER(10,0) | Código da filial | OPERACIONAL | — |
+| DATA | DATE | Data de inclusão | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

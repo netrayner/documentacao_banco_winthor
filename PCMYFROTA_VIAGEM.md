@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela              Coluna  Tipo/Tamanho                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMYFROTA_VIAGEM IDINTEGRACAOMYFROTA           RAW              Número da integração com myfrota            OPERACIONAL                        —
-PCMYFROTA_VIAGEM                NOME VARCHAR2(200)           Descrição da integração com myfrota            OPERACIONAL                        —
-PCMYFROTA_VIAGEM          ATUALIZADO       CHAR(1) Status da atualização P=Pendente S=Atualizado            OPERACIONAL                        —
-PCMYFROTA_VIAGEM          DTEXCLUSAO          DATE                              Data de exclusão            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| IDINTEGRACAOMYFROTA | RAW | Número da integração com myfrota | OPERACIONAL | — |
+| NOME | VARCHAR2(200) | Descrição da integração com myfrota | OPERACIONAL | — |
+| ATUALIZADO | CHAR(1) | Status da atualização P=Pendente S=Atualizado | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Data de exclusão | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

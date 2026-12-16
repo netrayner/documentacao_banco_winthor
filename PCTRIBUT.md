@@ -2,534 +2,535 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela                         Coluna   Tipo/Tamanho                                                                                                                                                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTRIBUT                          CODST    NUMBER(4,0)                                                                                                                                                                           Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCTRIBUT                            IVA    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      ALIQICMS1    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      ALIQICMS2    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                         IVATAB    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                   ALIQICMS1TAB    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                   ALIQICMS2TAB    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      PERDESTAB    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                   PERDESCCUSTO    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                          PAUTA   NUMBER(18,6)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                       PAUTATAB   NUMBER(18,6)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      SITTRIBUT    VARCHAR2(3)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                       INDICEST    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                         CODICM    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      CODICMTAB    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                    PERCBASERED    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                       MENSAGEM   VARCHAR2(40)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               CODICMANTECIPADO    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                            OBS  VARCHAR2(100)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                   CALCBCICMSNF    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      CODFISCAL    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 CODFISCALINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                   CODICMTRANSF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                SITTRIBUTTRANSF    VARCHAR2(3)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                   CALCSTTRANSF    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      IVATRANSF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                    PAUTATRANSF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                ALIQICMS1TRANSF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                ALIQICMS2TRANSF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                       CODICMPF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                CODICMPRODRURAL   NUMBER(10,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               CODICMCONSUMIDOR    NUMBER(8,2)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                PERACRESCISMOPF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                         CODECF    VARCHAR2(4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                    CODFISCALPF    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               CODFISCALINTERPF    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                CODFISCALDEVCLI    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           CODFISCALDEVCLIINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                CODFISCALTRANSF    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           CODFISCALTRANSFINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               CODFISCALBONIFIC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT          CODFISCALBONIFICINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT         CODFISCALDEVCLIBONIFIC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT    CODFISCALDEVCLIBONIFICINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT       CODFISCALDEVCLIPRONTAENT    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT  CODFISCALDEVCLIPRONTAENTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             CODFISCALPRONTAENT    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT        CODFISCALPRONTAENTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                       IVAFONTE    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 ALIQICMS1FONTE    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 ALIQICMS2FONTE    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                          OBSPF  VARCHAR2(100)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT          CALCBASEREDICMSTRANSF    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 PERDESCSUFRAMA    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             SITTRIBUTTRANSFENT    VARCHAR2(3)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            PERBASEREDTRANSFENT    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             CODFISCALINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           CODFISCALINTERNASCPF    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT       CODFISCALDEVCLIINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT       CODFISCALTRANSFINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT      CODFISCALBONIFICINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT    CODFISCALDEVCLIBONINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT CODFISCALDEVCLIPROENTINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT    CODFISCALPRONTAENTINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                    SITTRIBUTPF    VARCHAR2(3)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT              PERDESCICMISENCAO    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                CODFUNCULTALTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                     DTULTALTER           DATE                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           CODFISCALVENDACONSIG   NUMBER(10,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT      CODFISCALVENDACONSIGINTER   NUMBER(10,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT  CODFISCALVENDACONSIGINTERNASC   NUMBER(10,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      OBSTRANSF  VARCHAR2(100)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           CODFISCALVENDAENTFUT    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT      CODFISCALVENDAENTFUTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            CODFISCALSIMPENTFUT    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT       CODFISCALSIMPENTFUTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            CODFISCALMERCCONSIG    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT       CODFISCALMERCCONSIGINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT   CODFISCALMERCCONSIGINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT          PERCBASEREDCONSUMIDOR    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                           OBS2  VARCHAR2(100)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                         OBSPF2  VARCHAR2(100)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 PERBASEREDNRPA    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                  SITTRIBUTNRPA    VARCHAR2(3)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                     CODICMNRPA    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                  CODICMTABNRPA    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               PERACRESCIMONRPA    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             CODFISCALDEVTRANSF    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT        CODFISCALDEVTRANSFINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           UTILIZAPERCBASEREDPF    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT          USAREDBASEICMSFONTEST    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           APLICAACRESCPJISENTA    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                TIPOCALCULOGNRE    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             TIPOCALCULOGNRETAB    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                  PERCBASEREDST    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             PERCBASEREDSTFONTE    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            PERCBASEREDSTTRANSF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT        CODFISCALVENDAPRONTAENT    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT   CODFISCALVENDAPRONTAENTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                        ALIQISS    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT         CODFISCALDEVMERCCONSIG    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT    CODFISCALDEVMERCCONSIGINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 PERDESCREPASSE    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                    CODICMTABPF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT              CODFISCALISENTOST    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT         CODFISCALISENTOSTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT     CODFISCALISENTOSTINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT              SITTRIBUTISENTOST    VARCHAR2(3)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            PERCACRESCBASEPFEST    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           CODFISCALDEVISENTOST    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT      CODFISCALDEVISENTOSTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT  CODFISCALDEVISENTOSTINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             USAPERCBASEREDHOSP    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            USAPERCBASEREDFARMA    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT              USAPERCBASEREDOPF    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT              USAPERCBASEREDOPE    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT              USAPERCBASEREDOPM    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            USAPERCBASEREDASSOC    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             USAPERCBASEREDDIST    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT              PERDESCPISSUFRAMA    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           USAPERCBASEREDMEDICO    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                      NUMSEQATU         NUMBER                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             CODFISCALTRANSFENT    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT        CODFISCALTRANSFENTINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           USAVALORULTENTBASEST    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 CODFISCALTROCA    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT            CODFISCALTROCAINTER    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT        CODFISCALTROCAINTERNASC    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               CODFISCALSRESTSR    NUMBER(8,0)                                                                   CFOP Simples Remessa Estadual|Código Fiscal de Simples Remessa para Operações Estaduais (dentro do estado).            OPERACIONAL                        —
-PCTRIBUT                CODFISCALSRINTE    NUMBER(8,0)                                                            CFOP Simples Remessa Interestadual|Código Fiscal de Simples Remessa para Operações Interestaduais (fora do estado)            OPERACIONAL                        —
-PCTRIBUT                 CODFISCALSREXT    NUMBER(8,0)                                                                      CFOP Simples Remessa Exterior|Código Fiscal de Simples Remessa para Operações no Exterior (fora do país)            OPERACIONAL                        —
-PCTRIBUT                    ALIQSTSAIDA    NUMBER(8,4)                    Alíquota de Substituição Tributária para uso em casos de redução de base de st conforme legilasção estadual, como exemplo legislação do estado de Alagoas.            OPERACIONAL                        —
-PCTRIBUT                  ALIQSTSAIDAPF    NUMBER(8,4) Alíquota de Substituição Tributária para pessoa física para uso em casos de redução de base de st conforme legilasção estadual, como exemplo legislação do estado de Alagoas.            OPERACIONAL                        —
-PCTRIBUT                     PERCIVAMEX    NUMBER(8,4)                                                                                                                                          Utilizado no cálculo do IVA (México)            OPERACIONAL                        —
-PCTRIBUT                   MENSAGEMNRPA  VARCHAR2(100)                                                                                                                   Mensagem de vendas para clientes com regime especial NRPA.             OPERACIONAL                        —
-PCTRIBUT            PERCBASECALCREPASSE   NUMBER(18,6)                                                                                                                              Valor do percentual base de cálculo de repasse.             OPERACIONAL                        —
-PCTRIBUT           PERCBASEREDTRANFSAID    NUMBER(8,4)                                                                                                       Valor do percentual base de redução do ICMS de transferência de saída.             OPERACIONAL                        —
-PCTRIBUT          DESCICMSREDUZBASEICMS    VARCHAR2(1)                                                                                                             Indica se o percentual de desconto do ICMS reduz a base do ICMS.             OPERACIONAL                        —
-PCTRIBUT                PERCAGREGADORST    NUMBER(8,4)                      Percentual agregador a ser utilizado no cálculo do ST, porém somente quando o estado de origem do produto(Lote) seja igual ao estado da filial de venda.            OPERACIONAL                        —
-PCTRIBUT                   PERPAUTAICMS   NUMBER(18,6)                                  %Pauta ICMS Estadual: Este campo altera a forma de cálculo da base de ICMS estadual para cliente contribuinte (PCCLIENT.CONTRIBUINTE = [S]).            OPERACIONAL                        —
-PCTRIBUT              PERPAUTAICMSINTER   NUMBER(18,6)                                                   Este campo altera a forma de cálculo da base de ICMS interestadual para cliente contribuinte (PCCLIENT.CONTRIBUINTE = [S]).            OPERACIONAL                        —
-PCTRIBUT           PERCBASEREDADICIONAL   NUMBER(18,6)                      Este campo permite informar apenas para impressão nos dados adicionais da nota fiscal, qual seria a redução de base de ICMS, quando usada pauta de ICMS.            OPERACIONAL                        —
-PCTRIBUT      PERCBASEREDADICIONALINTER   NUMBER(18,6)                      Este campo permite informar apenas para impressão nos dados adicionais da nota fiscal, qual seria a redução de base de ICMS, quando usada pauta de ICMS.            OPERACIONAL                        —
-PCTRIBUT           USACFOPBNFPARABRINDE    VARCHAR2(1)                                                                                                                                      Utiliza CFOP de bonificação para brinde.            OPERACIONAL                        —
-PCTRIBUT             PERDESCCUSTOTRANSF    NUMBER(8,4)                                                                                                                                              % Desconto custo transferência.             OPERACIONAL                        —
-PCTRIBUT             PAGTONOMEDOCLIENTE    VARCHAR2(1)                                                                                     Indicação para efetuar pagamento em nome do cliente, quando Tipo Cálculo GNRE é Próprio.             OPERACIONAL                        —
-PCTRIBUT          USAVALORULTENTBASEST2    VARCHAR2(1)                                                                                                   Usar valor ultima entrada p/ cálculo do ICMS a ser deduzido do valor do ST.            OPERACIONAL                        —
-PCTRIBUT                 OBSTRIBUT_GNRE   VARCHAR2(80)                                                                                                                                                     Indica a observação GNRE.            OPERACIONAL                        —
-PCTRIBUT             MOSTRARPVENDASEMST    VARCHAR2(1)                                                                                                                            Mostrar o Preço de Venda sem ICMS Substituição.|.             OPERACIONAL                        —
-PCTRIBUT               PERCDIFALIQUOTAS    NUMBER(8,4)                                                                                                                                        Percentual de diferença de tributação.            OPERACIONAL                        —
-PCTRIBUT                     OBSSUFRAMA   VARCHAR2(80)                                                                                                                                                  Observação cliente suframa.             OPERACIONAL                        —
-PCTRIBUT               CODFISCALTRANSFF    NUMBER(8,0)                                                                                                               Indica o CFOP de devolução de transf. entre filiais na mesma UF            OPERACIONAL                        —
-PCTRIBUT          CODFISCALTRANSFFINTER    NUMBER(8,0)                                                                                                          Indica o CFOP de devolução de transf. entre filiais em UF diferentes            OPERACIONAL                        —
-PCTRIBUT      CODFISCALTRANSFFINTERNASC    NUMBER(8,0)                                                                                                            Indica o CFOP de devolução de transf. entre filiais Internacionais            OPERACIONAL                        —
-PCTRIBUT     CODFISCALDEVTRANSFENTINTER    NUMBER(8,0)                                                                                                                            Indica CFOP de devolução de transf. interestadual.            OPERACIONAL                        —
-PCTRIBUT          CODFISCALDEVTRANSFENT    NUMBER(8,0)                                                                                                                          Indica CFOP de devolução de transf. dentro do estado            OPERACIONAL                        —
-PCTRIBUT       CALCULARICMSSITTRIBUT060    VARCHAR2(1)                                                                                                                                    Indica se calcula ICMS para sittribut 060.            OPERACIONAL                        —
-PCTRIBUT             CODFISCALBROKERENT    NUMBER(8,0)                                                                                                                                           Indica o CFOP de entrada do broker.            OPERACIONAL                        —
-PCTRIBUT            CODFISCALBROKERSAID    NUMBER(8,0)                                                                                                                                             Indica o CFOP de saída no broker.            OPERACIONAL                        —
-PCTRIBUT          CODFISCALBROKERDEVENT    NUMBER(8,0)                                                                                                                             Indica o CFOP de entrada por devolução no broker.            OPERACIONAL                        —
-PCTRIBUT         CODFISCALBROKERDEVSAID    NUMBER(8,0)                                                                                                                               Indica o CFOP de saída por devolução no broker.            OPERACIONAL                        —
-PCTRIBUT                CODFISCALCONSIG    NUMBER(8,0)                                                                                                             Indica o código fiscal venda estadual de produtos em consignação.            OPERACIONAL                        —
-PCTRIBUT           CODFISCALCONSIGINTER    NUMBER(8,0)                                                                                                        Indica o código fiscal venda interestadual de produtos em consignação.            OPERACIONAL                        —
-PCTRIBUT        CODFISCALCONSIGINTERNAC    NUMBER(8,0)                                                                                                        Indica o código fiscal venda internacional de produtos em consignação.            OPERACIONAL                        —
-PCTRIBUT             PERACRESCIMOFUNCEP    NUMBER(8,4)                                                                                                                                      Indica o percentual de acréscimo FUNCEP.            OPERACIONAL                        —
-PCTRIBUT              PERACRESCIMOCUSTO    NUMBER(8,4)                                                                                                                                 Indica o percentual de acréscimo sobre custo.            OPERACIONAL                        —
-PCTRIBUT                   CODFISCALTV9    NUMBER(8,0)                                                                                                                                             Indica o código fiscal venda TV9.            OPERACIONAL                        —
-PCTRIBUT              CODFISCALINTERTV9    NUMBER(8,0)                                                                                                                               Indica o código fiscal interestadual venda TV9.            OPERACIONAL                        —
-PCTRIBUT          CODFISCALINTERNASCTV9    NUMBER(8,0)                                                                                                                               Indica o código fiscal internacional venda TV9.            OPERACIONAL                        —
-PCTRIBUT                    PERCDESCPIS   NUMBER(12,4)                                                                                                                                                   Indica o % de desconto PIS.            OPERACIONAL                        —
-PCTRIBUT                 PERCDESCCOFINS   NUMBER(12,4)                                                                                                                                                Indica o % de desconto COFINS.            OPERACIONAL                        —
-PCTRIBUT           PAGTONOMEDOREMETENTE    VARCHAR2(1)                                                                                                                                   Indica efetuar pagto. no nome do remetente.            OPERACIONAL                        —
-PCTRIBUT            PERCDIFALIQUOTASTAB    NUMBER(8,4)                                                                                                                                            Indica % diferencial de alíquotas.            OPERACIONAL                        —
-PCTRIBUT        CODFISCALTRANSFSAIDAEST    NUMBER(8,0)                                                                                                                                          Código fisca de Saída Interestadual.            OPERACIONAL                        —
-PCTRIBUT        CODFISCALTRANSFSAIDAINT    NUMBER(8,0)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 PERACRESCIMOPF    NUMBER(6,2)                                                                                                                               Indica o percentual de acréscimo pessoa física.            OPERACIONAL                        —
-PCTRIBUT            PERCACRESCBASEPFINT    NUMBER(8,4)                                                                                                    Indica o percentual de acrescimo base de ICMS interestadual pessoa física.            OPERACIONAL                        —
-PCTRIBUT           PERCICMSCOMPLEMENTAR    NUMBER(8,4)                                                                                                                                                  % de acréscimo complementar.            OPERACIONAL                        —
-PCTRIBUT     PERCACREPFVLACIMAPERMITIDO    NUMBER(6,2)                                                                                              % de acréscimo para pessoa física quando valor total da NF for acima de X reais.            OPERACIONAL                        —
-PCTRIBUT          ALIQUOTAICMSENTTRANSF    NUMBER(8,4)                                                                                                                 Alíquota de ICMS para entrada de mercadoria de transferencia.            OPERACIONAL                        —
-PCTRIBUT            CODFISCALTRIANGULAR    NUMBER(8,0)                                                                                                                                      Código fiscal venda triangular estadual.            OPERACIONAL                        —
-PCTRIBUT       CODFISCALTRIANGULARINTER    NUMBER(8,0)                                                                                                                                 Código fiscal venda triangular interestadual.            OPERACIONAL                        —
-PCTRIBUT   CODFISCALTRIANGULARINTERNASC    NUMBER(8,0)                                                                                                                                 Código fiscal venda triangular internacional.            OPERACIONAL                        —
-PCTRIBUT                OBS_INFORMATIVO VARCHAR2(2000)                                                                                                                                                       Observação informativo.            OPERACIONAL                        —
-PCTRIBUT                   CODECFFUNCEP    VARCHAR2(4)                                                                                                                                   Fundo Nacional para Erradicação da Pobreza.            OPERACIONAL                        —
-PCTRIBUT                  VLPAUTASEMIVA    NUMBER(8,4)                                                                                                                                                       Valor de pauta sem iva.            OPERACIONAL                        —
-PCTRIBUT                   PERCIVAPAUTA    NUMBER(8,4)                                                                                                                                                    Percentual de iva e pauta.            OPERACIONAL                        —
-PCTRIBUT                 USAPAUTASEMIVA    VARCHAR2(1)                                                                                                                                                            Usa pauta sem iva.            OPERACIONAL                        —
-PCTRIBUT                      MENSAGEM2  VARCHAR2(200)                                                                                                                                   Descrição detalhada da figurada tributária.            OPERACIONAL                        —
-PCTRIBUT        PERCREDPVENDASIMPLESNAC    NUMBER(8,4)                                                                                                                Percentual de redução preço de venda optante simples nacional.            OPERACIONAL                        —
-PCTRIBUT                     OBSSIMPLES  VARCHAR2(100)                                                                                                                                                  Observação simples nacional.            OPERACIONAL                        —
-PCTRIBUT          CODFISCALTRIANGULARPF    NUMBER(8,0)                                                                                                                                         Cód. Fiscal Triangular Pessoa Fisica.            OPERACIONAL                        —
-PCTRIBUT     CODFISCALTRIANGULARINTERPF    NUMBER(8,0)                                                                                                                           Cód. Fiscal Triangular Interestadual Pessoa Fisica.            OPERACIONAL                        —
-PCTRIBUT CODFISCALTRIANGULARINTERNASCPF    NUMBER(8,0)                                                                                                                                 Cód. Fiscal Triangular Interna Pessoa Fisica.            OPERACIONAL                        —
-PCTRIBUT            PERDIFEREIMENTOICMS    NUMBER(8,4)                                                                                                                                                  Percentual Diferimento Icms.            OPERACIONAL                        —
-PCTRIBUT                   SITTRIBUTTV7    VARCHAR2(3)                                                                                                                              Código de situação tributária do tipo de venda 7            OPERACIONAL                        —
-PCTRIBUT            USABASEICMSREDUZIDA    VARCHAR2(1)                                                                                                                                    Usa base de ICMS reduzida para calcular ST            OPERACIONAL                        —
-PCTRIBUT         CODFISCALDEVCLIPFINTER    NUMBER(8,0)                                                                                                                   Código fiscal devolução cliente pessoa fisica interestadual            OPERACIONAL                        —
-PCTRIBUT     CODFISCALDEVCLIPFINTERNASC    NUMBER(8,0)                                                                                                                   Código fiscal devolução cliente pessoa fisica internacional            OPERACIONAL                        —
-PCTRIBUT                   USAPMCBASEST    VARCHAR2(1)                                                                                                       Utilizar PMC (Preço Máximo ao Consumidor) como Base ST (Decreto 47.363)            OPERACIONAL                        —
-PCTRIBUT              CODFISCALDEVCLIPF    NUMBER(8,0)                                                                                                                                 Código fiscal devolução cliente pessoa fisica            OPERACIONAL                        —
-PCTRIBUT    REDUZBASEICMDECRETOMARANHAO    VARCHAR2(1)                                                                                                               Aplica redução de base de calculo ICMS decreto 20.969/2004 - MA            OPERACIONAL                        —
-PCTRIBUT         PAGTONOMEDESTTRANSFTAB    VARCHAR2(1)                                                                                                                              Efetuar pagamento em nome do destinatário futuro            OPERACIONAL                        —
-PCTRIBUT            PAGTONOMEDESTTRANSF    VARCHAR2(1)                                                                                                                                     Efetuar pagamento em nome do destinatário            OPERACIONAL                        —
-PCTRIBUT        PAGTONOMEREMETTRANSFTAB    VARCHAR2(1)                                                                                                                                  Efetuar pagmento em nome do remetente futuro            OPERACIONAL                        —
-PCTRIBUT           PAGTONOMEREMETTRANSF    VARCHAR2(1)                                                                                                                                         Efetuar pagmento em nome do remetente            OPERACIONAL                        —
-PCTRIBUT       TIPOCALCULOGNRETRANSFTAB    VARCHAR2(1)                                                                                                                                       Tipo calculo GNRE transferencias futuro            OPERACIONAL                        —
-PCTRIBUT          TIPOCALCULOGNRETRANSF    VARCHAR2(1)                                                                                                                                       Tipo calculo GNRE transferencias futuro            OPERACIONAL                        —
-PCTRIBUT                     ASSINATURA  VARCHAR2(255)                                                                                                                                                                  Código MD-5             OPERACIONAL                        —
-PCTRIBUT          CODFISCALSAIDBENEFEST    NUMBER(8,0)                                                                                                                                        CFOP de Saída Beneficiamento Estadual.            OPERACIONAL                        —
-PCTRIBUT     CODFISCALSAIDBENEFINTEREST    NUMBER(8,0)                                                                                                                                   CFOP de Saída Beneficiamento Interestadual.            OPERACIONAL                        —
-PCTRIBUT     CODFISCALSAIDBENEFINTERNAC    NUMBER(8,0)                                                                                                                                   CFOP de Saída Beneficiamento Internacional.            OPERACIONAL                        —
-PCTRIBUT         CODFISCALENTBENEFICEST    NUMBER(8,0)                                                                                                                                      CFOP de Entrada Beneficiamento Estadual.            OPERACIONAL                        —
-PCTRIBUT    CODFISCALENTBENEFICINTEREST    NUMBER(8,0)                                                                                                                                 CFOP de Entrada Beneficiamento Interestadual.            OPERACIONAL                        —
-PCTRIBUT      CODFISCALENTBENEFINTERNAC    NUMBER(8,0)                                                                                                                                CFOP de Entrada Beneficiamento Internancional.            OPERACIONAL                        —
-PCTRIBUT            CODFISCALCONTAORDEM    NUMBER(8,0)                                                                                                                                            CFOP venda estadual conta e ordem.            OPERACIONAL                        —
-PCTRIBUT       CODFISCALCONTAORDEMINTER    NUMBER(8,0)                                                                                                                                       CFOP venda interestadual conta e ordem.            OPERACIONAL                        —
-PCTRIBUT     CODFISCALCONTAORDEMSIMPENT    NUMBER(8,0)                                                                                                                                  CFOP Simples entrega estadual conta e ordem.            OPERACIONAL                        —
-PCTRIBUT CODFISCALCONTAORDEMSIMPENTINTE    NUMBER(8,0)                                                                                                                             CFOP Simples entrega interestadual conta e ordem.            OPERACIONAL                        —
-PCTRIBUT     ZERARBASEICMSORGPUBSUFRAMA    VARCHAR2(1)                                                                                                                               Zerar Base de Icms Orgão Público ou Suframados.            OPERACIONAL                        —
-PCTRIBUT            UTILIZAPARCADICFECP    VARCHAR2(1)                                                                                               Utilizar o pagamento  da parcela adicional do FECP(RESOLUÇÃO SEF N.º 6.556/RJ).            OPERACIONAL                        —
-PCTRIBUT                   ALIQICMSFECP    NUMBER(8,4)                                                                                                                                                              Aliquota do FECP            OPERACIONAL                        —
-PCTRIBUT              ISENTAICMSBONIFIC    VARCHAR2(1)                                                                                                                                   Isenta ICMS das bonificações(TV5) estaduais            OPERACIONAL                        —
-PCTRIBUT                   SITTRIBUTTV8    VARCHAR2(3)                                                                                                                                         Situação Tributária das vendas Tipo 8            OPERACIONAL                        —
-PCTRIBUT               SITTRIBUTBONIFIC    VARCHAR2(3)                                                               Situação Tributária das bonificações isentas. Utilizado quando a venda for tributada e a bonificação for Isenta            OPERACIONAL                        —
-PCTRIBUT        CODFISCALENVCOMODATOEST    NUMBER(8,0)                                                                                                                 Campo para armazenar  o CFOP de Envio  de Comodato - Estadual            OPERACIONAL                        —
-PCTRIBUT      CODFISCALENVCOMODATOINTER    NUMBER(8,0)                                                                                                             Campo para armazenar o CFOP de Envio  de Comodato - Interestadual            OPERACIONAL                        —
-PCTRIBUT        CODFISCALDEVCOMODATOEST    NUMBER(8,0)                                                                                                               Campo para armazenar o CFOP de Devolução de Comodato - Estadual            OPERACIONAL                        —
-PCTRIBUT      CODFISCALDEVCOMODATOINTER    NUMBER(8,0)                                                                                                       Campo para armazenar  o CFOP de Devolução  de Comodato -  Interestadual            OPERACIONAL                        —
-PCTRIBUT                CODICMTABTRANSF    NUMBER(8,4)                                                                                                                               Percentual de acréscimo ao CMV na transferência            OPERACIONAL                        —
-PCTRIBUT                   SITTRIBUTECF    VARCHAR2(3)                                                                                                                                                    Situação Tributária Varejo            OPERACIONAL                        —
-PCTRIBUT              ISENCAOSTORGAOPUB    VARCHAR2(1)                                                                                                                                                    Isenção ICMS/ST Orgão Pub.            OPERACIONAL                        —
-PCTRIBUT     CODFISCALVENISEORGAOPUBEST    NUMBER(8,0)                                                                                                                           CFOP Venda c/ Isenção ICMS Órgãos Públicos Estadual            OPERACIONAL                        —
-PCTRIBUT   CODFISCALVENISEORGAOPUBINTER    NUMBER(8,0)                                                                                                                       CFOP Venda c/ Isenção ICMS Órgãos Públicos Interstadual            OPERACIONAL                        —
-PCTRIBUT     CODFISCALDEVISEORGAOPUBEST    NUMBER(8,0)                                                                                                                 CFOP Devolução Venda c/ Isenção ICMS Órgãos Públicos Estadual            OPERACIONAL                        —
-PCTRIBUT   CODFISCALDEVISEORGAOPUBINTER    NUMBER(8,0)                                                                                                             CFOP Devolução Venda c/ Isenção ICMS Órgãos Públicos Interstadual            OPERACIONAL                        —
-PCTRIBUT           SITTRIBUTISEORGAOPUB    VARCHAR2(3)                                                                                                                                                CST Isenção ICMS Órgão Público            OPERACIONAL                        —
-PCTRIBUT                OBSISEORGAOPUB1  VARCHAR2(100)                                                                                                                                         Mensagem 1 Isenção ICMS Órgão Público            OPERACIONAL                        —
-PCTRIBUT                OBSISEORGAOPUB2  VARCHAR2(100)                                                                                                                                         Mensagem 2 Isenção ICMS Órgão Público            OPERACIONAL                        —
-PCTRIBUT          CODFISCALSUFRAMAINTER    NUMBER(8,0)                                                                                                                                           Código Fiscal Suframa interestadual            OPERACIONAL                        —
-PCTRIBUT               USAISENCAOICMSVP    VARCHAR2(1)                                                                                                                                        Usa isenção de ICMS nas vendas a prazo            OPERACIONAL                        —
-PCTRIBUT                    ALIQICMSTV9    NUMBER(8,4)                                                                                                                                              Aliquota de ICMS da venda tipo 9            OPERACIONAL                        —
-PCTRIBUT               SITTRIBUTSUFRAMA    VARCHAR2(3)                                                                                                                                          Situação tributaria clientes suframa            OPERACIONAL                        —
-PCTRIBUT               CODFISCALSUFRAMA    NUMBER(6,0)                                                                                                                          Código fiscal para clientes suframa ou orgão público            OPERACIONAL                        —
-PCTRIBUT                     CODECFNRPA    VARCHAR2(4)                                                                  Código de tributação do produto que será utilizado em vendas com emissão de cupom fiscal para clientes NRPA.            OPERACIONAL                        —
-PCTRIBUT     USAALIQICMSSIMPLESNACIONAL    VARCHAR2(1)                                                                                                                                               Usa alíq icms simples nacional.            OPERACIONAL                        —
-PCTRIBUT        ALIQICMSSIMPLESNACIONAL    NUMBER(8,4)                                             Alíquota de ICMS que será utilizada quando a figura tributária estiver parametrizada para usar alíquota de ICMS Simples Nacional.            OPERACIONAL                        —
-PCTRIBUT          ALIQSTSIMPLESNACIONAL    NUMBER(8,4)                                               Alíquota de ST que será utilizada quando a figura tributária estiver parametrizada para usar alíquota de ICMS Simples Nacional.            OPERACIONAL                        —
-PCTRIBUT          APLICAREDICMSSEMIPIBA    VARCHAR2(1)                                                                                                                                     Aplicar redução na base de ICMS sem o IPI            OPERACIONAL                        —
-PCTRIBUT            VLPAUTAICMSINTEREST    NUMBER(8,4)                                                                                                                                                          Valor de Pauta ICMS             OPERACIONAL                        —
-PCTRIBUT             SITTRIBUTPAUTAICMS    VARCHAR2(3)                                                                                                                                                        CST para pauta de ICMS            OPERACIONAL                        —
-PCTRIBUT              CODFISCALINTER_MC    NUMBER(8,0)                                                                                                                                   Cod. Fiscal Inter  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                   CODFISCAL_MC    NUMBER(8,0)                                                                                                                                         Cod. Fiscal  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                   SITTRIBUT_MC    VARCHAR2(3)                                                                                                                                        Sit. Tribut.  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                   ALIQICMS2_MC    NUMBER(8,4)                                                                                                                                         Aliq. ICMS2  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                   ALIQICMS1_MC    NUMBER(8,4)                                                                                                                                         Aliq. ICMS1  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                       PAUTA_MC    NUMBER(8,4)                                                                                                                                           Vl. Pauta  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                         IVA_MC    NUMBER(8,4)                                                                                                                                                %IVA  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                 PERCBASERED_MC    NUMBER(8,4)                                                                                                                                           %Base Red. para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT               PERCBASEREDST_MC    NUMBER(8,4)                                                                                                                                        %Base Red.ST  para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT                      CODICM_MC    NUMBER(8,4)                                                                                                                                               CODICM para Material de Consumo            OPERACIONAL                        —
-PCTRIBUT            AGREGARIPICALCULOST    VARCHAR2(1)                                                                                                                                                 Agregar IPI no cálculo do ST.            OPERACIONAL                        —
-PCTRIBUT           SITTRIBUTPAUTAICMSPF    VARCHAR2(3)                                                                                                                                               Pauta de icmf de pessoa física.            OPERACIONAL                        —
-PCTRIBUT CODFISCALSAIDDEVTRANSFVIRINTER    NUMBER(8,0)                                                                                          Código fiscal de saída de devolução de transferência de filial virtual interestadual            OPERACIONAL                        —
-PCTRIBUT      CODFISCALSAIDDEVTRANSFVIR    NUMBER(8,0)                                                                                                       Código fiscal de saída de devolução de transferência de filial virtual             OPERACIONAL                        —
-PCTRIBUT    CODFISCALSAIDTRANSFVIRINTER    NUMBER(8,0)                                                                                                       Código fiscal de saída de transferência de filial virtual interestadual            OPERACIONAL                        —
-PCTRIBUT         CODFISCALSAIDTRANSFVIR    NUMBER(8,0)                                                                                                                        Código fiscal de saída transferência de filial virtual            OPERACIONAL                        —
-PCTRIBUT  CODFISCALENTDEVTRANSFVIRINTER    NUMBER(8,0)                                                                                        Código fiscal de entrada de devolução de transferência de filial virtual interestadual            OPERACIONAL                        —
-PCTRIBUT       CODFISCALENTDEVTRANSFVIR    NUMBER(8,0)                                                                                                     Código fiscal de entrada de devolução de transferência de filial virtual             OPERACIONAL                        —
-PCTRIBUT     CODFISCALENTTRANSFVIRINTER    NUMBER(8,0)                                                                                                     Código fiscal de entrada de transferência de filial virtual interestadual            OPERACIONAL                        —
-PCTRIBUT          CODFISCALENTTRANSFVIR    NUMBER(8,0)                                                                                                                   Código fiscal de entrada de transferência de filial virtual            OPERACIONAL                        —
-PCTRIBUT            MOSTRARPVENDASEMIPI    VARCHAR2(1)                                                                                                                                               Mostrar Preço de Venda Sem IPI.            OPERACIONAL                        —
-PCTRIBUT           PERBASEREDSIMPLESNAC    NUMBER(8,4)                                                                                               Percentual de redução da base de redução de icms para cliente simples nacional.            OPERACIONAL                        —
-PCTRIBUT          CODFISCALENTTRFFILRET    NUMBER(8,0)                                                                                                                      Código fiscal de entrada transferência de filial retira.            OPERACIONAL                        —
-PCTRIBUT         CODFISCALSAIDTRFFILRET    NUMBER(8,0)                                                                                                                        Código fiscal de saída transferência de filial retira.            OPERACIONAL                        —
-PCTRIBUT     CODFISCALENTTRFFILRETINTER    NUMBER(8,0)                                                                                                        Código fiscal de entrada transferência de filial retira interestadual.            OPERACIONAL                        —
-PCTRIBUT    CODFISCALSAIDTRFFILRETINTER    NUMBER(8,0)                                                                                                          Código fiscal de saída transferência de filial retira interestadual.            OPERACIONAL                        —
-PCTRIBUT       CODFISCALENTDEVTRFFILRET    NUMBER(8,0)                                                                                                      Código fiscal de entrada de devolução de transferência de filial retira.            OPERACIONAL                        —
-PCTRIBUT      CODFISCALSAIDDEVTRFFILRET    NUMBER(8,0)                                                                                                        Código fiscal de saída de devolução de transferência de filial retira.            OPERACIONAL                        —
-PCTRIBUT    CODFISCENTDEVTRFFILRETINTER    NUMBER(8,0)                                                                                        Código fiscal de entrada de devolução de transferência de filial retira interestadual.            OPERACIONAL                        —
-PCTRIBUT   CODFISCSAIDDEVTRFFILRETINTER    NUMBER(8,0)                                                                                          Código fiscal de saída de devolução de transferência de filial retira interestadual.            OPERACIONAL                        —
-PCTRIBUT            SITTRIBUTSIMPLESNAC    VARCHAR2(3)                                                                                                                                         Situação Tributária simples nacional.            OPERACIONAL                        —
-PCTRIBUT               CODICMSIMPLESNAC    NUMBER(8,4)                                                                                                                                               Percentual de alíquota de icms.            OPERACIONAL                        —
-PCTRIBUT   UTILIZAPERCBASEREDVENCONSIGN    VARCHAR2(1)                                                                                                                    Utiliza Percentual de Redução de ICMS na Venda Consignada.            OPERACIONAL                        —
-PCTRIBUT                    CODPRODGNRE    NUMBER(6,0)                                                                                                                                                  CÓDIGO DO PRODUTO PARA GNRE.            OPERACIONAL                        —
-PCTRIBUT                   PERCTRIBUTOS    NUMBER(4,2)                                                                                                                                                       PERCENTUAL DE TRIBUTOS.            OPERACIONAL                        —
-PCTRIBUT            ISENCAOICMSORGAOPUB    VARCHAR2(1)                                                                                                                                                       Isenção ICMS Orgão Pub.            OPERACIONAL                        —
-PCTRIBUT              SITTRIBUTORGAOPUB    VARCHAR2(3)                                                                                                                                              Cst para clientes orgão públicos            OPERACIONAL                        —
-PCTRIBUT         USAVLULTENTMEDIOBASEST    VARCHAR2(1)                                                                                                                               Usa valor da última entrada mês como base de ST            OPERACIONAL                        —
-PCTRIBUT                   PERCBASESTRJ    NUMBER(8,4)                                                                                                          Percentual de comparação da base do ST para o Decreto 40.016/2006 RJ            OPERACIONAL                        —
-PCTRIBUT                     PAUTAFONTE   NUMBER(18,6)                                                                                                                                                          Valor pauta ST Fonte            OPERACIONAL                        —
-PCTRIBUT                ISENTNUMEMPENHO    VARCHAR2(1)                                                                                                                                 Isenção de ICMS somente com número de empenho            OPERACIONAL                        —
-PCTRIBUT                 CODECFREDUZIDO    VARCHAR2(4)                                                                                                                                                   CODECF reduzido para cupom.            OPERACIONAL                        —
-PCTRIBUT     GERACODFISCALSAIDTRANSFVIR    VARCHAR2(1)                                                                                                                                                           SITTRIBUTSIMPLESNAC            OPERACIONAL                        —
-PCTRIBUT  GERACODFISCALSAIDDEVTRANSFVIR    VARCHAR2(1)                                                                                                                                                 GERACODFISCALSAIDDEVTRANSFVIR            OPERACIONAL                        —
-PCTRIBUT      GERACODFISCALENTTRANSFVIR    VARCHAR2(1)                                                                                                                                                     GERACODFISCALENTTRANSFVIR            OPERACIONAL                        —
-PCTRIBUT   GERACODFISCALENTDEVTRANSFVIR    VARCHAR2(1)                                                                                                                                                  GERACODFISCALENTDEVTRANSFVIR            OPERACIONAL                        —
-PCTRIBUT      GERACODFISCALENTTRFFILRET    VARCHAR2(1)                                                                                                                                                     GERACODFISCALENTTRFFILRET            OPERACIONAL                        —
-PCTRIBUT     GERACODFISCENTDEVTRFFILRET    VARCHAR2(1)                                                                                                                                                    GERACODFISCENTDEVTRFFILRET            OPERACIONAL                        —
-PCTRIBUT     GERACODFISCALSAIDTRFFILRET    VARCHAR2(1)                                                                                                                                                    GERACODFISCALSAIDTRFFILRET            OPERACIONAL                        —
-PCTRIBUT    GERACODFISCSAIDDEVTRFFILRET    VARCHAR2(1)                                                                                                                                                   GERACODFISCSAIDDEVTRFFILRET            OPERACIONAL                        —
-PCTRIBUT             PERCBASESTRJTRANSF    NUMBER(8,4)                                                                                                                                 Percentual da base ST/RJ para transferências.            OPERACIONAL                        —
-PCTRIBUT               PRODTRANSFTRIBRJ    VARCHAR2(1)                                                                                                           Define se é venda de produto de transferência com tributação do RJ.            OPERACIONAL                        —
-PCTRIBUT             COMPARARPAUTACOMST    VARCHAR2(1)                                                                                                                                Utiliza comparação entre Valor Pauta e Base ST            OPERACIONAL                        —
-PCTRIBUT               DTINICIOVIGENCIA           DATE                                                                                                                               Data do inicio de vigência da figura tributária            OPERACIONAL                        —
-PCTRIBUT                  DTFIMVIGENCIA           DATE                                                                                                                                  Data  final de vigência da figura tributária            OPERACIONAL                        —
-PCTRIBUT             PERCACRESICMSPF_PI    NUMBER(8,4)                                                                                                                                           Valor do ICMS substituição do Piauí            OPERACIONAL                        —
-PCTRIBUT         ALTERAFATORAJUSTEIVASN    VARCHAR2(1)                                                                             Faz o cálculo do SN conforme Decreto RICMS-SC/2001 ¿ SÍNTESE Alt. 3.287 - Vigência 14/03/2014 SC.            OPERACIONAL                        —
-PCTRIBUT               SITTRIBSTFONTEPF    VARCHAR2(3)                                                                                                                                           Situação Tributária p/ PF(ST Fonte)            OPERACIONAL                        —
-PCTRIBUT               SITTRIBSTFONTEPJ    VARCHAR2(3)                                                                                                                                           Situação Tributária p/ PJ(ST Fonte)            OPERACIONAL                        —
-PCTRIBUT            CODFISCALSTFONTEEST    NUMBER(8,0)                                                                                                                                  Código fiscal para venda estadual (ST Fonte)            OPERACIONAL                        —
-PCTRIBUT       CODFISCALSTFONTEINTEREST    NUMBER(8,0)                                                                                                                             Código fiscal para venda interestadual (ST Fonte)            OPERACIONAL                        —
-PCTRIBUT       CODFISCALSTFONTEINTERNAC    NUMBER(8,0)                                                                                                                             Código fiscal para venda internacional (ST Fonte)            OPERACIONAL                        —
-PCTRIBUT     CODFISCALESTORNOSAIDAINTER    NUMBER(8,0)                                                                                                                     Código fiscal para estorno de nota de saída interestadual            OPERACIONAL                        —
-PCTRIBUT               CODFISCALESTORNO    NUMBER(8,0)                                                                                                                                   Código fiscal para estorno de nota de saída            OPERACIONAL                        —
-PCTRIBUT         CODFISCALSIMPLESNACEST    NUMBER(8,0)                                                                                                                Código Fiscal de venda Estadual para Clientes Simples Nacional            OPERACIONAL                        —
-PCTRIBUT         CODFISCALSIMPLESNACNAC    NUMBER(8,0)                                                                                                                Código Fiscal de Venda Nacional para Clientes Simples Nacional            OPERACIONAL                        —
-PCTRIBUT                SITTRIBUTBNFTV1    VARCHAR2(3)                                                                                                 Situação tributária de item bonificado em mercadoria no pedido de venda (TV1)            OPERACIONAL                        —
-PCTRIBUT      USAVALORULTENTBASESTFONTE    VARCHAR2(1)                                                                                                                           Utilizar valor da ultima entrada como base ST Fonte            OPERACIONAL                        —
-PCTRIBUT              BNFNAOCALCULAICMS    VARCHAR2(1)                                                                                                   Não calcular ICMS de item bonificado em mercadoria no pedido de venda (TV1)            OPERACIONAL                        —
-PCTRIBUT                USAVALORSTFONTE    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT         USAVALORULTENTBASEICMS    VARCHAR2(1)                                                                                                                            Utilizar valor da ultima entrada como base de ICMS            OPERACIONAL                        —
-PCTRIBUT    USAVALORULTENTBASEICMSFONTE    VARCHAR2(1)                                                                                                                            Utilizar valor da ultima entrada como base de ICMS            OPERACIONAL                        —
-PCTRIBUT             UTILIZANATOPSRTV20    VARCHAR2(1)                                                                 Define se será utilizado natureza de operação de Simples Remessa em pedidos TV20 para clientes TIPOCLIMED = H            OPERACIONAL                        —
-PCTRIBUT               AGREGASUFRAMAST2    VARCHAR2(1)                                                                                                                            Agregar valor do desconto SUFRAMA ao calcular ST2.            OPERACIONAL                        —
-PCTRIBUT           AGREGAICMSISENCAOST2    VARCHAR2(1)                                                                                                                    Agregar valor do desconto de isenção ICMS ao calcular ST2.            OPERACIONAL                        —
-PCTRIBUT             AGREGAPISCOFINSST2    VARCHAR2(1)                                                                                                                       Agregar valor da redução de PIS/COFINS ao calcular ST2.            OPERACIONAL                        —
-PCTRIBUT        PERDIFERIMENTOCMSTRANSF    NUMBER(8,4)                                                                                                                              Indica o % de diferimento ICMS em transferências            OPERACIONAL                        —
-PCTRIBUT           CODFISCALSRVASILHAME    NUMBER(8,0)                                                                                                                      Define o CFOP de Simples Remessa com Vasilhames estadual            OPERACIONAL                        —
-PCTRIBUT    CODFISCALSRVASILHAMEINTERES    NUMBER(8,0)                                                                                                    Define o CFOP de Simples Remessa com Vasilhames para vendas Interestaduais            OPERACIONAL                        —
-PCTRIBUT           SITTRIBUTSRVASILHAME    VARCHAR2(3)                                                                                                                                        CST para Simples Remessa de Vasilhames            OPERACIONAL                        —
-PCTRIBUT           GERARICMSLIVROFISCAL    VARCHAR2(2)                                                                                                              Define se a figura tributária gerará ICMS no livro fiscal ou não            OPERACIONAL                        —
-PCTRIBUT                        CODCEST    VARCHAR2(7)                                                                                                                                              Código Cest da figura tributária            OPERACIONAL                        —
-PCTRIBUT                         PERISS    NUMBER(8,4)                                                                                              Percentual de ISS utilizado somente no processo de transferência feito pela 1124            OPERACIONAL                        —
-PCTRIBUT           PERDIFERENCIALTRANSF    NUMBER(8,4)                                                                                                Percentual será utilizado somente no processo de transferência feito pela 1124            OPERACIONAL                        —
-PCTRIBUT                 RIOLOGISENTOST    VARCHAR2(1)                                                                                                                                Indica se os cliente Rio Log são isentos de ST            OPERACIONAL                        —
-PCTRIBUT                   SITTRIBUTTV9    VARCHAR2(3)                                                                                                                                        Código da Situação tributaria para TV9            OPERACIONAL                        —
-PCTRIBUT                    TV9ISENTOST    VARCHAR2(1)                                                                                                                        Define se para o tipo de venda tv9 não irá calcular ST            OPERACIONAL                        —
-PCTRIBUT               SITTRIBUTPRIORIT    VARCHAR2(3)                                                                                                                                                               CST Prioritario            OPERACIONAL                        —
-PCTRIBUT                 FIGURAPARTILHA    VARCHAR2(1)                                                                                                                     Identifica se a figura tributária é exclusiva de partilha            OPERACIONAL                        —
-PCTRIBUT               ISENTAICMSUFDEST    VARCHAR2(1)                                                                                                                   Define se o ICMS será isento para figura tributária destino            OPERACIONAL                        —
-PCTRIBUT               PERCPISRETORGPUB   NUMBER(18,6)                                                                                                                          Percentual do PIS que será retido pelo orgão publico            OPERACIONAL                        —
-PCTRIBUT            PERCCOFINSRETORGPUB   NUMBER(18,6)                                                                                                                       Percentual do Cofins que será retido pelo orgão publico            OPERACIONAL                        —
-PCTRIBUT              PERCIRPJRETORGPUB   NUMBER(18,6)                                                                                                                         Percentual do IRPJ que será retido pelo orgão publico            OPERACIONAL                        —
-PCTRIBUT              PERCCSLLRETORGPUB   NUMBER(18,6)                                                                                                                         Percentual do CSLL que será retido pelo orgão publico            OPERACIONAL                        —
-PCTRIBUT        UTILIZARSTFONTEPRECIFIC    VARCHAR2(1)                                                                                                                                             Utilizar ST Fonte na Precificação            OPERACIONAL                        —
-PCTRIBUT             IVAFONTESIMPLESNAC    NUMBER(8,4)                                                                                                                                               % IVA ST Fonte SIMPLES Nacional            OPERACIONAL                        —
-PCTRIBUT       ALIQICMS1FONTESIMPLESNAC    NUMBER(8,4)                                                                                                                                        Aliq. ICMS 1 ST Fonte SIMPLES Nacional            OPERACIONAL                        —
-PCTRIBUT       ALIQICMS2FONTESIMPLESNAC    NUMBER(8,4)                                                                                                                                        Aliq. ICMS 2 ST Fonte SIMPLES Nacional            OPERACIONAL                        —
-PCTRIBUT   PERCBASEREDSTFONTESIMPLESNAC    NUMBER(8,4)                                                                                                                                   % Red. Base Cálc. ST Fonte SIMPLES Nacional            OPERACIONAL                        —
-PCTRIBUT           PAUTAFONTESIMPLESNAC   NUMBER(18,6)                                                                                                                        Vl. Pauta (Farmácia Popular) ST Fonte SIMPLES Nacional            OPERACIONAL                        —
-PCTRIBUT          APLICAACRESPFJURIDICA    VARCHAR2(1)                                                                        Não aplicar acréscimo de Pessoa Física quando for Pessoa Jurídica, não contribuinte e consumidor final            OPERACIONAL                        —
-PCTRIBUT          CODFISCALISENTOSTRAMO    NUMBER(8,0)                                                                                                                       determina o CFOP de isenção de ST por ramo de atividade            OPERACIONAL                        —
-PCTRIBUT     CODFISCALISENTOSTRAMOINTER    NUMBER(8,0)                                                                                              determina o CFOP de isenção de ST por ramo de atividade para venda interestadual            OPERACIONAL                        —
-PCTRIBUT          SITTRIBUTISENTOSTRAMO    VARCHAR2(3)                                                                                                                        determina o CST de isenção de ST por ramo de atividade            OPERACIONAL                        —
-PCTRIBUT         ACRESCALIQDESTICMSPART    VARCHAR2(1)                                                                                       Deduzir aliquota interestadual e acrescentar alíquota interna na base da partilha ICMS.            OPERACIONAL                        —
-PCTRIBUT      CONSIDERARCONTRIBICMSPART    VARCHAR2(1)                                                                                                                          Considerar contribuinte no calculo da partilha ICMS.            OPERACIONAL                        —
-PCTRIBUT        CODFISCALSRENVIODEPFECH    NUMBER(8,0)                                                                                     Código fiscal estadual utilizado na rotina 1306 para notas de envio para deposito fechado            OPERACIONAL                        —
-PCTRIBUT    CODFISSRENVIODEPFECHINTERES    NUMBER(8,0)                                                                                Código fiscal interestadual utilizado na rotina 1306 para notas de envio para deposito fechado            OPERACIONAL                        —
-PCTRIBUT         CODFISSRRETORNODEPFECH    NUMBER(8,0)                                                                                   Código fiscal estadual utilizado na rotina 1306 para notas de retorno para deposito fechado            OPERACIONAL                        —
-PCTRIBUT  CODFISSRRETORNODEPFECHINTERES    NUMBER(8,0)                                                                              Código fiscal interestadual utilizado na rotina 1306 para notas de retorno para deposito fechado            OPERACIONAL                        —
-PCTRIBUT             SITTRIBENVIODEPFEC    VARCHAR2(3)                                                                                                        CST utilizado na rotina 1306 para notas de envio para deposito fechado            OPERACIONAL                        —
-PCTRIBUT           SITTRIBRETORNODEPFEC    VARCHAR2(3)                                                                                                        CST utilizado na rotina 1306 para notas de envio para deposito fechado            OPERACIONAL                        —
-PCTRIBUT             AGREGAPISCOFINSST1    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT           AGREGAICMSISENCAOST1    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                GREGASUFRAMAST1    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               AGREGASUFRAMAST1    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                  AGREGADESCST1    VARCHAR2(1)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT               CODICMTABPFBONIF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                 CODICMTABBONIF    NUMBER(8,4)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT                  CODFISCALSERV    NUMBER(8,0)                                                                                                                                                   Código fiscal para serviços            OPERACIONAL                        —
-PCTRIBUT                SITTRIBUTTRIANG    VARCHAR2(3)                                                                                                         informar até qual dia do mês é permitido faturar para aquele cliente.            OPERACIONAL                        —
-PCTRIBUT      CODFISCALTRANSFDEPFECHEST    NUMBER(8,0)                                                                                                                Código fiscal de transferencia de depósito fechandado estadual            OPERACIONAL                        —
-PCTRIBUT CODFISCALTRANSFDEPFECHINTEREST    NUMBER(8,0)                                                                                                           Código fiscal de transferencia de depósito fechandado interestadual            OPERACIONAL                        —
-PCTRIBUT                  IVATRANSFVIRT    NUMBER(8,4)                                                                                                                                                             IVA Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT            ALIQICMS1TRANSFVIRT    NUMBER(8,4)                                                                                                                                            Aliquota Int (Aliq1) Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT            ALIQICMS2TRANSFVIRT    NUMBER(8,4)                                                                                                                                            Aliquota Ext (Aliq2) Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT                PAUTATRANSFVIRT    NUMBER(8,4)                                                                                                                                               Valor pauta de ST Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT        PERCBASEREDSTTRANSFVIRT    NUMBER(8,4)                                                                                                                                   % Base de red. Calculo de ST  Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT               CODICMTRANSFVIRT    NUMBER(8,4)                                                                                                                                                           %ICMS Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT            SITTRIBUTTRANSFVIRT    VARCHAR2(3)                                                                                                                                                    CST de saída Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT        SITTRIBUTTRANSVFVIRTENT    VARCHAR2(3)                                                                                                                                                  CST de entrada Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT       PERDIFERENCIALTRANSFVIRT    NUMBER(8,4)                                                                                                                                  % Diferencial de Alíquota ICMS Transf. Virt.            OPERACIONAL                        —
-PCTRIBUT        PERBASEREDTRANSFVIRTENT    NUMBER(8,4)                                                                                                                                             %Base Red ICMS Transf. Virt. Ent.            OPERACIONAL                        —
-PCTRIBUT       PERCBASEREDTRANFVIRTSAID    NUMBER(8,4)                                                                                                                                           %Base Red ICMS Transf. Virt. Saida.            OPERACIONAL                        —
-PCTRIBUT              CALCULAFECPCLIMEI    VARCHAR2(1)                                                                                                                               Define se irá calcular o FECP para clientes MEI            OPERACIONAL                        —
-PCTRIBUT          CODFIGVENDATRIANGULAR    NUMBER(4,0)                                                                                                                    Define o código da figura tributaria para venda triangular            OPERACIONAL                        —
-PCTRIBUT   CODFISCSUFRAMAISENTICMSINTER    NUMBER(8,0)                                                                                                    CFOP Interstadual de suframado tambem quando for informado isenção de ICMS            OPERACIONAL                        —
-PCTRIBUT           CALCULARFECPISENTOIE    VARCHAR2(1)                                                                                                              "Defini se Calcula FECP para clientes Isentos de IE ICMS normal"            OPERACIONAL                        —
-PCTRIBUT           CALCBASEICMSMEDIAENT    VARCHAR2(1)                                                                             determina que a base do ICMS será baseado na média da entrada. (conforme é feito para o ST de MG)            OPERACIONAL                        —
-PCTRIBUT             CALCPARTISENTOICMS    VARCHAR2(1)                                                                                                                               define Calcular ICMS partilha para CONTRIBUINTE            OPERACIONAL                        —
-PCTRIBUT                USAALIQDESTPART    VARCHAR2(1)                                                                                                                          Usa  alíquota do destino na base do ICMS de partilha            OPERACIONAL                        —
-PCTRIBUT                  MEINAOCALCDIF    VARCHAR2(1)                                                                        defini se não deve calcular o diferimento de ICMS, bem como não utilizar o CST para produtos diferidos            OPERACIONAL                        —
-PCTRIBUT                   SITTRIBUTMEI    VARCHAR2(3)                                                                                                                                                         CST Para clientes MEI            OPERACIONAL                        —
-PCTRIBUT          CODFISCALISENTOSTCONT    NUMBER(8,0)                                                                                                           CFOP para venda  para isento de ST contribuinte ou nao contribuinte            OPERACIONAL                        —
-PCTRIBUT     CODFISCALISENTOSTCONTINTER    NUMBER(8,0)                                                                                             CFOP interestadual para venda  para isento de ST contribuinte ou nao contribuinte            OPERACIONAL                        —
-PCTRIBUT CODFISCALISENTOSTCONTINTERNASC    NUMBER(8,0)                                                                                             CFOP internacional para venda  para isento de ST contribuinte ou nao contribuinte            OPERACIONAL                        —
-PCTRIBUT            CODFISCALCONSUFINAL    NUMBER(8,0)                                                                                                                   CFOP para cliente que está cadastrado como consumidor final            OPERACIONAL                        —
-PCTRIBUT       CODFISCALCONSUFINALINTER    NUMBER(8,0)                                                                                                     CFOP interestadual para cliente que está cadastrado como consumidor final            OPERACIONAL                        —
-PCTRIBUT   CODFISCALCONSUFINALINTERNASC    NUMBER(8,0)                                                                                                     CFOP internacional para cliente que está cadastrado como consumidor final            OPERACIONAL                        —
-PCTRIBUT         CALCULARFUNCEPISENTOIE    VARCHAR2(1)                                                                                                                        Definir se calcula ou não FUNCEP para clientes isentos            OPERACIONAL                        —
-PCTRIBUT             PERICMTRANSVIRTENT   NUMBER(18,6)                                                                                                                       Percentual de ICMS na entrada de transferencia virtual.            OPERACIONAL                        —
-PCTRIBUT                  GRUPONFTRIBUT    NUMBER(1,0)                                                                                                                       Agrupar produtos por grupo de tributação na nota fiscal            OPERACIONAL                        —
-PCTRIBUT           PERACRESCISMOSIMPNAC   NUMBER(18,6)                                                                                                         % Acréscimo Simples Nacional" na aba "Vendas - Acréscimos e Descontos            OPERACIONAL                        —
-PCTRIBUT              CODICMTABSIMPNASC    NUMBER(8,4)                                                                                                                                                        % CMV Simples Nacional            OPERACIONAL                        —
-PCTRIBUT            PERCPISRETORGPUBEST   NUMBER(18,6)                                                                                                                             PERCENTUAL PIS RETIDO PELO ORGAO PUBLICO ESTADUAL            OPERACIONAL                        —
-PCTRIBUT         PERCCOFINSRETORGPUBEST   NUMBER(18,6)                                                                                                                          PERCENTUAL COFINS RETIDO PELO ORGAO PUBLICO ESTADUAL            OPERACIONAL                        —
-PCTRIBUT           PERCIRPJRETORGPUBEST   NUMBER(18,6)                                                                                                                            PERCENTUAL IRPJ RETIDO PELO ORGAO PUBLICO ESTADUAL            OPERACIONAL                        —
-PCTRIBUT           PERCCSLLRETORGPUBEST   NUMBER(18,6)                                                                                                                            PERCENTUAL CSLL RETIDO PELO ORGAO PUBLICO ESTADUAL            OPERACIONAL                        —
-PCTRIBUT            PERCPISRETORGPUBMUN   NUMBER(18,6)                                                                                                                            PERCENTUAL PIS RETIDO PELO ORGAO PUBLICO MUNICIPAL            OPERACIONAL                        —
-PCTRIBUT         PERCCOFINSRETORGPUBMUN   NUMBER(18,6)                                                                                                                         PERCENTUAL COFINS RETIDO PELO ORGAO PUBLICO MUNICIPAL            OPERACIONAL                        —
-PCTRIBUT           PERCIRPJRETORGPUBMUN   NUMBER(18,6)                                                                                                                           PERCENTUAL IRPJ RETIDO PELO ORGAO PUBLICO MUNICIPAL            OPERACIONAL                        —
-PCTRIBUT           PERCCSLLRETORGPUBMUN   NUMBER(18,6)                                                                                                                           PERCENTUAL CSLL RETIDO PELO ORGAO PUBLICO MUNICIPAL            OPERACIONAL                        —
-PCTRIBUT              CODICMTABINTERNAC    NUMBER(8,4)                                                                                                                                                  % Impostos CMV Internacional            OPERACIONAL                        —
-PCTRIBUT                 CODICMINTERNAC    NUMBER(8,4)                                                                                                                                                 % Alíquota ICMS Internacional            OPERACIONAL                        —
-PCTRIBUT           CODICMTABISENCAOICMS    NUMBER(8,4)                                                                                                      Indica o percentual de impostos do CMV para cliente com Isenção de ICMS.            OPERACIONAL                        —
-PCTRIBUT       SITTRIBUTSIMPNACDEVFILNF    VARCHAR2(3)                                                                          Código de situação tributária para devolução de NF de Transferencia Virtual p/ Cli. Simples Nacional            OPERACIONAL                        —
-PCTRIBUT           PERCBASEREDST2TRANSF   NUMBER(18,6)                                                                                                              Indica o percentual de redução na base do ST2 para transferencia            OPERACIONAL                        —
-PCTRIBUT       PERCBASEREDST2TRANSFVIRT   NUMBER(18,6)                                                                                                      Indica o percentual de redução na base do ST2 para transferencia virtual            OPERACIONAL                        —
-PCTRIBUT                    CODICMDIFER   NUMBER(18,6)                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT             INDICECOMPBASESTMT   NUMBER(18,6)                                                                                                              Valor do indice de comparação do valor da base do ST com a Pauta            OPERACIONAL                        —
-PCTRIBUT               PERCREDBCSTCLISN   NUMBER(18,6)                                                                                       Valor do percentual de redução da base de ST para clientes optantes do Simples Nacional            OPERACIONAL                        —
-PCTRIBUT              APLICAMVABASEICMS    VARCHAR2(1)                                                                                                                             Define se irá aplicar o MVA do ST na base de ICMS            OPERACIONAL                        —
-PCTRIBUT             INDICECOMPBASESTMG   NUMBER(18,6)                                                                                                           Indica o percentual de comparação da base de ST com a Pauta para MG            OPERACIONAL                        —
-PCTRIBUT              CALCMEDIAPONDSTMG    VARCHAR2(1)                                                                                                    Define se irá calcular ST pela média ponderada para filiais situadas em MG            OPERACIONAL                        —
-PCTRIBUT  GERAICMSLIVROFISCALTRANSFVIRT    VARCHAR2(2)                                                                                                         Indica se vai gerar ICMS fiscal para transferencias de filial virtual            OPERACIONAL                        —
-PCTRIBUT                IDENTIFICARTRIB  VARCHAR2(200)                                                                                                                                           Indentificação do arquivo importado            OPERACIONAL                        —
-PCTRIBUT             SITTRIBUTCONSFINAL    VARCHAR2(3)                                                                                                                             Situação Tributária para cliente consumidor final            OPERACIONAL                        —
-PCTRIBUT                    CALCULASTMT    VARCHAR2(1)                                                                                                                                Define se a figuta tributária utiliza ST de MT            OPERACIONAL                        —
-PCTRIBUT              SITTRIBUTTV7ORDEM    VARCHAR2(3)                                                                                                                  Código de situação tributária do tipo de venda 7 conta/ordem            OPERACIONAL                        —
-PCTRIBUT              SITTRIBUTTV8ORDEM    VARCHAR2(3)                                                                                                                  Código de situação tributária do tipo de venda 8 conta/ordem            OPERACIONAL                        —
-PCTRIBUT            UTILIZAMOTORCALCULO    VARCHAR2(2)                                                                                                                 Indica se a figura tributária irá utilizar o motor de cálculo            OPERACIONAL                        —
-PCTRIBUT                  FORMULAPVENDA  VARCHAR2(200)                                                                                                                               Indica a formula do preço do produto para venda            OPERACIONAL                        —
-PCTRIBUT            FORMULAPVENDATRANSF  VARCHAR2(200)                                                                                                                       Indica a fórmula do preço do produto para transferência            OPERACIONAL                        —
-PCTRIBUT        FORMULAPVENDATRANSFVIRT  VARCHAR2(200)                                                                                                               Indica a fórmula do preço do produto para transferência virtual            OPERACIONAL                        —
-PCTRIBUT         PERDIFEREIMENTOICMSTV9    NUMBER(8,4)                                                                                                                  Indica o percentual de diferimento de ICMS  para pedidos TV9            OPERACIONAL                        —
-PCTRIBUT               SITTRIBUTBNFTV14    VARCHAR2(3)                                                                                                                                 Situação tributária para bonificação na TV 14            OPERACIONAL                        —
-PCTRIBUT          BNFNAOCALCULAICMSTV14    VARCHAR2(1)                                                                                                Se marcado com valor "S", não irá calcular o ICMS para item bonificado na TV14            OPERACIONAL                        —
-PCTRIBUT              FORMULAFUNCEPICMS  VARCHAR2(200)                                                                                                                                          Indica a formula do FUNCEP para ICMS            OPERACIONAL                        —
-PCTRIBUT                 VLPAUTAICMSEST    NUMBER(8,4)                                                                                                                               Valor de pauta de ICMS para operações estaduais            OPERACIONAL                        —
-PCTRIBUT      FORMULAFUNCEPTRANSFRETIRA  VARCHAR2(200)                                                                                                                   Indica a fórmula do FUNCEP para tranferência cliente retira            OPERACIONAL                        —
-PCTRIBUT        FORMULAFUNCEPTRANSFVIRT  VARCHAR2(200)                                                                                                                          Indica a fórmula do FUNCEP para tranferência virtual            OPERACIONAL                        —
-PCTRIBUT          AGREGARICMSNOVLTRANSF    VARCHAR2(1)                                                                                                                                      Agregar o ICMS ao valor da transferência            OPERACIONAL                        —
-PCTRIBUT    SITTRIBUTTRANSFVIRREGESPSAI    VARCHAR2(3)                                                                                                               Situação tributária para transf. virutal regime especial  Saida            OPERACIONAL                        —
-PCTRIBUT    SITTRIBUTTRANSFVIRREGESPENT    VARCHAR2(3)                                                                                                              Situação tributária para transf. virutal regime especial Entrada            OPERACIONAL                        —
-PCTRIBUT        SITTRIBUTTRANSFVIROPSAI    VARCHAR2(3)                                                                                        Situação tributária para transf. virutal órgão público simples nacional sem st - Saida            OPERACIONAL                        —
-PCTRIBUT        SITTRIBUTTRANSFVIROPENT    VARCHAR2(3)                                                                                      Situação tributária para transf. virutal órgão público simples nacional sem st - Entrada            OPERACIONAL                        —
-PCTRIBUT        SITTRIBUTTRANSFVIRSNSAI    VARCHAR2(3)                                                                                                       Situação tributária para transf. virutal simples naciona sem st - Saida            OPERACIONAL                        —
-PCTRIBUT        SITTRIBUTTRANSFVIRSNENT    VARCHAR2(3)                                                                                                     Situação tributária para transf. virutal simples naciona sem st - Entrada            OPERACIONAL                        —
-PCTRIBUT     CODFISCALTRANSFVIROPSAIEST    NUMBER(8,0)                                                                                Código fiscal transferência virtual órgão publico e simples nacional sem ST - Estadual - Saída            OPERACIONAL                        —
-PCTRIBUT     CODFISCALTRANSFVIROPENTEST    NUMBER(8,0)                                                                              Código fiscal transferência virtual órgão publico e simples nacional sem ST - Estadual - Entrada            OPERACIONAL                        —
-PCTRIBUT     CODFISCALTRANSFVIRSNSAIEST    NUMBER(8,0)                                                                                                Código fiscal transferência virtual simples nacional sem ST - Estadual - Saída            OPERACIONAL                        —
-PCTRIBUT     CODFISCALTRANSFVIRSNENTEST    NUMBER(8,0)                                                                                              Código fiscal transferência virtual simples nacional sem ST - Estadual - Entrada            OPERACIONAL                        —
-PCTRIBUT   CODFISCALTRANSFVIROPSAIINTER    NUMBER(8,0)                                                                           Código fiscal transferência virtual órgão publico e simples nacional sem ST - Interestadual - Saída            OPERACIONAL                        —
-PCTRIBUT   CODFISCALTRANSFVIROPENTINTER    NUMBER(8,0)                                                                         Código fiscal transferência virtual órgão publico e simples nacional sem ST - Interestadual - Entrada            OPERACIONAL                        —
-PCTRIBUT   CODFISCALTRANSFVIRSNSAIINTER    NUMBER(8,0)                                                                                           Código fiscal transferência virtual simples nacional sem ST - Interestadual - Saída            OPERACIONAL                        —
-PCTRIBUT   CODFISCALTRANSFVIRSNENTINTER    NUMBER(8,0)                                                                                         Código fiscal transferência virtual simples nacional sem ST - Interestadual - Entrada            OPERACIONAL                        —
-PCTRIBUT            SITTRIBUTMERCCONSIG    VARCHAR2(3)                                                                                                                       Situação Tributária para venda de mercadoria consignada            OPERACIONAL                        —
-PCTRIBUT              PERCACRESCBENFFIS   NUMBER(18,6)                                                                                                                                   Percentual para calculo de beneficio fiscal            OPERACIONAL                        —
-PCTRIBUT                ALIQICMSEFETIVO   NUMBER(18,6)                                                                                                                                         Aliquota para calculo de ICMS efetivo            OPERACIONAL                        —
-PCTRIBUT             PERCREDICMSEFETIVO   NUMBER(18,6)                                                                                                                            Percentual de redução para calculo de ICMS efetivo            OPERACIONAL                        —
-PCTRIBUT              FORUMAICMSEFETIVO  VARCHAR2(200)                                                                                                                                          Formula para calculo de ICMS efetivo            OPERACIONAL                        —
-PCTRIBUT        USAREGIMEESPISENREDICMS    VARCHAR2(1)                                                                                                                                   Possui Regime Especial Isenção Redução ICMS            OPERACIONAL                        —
-PCTRIBUT             FORMULAICMSEFETIVO  VARCHAR2(100)                                                                                                                           Indica a formula de ICMS efetivo que será utilizada            OPERACIONAL                        —
-PCTRIBUT                   SNNAOCALCDIF    VARCHAR2(1)                                                                                                                                 Não aplicar diferimento ICMS para Simples Nac            OPERACIONAL                        —
-PCTRIBUT             PRODRURALCALCDIFER    VARCHAR2(1)                                                                                                                                           Produtor Rural calcula Diferimento?            OPERACIONAL                        —
-PCTRIBUT    SITTRIBUTPRODRURALCALCDIFER    VARCHAR2(3)                                                                                                                        Situação Tributária Produtor Rural Calcula Diferimento            OPERACIONAL                        —
-PCTRIBUT            SITTRIBUTBONIFICINT    VARCHAR2(3)                                          Situação Tributária das bonificações isentas. Utilizado quando a venda for tributada e a bonificação for Isenta, para fora do estado            OPERACIONAL                        —
-PCTRIBUT           ISENTAICMSBONIFICINT    VARCHAR2(1)                                                                                                                              Isenta ICMS das bonificações(TV5) interestaduais            OPERACIONAL                        —
-PCTRIBUT                     FORMULACMV  VARCHAR2(200)                                                                                                                                                         Código da fórmula CMV            OPERACIONAL                        —
-PCTRIBUT            NAOPERSISTEIVAPCMOV    VARCHAR2(1)                                                                                                            Indica se sistema irá gravar o campo iva na pocmov se for ST FONTE            OPERACIONAL                        —
-PCTRIBUT   ISENTAICMSPARTUFDESTORGAOPUB    VARCHAR2(1)                                                                                                                                 Isenta ICMS Part. UF Dest. para Orgão Público            OPERACIONAL                        —
-PCTRIBUT         CODFISCALDEVCONTAORDEM    NUMBER(8,0)                                                                                                                        Código fiscal para devolução de operação Conta e Ordem            OPERACIONAL                        —
-PCTRIBUT   ZERARPERCBASEREDSTFONTEDANFE    VARCHAR2(1)                                                                                                                                      Zerar Perc. Base Red. St. Fonte no DANFE            OPERACIONAL                        —
-PCTRIBUT   CODFISCALDEVCONTORDINTERNASC    NUMBER(8,0)                                                                                                                        Código fiscal para devolução de operação Conta e Ordem            OPERACIONAL                        —
-PCTRIBUT    CODFISCALDEVCONTAORDEMINTER    NUMBER(8,0)                                                                                                                        Código fiscal para devolução de operação Conta e Ordem            OPERACIONAL                        —
-PCTRIBUT    PERDIFERIMENTOCMSTRANSFVIRT    NUMBER(8,4)                                                                                                                      Indica o % de diferimento ICMS em transferências virtual            OPERACIONAL                        —
-PCTRIBUT      CODFISCALVENDAEXPINDIRETA    NUMBER(8,0)                                                                                                                           Cód. Fiscal Venda para Exportação Indireta Estadual            OPERACIONAL                        —
-PCTRIBUT CODFISCALVENDAEXPINDIRETAINTER    NUMBER(8,0)                                                                                                                      Cód. Fiscal Venda para Exportação Indireta Interestadual            OPERACIONAL                        —
-PCTRIBUT      SITTRIBUTVENDAEXPINDIRETA    VARCHAR2(3)                                                                                                                        Situação Tributária de Venda para exportação indireta.            OPERACIONAL                        —
-PCTRIBUT         ISENTAICMSSITTRIBUT041    VARCHAR2(1)                                                                                                                                               Isenta ICMS para sittribut 041.            OPERACIONAL                        —
-PCTRIBUT         USAFORMULAPVENDAFILRET    VARCHAR2(1)                                                                                   Indica que será usada a fórmula de cálculo para transferência retira que usa Preço de Venda            OPERACIONAL                        —
-PCTRIBUT         CODFISCALTRANSFVENDENT    NUMBER(8,0)                                                                                                                      CFOP Entrada Transferência Estadual Tributada como Venda            OPERACIONAL                        —
-PCTRIBUT    CODFISCALINTERTRANSFVENDENT    NUMBER(8,0)                                                                                                                 CFOP Entrada Transferência Interestadual Tributada como Venda            OPERACIONAL                        —
-PCTRIBUT  CODFISCALFILRETDEPTERCENTRADA    NUMBER(8,0)                                                                                              Código fiscal transferência de filial retira para depósito de terceiros estadual            OPERACIONAL                        —
-PCTRIBUT CODFISCALFILRETDEPTERCENTRADAI    NUMBER(8,0)                                                                                         Código fiscal transferência de filial retira para depósito de terceiros interestadual            OPERACIONAL                        —
-PCTRIBUT           DESTACICMSSTANTERIOR    VARCHAR2(1)                                                                                                                   Destacar o ICMS ST recolhido anteriormente em tags proprias            OPERACIONAL                        —
-PCTRIBUT  NAOCALCULAFUNCEPAJUSTEESTOQUE    VARCHAR2(1)                                                                                                                                   Não calcular FUNCEP para ajuste de estoque.            OPERACIONAL                        —
-PCTRIBUT       USARMEDULTENTBASICMSNFSR    VARCHAR2(1)                                                                                                        Usar média das ultimas entradas como base icms nas nfs simples remessa            OPERACIONAL                        —
-PCTRIBUT            SOMARVALORDIFBCICMS    VARCHAR2(1)                                                                                                                                                Somar Valor Diferido à BC ICMS            OPERACIONAL                        —
-PCTRIBUT  SITTRIBUTOPERLOGISTICOENTRADA    VARCHAR2(3)                                                                                                     Situação Tributária de Entrada para Operação Logístico / Depósito Fechado            OPERACIONAL                        —
-PCTRIBUT    SITTRIBUTOPERLOGISTICOSAIDA    VARCHAR2(3)                                                                                                       Situação Tributária de Saída para Operação Logístico / Depósito Fechado            OPERACIONAL                        —
-PCTRIBUT         SITTRIBUTSEMIMPOSTO_MC    VARCHAR2(3)                                                                                                            Situação tributária produto sem imposto atualização de inventário.            OPERACIONAL                        —
-PCTRIBUT                     DTMXSALTER           DATE                                                                                                                                                                           Sem descrição            OPERACIONAL                        —
-PCTRIBUT   COMPARARBASEICMSMEDULTENTMES    VARCHAR2(1)                                                                                                                                          Comparar base ICMS médio com o preço            OPERACIONAL                        —
-PCTRIBUT         PERDIFEREIMENTOICMS_MC    NUMBER(8,4)                                                                                                                           Percentual de diferimento ICMS para consumo interno            OPERACIONAL                        —
-PCTRIBUT    REPLICADESONERACAOCOMERCIAL    VARCHAR2(1)                                                                                                         Define se a isenção do ICMS será replicada para o desconto comercial             OPERACIONAL                        —
-PCTRIBUT          APLICARDIFVALORFUNCEP    VARCHAR2(1)                                                                                                                    Define se aplica o valor de diferimento no valor do FUNCEP            OPERACIONAL                        —
-PCTRIBUT         USAVLSTMAIORPERCMINPMC    VARCHAR2(1)                                                                                                                         Usa Valor de ST Maior que Percentual Mínimo sobre PMC            OPERACIONAL                        —
-PCTRIBUT         PERVLSTMAIORPERCMINPMC    NUMBER(8,2)                                                                                                                Percentual - Valor de ST Maior que Percentual Mínimo sobre PMC            OPERACIONAL                        —
-PCTRIBUT                      DTALTERC5   TIMESTAMP(6)                                                                                                                                                             Data de alteracao            OPERACIONAL                        —
-PCTRIBUT           CODFISCALESTNFEVENDA    NUMBER(8,0)                                                                                                                             CFOP de Dev.Cliente Estorno NFe de Venda Estadual            OPERACIONAL                        —
-PCTRIBUT      CODFISCALESTNFEVENDAINTER    NUMBER(8,0)                                                                                                                        CFOP de Dev.Cliente Estorno NFe de Venda Interestadual            OPERACIONAL                        —
-PCTRIBUT  CODFISCALESTNFEVENDAINTERNASC    NUMBER(8,0)                                                                                                                        CFOP de Dev.Cliente Estorno NFe de Venda Internacional            OPERACIONAL                        —
-PCTRIBUT      CODFISCALDEVCLISUFRAMAEST    NUMBER(8,0)                                                                                                                             Código fiscal devolução cliente sulframa estadual            OPERACIONAL                        —
-PCTRIBUT     CODFISCALDEVCLISUFRAMAINTE    NUMBER(8,0)                                                                                                                     Código fiscal devolução de cliente sulframa interestadual            OPERACIONAL                        —
-PCTRIBUT    DESVINCULARFECPSTFUNCEPICMS    VARCHAR2(1)                                                                                                                               DESVINCULAR VALIDAÇÃO DO FECP ST DO FUNCEP ICMS            OPERACIONAL                        —
-PCTRIBUT              UTILIZAICMTABFLEX    VARCHAR2(1)                                                                                                                                                       Utiliza ICMTAB FLEXIVEL            OPERACIONAL                        —
-PCTRIBUT                  FORMULAICMTAB  VARCHAR2(200)                                                                                                                              Campo que informa a Formula para calcular ICMTAB            OPERACIONAL                        —
-PCTRIBUT                  CODCOLECAOVAR    NUMBER(4,0)                                                                                                        Campo utilizado para informar qual coleção de variaveis será utilizada            OPERACIONAL                        —
-PCTRIBUT       SITTRIBUTDEVSIMBOLCONSIG    VARCHAR2(3)                                                                                                                                 Código de CST relativo a  devolução simbólica            OPERACIONAL                        —
-PCTRIBUT             SITTRIBUTTV1CONSIG    VARCHAR2(3)                                                                                                    CST utilizado para vendas originalizadas a partir de vendas de consignação            OPERACIONAL                        —
-PCTRIBUT                     FORMULAFCP  VARCHAR2(200)                                                                                                                                                      Fórmula base FCP UF Dest            OPERACIONAL                        —
-PCTRIBUT        UTILIZARCUSTOCONTBASEST    VARCHAR2(1)                                                                       Campo que indica se o Custo Contábil será utilizado na base de cálculo do ST (Substituição Tributária).            OPERACIONAL                        —
-PCTRIBUT           FATORAJUSTECUSTOCONT    NUMBER(8,4)                                                                                             Fator de ajuste do custo Contabil para o calculo do ST (Substituição Tributária).            OPERACIONAL                        —
-PCTRIBUT         TIPOAPLICREPASSETRIBUT    VARCHAR2(2)                                                                                                                                                  Tipo de Aplicação do Repasse            OPERACIONAL                        —
-PCTRIBUT                      FORMULAST  VARCHAR2(200)                                                                                                                                  Indica a formula do ST do produto para venda            OPERACIONAL                        —
-PCTRIBUT                     FORMULAIPI  VARCHAR2(200)                                                                                                                                 Indica a formula do IPI do produto para venda            OPERACIONAL                        —
-PCTRIBUT                    FORMULAFECP  VARCHAR2(200)                                                                                                                                Indica a formula do FECP do produto para venda            OPERACIONAL                        —
-PCTRIBUT                FORMULASTTRANSF  VARCHAR2(200)                                                                                                                          Indica a formula do ST do produto para Transferencia            OPERACIONAL                        —
-PCTRIBUT               FORMULAIPITRANSF  VARCHAR2(200)                                                                                                                         Indica a fórmula do IPI do produto para transferência            OPERACIONAL                        —
-PCTRIBUT              FORMULAFECPTRANSF  VARCHAR2(200)                                                                                                                        Indica a fórmula do FECP do produto para transferência            OPERACIONAL                        —
-PCTRIBUT            FORMULASTTRANSFVIRT  VARCHAR2(200)                                                                                                                  Indica a fórmula do st do produto para transferência virtual            OPERACIONAL                        —
-PCTRIBUT           FORMULAIPITRANSFVIRT  VARCHAR2(200)                                                                                                                 Indica a fórmula do IPI do produto para transferência virtual            OPERACIONAL                        —
-PCTRIBUT          FORMULAFECPTRANSFVIRT  VARCHAR2(200)                                                                                                                Indica a fórmula do FECP do produto para transferência virtual            OPERACIONAL                        —
-PCTRIBUT             SITTRIBUTDEVCONSIG    VARCHAR2(3)                                                                                                                             CST utilizado para devolução simbólica consignada            OPERACIONAL                        —
-PCTRIBUT      TRANSFCREDCONVICMS1092024    VARCHAR2(1)                                                        Indica se a tributação permite transferência de créditos de   ICMS conforme Convênio ICMS 109/2024 (S - Sim, N - Não).            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODST | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IVATAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1TAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2TAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERDESCCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PAUTATAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| INDICEST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASERED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| MENSAGEM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODICMANTECIPADO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CALCBCICMSNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODICMTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CALCSTTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IVATRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PAUTATRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1TRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2TRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMPRODRURAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| CODICMCONSUMIDOR | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| PERACRESCISMOPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODECF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLI | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBONIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBONIFICINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIBONIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIBONIFICINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| IVAFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1FONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ALIQICMS2FONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBSPF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CALCBASEREDICMSTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCSUFRAMA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTTRANSFENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERBASEREDTRANSFENT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALINTERNASCPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALBONIFICINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIBONINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVCLIPROENTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALPRONTAENTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTPF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERDESCICMISENCAO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDACONSIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDACONSIGINTER | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDACONSIGINTERNASC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| OBSTRANSF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAENTFUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAENTFUTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSIMPENTFUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSIMPENTFUTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALMERCCONSIG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALMERCCONSIGINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALMERCCONSIGINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDCONSUMIDOR | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| OBSPF2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PERBASEREDNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTNRPA | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| CODICMNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTABNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMONRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVTRANSF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVTRANSFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPERCBASEREDPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAREDBASEICMSFONTEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| APLICAACRESCPJISENTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCULOGNRE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCULOGNRETAB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| PERCBASEREDSTTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALVENDAPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| ALIQISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVMERCCONSIG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVMERCCONSIGINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERDESCREPASSE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTABPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALISENTOSTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SITTRIBUTISENTOST | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| PERCACRESCBASEPFEST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISENTOST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISENTOSTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALDEVISENTOSTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDHOSP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDFARMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDOPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDOPE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDOPM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDASSOC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDDIST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCPISSUFRAMA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| USAPERCBASEREDMEDICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTRANSFENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| USAVALORULTENTBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTROCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTROCAINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALTROCAINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSRESTSR | NUMBER(8,0) | CFOP Simples Remessa Estadual\|Código Fiscal de Simples Remessa para Operações Estaduais (dentro do estado). | OPERACIONAL | — |
+| CODFISCALSRINTE | NUMBER(8,0) | CFOP Simples Remessa Interestadual\|Código Fiscal de Simples Remessa para Operações Interestaduais (fora do estado) | OPERACIONAL | — |
+| CODFISCALSREXT | NUMBER(8,0) | CFOP Simples Remessa Exterior\|Código Fiscal de Simples Remessa para Operações no Exterior (fora do país) | OPERACIONAL | — |
+| ALIQSTSAIDA | NUMBER(8,4) | Alíquota de Substituição Tributária para uso em casos de redução de base de st conforme legilasção estadual, como exemplo legislação do estado de Alagoas. | OPERACIONAL | — |
+| ALIQSTSAIDAPF | NUMBER(8,4) | Alíquota de Substituição Tributária para pessoa física para uso em casos de redução de base de st conforme legilasção estadual, como exemplo legislação do estado de Alagoas. | OPERACIONAL | — |
+| PERCIVAMEX | NUMBER(8,4) | Utilizado no cálculo do IVA (México) | OPERACIONAL | — |
+| MENSAGEMNRPA | VARCHAR2(100) | Mensagem de vendas para clientes com regime especial NRPA. | OPERACIONAL | — |
+| PERCBASECALCREPASSE | NUMBER(18,6) | Valor do percentual base de cálculo de repasse. | OPERACIONAL | — |
+| PERCBASEREDTRANFSAID | NUMBER(8,4) | Valor do percentual base de redução do ICMS de transferência de saída. | OPERACIONAL | — |
+| DESCICMSREDUZBASEICMS | VARCHAR2(1) | Indica se o percentual de desconto do ICMS reduz a base do ICMS. | OPERACIONAL | — |
+| PERCAGREGADORST | NUMBER(8,4) | Percentual agregador a ser utilizado no cálculo do ST, porém somente quando o estado de origem do produto(Lote) seja igual ao estado da filial de venda. | OPERACIONAL | — |
+| PERPAUTAICMS | NUMBER(18,6) | %Pauta ICMS Estadual: Este campo altera a forma de cálculo da base de ICMS estadual para cliente contribuinte (PCCLIENT.CONTRIBUINTE = [S]). | OPERACIONAL | — |
+| PERPAUTAICMSINTER | NUMBER(18,6) | Este campo altera a forma de cálculo da base de ICMS interestadual para cliente contribuinte (PCCLIENT.CONTRIBUINTE = [S]). | OPERACIONAL | — |
+| PERCBASEREDADICIONAL | NUMBER(18,6) | Este campo permite informar apenas para impressão nos dados adicionais da nota fiscal, qual seria a redução de base de ICMS, quando usada pauta de ICMS. | OPERACIONAL | — |
+| PERCBASEREDADICIONALINTER | NUMBER(18,6) | Este campo permite informar apenas para impressão nos dados adicionais da nota fiscal, qual seria a redução de base de ICMS, quando usada pauta de ICMS. | OPERACIONAL | — |
+| USACFOPBNFPARABRINDE | VARCHAR2(1) | Utiliza CFOP de bonificação para brinde. | OPERACIONAL | — |
+| PERDESCCUSTOTRANSF | NUMBER(8,4) | % Desconto custo transferência. | OPERACIONAL | — |
+| PAGTONOMEDOCLIENTE | VARCHAR2(1) | Indicação para efetuar pagamento em nome do cliente, quando Tipo Cálculo GNRE é Próprio. | OPERACIONAL | — |
+| USAVALORULTENTBASEST2 | VARCHAR2(1) | Usar valor ultima entrada p/ cálculo do ICMS a ser deduzido do valor do ST. | OPERACIONAL | — |
+| OBSTRIBUT_GNRE | VARCHAR2(80) | Indica a observação GNRE. | OPERACIONAL | — |
+| MOSTRARPVENDASEMST | VARCHAR2(1) | Mostrar o Preço de Venda sem ICMS Substituição.\|. | OPERACIONAL | — |
+| PERCDIFALIQUOTAS | NUMBER(8,4) | Percentual de diferença de tributação. | OPERACIONAL | — |
+| OBSSUFRAMA | VARCHAR2(80) | Observação cliente suframa. | OPERACIONAL | — |
+| CODFISCALTRANSFF | NUMBER(8,0) | Indica o CFOP de devolução de transf. entre filiais na mesma UF | OPERACIONAL | — |
+| CODFISCALTRANSFFINTER | NUMBER(8,0) | Indica o CFOP de devolução de transf. entre filiais em UF diferentes | OPERACIONAL | — |
+| CODFISCALTRANSFFINTERNASC | NUMBER(8,0) | Indica o CFOP de devolução de transf. entre filiais Internacionais | OPERACIONAL | — |
+| CODFISCALDEVTRANSFENTINTER | NUMBER(8,0) | Indica CFOP de devolução de transf. interestadual. | OPERACIONAL | — |
+| CODFISCALDEVTRANSFENT | NUMBER(8,0) | Indica CFOP de devolução de transf. dentro do estado | OPERACIONAL | — |
+| CALCULARICMSSITTRIBUT060 | VARCHAR2(1) | Indica se calcula ICMS para sittribut 060. | OPERACIONAL | — |
+| CODFISCALBROKERENT | NUMBER(8,0) | Indica o CFOP de entrada do broker. | OPERACIONAL | — |
+| CODFISCALBROKERSAID | NUMBER(8,0) | Indica o CFOP de saída no broker. | OPERACIONAL | — |
+| CODFISCALBROKERDEVENT | NUMBER(8,0) | Indica o CFOP de entrada por devolução no broker. | OPERACIONAL | — |
+| CODFISCALBROKERDEVSAID | NUMBER(8,0) | Indica o CFOP de saída por devolução no broker. | OPERACIONAL | — |
+| CODFISCALCONSIG | NUMBER(8,0) | Indica o código fiscal venda estadual de produtos em consignação. | OPERACIONAL | — |
+| CODFISCALCONSIGINTER | NUMBER(8,0) | Indica o código fiscal venda interestadual de produtos em consignação. | OPERACIONAL | — |
+| CODFISCALCONSIGINTERNAC | NUMBER(8,0) | Indica o código fiscal venda internacional de produtos em consignação. | OPERACIONAL | — |
+| PERACRESCIMOFUNCEP | NUMBER(8,4) | Indica o percentual de acréscimo FUNCEP. | OPERACIONAL | — |
+| PERACRESCIMOCUSTO | NUMBER(8,4) | Indica o percentual de acréscimo sobre custo. | OPERACIONAL | — |
+| CODFISCALTV9 | NUMBER(8,0) | Indica o código fiscal venda TV9. | OPERACIONAL | — |
+| CODFISCALINTERTV9 | NUMBER(8,0) | Indica o código fiscal interestadual venda TV9. | OPERACIONAL | — |
+| CODFISCALINTERNASCTV9 | NUMBER(8,0) | Indica o código fiscal internacional venda TV9. | OPERACIONAL | — |
+| PERCDESCPIS | NUMBER(12,4) | Indica o % de desconto PIS. | OPERACIONAL | — |
+| PERCDESCCOFINS | NUMBER(12,4) | Indica o % de desconto COFINS. | OPERACIONAL | — |
+| PAGTONOMEDOREMETENTE | VARCHAR2(1) | Indica efetuar pagto. no nome do remetente. | OPERACIONAL | — |
+| PERCDIFALIQUOTASTAB | NUMBER(8,4) | Indica % diferencial de alíquotas. | OPERACIONAL | — |
+| CODFISCALTRANSFSAIDAEST | NUMBER(8,0) | Código fisca de Saída Interestadual. | OPERACIONAL | — |
+| CODFISCALTRANSFSAIDAINT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOPF | NUMBER(6,2) | Indica o percentual de acréscimo pessoa física. | OPERACIONAL | — |
+| PERCACRESCBASEPFINT | NUMBER(8,4) | Indica o percentual de acrescimo base de ICMS interestadual pessoa física. | OPERACIONAL | — |
+| PERCICMSCOMPLEMENTAR | NUMBER(8,4) | % de acréscimo complementar. | OPERACIONAL | — |
+| PERCACREPFVLACIMAPERMITIDO | NUMBER(6,2) | % de acréscimo para pessoa física quando valor total da NF for acima de X reais. | OPERACIONAL | — |
+| ALIQUOTAICMSENTTRANSF | NUMBER(8,4) | Alíquota de ICMS para entrada de mercadoria de transferencia. | OPERACIONAL | — |
+| CODFISCALTRIANGULAR | NUMBER(8,0) | Código fiscal venda triangular estadual. | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTER | NUMBER(8,0) | Código fiscal venda triangular interestadual. | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTERNASC | NUMBER(8,0) | Código fiscal venda triangular internacional. | OPERACIONAL | — |
+| OBS_INFORMATIVO | VARCHAR2(2000) | Observação informativo. | OPERACIONAL | — |
+| CODECFFUNCEP | VARCHAR2(4) | Fundo Nacional para Erradicação da Pobreza. | OPERACIONAL | — |
+| VLPAUTASEMIVA | NUMBER(8,4) | Valor de pauta sem iva. | OPERACIONAL | — |
+| PERCIVAPAUTA | NUMBER(8,4) | Percentual de iva e pauta. | OPERACIONAL | — |
+| USAPAUTASEMIVA | VARCHAR2(1) | Usa pauta sem iva. | OPERACIONAL | — |
+| MENSAGEM2 | VARCHAR2(200) | Descrição detalhada da figurada tributária. | OPERACIONAL | — |
+| PERCREDPVENDASIMPLESNAC | NUMBER(8,4) | Percentual de redução preço de venda optante simples nacional. | OPERACIONAL | — |
+| OBSSIMPLES | VARCHAR2(100) | Observação simples nacional. | OPERACIONAL | — |
+| CODFISCALTRIANGULARPF | NUMBER(8,0) | Cód. Fiscal Triangular Pessoa Fisica. | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTERPF | NUMBER(8,0) | Cód. Fiscal Triangular Interestadual Pessoa Fisica. | OPERACIONAL | — |
+| CODFISCALTRIANGULARINTERNASCPF | NUMBER(8,0) | Cód. Fiscal Triangular Interna Pessoa Fisica. | OPERACIONAL | — |
+| PERDIFEREIMENTOICMS | NUMBER(8,4) | Percentual Diferimento Icms. | OPERACIONAL | — |
+| SITTRIBUTTV7 | VARCHAR2(3) | Código de situação tributária do tipo de venda 7 | OPERACIONAL | — |
+| USABASEICMSREDUZIDA | VARCHAR2(1) | Usa base de ICMS reduzida para calcular ST | OPERACIONAL | — |
+| CODFISCALDEVCLIPFINTER | NUMBER(8,0) | Código fiscal devolução cliente pessoa fisica interestadual | OPERACIONAL | — |
+| CODFISCALDEVCLIPFINTERNASC | NUMBER(8,0) | Código fiscal devolução cliente pessoa fisica internacional | OPERACIONAL | — |
+| USAPMCBASEST | VARCHAR2(1) | Utilizar PMC (Preço Máximo ao Consumidor) como Base ST (Decreto 47.363) | OPERACIONAL | — |
+| CODFISCALDEVCLIPF | NUMBER(8,0) | Código fiscal devolução cliente pessoa fisica | OPERACIONAL | — |
+| REDUZBASEICMDECRETOMARANHAO | VARCHAR2(1) | Aplica redução de base de calculo ICMS decreto 20.969/2004 - MA | OPERACIONAL | — |
+| PAGTONOMEDESTTRANSFTAB | VARCHAR2(1) | Efetuar pagamento em nome do destinatário futuro | OPERACIONAL | — |
+| PAGTONOMEDESTTRANSF | VARCHAR2(1) | Efetuar pagamento em nome do destinatário | OPERACIONAL | — |
+| PAGTONOMEREMETTRANSFTAB | VARCHAR2(1) | Efetuar pagmento em nome do remetente futuro | OPERACIONAL | — |
+| PAGTONOMEREMETTRANSF | VARCHAR2(1) | Efetuar pagmento em nome do remetente | OPERACIONAL | — |
+| TIPOCALCULOGNRETRANSFTAB | VARCHAR2(1) | Tipo calculo GNRE transferencias futuro | OPERACIONAL | — |
+| TIPOCALCULOGNRETRANSF | VARCHAR2(1) | Tipo calculo GNRE transferencias futuro | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(255) | Código MD-5 | OPERACIONAL | — |
+| CODFISCALSAIDBENEFEST | NUMBER(8,0) | CFOP de Saída Beneficiamento Estadual. | OPERACIONAL | — |
+| CODFISCALSAIDBENEFINTEREST | NUMBER(8,0) | CFOP de Saída Beneficiamento Interestadual. | OPERACIONAL | — |
+| CODFISCALSAIDBENEFINTERNAC | NUMBER(8,0) | CFOP de Saída Beneficiamento Internacional. | OPERACIONAL | — |
+| CODFISCALENTBENEFICEST | NUMBER(8,0) | CFOP de Entrada Beneficiamento Estadual. | OPERACIONAL | — |
+| CODFISCALENTBENEFICINTEREST | NUMBER(8,0) | CFOP de Entrada Beneficiamento Interestadual. | OPERACIONAL | — |
+| CODFISCALENTBENEFINTERNAC | NUMBER(8,0) | CFOP de Entrada Beneficiamento Internancional. | OPERACIONAL | — |
+| CODFISCALCONTAORDEM | NUMBER(8,0) | CFOP venda estadual conta e ordem. | OPERACIONAL | — |
+| CODFISCALCONTAORDEMINTER | NUMBER(8,0) | CFOP venda interestadual conta e ordem. | OPERACIONAL | — |
+| CODFISCALCONTAORDEMSIMPENT | NUMBER(8,0) | CFOP Simples entrega estadual conta e ordem. | OPERACIONAL | — |
+| CODFISCALCONTAORDEMSIMPENTINTE | NUMBER(8,0) | CFOP Simples entrega interestadual conta e ordem. | OPERACIONAL | — |
+| ZERARBASEICMSORGPUBSUFRAMA | VARCHAR2(1) | Zerar Base de Icms Orgão Público ou Suframados. | OPERACIONAL | — |
+| UTILIZAPARCADICFECP | VARCHAR2(1) | Utilizar o pagamento  da parcela adicional do FECP(RESOLUÇÃO SEF N.º 6.556/RJ). | OPERACIONAL | — |
+| ALIQICMSFECP | NUMBER(8,4) | Aliquota do FECP | OPERACIONAL | — |
+| ISENTAICMSBONIFIC | VARCHAR2(1) | Isenta ICMS das bonificações(TV5) estaduais | OPERACIONAL | — |
+| SITTRIBUTTV8 | VARCHAR2(3) | Situação Tributária das vendas Tipo 8 | OPERACIONAL | — |
+| SITTRIBUTBONIFIC | VARCHAR2(3) | Situação Tributária das bonificações isentas. Utilizado quando a venda for tributada e a bonificação for Isenta | OPERACIONAL | — |
+| CODFISCALENVCOMODATOEST | NUMBER(8,0) | Campo para armazenar  o CFOP de Envio  de Comodato - Estadual | OPERACIONAL | — |
+| CODFISCALENVCOMODATOINTER | NUMBER(8,0) | Campo para armazenar o CFOP de Envio  de Comodato - Interestadual | OPERACIONAL | — |
+| CODFISCALDEVCOMODATOEST | NUMBER(8,0) | Campo para armazenar o CFOP de Devolução de Comodato - Estadual | OPERACIONAL | — |
+| CODFISCALDEVCOMODATOINTER | NUMBER(8,0) | Campo para armazenar  o CFOP de Devolução  de Comodato -  Interestadual | OPERACIONAL | — |
+| CODICMTABTRANSF | NUMBER(8,4) | Percentual de acréscimo ao CMV na transferência | OPERACIONAL | — |
+| SITTRIBUTECF | VARCHAR2(3) | Situação Tributária Varejo | OPERACIONAL | — |
+| ISENCAOSTORGAOPUB | VARCHAR2(1) | Isenção ICMS/ST Orgão Pub. | OPERACIONAL | — |
+| CODFISCALVENISEORGAOPUBEST | NUMBER(8,0) | CFOP Venda c/ Isenção ICMS Órgãos Públicos Estadual | OPERACIONAL | — |
+| CODFISCALVENISEORGAOPUBINTER | NUMBER(8,0) | CFOP Venda c/ Isenção ICMS Órgãos Públicos Interstadual | OPERACIONAL | — |
+| CODFISCALDEVISEORGAOPUBEST | NUMBER(8,0) | CFOP Devolução Venda c/ Isenção ICMS Órgãos Públicos Estadual | OPERACIONAL | — |
+| CODFISCALDEVISEORGAOPUBINTER | NUMBER(8,0) | CFOP Devolução Venda c/ Isenção ICMS Órgãos Públicos Interstadual | OPERACIONAL | — |
+| SITTRIBUTISEORGAOPUB | VARCHAR2(3) | CST Isenção ICMS Órgão Público | OPERACIONAL | — |
+| OBSISEORGAOPUB1 | VARCHAR2(100) | Mensagem 1 Isenção ICMS Órgão Público | OPERACIONAL | — |
+| OBSISEORGAOPUB2 | VARCHAR2(100) | Mensagem 2 Isenção ICMS Órgão Público | OPERACIONAL | — |
+| CODFISCALSUFRAMAINTER | NUMBER(8,0) | Código Fiscal Suframa interestadual | OPERACIONAL | — |
+| USAISENCAOICMSVP | VARCHAR2(1) | Usa isenção de ICMS nas vendas a prazo | OPERACIONAL | — |
+| ALIQICMSTV9 | NUMBER(8,4) | Aliquota de ICMS da venda tipo 9 | OPERACIONAL | — |
+| SITTRIBUTSUFRAMA | VARCHAR2(3) | Situação tributaria clientes suframa | OPERACIONAL | — |
+| CODFISCALSUFRAMA | NUMBER(6,0) | Código fiscal para clientes suframa ou orgão público | OPERACIONAL | — |
+| CODECFNRPA | VARCHAR2(4) | Código de tributação do produto que será utilizado em vendas com emissão de cupom fiscal para clientes NRPA. | OPERACIONAL | — |
+| USAALIQICMSSIMPLESNACIONAL | VARCHAR2(1) | Usa alíq icms simples nacional. | OPERACIONAL | — |
+| ALIQICMSSIMPLESNACIONAL | NUMBER(8,4) | Alíquota de ICMS que será utilizada quando a figura tributária estiver parametrizada para usar alíquota de ICMS Simples Nacional. | OPERACIONAL | — |
+| ALIQSTSIMPLESNACIONAL | NUMBER(8,4) | Alíquota de ST que será utilizada quando a figura tributária estiver parametrizada para usar alíquota de ICMS Simples Nacional. | OPERACIONAL | — |
+| APLICAREDICMSSEMIPIBA | VARCHAR2(1) | Aplicar redução na base de ICMS sem o IPI | OPERACIONAL | — |
+| VLPAUTAICMSINTEREST | NUMBER(8,4) | Valor de Pauta ICMS | OPERACIONAL | — |
+| SITTRIBUTPAUTAICMS | VARCHAR2(3) | CST para pauta de ICMS | OPERACIONAL | — |
+| CODFISCALINTER_MC | NUMBER(8,0) | Cod. Fiscal Inter  para Material de Consumo | OPERACIONAL | — |
+| CODFISCAL_MC | NUMBER(8,0) | Cod. Fiscal  para Material de Consumo | OPERACIONAL | — |
+| SITTRIBUT_MC | VARCHAR2(3) | Sit. Tribut.  para Material de Consumo | OPERACIONAL | — |
+| ALIQICMS2_MC | NUMBER(8,4) | Aliq. ICMS2  para Material de Consumo | OPERACIONAL | — |
+| ALIQICMS1_MC | NUMBER(8,4) | Aliq. ICMS1  para Material de Consumo | OPERACIONAL | — |
+| PAUTA_MC | NUMBER(8,4) | Vl. Pauta  para Material de Consumo | OPERACIONAL | — |
+| IVA_MC | NUMBER(8,4) | %IVA  para Material de Consumo | OPERACIONAL | — |
+| PERCBASERED_MC | NUMBER(8,4) | %Base Red. para Material de Consumo | OPERACIONAL | — |
+| PERCBASEREDST_MC | NUMBER(8,4) | %Base Red.ST  para Material de Consumo | OPERACIONAL | — |
+| CODICM_MC | NUMBER(8,4) | CODICM para Material de Consumo | OPERACIONAL | — |
+| AGREGARIPICALCULOST | VARCHAR2(1) | Agregar IPI no cálculo do ST. | OPERACIONAL | — |
+| SITTRIBUTPAUTAICMSPF | VARCHAR2(3) | Pauta de icmf de pessoa física. | OPERACIONAL | — |
+| CODFISCALSAIDDEVTRANSFVIRINTER | NUMBER(8,0) | Código fiscal de saída de devolução de transferência de filial virtual interestadual | OPERACIONAL | — |
+| CODFISCALSAIDDEVTRANSFVIR | NUMBER(8,0) | Código fiscal de saída de devolução de transferência de filial virtual | OPERACIONAL | — |
+| CODFISCALSAIDTRANSFVIRINTER | NUMBER(8,0) | Código fiscal de saída de transferência de filial virtual interestadual | OPERACIONAL | — |
+| CODFISCALSAIDTRANSFVIR | NUMBER(8,0) | Código fiscal de saída transferência de filial virtual | OPERACIONAL | — |
+| CODFISCALENTDEVTRANSFVIRINTER | NUMBER(8,0) | Código fiscal de entrada de devolução de transferência de filial virtual interestadual | OPERACIONAL | — |
+| CODFISCALENTDEVTRANSFVIR | NUMBER(8,0) | Código fiscal de entrada de devolução de transferência de filial virtual | OPERACIONAL | — |
+| CODFISCALENTTRANSFVIRINTER | NUMBER(8,0) | Código fiscal de entrada de transferência de filial virtual interestadual | OPERACIONAL | — |
+| CODFISCALENTTRANSFVIR | NUMBER(8,0) | Código fiscal de entrada de transferência de filial virtual | OPERACIONAL | — |
+| MOSTRARPVENDASEMIPI | VARCHAR2(1) | Mostrar Preço de Venda Sem IPI. | OPERACIONAL | — |
+| PERBASEREDSIMPLESNAC | NUMBER(8,4) | Percentual de redução da base de redução de icms para cliente simples nacional. | OPERACIONAL | — |
+| CODFISCALENTTRFFILRET | NUMBER(8,0) | Código fiscal de entrada transferência de filial retira. | OPERACIONAL | — |
+| CODFISCALSAIDTRFFILRET | NUMBER(8,0) | Código fiscal de saída transferência de filial retira. | OPERACIONAL | — |
+| CODFISCALENTTRFFILRETINTER | NUMBER(8,0) | Código fiscal de entrada transferência de filial retira interestadual. | OPERACIONAL | — |
+| CODFISCALSAIDTRFFILRETINTER | NUMBER(8,0) | Código fiscal de saída transferência de filial retira interestadual. | OPERACIONAL | — |
+| CODFISCALENTDEVTRFFILRET | NUMBER(8,0) | Código fiscal de entrada de devolução de transferência de filial retira. | OPERACIONAL | — |
+| CODFISCALSAIDDEVTRFFILRET | NUMBER(8,0) | Código fiscal de saída de devolução de transferência de filial retira. | OPERACIONAL | — |
+| CODFISCENTDEVTRFFILRETINTER | NUMBER(8,0) | Código fiscal de entrada de devolução de transferência de filial retira interestadual. | OPERACIONAL | — |
+| CODFISCSAIDDEVTRFFILRETINTER | NUMBER(8,0) | Código fiscal de saída de devolução de transferência de filial retira interestadual. | OPERACIONAL | — |
+| SITTRIBUTSIMPLESNAC | VARCHAR2(3) | Situação Tributária simples nacional. | OPERACIONAL | — |
+| CODICMSIMPLESNAC | NUMBER(8,4) | Percentual de alíquota de icms. | OPERACIONAL | — |
+| UTILIZAPERCBASEREDVENCONSIGN | VARCHAR2(1) | Utiliza Percentual de Redução de ICMS na Venda Consignada. | OPERACIONAL | — |
+| CODPRODGNRE | NUMBER(6,0) | CÓDIGO DO PRODUTO PARA GNRE. | OPERACIONAL | — |
+| PERCTRIBUTOS | NUMBER(4,2) | PERCENTUAL DE TRIBUTOS. | OPERACIONAL | — |
+| ISENCAOICMSORGAOPUB | VARCHAR2(1) | Isenção ICMS Orgão Pub. | OPERACIONAL | — |
+| SITTRIBUTORGAOPUB | VARCHAR2(3) | Cst para clientes orgão públicos | OPERACIONAL | — |
+| USAVLULTENTMEDIOBASEST | VARCHAR2(1) | Usa valor da última entrada mês como base de ST | OPERACIONAL | — |
+| PERCBASESTRJ | NUMBER(8,4) | Percentual de comparação da base do ST para o Decreto 40.016/2006 RJ | OPERACIONAL | — |
+| PAUTAFONTE | NUMBER(18,6) | Valor pauta ST Fonte | OPERACIONAL | — |
+| ISENTNUMEMPENHO | VARCHAR2(1) | Isenção de ICMS somente com número de empenho | OPERACIONAL | — |
+| CODECFREDUZIDO | VARCHAR2(4) | CODECF reduzido para cupom. | OPERACIONAL | — |
+| GERACODFISCALSAIDTRANSFVIR | VARCHAR2(1) | SITTRIBUTSIMPLESNAC | OPERACIONAL | — |
+| GERACODFISCALSAIDDEVTRANSFVIR | VARCHAR2(1) | GERACODFISCALSAIDDEVTRANSFVIR | OPERACIONAL | — |
+| GERACODFISCALENTTRANSFVIR | VARCHAR2(1) | GERACODFISCALENTTRANSFVIR | OPERACIONAL | — |
+| GERACODFISCALENTDEVTRANSFVIR | VARCHAR2(1) | GERACODFISCALENTDEVTRANSFVIR | OPERACIONAL | — |
+| GERACODFISCALENTTRFFILRET | VARCHAR2(1) | GERACODFISCALENTTRFFILRET | OPERACIONAL | — |
+| GERACODFISCENTDEVTRFFILRET | VARCHAR2(1) | GERACODFISCENTDEVTRFFILRET | OPERACIONAL | — |
+| GERACODFISCALSAIDTRFFILRET | VARCHAR2(1) | GERACODFISCALSAIDTRFFILRET | OPERACIONAL | — |
+| GERACODFISCSAIDDEVTRFFILRET | VARCHAR2(1) | GERACODFISCSAIDDEVTRFFILRET | OPERACIONAL | — |
+| PERCBASESTRJTRANSF | NUMBER(8,4) | Percentual da base ST/RJ para transferências. | OPERACIONAL | — |
+| PRODTRANSFTRIBRJ | VARCHAR2(1) | Define se é venda de produto de transferência com tributação do RJ. | OPERACIONAL | — |
+| COMPARARPAUTACOMST | VARCHAR2(1) | Utiliza comparação entre Valor Pauta e Base ST | OPERACIONAL | — |
+| DTINICIOVIGENCIA | DATE | Data do inicio de vigência da figura tributária | OPERACIONAL | — |
+| DTFIMVIGENCIA | DATE | Data  final de vigência da figura tributária | OPERACIONAL | — |
+| PERCACRESICMSPF_PI | NUMBER(8,4) | Valor do ICMS substituição do Piauí | OPERACIONAL | — |
+| ALTERAFATORAJUSTEIVASN | VARCHAR2(1) | Faz o cálculo do SN conforme Decreto RICMS-SC/2001 ¿ SÍNTESE Alt. 3.287 - Vigência 14/03/2014 SC. | OPERACIONAL | — |
+| SITTRIBSTFONTEPF | VARCHAR2(3) | Situação Tributária p/ PF(ST Fonte) | OPERACIONAL | — |
+| SITTRIBSTFONTEPJ | VARCHAR2(3) | Situação Tributária p/ PJ(ST Fonte) | OPERACIONAL | — |
+| CODFISCALSTFONTEEST | NUMBER(8,0) | Código fiscal para venda estadual (ST Fonte) | OPERACIONAL | — |
+| CODFISCALSTFONTEINTEREST | NUMBER(8,0) | Código fiscal para venda interestadual (ST Fonte) | OPERACIONAL | — |
+| CODFISCALSTFONTEINTERNAC | NUMBER(8,0) | Código fiscal para venda internacional (ST Fonte) | OPERACIONAL | — |
+| CODFISCALESTORNOSAIDAINTER | NUMBER(8,0) | Código fiscal para estorno de nota de saída interestadual | OPERACIONAL | — |
+| CODFISCALESTORNO | NUMBER(8,0) | Código fiscal para estorno de nota de saída | OPERACIONAL | — |
+| CODFISCALSIMPLESNACEST | NUMBER(8,0) | Código Fiscal de venda Estadual para Clientes Simples Nacional | OPERACIONAL | — |
+| CODFISCALSIMPLESNACNAC | NUMBER(8,0) | Código Fiscal de Venda Nacional para Clientes Simples Nacional | OPERACIONAL | — |
+| SITTRIBUTBNFTV1 | VARCHAR2(3) | Situação tributária de item bonificado em mercadoria no pedido de venda (TV1) | OPERACIONAL | — |
+| USAVALORULTENTBASESTFONTE | VARCHAR2(1) | Utilizar valor da ultima entrada como base ST Fonte | OPERACIONAL | — |
+| BNFNAOCALCULAICMS | VARCHAR2(1) | Não calcular ICMS de item bonificado em mercadoria no pedido de venda (TV1) | OPERACIONAL | — |
+| USAVALORSTFONTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAVALORULTENTBASEICMS | VARCHAR2(1) | Utilizar valor da ultima entrada como base de ICMS | OPERACIONAL | — |
+| USAVALORULTENTBASEICMSFONTE | VARCHAR2(1) | Utilizar valor da ultima entrada como base de ICMS | OPERACIONAL | — |
+| UTILIZANATOPSRTV20 | VARCHAR2(1) | Define se será utilizado natureza de operação de Simples Remessa em pedidos TV20 para clientes TIPOCLIMED = H | OPERACIONAL | — |
+| AGREGASUFRAMAST2 | VARCHAR2(1) | Agregar valor do desconto SUFRAMA ao calcular ST2. | OPERACIONAL | — |
+| AGREGAICMSISENCAOST2 | VARCHAR2(1) | Agregar valor do desconto de isenção ICMS ao calcular ST2. | OPERACIONAL | — |
+| AGREGAPISCOFINSST2 | VARCHAR2(1) | Agregar valor da redução de PIS/COFINS ao calcular ST2. | OPERACIONAL | — |
+| PERDIFERIMENTOCMSTRANSF | NUMBER(8,4) | Indica o % de diferimento ICMS em transferências | OPERACIONAL | — |
+| CODFISCALSRVASILHAME | NUMBER(8,0) | Define o CFOP de Simples Remessa com Vasilhames estadual | OPERACIONAL | — |
+| CODFISCALSRVASILHAMEINTERES | NUMBER(8,0) | Define o CFOP de Simples Remessa com Vasilhames para vendas Interestaduais | OPERACIONAL | — |
+| SITTRIBUTSRVASILHAME | VARCHAR2(3) | CST para Simples Remessa de Vasilhames | OPERACIONAL | — |
+| GERARICMSLIVROFISCAL | VARCHAR2(2) | Define se a figura tributária gerará ICMS no livro fiscal ou não | OPERACIONAL | — |
+| CODCEST | VARCHAR2(7) | Código Cest da figura tributária | OPERACIONAL | — |
+| PERISS | NUMBER(8,4) | Percentual de ISS utilizado somente no processo de transferência feito pela 1124 | OPERACIONAL | — |
+| PERDIFERENCIALTRANSF | NUMBER(8,4) | Percentual será utilizado somente no processo de transferência feito pela 1124 | OPERACIONAL | — |
+| RIOLOGISENTOST | VARCHAR2(1) | Indica se os cliente Rio Log são isentos de ST | OPERACIONAL | — |
+| SITTRIBUTTV9 | VARCHAR2(3) | Código da Situação tributaria para TV9 | OPERACIONAL | — |
+| TV9ISENTOST | VARCHAR2(1) | Define se para o tipo de venda tv9 não irá calcular ST | OPERACIONAL | — |
+| SITTRIBUTPRIORIT | VARCHAR2(3) | CST Prioritario | OPERACIONAL | — |
+| FIGURAPARTILHA | VARCHAR2(1) | Identifica se a figura tributária é exclusiva de partilha | OPERACIONAL | — |
+| ISENTAICMSUFDEST | VARCHAR2(1) | Define se o ICMS será isento para figura tributária destino | OPERACIONAL | — |
+| PERCPISRETORGPUB | NUMBER(18,6) | Percentual do PIS que será retido pelo orgão publico | OPERACIONAL | — |
+| PERCCOFINSRETORGPUB | NUMBER(18,6) | Percentual do Cofins que será retido pelo orgão publico | OPERACIONAL | — |
+| PERCIRPJRETORGPUB | NUMBER(18,6) | Percentual do IRPJ que será retido pelo orgão publico | OPERACIONAL | — |
+| PERCCSLLRETORGPUB | NUMBER(18,6) | Percentual do CSLL que será retido pelo orgão publico | OPERACIONAL | — |
+| UTILIZARSTFONTEPRECIFIC | VARCHAR2(1) | Utilizar ST Fonte na Precificação | OPERACIONAL | — |
+| IVAFONTESIMPLESNAC | NUMBER(8,4) | % IVA ST Fonte SIMPLES Nacional | OPERACIONAL | — |
+| ALIQICMS1FONTESIMPLESNAC | NUMBER(8,4) | Aliq. ICMS 1 ST Fonte SIMPLES Nacional | OPERACIONAL | — |
+| ALIQICMS2FONTESIMPLESNAC | NUMBER(8,4) | Aliq. ICMS 2 ST Fonte SIMPLES Nacional | OPERACIONAL | — |
+| PERCBASEREDSTFONTESIMPLESNAC | NUMBER(8,4) | % Red. Base Cálc. ST Fonte SIMPLES Nacional | OPERACIONAL | — |
+| PAUTAFONTESIMPLESNAC | NUMBER(18,6) | Vl. Pauta (Farmácia Popular) ST Fonte SIMPLES Nacional | OPERACIONAL | — |
+| APLICAACRESPFJURIDICA | VARCHAR2(1) | Não aplicar acréscimo de Pessoa Física quando for Pessoa Jurídica, não contribuinte e consumidor final | OPERACIONAL | — |
+| CODFISCALISENTOSTRAMO | NUMBER(8,0) | determina o CFOP de isenção de ST por ramo de atividade | OPERACIONAL | — |
+| CODFISCALISENTOSTRAMOINTER | NUMBER(8,0) | determina o CFOP de isenção de ST por ramo de atividade para venda interestadual | OPERACIONAL | — |
+| SITTRIBUTISENTOSTRAMO | VARCHAR2(3) | determina o CST de isenção de ST por ramo de atividade | OPERACIONAL | — |
+| ACRESCALIQDESTICMSPART | VARCHAR2(1) | Deduzir aliquota interestadual e acrescentar alíquota interna na base da partilha ICMS. | OPERACIONAL | — |
+| CONSIDERARCONTRIBICMSPART | VARCHAR2(1) | Considerar contribuinte no calculo da partilha ICMS. | OPERACIONAL | — |
+| CODFISCALSRENVIODEPFECH | NUMBER(8,0) | Código fiscal estadual utilizado na rotina 1306 para notas de envio para deposito fechado | OPERACIONAL | — |
+| CODFISSRENVIODEPFECHINTERES | NUMBER(8,0) | Código fiscal interestadual utilizado na rotina 1306 para notas de envio para deposito fechado | OPERACIONAL | — |
+| CODFISSRRETORNODEPFECH | NUMBER(8,0) | Código fiscal estadual utilizado na rotina 1306 para notas de retorno para deposito fechado | OPERACIONAL | — |
+| CODFISSRRETORNODEPFECHINTERES | NUMBER(8,0) | Código fiscal interestadual utilizado na rotina 1306 para notas de retorno para deposito fechado | OPERACIONAL | — |
+| SITTRIBENVIODEPFEC | VARCHAR2(3) | CST utilizado na rotina 1306 para notas de envio para deposito fechado | OPERACIONAL | — |
+| SITTRIBRETORNODEPFEC | VARCHAR2(3) | CST utilizado na rotina 1306 para notas de envio para deposito fechado | OPERACIONAL | — |
+| AGREGAPISCOFINSST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGAICMSISENCAOST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GREGASUFRAMAST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGASUFRAMAST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AGREGADESCST1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODICMTABPFBONIF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODICMTABBONIF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFISCALSERV | NUMBER(8,0) | Código fiscal para serviços | OPERACIONAL | — |
+| SITTRIBUTTRIANG | VARCHAR2(3) | informar até qual dia do mês é permitido faturar para aquele cliente. | OPERACIONAL | — |
+| CODFISCALTRANSFDEPFECHEST | NUMBER(8,0) | Código fiscal de transferencia de depósito fechandado estadual | OPERACIONAL | — |
+| CODFISCALTRANSFDEPFECHINTEREST | NUMBER(8,0) | Código fiscal de transferencia de depósito fechandado interestadual | OPERACIONAL | — |
+| IVATRANSFVIRT | NUMBER(8,4) | IVA Transf. Virt. | OPERACIONAL | — |
+| ALIQICMS1TRANSFVIRT | NUMBER(8,4) | Aliquota Int (Aliq1) Transf. Virt. | OPERACIONAL | — |
+| ALIQICMS2TRANSFVIRT | NUMBER(8,4) | Aliquota Ext (Aliq2) Transf. Virt. | OPERACIONAL | — |
+| PAUTATRANSFVIRT | NUMBER(8,4) | Valor pauta de ST Transf. Virt. | OPERACIONAL | — |
+| PERCBASEREDSTTRANSFVIRT | NUMBER(8,4) | % Base de red. Calculo de ST  Transf. Virt. | OPERACIONAL | — |
+| CODICMTRANSFVIRT | NUMBER(8,4) | %ICMS Transf. Virt. | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRT | VARCHAR2(3) | CST de saída Transf. Virt. | OPERACIONAL | — |
+| SITTRIBUTTRANSVFVIRTENT | VARCHAR2(3) | CST de entrada Transf. Virt. | OPERACIONAL | — |
+| PERDIFERENCIALTRANSFVIRT | NUMBER(8,4) | % Diferencial de Alíquota ICMS Transf. Virt. | OPERACIONAL | — |
+| PERBASEREDTRANSFVIRTENT | NUMBER(8,4) | %Base Red ICMS Transf. Virt. Ent. | OPERACIONAL | — |
+| PERCBASEREDTRANFVIRTSAID | NUMBER(8,4) | %Base Red ICMS Transf. Virt. Saida. | OPERACIONAL | — |
+| CALCULAFECPCLIMEI | VARCHAR2(1) | Define se irá calcular o FECP para clientes MEI | OPERACIONAL | — |
+| CODFIGVENDATRIANGULAR | NUMBER(4,0) | Define o código da figura tributaria para venda triangular | OPERACIONAL | — |
+| CODFISCSUFRAMAISENTICMSINTER | NUMBER(8,0) | CFOP Interstadual de suframado tambem quando for informado isenção de ICMS | OPERACIONAL | — |
+| CALCULARFECPISENTOIE | VARCHAR2(1) | "Defini se Calcula FECP para clientes Isentos de IE ICMS normal" | OPERACIONAL | — |
+| CALCBASEICMSMEDIAENT | VARCHAR2(1) | determina que a base do ICMS será baseado na média da entrada. (conforme é feito para o ST de MG) | OPERACIONAL | — |
+| CALCPARTISENTOICMS | VARCHAR2(1) | define Calcular ICMS partilha para CONTRIBUINTE | OPERACIONAL | — |
+| USAALIQDESTPART | VARCHAR2(1) | Usa  alíquota do destino na base do ICMS de partilha | OPERACIONAL | — |
+| MEINAOCALCDIF | VARCHAR2(1) | defini se não deve calcular o diferimento de ICMS, bem como não utilizar o CST para produtos diferidos | OPERACIONAL | — |
+| SITTRIBUTMEI | VARCHAR2(3) | CST Para clientes MEI | OPERACIONAL | — |
+| CODFISCALISENTOSTCONT | NUMBER(8,0) | CFOP para venda  para isento de ST contribuinte ou nao contribuinte | OPERACIONAL | — |
+| CODFISCALISENTOSTCONTINTER | NUMBER(8,0) | CFOP interestadual para venda  para isento de ST contribuinte ou nao contribuinte | OPERACIONAL | — |
+| CODFISCALISENTOSTCONTINTERNASC | NUMBER(8,0) | CFOP internacional para venda  para isento de ST contribuinte ou nao contribuinte | OPERACIONAL | — |
+| CODFISCALCONSUFINAL | NUMBER(8,0) | CFOP para cliente que está cadastrado como consumidor final | OPERACIONAL | — |
+| CODFISCALCONSUFINALINTER | NUMBER(8,0) | CFOP interestadual para cliente que está cadastrado como consumidor final | OPERACIONAL | — |
+| CODFISCALCONSUFINALINTERNASC | NUMBER(8,0) | CFOP internacional para cliente que está cadastrado como consumidor final | OPERACIONAL | — |
+| CALCULARFUNCEPISENTOIE | VARCHAR2(1) | Definir se calcula ou não FUNCEP para clientes isentos | OPERACIONAL | — |
+| PERICMTRANSVIRTENT | NUMBER(18,6) | Percentual de ICMS na entrada de transferencia virtual. | OPERACIONAL | — |
+| GRUPONFTRIBUT | NUMBER(1,0) | Agrupar produtos por grupo de tributação na nota fiscal | OPERACIONAL | — |
+| PERACRESCISMOSIMPNAC | NUMBER(18,6) | % Acréscimo Simples Nacional" na aba "Vendas - Acréscimos e Descontos | OPERACIONAL | — |
+| CODICMTABSIMPNASC | NUMBER(8,4) | % CMV Simples Nacional | OPERACIONAL | — |
+| PERCPISRETORGPUBEST | NUMBER(18,6) | PERCENTUAL PIS RETIDO PELO ORGAO PUBLICO ESTADUAL | OPERACIONAL | — |
+| PERCCOFINSRETORGPUBEST | NUMBER(18,6) | PERCENTUAL COFINS RETIDO PELO ORGAO PUBLICO ESTADUAL | OPERACIONAL | — |
+| PERCIRPJRETORGPUBEST | NUMBER(18,6) | PERCENTUAL IRPJ RETIDO PELO ORGAO PUBLICO ESTADUAL | OPERACIONAL | — |
+| PERCCSLLRETORGPUBEST | NUMBER(18,6) | PERCENTUAL CSLL RETIDO PELO ORGAO PUBLICO ESTADUAL | OPERACIONAL | — |
+| PERCPISRETORGPUBMUN | NUMBER(18,6) | PERCENTUAL PIS RETIDO PELO ORGAO PUBLICO MUNICIPAL | OPERACIONAL | — |
+| PERCCOFINSRETORGPUBMUN | NUMBER(18,6) | PERCENTUAL COFINS RETIDO PELO ORGAO PUBLICO MUNICIPAL | OPERACIONAL | — |
+| PERCIRPJRETORGPUBMUN | NUMBER(18,6) | PERCENTUAL IRPJ RETIDO PELO ORGAO PUBLICO MUNICIPAL | OPERACIONAL | — |
+| PERCCSLLRETORGPUBMUN | NUMBER(18,6) | PERCENTUAL CSLL RETIDO PELO ORGAO PUBLICO MUNICIPAL | OPERACIONAL | — |
+| CODICMTABINTERNAC | NUMBER(8,4) | % Impostos CMV Internacional | OPERACIONAL | — |
+| CODICMINTERNAC | NUMBER(8,4) | % Alíquota ICMS Internacional | OPERACIONAL | — |
+| CODICMTABISENCAOICMS | NUMBER(8,4) | Indica o percentual de impostos do CMV para cliente com Isenção de ICMS. | OPERACIONAL | — |
+| SITTRIBUTSIMPNACDEVFILNF | VARCHAR2(3) | Código de situação tributária para devolução de NF de Transferencia Virtual p/ Cli. Simples Nacional | OPERACIONAL | — |
+| PERCBASEREDST2TRANSF | NUMBER(18,6) | Indica o percentual de redução na base do ST2 para transferencia | OPERACIONAL | — |
+| PERCBASEREDST2TRANSFVIRT | NUMBER(18,6) | Indica o percentual de redução na base do ST2 para transferencia virtual | OPERACIONAL | — |
+| CODICMDIFER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| INDICECOMPBASESTMT | NUMBER(18,6) | Valor do indice de comparação do valor da base do ST com a Pauta | OPERACIONAL | — |
+| PERCREDBCSTCLISN | NUMBER(18,6) | Valor do percentual de redução da base de ST para clientes optantes do Simples Nacional | OPERACIONAL | — |
+| APLICAMVABASEICMS | VARCHAR2(1) | Define se irá aplicar o MVA do ST na base de ICMS | OPERACIONAL | — |
+| INDICECOMPBASESTMG | NUMBER(18,6) | Indica o percentual de comparação da base de ST com a Pauta para MG | OPERACIONAL | — |
+| CALCMEDIAPONDSTMG | VARCHAR2(1) | Define se irá calcular ST pela média ponderada para filiais situadas em MG | OPERACIONAL | — |
+| GERAICMSLIVROFISCALTRANSFVIRT | VARCHAR2(2) | Indica se vai gerar ICMS fiscal para transferencias de filial virtual | OPERACIONAL | — |
+| IDENTIFICARTRIB | VARCHAR2(200) | Indentificação do arquivo importado | OPERACIONAL | — |
+| SITTRIBUTCONSFINAL | VARCHAR2(3) | Situação Tributária para cliente consumidor final | OPERACIONAL | — |
+| CALCULASTMT | VARCHAR2(1) | Define se a figuta tributária utiliza ST de MT | OPERACIONAL | — |
+| SITTRIBUTTV7ORDEM | VARCHAR2(3) | Código de situação tributária do tipo de venda 7 conta/ordem | OPERACIONAL | — |
+| SITTRIBUTTV8ORDEM | VARCHAR2(3) | Código de situação tributária do tipo de venda 8 conta/ordem | OPERACIONAL | — |
+| UTILIZAMOTORCALCULO | VARCHAR2(2) | Indica se a figura tributária irá utilizar o motor de cálculo | OPERACIONAL | — |
+| FORMULAPVENDA | VARCHAR2(200) | Indica a formula do preço do produto para venda | OPERACIONAL | — |
+| FORMULAPVENDATRANSF | VARCHAR2(200) | Indica a fórmula do preço do produto para transferência | OPERACIONAL | — |
+| FORMULAPVENDATRANSFVIRT | VARCHAR2(200) | Indica a fórmula do preço do produto para transferência virtual | OPERACIONAL | — |
+| PERDIFEREIMENTOICMSTV9 | NUMBER(8,4) | Indica o percentual de diferimento de ICMS  para pedidos TV9 | OPERACIONAL | — |
+| SITTRIBUTBNFTV14 | VARCHAR2(3) | Situação tributária para bonificação na TV 14 | OPERACIONAL | — |
+| BNFNAOCALCULAICMSTV14 | VARCHAR2(1) | Se marcado com valor "S", não irá calcular o ICMS para item bonificado na TV14 | OPERACIONAL | — |
+| FORMULAFUNCEPICMS | VARCHAR2(200) | Indica a formula do FUNCEP para ICMS | OPERACIONAL | — |
+| VLPAUTAICMSEST | NUMBER(8,4) | Valor de pauta de ICMS para operações estaduais | OPERACIONAL | — |
+| FORMULAFUNCEPTRANSFRETIRA | VARCHAR2(200) | Indica a fórmula do FUNCEP para tranferência cliente retira | OPERACIONAL | — |
+| FORMULAFUNCEPTRANSFVIRT | VARCHAR2(200) | Indica a fórmula do FUNCEP para tranferência virtual | OPERACIONAL | — |
+| AGREGARICMSNOVLTRANSF | VARCHAR2(1) | Agregar o ICMS ao valor da transferência | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRREGESPSAI | VARCHAR2(3) | Situação tributária para transf. virutal regime especial  Saida | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRREGESPENT | VARCHAR2(3) | Situação tributária para transf. virutal regime especial Entrada | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIROPSAI | VARCHAR2(3) | Situação tributária para transf. virutal órgão público simples nacional sem st - Saida | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIROPENT | VARCHAR2(3) | Situação tributária para transf. virutal órgão público simples nacional sem st - Entrada | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRSNSAI | VARCHAR2(3) | Situação tributária para transf. virutal simples naciona sem st - Saida | OPERACIONAL | — |
+| SITTRIBUTTRANSFVIRSNENT | VARCHAR2(3) | Situação tributária para transf. virutal simples naciona sem st - Entrada | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPSAIEST | NUMBER(8,0) | Código fiscal transferência virtual órgão publico e simples nacional sem ST - Estadual - Saída | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPENTEST | NUMBER(8,0) | Código fiscal transferência virtual órgão publico e simples nacional sem ST - Estadual - Entrada | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNSAIEST | NUMBER(8,0) | Código fiscal transferência virtual simples nacional sem ST - Estadual - Saída | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNENTEST | NUMBER(8,0) | Código fiscal transferência virtual simples nacional sem ST - Estadual - Entrada | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPSAIINTER | NUMBER(8,0) | Código fiscal transferência virtual órgão publico e simples nacional sem ST - Interestadual - Saída | OPERACIONAL | — |
+| CODFISCALTRANSFVIROPENTINTER | NUMBER(8,0) | Código fiscal transferência virtual órgão publico e simples nacional sem ST - Interestadual - Entrada | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNSAIINTER | NUMBER(8,0) | Código fiscal transferência virtual simples nacional sem ST - Interestadual - Saída | OPERACIONAL | — |
+| CODFISCALTRANSFVIRSNENTINTER | NUMBER(8,0) | Código fiscal transferência virtual simples nacional sem ST - Interestadual - Entrada | OPERACIONAL | — |
+| SITTRIBUTMERCCONSIG | VARCHAR2(3) | Situação Tributária para venda de mercadoria consignada | OPERACIONAL | — |
+| PERCACRESCBENFFIS | NUMBER(18,6) | Percentual para calculo de beneficio fiscal | OPERACIONAL | — |
+| ALIQICMSEFETIVO | NUMBER(18,6) | Aliquota para calculo de ICMS efetivo | OPERACIONAL | — |
+| PERCREDICMSEFETIVO | NUMBER(18,6) | Percentual de redução para calculo de ICMS efetivo | OPERACIONAL | — |
+| FORUMAICMSEFETIVO | VARCHAR2(200) | Formula para calculo de ICMS efetivo | OPERACIONAL | — |
+| USAREGIMEESPISENREDICMS | VARCHAR2(1) | Possui Regime Especial Isenção Redução ICMS | OPERACIONAL | — |
+| FORMULAICMSEFETIVO | VARCHAR2(100) | Indica a formula de ICMS efetivo que será utilizada | OPERACIONAL | — |
+| SNNAOCALCDIF | VARCHAR2(1) | Não aplicar diferimento ICMS para Simples Nac | OPERACIONAL | — |
+| PRODRURALCALCDIFER | VARCHAR2(1) | Produtor Rural calcula Diferimento? | OPERACIONAL | — |
+| SITTRIBUTPRODRURALCALCDIFER | VARCHAR2(3) | Situação Tributária Produtor Rural Calcula Diferimento | OPERACIONAL | — |
+| SITTRIBUTBONIFICINT | VARCHAR2(3) | Situação Tributária das bonificações isentas. Utilizado quando a venda for tributada e a bonificação for Isenta, para fora do estado | OPERACIONAL | — |
+| ISENTAICMSBONIFICINT | VARCHAR2(1) | Isenta ICMS das bonificações(TV5) interestaduais | OPERACIONAL | — |
+| FORMULACMV | VARCHAR2(200) | Código da fórmula CMV | OPERACIONAL | — |
+| NAOPERSISTEIVAPCMOV | VARCHAR2(1) | Indica se sistema irá gravar o campo iva na pocmov se for ST FONTE | OPERACIONAL | — |
+| ISENTAICMSPARTUFDESTORGAOPUB | VARCHAR2(1) | Isenta ICMS Part. UF Dest. para Orgão Público | OPERACIONAL | — |
+| CODFISCALDEVCONTAORDEM | NUMBER(8,0) | Código fiscal para devolução de operação Conta e Ordem | OPERACIONAL | — |
+| ZERARPERCBASEREDSTFONTEDANFE | VARCHAR2(1) | Zerar Perc. Base Red. St. Fonte no DANFE | OPERACIONAL | — |
+| CODFISCALDEVCONTORDINTERNASC | NUMBER(8,0) | Código fiscal para devolução de operação Conta e Ordem | OPERACIONAL | — |
+| CODFISCALDEVCONTAORDEMINTER | NUMBER(8,0) | Código fiscal para devolução de operação Conta e Ordem | OPERACIONAL | — |
+| PERDIFERIMENTOCMSTRANSFVIRT | NUMBER(8,4) | Indica o % de diferimento ICMS em transferências virtual | OPERACIONAL | — |
+| CODFISCALVENDAEXPINDIRETA | NUMBER(8,0) | Cód. Fiscal Venda para Exportação Indireta Estadual | OPERACIONAL | — |
+| CODFISCALVENDAEXPINDIRETAINTER | NUMBER(8,0) | Cód. Fiscal Venda para Exportação Indireta Interestadual | OPERACIONAL | — |
+| SITTRIBUTVENDAEXPINDIRETA | VARCHAR2(3) | Situação Tributária de Venda para exportação indireta. | OPERACIONAL | — |
+| ISENTAICMSSITTRIBUT041 | VARCHAR2(1) | Isenta ICMS para sittribut 041. | OPERACIONAL | — |
+| USAFORMULAPVENDAFILRET | VARCHAR2(1) | Indica que será usada a fórmula de cálculo para transferência retira que usa Preço de Venda | OPERACIONAL | — |
+| CODFISCALTRANSFVENDENT | NUMBER(8,0) | CFOP Entrada Transferência Estadual Tributada como Venda | OPERACIONAL | — |
+| CODFISCALINTERTRANSFVENDENT | NUMBER(8,0) | CFOP Entrada Transferência Interestadual Tributada como Venda | OPERACIONAL | — |
+| CODFISCALFILRETDEPTERCENTRADA | NUMBER(8,0) | Código fiscal transferência de filial retira para depósito de terceiros estadual | OPERACIONAL | — |
+| CODFISCALFILRETDEPTERCENTRADAI | NUMBER(8,0) | Código fiscal transferência de filial retira para depósito de terceiros interestadual | OPERACIONAL | — |
+| DESTACICMSSTANTERIOR | VARCHAR2(1) | Destacar o ICMS ST recolhido anteriormente em tags proprias | OPERACIONAL | — |
+| NAOCALCULAFUNCEPAJUSTEESTOQUE | VARCHAR2(1) | Não calcular FUNCEP para ajuste de estoque. | OPERACIONAL | — |
+| USARMEDULTENTBASICMSNFSR | VARCHAR2(1) | Usar média das ultimas entradas como base icms nas nfs simples remessa | OPERACIONAL | — |
+| SOMARVALORDIFBCICMS | VARCHAR2(1) | Somar Valor Diferido à BC ICMS | OPERACIONAL | — |
+| SITTRIBUTOPERLOGISTICOENTRADA | VARCHAR2(3) | Situação Tributária de Entrada para Operação Logístico / Depósito Fechado | OPERACIONAL | — |
+| SITTRIBUTOPERLOGISTICOSAIDA | VARCHAR2(3) | Situação Tributária de Saída para Operação Logístico / Depósito Fechado | OPERACIONAL | — |
+| SITTRIBUTSEMIMPOSTO_MC | VARCHAR2(3) | Situação tributária produto sem imposto atualização de inventário. | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| COMPARARBASEICMSMEDULTENTMES | VARCHAR2(1) | Comparar base ICMS médio com o preço | OPERACIONAL | — |
+| PERDIFEREIMENTOICMS_MC | NUMBER(8,4) | Percentual de diferimento ICMS para consumo interno | OPERACIONAL | — |
+| REPLICADESONERACAOCOMERCIAL | VARCHAR2(1) | Define se a isenção do ICMS será replicada para o desconto comercial | OPERACIONAL | — |
+| APLICARDIFVALORFUNCEP | VARCHAR2(1) | Define se aplica o valor de diferimento no valor do FUNCEP | OPERACIONAL | — |
+| USAVLSTMAIORPERCMINPMC | VARCHAR2(1) | Usa Valor de ST Maior que Percentual Mínimo sobre PMC | OPERACIONAL | — |
+| PERVLSTMAIORPERCMINPMC | NUMBER(8,2) | Percentual - Valor de ST Maior que Percentual Mínimo sobre PMC | OPERACIONAL | — |
+| DTALTERC5 | TIMESTAMP(6) | Data de alteracao | OPERACIONAL | — |
+| CODFISCALESTNFEVENDA | NUMBER(8,0) | CFOP de Dev.Cliente Estorno NFe de Venda Estadual | OPERACIONAL | — |
+| CODFISCALESTNFEVENDAINTER | NUMBER(8,0) | CFOP de Dev.Cliente Estorno NFe de Venda Interestadual | OPERACIONAL | — |
+| CODFISCALESTNFEVENDAINTERNASC | NUMBER(8,0) | CFOP de Dev.Cliente Estorno NFe de Venda Internacional | OPERACIONAL | — |
+| CODFISCALDEVCLISUFRAMAEST | NUMBER(8,0) | Código fiscal devolução cliente sulframa estadual | OPERACIONAL | — |
+| CODFISCALDEVCLISUFRAMAINTE | NUMBER(8,0) | Código fiscal devolução de cliente sulframa interestadual | OPERACIONAL | — |
+| DESVINCULARFECPSTFUNCEPICMS | VARCHAR2(1) | DESVINCULAR VALIDAÇÃO DO FECP ST DO FUNCEP ICMS | OPERACIONAL | — |
+| UTILIZAICMTABFLEX | VARCHAR2(1) | Utiliza ICMTAB FLEXIVEL | OPERACIONAL | — |
+| FORMULAICMTAB | VARCHAR2(200) | Campo que informa a Formula para calcular ICMTAB | OPERACIONAL | — |
+| CODCOLECAOVAR | NUMBER(4,0) | Campo utilizado para informar qual coleção de variaveis será utilizada | OPERACIONAL | — |
+| SITTRIBUTDEVSIMBOLCONSIG | VARCHAR2(3) | Código de CST relativo a  devolução simbólica | OPERACIONAL | — |
+| SITTRIBUTTV1CONSIG | VARCHAR2(3) | CST utilizado para vendas originalizadas a partir de vendas de consignação | OPERACIONAL | — |
+| FORMULAFCP | VARCHAR2(200) | Fórmula base FCP UF Dest | OPERACIONAL | — |
+| UTILIZARCUSTOCONTBASEST | VARCHAR2(1) | Campo que indica se o Custo Contábil será utilizado na base de cálculo do ST (Substituição Tributária). | OPERACIONAL | — |
+| FATORAJUSTECUSTOCONT | NUMBER(8,4) | Fator de ajuste do custo Contabil para o calculo do ST (Substituição Tributária). | OPERACIONAL | — |
+| TIPOAPLICREPASSETRIBUT | VARCHAR2(2) | Tipo de Aplicação do Repasse | OPERACIONAL | — |
+| FORMULAST | VARCHAR2(200) | Indica a formula do ST do produto para venda | OPERACIONAL | — |
+| FORMULAIPI | VARCHAR2(200) | Indica a formula do IPI do produto para venda | OPERACIONAL | — |
+| FORMULAFECP | VARCHAR2(200) | Indica a formula do FECP do produto para venda | OPERACIONAL | — |
+| FORMULASTTRANSF | VARCHAR2(200) | Indica a formula do ST do produto para Transferencia | OPERACIONAL | — |
+| FORMULAIPITRANSF | VARCHAR2(200) | Indica a fórmula do IPI do produto para transferência | OPERACIONAL | — |
+| FORMULAFECPTRANSF | VARCHAR2(200) | Indica a fórmula do FECP do produto para transferência | OPERACIONAL | — |
+| FORMULASTTRANSFVIRT | VARCHAR2(200) | Indica a fórmula do st do produto para transferência virtual | OPERACIONAL | — |
+| FORMULAIPITRANSFVIRT | VARCHAR2(200) | Indica a fórmula do IPI do produto para transferência virtual | OPERACIONAL | — |
+| FORMULAFECPTRANSFVIRT | VARCHAR2(200) | Indica a fórmula do FECP do produto para transferência virtual | OPERACIONAL | — |
+| SITTRIBUTDEVCONSIG | VARCHAR2(3) | CST utilizado para devolução simbólica consignada | OPERACIONAL | — |
+| TRANSFCREDCONVICMS1092024 | VARCHAR2(1) | Indica se a tributação permite transferência de créditos de   ICMS conforme Convênio ICMS 109/2024 (S - Sim, N - Não). | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

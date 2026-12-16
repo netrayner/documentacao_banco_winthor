@@ -2,17 +2,18 @@
 
 ### Estrutura de Colunas e Restrições
 
-    Tabela          Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCAUXVENDA       CODFORNEC  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA         CODEPTO  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA          CODSEC  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA   CODSUPERVISOR  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA         CODUSUR  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA VLVENDAFATURADA NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA             MES  NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA             ANO  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA   VLBONIFICACAO NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCAUXVENDA     VLDEVOLUCAO NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLVENDAFATURADA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| MES | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| ANO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLBONIFICACAO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLDEVOLUCAO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

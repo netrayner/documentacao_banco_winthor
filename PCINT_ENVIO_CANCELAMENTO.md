@@ -2,29 +2,30 @@
 
 ### Estrutura de Colunas e Restrições
 
-                  Tabela             Coluna  Tipo/Tamanho                                                                                                                                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINT_ENVIO_CANCELAMENTO      CODIGOINTERNO  VARCHAR2(20)                                                                                                                                                Número da Nota Fiscal            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO          NUMPEDIDO  VARCHAR2(20)                                                                                                                                                     Número do Pedido            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO   CNPJ_DEPOSITANTE  VARCHAR2(20)                                                                                                                                                     CNPJ Depositante            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO      CNPJ_EMITENTE  VARCHAR2(20)                                                                                                                     Saída=CNPJ Depositante / Entrada=CNPJ Fornecedor            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO          SEQUENCIA  VARCHAR2(20)                                                                                                                                                 Série da Nota Fiscal            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO               TIPO   VARCHAR2(1)                                                                                                                                              Entrada = E / Saida = S            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO           SITUACAO   VARCHAR2(1)                                                                                                                                                   Estornar, Cancelar            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO             ORIGEM   VARCHAR2(1)                                                                                                                                            Origem wms ou Corporativo            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO MOTIVOCANCELAMENTO VARCHAR2(100)                                                                                                                                       Motivo do Estorno/Cancelamento            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO            CAMPO_C   VARCHAR2(1)                                                                                                                                               Cancelado (sim ou não)            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO        IDMOVIMENTO  NUMBER(12,0)                                                                                                                         Número da OR nas Entradas/ Saídas IDRomaneio            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO             IDGCOM  NUMBER(12,0)                                                                                                                       Identificado da Notafiscal - Corporativo g-com            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO             NPALET  VARCHAR2(40)                                                                                                                                        Numero dos Paletes na Entrega            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO        SEQ_ENTREGA  NUMBER(20,0)                                                                                                                                                 Seqüência da Entrega            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO      PAGINAGEOMAPA  VARCHAR2(10)                                                                                                                                  Setor do Cliente ou Rota do Cliente            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO      DESCRROMANEIO  VARCHAR2(80)                                                                                                                                   Descrição do Romaneio de Separação            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO              PLACA  VARCHAR2(10)                                                                                                                                                     Placa do Veículo            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO          MOTORISTA  VARCHAR2(80)                                                                                                                                                 Motorista do Veículo            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO     CNPJ_MOTORISTA  VARCHAR2(20)                                                                                                                                                       CNPJ Motorista            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO        DATAEMISSAO          DATE                                                                                                                                               Data Emissão do Pedido            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO             STATUS   VARCHAR2(1) Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração.            OPERACIONAL                        —
-PCINT_ENVIO_CANCELAMENTO         OBSERVACAO VARCHAR2(500)                                                                                                       Observação a ser gravada quando a integração resultar em erro.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGOINTERNO | VARCHAR2(20) | Número da Nota Fiscal | OPERACIONAL | — |
+| NUMPEDIDO | VARCHAR2(20) | Número do Pedido | OPERACIONAL | — |
+| CNPJ_DEPOSITANTE | VARCHAR2(20) | CNPJ Depositante | OPERACIONAL | — |
+| CNPJ_EMITENTE | VARCHAR2(20) | Saída=CNPJ Depositante / Entrada=CNPJ Fornecedor | OPERACIONAL | — |
+| SEQUENCIA | VARCHAR2(20) | Série da Nota Fiscal | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Entrada = E / Saida = S | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Estornar, Cancelar | OPERACIONAL | — |
+| ORIGEM | VARCHAR2(1) | Origem wms ou Corporativo | OPERACIONAL | — |
+| MOTIVOCANCELAMENTO | VARCHAR2(100) | Motivo do Estorno/Cancelamento | OPERACIONAL | — |
+| CAMPO_C | VARCHAR2(1) | Cancelado (sim ou não) | OPERACIONAL | — |
+| IDMOVIMENTO | NUMBER(12,0) | Número da OR nas Entradas/ Saídas IDRomaneio | OPERACIONAL | — |
+| IDGCOM | NUMBER(12,0) | Identificado da Notafiscal - Corporativo g-com | OPERACIONAL | — |
+| NPALET | VARCHAR2(40) | Numero dos Paletes na Entrega | OPERACIONAL | — |
+| SEQ_ENTREGA | NUMBER(20,0) | Seqüência da Entrega | OPERACIONAL | — |
+| PAGINAGEOMAPA | VARCHAR2(10) | Setor do Cliente ou Rota do Cliente | OPERACIONAL | — |
+| DESCRROMANEIO | VARCHAR2(80) | Descrição do Romaneio de Separação | OPERACIONAL | — |
+| PLACA | VARCHAR2(10) | Placa do Veículo | OPERACIONAL | — |
+| MOTORISTA | VARCHAR2(80) | Motorista do Veículo | OPERACIONAL | — |
+| CNPJ_MOTORISTA | VARCHAR2(20) | CNPJ Motorista | OPERACIONAL | — |
+| DATAEMISSAO | DATE | Data Emissão do Pedido | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração. | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(500) | Observação a ser gravada quando a integração resultar em erro. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

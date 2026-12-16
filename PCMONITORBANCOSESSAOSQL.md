@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela      Coluna  Tipo/Tamanho               Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMONITORBANCOSESSAOSQL   CODSESSAO  NUMBER(10,0)    Identificador do monitaramento CHAVE ESTRANGEIRA (FK)       PCMONITORBANCOSESSAO
-PCMONITORBANCOSESSAOSQL      SQL_ID VARCHAR2(100) Código de identificação da sessão            OPERACIONAL                        —
-PCMONITORBANCOSESSAOSQL        HASH VARCHAR2(100)                       Hash do SQL            OPERACIONAL                        —
-PCMONITORBANCOSESSAOSQL         SQL          CLOB           SQL capturada da sessão            OPERACIONAL                        —
-PCMONITORBANCOSESSAOSQL CAPTURETIME          DATE    Data e hora da gravação do SQL            OPERACIONAL                        —
-PCMONITORBANCOSESSAOSQL LOCK_NUMBER  NUMBER(10,0)        Número da sessão bloqueada            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODSESSAO | NUMBER(10,0) | Identificador do monitaramento | CHAVE ESTRANGEIRA (FK) | [PCMONITORBANCOSESSAO](PCMONITORBANCOSESSAO.md) |
+| SQL_ID | VARCHAR2(100) | Código de identificação da sessão | OPERACIONAL | — |
+| HASH | VARCHAR2(100) | Hash do SQL | OPERACIONAL | — |
+| SQL | CLOB | SQL capturada da sessão | OPERACIONAL | — |
+| CAPTURETIME | DATE | Data e hora da gravação do SQL | OPERACIONAL | — |
+| LOCK_NUMBER | NUMBER(10,0) | Número da sessão bloqueada | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

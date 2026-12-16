@@ -2,18 +2,19 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela       Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGBLOCORECIBO     CODBLOCO  NUMBER(7,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO   CODFUNCANT  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO      CODFUNC  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO  DTALTERACAO         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO   CODFUNCALT  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO NUMRECIBOANT  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO    NUMRECIBO  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO       DUPLIC NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO        PREST  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO       CODCLI  NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGBLOCORECIBO    CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODBLOCO | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCANT | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTALTERACAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCALT | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMRECIBOANT | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMRECIBO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DUPLIC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PREST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

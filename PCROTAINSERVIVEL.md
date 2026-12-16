@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela            Coluna Tipo/Tamanho                                                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCROTAINSERVIVEL CODROTAINSERVIVEL  NUMBER(6,0)                       Código de identificação de rota de inservível    CHAVE PRIMÁRIA (PK)                        —
-PCROTAINSERVIVEL         DESCRICAO VARCHAR2(60) Descrição da rota, utilizada para gerenciar as carcaças de baterias            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODROTAINSERVIVEL | NUMBER(6,0) | Código de identificação de rota de inservível | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(60) | Descrição da rota, utilizada para gerenciar as carcaças de baterias | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

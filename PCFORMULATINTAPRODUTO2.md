@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                Tabela         Coluna Tipo/Tamanho                                                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFORMULATINTAPRODUTO2     CODMAQUINA  NUMBER(4,0)                                                    CODIGO DA MAQUINA DE TINTA    CHAVE PRIMÁRIA (PK)                        —
-PCFORMULATINTAPRODUTO2 CHAVEPRINCIPAL VARCHAR2(40)                                                     CHAVE DA FORMULA DE TINTA    CHAVE PRIMÁRIA (PK)                        —
-PCFORMULATINTAPRODUTO2       TIPOLATA  VARCHAR2(2) TIPO DA LATA QUE PERTENCE ESTE CODIGO PRODUTO WINTHOR (QUARTO, GALAO OU LATA)    CHAVE PRIMÁRIA (PK)                        —
-PCFORMULATINTAPRODUTO2 CODPRODWINTHOR  NUMBER(6,0)                                 CODIGO DO PRODUTO WINTHOR VINCULADO A FORMULA            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODMAQUINA | NUMBER(4,0) | CODIGO DA MAQUINA DE TINTA | CHAVE PRIMÁRIA (PK) | — |
+| CHAVEPRINCIPAL | VARCHAR2(40) | CHAVE DA FORMULA DE TINTA | CHAVE PRIMÁRIA (PK) | — |
+| TIPOLATA | VARCHAR2(2) | TIPO DA LATA QUE PERTENCE ESTE CODIGO PRODUTO WINTHOR (QUARTO, GALAO OU LATA) | CHAVE PRIMÁRIA (PK) | — |
+| CODPRODWINTHOR | NUMBER(6,0) | CODIGO DO PRODUTO WINTHOR VINCULADO A FORMULA | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

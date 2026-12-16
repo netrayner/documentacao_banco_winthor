@@ -2,18 +2,19 @@
 
 ### Estrutura de Colunas e Restrições
 
-              Tabela            Coluna  Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCECOMMERCEB2BPCPEDC         NUMPEDWEB  VARCHAR2(20)                Numero Pedido Web    CHAVE PRIMÁRIA (PK)                        —
-PCECOMMERCEB2BPCPEDC              DATA          DATE                   Data do Pedido            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC     TIPOPAGAMENTO  VARCHAR2(20)                Tipo de Pagamento            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC           VLTOTAL  NUMBER(18,6)                      Valor Total            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC        VLDESCONTO  NUMBER(18,6)                Valor do Desconto            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC             DADOS          CLOB              Dados XML do Pedido            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC               LOG VARCHAR2(500) Log da Integração Winthor (PROC)            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC        PROCESSADO   VARCHAR2(3) Estado da Integração do Registro            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC         CODFILIAL   VARCHAR2(2)                 Código da Filial            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC CPFCNPJCONSUMIDOR  VARCHAR2(50)           CPF ou CNPJ do Cliente            OPERACIONAL                        —
-PCECOMMERCEB2BPCPEDC       INTEGRADORA   NUMBER(6,0)            Código da Integradora            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMPEDWEB | VARCHAR2(20) | Numero Pedido Web | CHAVE PRIMÁRIA (PK) | — |
+| DATA | DATE | Data do Pedido | OPERACIONAL | — |
+| TIPOPAGAMENTO | VARCHAR2(20) | Tipo de Pagamento | OPERACIONAL | — |
+| VLTOTAL | NUMBER(18,6) | Valor Total | OPERACIONAL | — |
+| VLDESCONTO | NUMBER(18,6) | Valor do Desconto | OPERACIONAL | — |
+| DADOS | CLOB | Dados XML do Pedido | OPERACIONAL | — |
+| LOG | VARCHAR2(500) | Log da Integração Winthor (PROC) | OPERACIONAL | — |
+| PROCESSADO | VARCHAR2(3) | Estado da Integração do Registro | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da Filial | OPERACIONAL | — |
+| CPFCNPJCONSUMIDOR | VARCHAR2(50) | CPF ou CNPJ do Cliente | OPERACIONAL | — |
+| INTEGRADORA | NUMBER(6,0) | Código da Integradora | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

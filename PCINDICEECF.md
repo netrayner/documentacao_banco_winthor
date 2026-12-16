@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-     Tabela   Coluna Tipo/Tamanho       Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINDICEECF NUMCAIXA  NUMBER(4,0) Indica o número do caixa.    CHAVE PRIMÁRIA (PK)                        —
-PCINDICEECF   INDICE  VARCHAR2(4)          Indica o índice.    CHAVE PRIMÁRIA (PK)                        —
-PCINDICEECF   CODECF  VARCHAR2(4)      Indica o código ECF.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMCAIXA | NUMBER(4,0) | Indica o número do caixa. | CHAVE PRIMÁRIA (PK) | — |
+| INDICE | VARCHAR2(4) | Indica o índice. | CHAVE PRIMÁRIA (PK) | — |
+| CODECF | VARCHAR2(4) | Indica o código ECF. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

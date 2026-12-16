@@ -1,0 +1,11 @@
+{
+  "winthor_version": "Não registrada (registrar na próxima extração do Oracle)",
+  "extracted_at": "2026-10-07",
+  "extraction_routine": "Não registrada (Oracle ALL_TAB_COLUMNS / ALL_CONSTRAINTS)",
+  "last_build_at": "2026-12-16",
+  "tables_count": 2505,
+  "columns_count": 52188,
+  "llms_full_lines": 77289,
+  "llms_full_bytes": 4848706,
+  "notes": "Schema convertido para tabelas Markdown reais; marcadores NaN removidos em 2026-12-06; llms-full.txt definido como arquivo consolidado canônico."
+}

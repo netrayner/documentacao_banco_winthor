@@ -2,19 +2,20 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela          Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMONITORDEVAVUROT111   NUMTRANSVENDA NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111         NUMNOTA NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111     NUMTRANSENT NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111     CODFILIALNF  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111       CODFILIAL  VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111     VLDEVOLUCAO       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111 VLDEVCMVAVULSAI       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111            VLST       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111           VLIPI       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111          VLFECP       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111       VLREPASSE       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCMONITORDEVAVUROT111           DTENT         DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLDEVOLUCAO | NUMBER | Sem descrição | OPERACIONAL | — |
+| VLDEVCMVAVULSAI | NUMBER | Sem descrição | OPERACIONAL | — |
+| VLST | NUMBER | Sem descrição | OPERACIONAL | — |
+| VLIPI | NUMBER | Sem descrição | OPERACIONAL | — |
+| VLFECP | NUMBER | Sem descrição | OPERACIONAL | — |
+| VLREPASSE | NUMBER | Sem descrição | OPERACIONAL | — |
+| DTENT | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,8 +2,9 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela Coluna Tipo/Tamanho                      Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCETQFORNECAISATIVO     AI VARCHAR2(40) Identificador de aplicação gs1 128 ativo            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| AI | VARCHAR2(40) | Identificador de aplicação gs1 128 ativo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

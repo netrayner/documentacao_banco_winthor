@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela               Coluna Tipo/Tamanho                                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCVENDEDORMARKETPLACE                   ID NUMBER(22,0)               Identificador gerado automaticamente    CHAVE PRIMÁRIA (PK)                        —
-PCVENDEDORMARKETPLACE    IDFILIALECOMMERCE NUMBER(22,0) Id da filial e-commerce (tabela pcfilialecommerce) CHAVE ESTRANGEIRA (FK)          PCFILIALECOMMERCE
-PCVENDEDORMARKETPLACE IDCIASHOPMARKETPLACE NUMBER(22,0)     ID do marketplace(tabela PCCIASHOPMARKETPLACE) CHAVE ESTRANGEIRA (FK)       PCCIASHOPMARKETPLACE
-PCVENDEDORMARKETPLACE              CODUSUR  NUMBER(5,0)      Código do vendedor  Winthor (tabela PCUSUARI) CHAVE ESTRANGEIRA (FK)                   PCUSUARI
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ID | NUMBER(22,0) | Identificador gerado automaticamente | CHAVE PRIMÁRIA (PK) | — |
+| IDFILIALECOMMERCE | NUMBER(22,0) | Id da filial e-commerce (tabela pcfilialecommerce) | CHAVE ESTRANGEIRA (FK) | [PCFILIALECOMMERCE](PCFILIALECOMMERCE.md) |
+| IDCIASHOPMARKETPLACE | NUMBER(22,0) | ID do marketplace(tabela PCCIASHOPMARKETPLACE) | CHAVE ESTRANGEIRA (FK) | [PCCIASHOPMARKETPLACE](PCCIASHOPMARKETPLACE.md) |
+| CODUSUR | NUMBER(5,0) | Código do vendedor  Winthor (tabela PCUSUARI) | CHAVE ESTRANGEIRA (FK) | [PCUSUARI](PCUSUARI.md) |
 
 ---
 *Documentação gerada automaticamente.*

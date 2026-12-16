@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela        Coluna Tipo/Tamanho  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCKRAFT_RANGE CODSUBFAMILIA NUMBER(10,0)   Código da família.            OPERACIONAL                        —
-PCKRAFT_RANGE   CODIGORANGE  NUMBER(2,0) Código do intervalo.            OPERACIONAL                        —
-PCKRAFT_RANGE  PRECOINICIAL NUMBER(18,6)       Preço inicial.            OPERACIONAL                        —
-PCKRAFT_RANGE    PRECOFINAL NUMBER(18,6)         Preço final.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODSUBFAMILIA | NUMBER(10,0) | Código da família. | OPERACIONAL | — |
+| CODIGORANGE | NUMBER(2,0) | Código do intervalo. | OPERACIONAL | — |
+| PRECOINICIAL | NUMBER(18,6) | Preço inicial. | OPERACIONAL | — |
+| PRECOFINAL | NUMBER(18,6) | Preço final. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

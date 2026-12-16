@@ -2,244 +2,245 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela                  Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPREST251013                  CODCLI   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                   PREST   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  DUPLIC  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                   VALOR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  DTVENC          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  CODCOB   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                   VPAGO  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  TXPERM  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                   DTPAG          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               DTEMISSAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                OPERACAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  DTDESC          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 PERDESC   NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               CODFILIAL   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  STATUS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 CODUSUR   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               VALORDESC  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              DTULTALTER          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  BOLETO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                NUMBANCO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              NUMAGENCIA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               NUMCHEQUE   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                DTLANCCH          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 DTBAIXA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CODBAIXA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  NUMCAR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  DTDESD          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 DTFECHA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             NOSSONUMBCO  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                     OBS VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  ALINEA   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                NUMTRANS   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 VLDEVOL  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 DTDEVOL          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           DTLANCPRORROG          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              DTVENCORIG          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           CODSUPERVISOR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CODBANCO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODCOBBANCO   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 DTCXMOT          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                    TIPO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                LINHADIG  VARCHAR2(65)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CODBARRA  VARCHAR2(44)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                DTBORDER          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           NUMTRANSVENDA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            CODFUNCCXMOT   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            CODFUNCFECHA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               VALORORIG  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              CODCOBORIG   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 CODEPTO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                    OBS2 VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          NUMTRANSVENDOR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             TXVENDORCLI  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                DTVENDOR          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             TXVENDORBCO  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           DTFECHAVENDOR          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  PERCOM   NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             VALORLIQCOM  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              VLTXBOLETO  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             TIPOPRORROG   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 DTSAIDA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODFILIALNF   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            NOSSONUMBCO2  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            CODMOTORISTA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODFUNCVALE   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODHISTVALE   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             TIPOESTORNO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               DTESTORNO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        CODBANCOCUSTODIA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              DTCUSTODIA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             NUMCUSTODIA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           DTPAGCOMISSAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                   DVCOB   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         CODFUNCULTALTER   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           DTREGCARTEIRA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       NUMTRANSENTDEVCLI  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  NUMPED  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              DTINCLUSAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              CODFUNCINC   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODFUNCDESD   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            DTULTESTORNO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CODFUNCESTORNO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            CODFUNCDESD1   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CONTRATOVENDOR  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             DTREMVENDOR          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODFUNCVEND   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        NUMCONTACORRENTE  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                HORADESD   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              MINUTODESD   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               HORAFECHA   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             MINUTOFECHA   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CGCCPFCH  VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CODUSUR2   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             NUMCHECKOUT   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         CODFUNCCHECKOUT   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          COMPENSACAOBCO   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         NUMLOTECUSTODIA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               DVAGENCIA   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 DVCONTA   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                DVCHEQUE   NUMBER(1,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CODUSUR3   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 ROTDESD   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 PERCOM2   NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 PERCOM3   NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CODBANCOVENDOR   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            TIPOPORTADOR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODPORTADOR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           CODOCORRBAIXA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 DIGITAO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              NUMBORDERO  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               DTBORDERO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CODFUNCBORDERO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               OBSFINANC VARCHAR2(200)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              VLTXVENDOR  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 VLTXIOF  NUMBER(14,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         NUMDIASCARENCIA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013    NUMDIASPRAZOPROTESTO   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              CODBANCOCM   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               PERCOMSUP   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          VALORLIQCOMSUP  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        VLCONTRATOVENDOR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        VLCUSTODOCVENDOR  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                DTCANCEL          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CARTORIO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CODBLOCO   NUMBER(7,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODCOBRADOR   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               NUMRECIBO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013      CODESTABELECIMENTO   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          NUMCAIXAFISCAL   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           NUMNEGOCIACAO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           VALORDESCORIG  NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  NSUTEF  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              DTVENCVALE          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013    GERACAORAZAOAUXILIAR   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                  NUMECF  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013     DTEXPORTACAOSERVINT          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        EXPORTADOSERVINT   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013      IMPORTADOSERVPRINC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013   DTIMPORTACAOSERVPRINC          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                AGRUPADO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            CODADMCARTAO   VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                PRESTTEF   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         PARCELAMENTOTEF   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       CODUSURPGCOMISSAO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           DTEMISSAOORIG          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            ORIGEMBOLETO   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         TIPOOPERACAOTEF   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CODBANDEIRATEF   VARCHAR2(5)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013     BLOQDESDEMITENTEDIF   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       CODAUTORIZACAOTEF  NUMBER(20,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               NUMCARTAO  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        NUMLOTECARTAOTEF  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         BAIXACONCILIADA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           CODFUNCCONCIL   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                DTCONCIL          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            DTCONCILVENC          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       CODFUNCCONCILVENC   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            SOMATXBOLETO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          PERMITEESTORNO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            VALORESTORNO  NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       CODEMITENTEPEDIDO   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        DTDESCONTOTITBCO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013     DATAHORAMINUTOBAIXA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       DTPAGCOMISSAOPROF          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               DTCRIACAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CHEQUETERCEIRO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             HORAESTORNO   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           MINUTOESTORNO   NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        DTINCLUSAOMANUAL          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             DTBAIXACRED          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           QTPARCELASPOS   NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               CODCOBPOS   VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013   DTLIBERACAOFECHAMENTO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               CODBARRA2  VARCHAR2(44)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             CODBANCOCM2   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               LINHADIG2  VARCHAR2(65)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          DTVENCANTERIOR          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       CODAGENTECOBRANCA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             DTDEFAGENTE          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         DTPROCESSAMENTO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              NUMREMESSA   NUMBER(7,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             NOMEARQUIVO  VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CODBCOCUSTODIA   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             OBSCUSTODIA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            DTDESCONTADO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         DTABERTURACONTA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              CODUSURANT   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          CODFUNCPRORROG   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            HOBPERCOMSUP   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            HOBPERCOMMOT   NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CODUSUR4   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                 PERCOM4   NUMBER(8,5)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          DTPAGCOMISSAO2          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          DTPAGCOMISSAO3          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          DTPAGCOMISSAO4          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           CODBANCOBAIXA   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          NUMCARANTERIOR   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         CODPROFISSIONAL   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           NUMSEQRETORNO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              ARQRETORNO  VARCHAR2(25)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                IDTITULO   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                   IDCOB   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           DTENVIOSERASA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013      DTLIBERACAOENTREGA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013 CODFUNCLIBERACAOENTREGA   NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                DADOSECF   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              ROTINALANC   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                PROTESTO   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           DTCXMOTHHMMSS          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        VLRDESPBANCARIAS  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        VLRDESPCARTORAIS  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013       VLRIMPRENDAORGPUB  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013     VLRCONTSOCIALORGPUB  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            VLRPISORGPUB  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         VLRCOFINSORGPUB  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        VLRICMSRETORGPUB  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013 VLROUTRASDEDUCOESORGPUB  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013     VLTXIOFCOMPLEMENTAR  NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013    VLRTOTDESPESASEJUROS  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                CNPJCISP   VARCHAR2(8)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        DTRETIRADASERASA          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         NUMTRANSVENDAST  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             NUMTRANSENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         VLROUTROSACRESC  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          RESPONSAVELPAG   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013             NUMASSOCDNI  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013         DTASSOCIADNICLI          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013           CODFUNCDNICLI  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               EQUIPLANC  VARCHAR2(64)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013        ROTINALANCULTALT  VARCHAR2(48)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013                FUNCLANC  VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013               STATUSSCI   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013              ENVIADOQIS   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013            CODSTATUSCOB   NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          TXPERMPREVISTO  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCPREST251013   DTRECEBIMENTOPREVISTO          DATE                 Sem descrição            OPERACIONAL                        —
-PCPREST251013          TXPERMPREVREAL  NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PREST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DUPLIC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VPAGO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| TXPERM | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTPAG | DATE | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| OPERACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTDESC | DATE | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VALORDESC | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTLANCCH | DATE | Sem descrição | OPERACIONAL | — |
+| DTBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| CODBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDESD | DATE | Sem descrição | OPERACIONAL | — |
+| DTFECHA | DATE | Sem descrição | OPERACIONAL | — |
+| NOSSONUMBCO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ALINEA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLDEVOL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTDEVOL | DATE | Sem descrição | OPERACIONAL | — |
+| DTLANCPRORROG | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCORIG | DATE | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBBANCO | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DTCXMOT | DATE | Sem descrição | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LINHADIG | VARCHAR2(65) | Sem descrição | OPERACIONAL | — |
+| CODBARRA | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| DTBORDER | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCXMOT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCFECHA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VALORORIG | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODCOBORIG | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| TXVENDORCLI | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| DTVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| TXVENDORBCO | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| DTFECHAVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| VALORLIQCOM | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLTXBOLETO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| TIPOPRORROG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NOSSONUMBCO2 | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCVALE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODHISTVALE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOESTORNO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTESTORNO | DATE | Sem descrição | OPERACIONAL | — |
+| CODBANCOCUSTODIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTCUSTODIA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMCUSTODIA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| DVCOB | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTREGCARTEIRA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTDEVCLI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTINCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCINC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCDESD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTESTORNO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCESTORNO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCDESD1 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CONTRATOVENDOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTREMVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCVEND | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCONTACORRENTE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| HORADESD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTODESD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| HORAFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CGCCPFCH | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| COMPENSACAOBCO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMLOTECUSTODIA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DVAGENCIA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DVCONTA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DVCHEQUE | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ROTDESD | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM2 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| PERCOM3 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| CODBANCOVENDOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPORTADOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPORTADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODOCORRBAIXA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DIGITAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMBORDERO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTBORDERO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCBORDERO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| OBSFINANC | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| VLTXVENDOR | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| VLTXIOF | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| NUMDIASCARENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIASPRAZOPROTESTO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODBANCOCM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VALORLIQCOMSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCONTRATOVENDOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTODOCVENDOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| CARTORIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBLOCO | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBRADOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMRECIBO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODESTABELECIMENTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| NUMCAIXAFISCAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VALORDESCORIG | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| DTVENCVALE | DATE | Sem descrição | OPERACIONAL | — |
+| GERACAORAZAOAUXILIAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| AGRUPADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODADMCARTAO | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| PRESTTEF | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| PARCELAMENTOTEF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSURPGCOMISSAO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAOORIG | DATE | Sem descrição | OPERACIONAL | — |
+| ORIGEMBOLETO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPOOPERACAOTEF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODBANDEIRATEF | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| BLOQDESDEMITENTEDIF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARTAO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| NUMLOTECARTAOTEF | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIXACONCILIADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONCIL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCONCIL | DATE | Sem descrição | OPERACIONAL | — |
+| DTCONCILVENC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONCILVENC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| SOMATXBOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERMITEESTORNO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALORESTORNO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CODEMITENTEPEDIDO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDESCONTOTITBCO | DATE | Sem descrição | OPERACIONAL | — |
+| DATAHORAMINUTOBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAOPROF | DATE | Sem descrição | OPERACIONAL | — |
+| DTCRIACAO | DATE | Sem descrição | OPERACIONAL | — |
+| CHEQUETERCEIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| HORAESTORNO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOESTORNO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| DTINCLUSAOMANUAL | DATE | Sem descrição | OPERACIONAL | — |
+| DTBAIXACRED | DATE | Sem descrição | OPERACIONAL | — |
+| QTPARCELASPOS | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBPOS | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DTLIBERACAOFECHAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| CODBARRA2 | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| CODBANCOCM2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| LINHADIG2 | VARCHAR2(65) | Sem descrição | OPERACIONAL | — |
+| DTVENCANTERIOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODAGENTECOBRANCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDEFAGENTE | DATE | Sem descrição | OPERACIONAL | — |
+| DTPROCESSAMENTO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMREMESSA | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| NOMEARQUIVO | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| CODBCOCUSTODIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBSCUSTODIA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DTDESCONTADO | DATE | Sem descrição | OPERACIONAL | — |
+| DTABERTURACONTA | DATE | Sem descrição | OPERACIONAL | — |
+| CODUSURANT | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCPRORROG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| HOBPERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| HOBPERCOMMOT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODUSUR4 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM4 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO2 | DATE | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO3 | DATE | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO4 | DATE | Sem descrição | OPERACIONAL | — |
+| CODBANCOBAIXA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARANTERIOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMSEQRETORNO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ARQRETORNO | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
+| IDTITULO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| IDCOB | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTENVIOSERASA | DATE | Sem descrição | OPERACIONAL | — |
+| DTLIBERACAOENTREGA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCLIBERACAOENTREGA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DADOSECF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PROTESTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCXMOTHHMMSS | DATE | Sem descrição | OPERACIONAL | — |
+| VLRDESPBANCARIAS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRDESPCARTORAIS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRIMPRENDAORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRCONTSOCIALORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRPISORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRCOFINSORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLRICMSRETORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLROUTRASDEDUCOESORGPUB | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLTXIOFCOMPLEMENTAR | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| VLRTOTDESPESASEJUROS | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| CNPJCISP | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| DTRETIRADASERASA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDAST | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLROUTROSACRESC | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| RESPONSAVELPAG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMASSOCDNI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTASSOCIADNICLI | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCDNICLI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| EQUIPLANC | VARCHAR2(64) | Sem descrição | OPERACIONAL | — |
+| ROTINALANCULTALT | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
+| FUNCLANC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| STATUSSCI | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ENVIADOQIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODSTATUSCOB | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TXPERMPREVISTO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTRECEBIMENTOPREVISTO | DATE | Sem descrição | OPERACIONAL | — |
+| TXPERMPREVREAL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela       Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCRELATORIOCARGARUA       NUMCAR  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCRELATORIOCARGARUA      VOLUMES       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCRELATORIOCARGARUA    EMBARCADO       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCRELATORIOCARGARUA NAOEMBARCADO       NUMBER                 Sem descrição            OPERACIONAL                        —
-PCRELATORIOCARGARUA    NUMPALETE       NUMBER                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VOLUMES | NUMBER | Sem descrição | OPERACIONAL | — |
+| EMBARCADO | NUMBER | Sem descrição | OPERACIONAL | — |
+| NAOEMBARCADO | NUMBER | Sem descrição | OPERACIONAL | — |
+| NUMPALETE | NUMBER | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

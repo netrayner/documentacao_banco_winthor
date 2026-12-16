@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela       Coluna Tipo/Tamanho                              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCEXCTABESCRSPED    SEQUENCIA NUMBER(10,0)               Vínculo com a tabela PCTABESCRSPED CHAVE ESTRANGEIRA (FK)              PCTABESCRSPED
-PCEXCTABESCRSPED          NCM VARCHAR2(20)             NCM - Nomenclatura Comum do Mercosul            OPERACIONAL                        —
-PCEXCTABESCRSPED    CODEXTIPI  VARCHAR2(3)                                   Código EX TIPI            OPERACIONAL                        —
-PCEXCTABESCRSPED        VALOR VARCHAR2(20) Valor para ser usado em outros tipos de exceções            OPERACIONAL                        —
-PCEXCTABESCRSPED TIPOEXCESSAO  VARCHAR2(5)       Tipo de excessão 1 Excessão por NCM e TIPI            OPERACIONAL                        —
-PCEXCTABESCRSPED   PRIORIDADE NUMBER(10,0)            Prioridade de verificação da excessão            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| SEQUENCIA | NUMBER(10,0) | Vínculo com a tabela PCTABESCRSPED | CHAVE ESTRANGEIRA (FK) | [PCTABESCRSPED](PCTABESCRSPED.md) |
+| NCM | VARCHAR2(20) | NCM - Nomenclatura Comum do Mercosul | OPERACIONAL | — |
+| CODEXTIPI | VARCHAR2(3) | Código EX TIPI | OPERACIONAL | — |
+| VALOR | VARCHAR2(20) | Valor para ser usado em outros tipos de exceções | OPERACIONAL | — |
+| TIPOEXCESSAO | VARCHAR2(5) | Tipo de excessão 1 Excessão por NCM e TIPI | OPERACIONAL | — |
+| PRIORIDADE | NUMBER(10,0) | Prioridade de verificação da excessão | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

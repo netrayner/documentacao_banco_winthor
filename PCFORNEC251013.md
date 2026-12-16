@@ -2,265 +2,266 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela                       Coluna   Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCFORNEC251013                    CODFORNEC    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   FORNECEDOR   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       REPRES   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      CONTATO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                        ENDER   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       CIDADE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       ESTADO    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                          CEP    VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TELREP   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TELFAB   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     TELEXREP   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     TELEXFAB   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                           IE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                          CGC   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       FAXREP   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       FAXFAB   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       BAIRRO   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 PRAZOENTREGA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     BLOQUEIO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   DTBLOQUEIO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                          OBS   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      REVENDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       CODCLI    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 CODCOMPRADOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  REP_CONTATO   VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 REP_ENDERECO   VARCHAR2(23)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   REP_BAIRRO   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   REP_CIDADE   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       REP_UF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      REP_CEP    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     EXCLUIDO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      LEDTIME    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    COBERTURA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     REGIONAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                CENTRALIZACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   DTCADASTRO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   DTEXCLUSAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                         OBS2   VARCHAR2(35)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     PRAZOMIN    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 DESCPAGTODUP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     ENDERCOB   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    BAIRROCOB   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      MUNICOB   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       ESTCOB    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       CEPCOB    VARCHAR2(9)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TELCOB   VARCHAR2(13)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  ESTRATEGICO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   OBSERVACAO VARCHAR2(2000)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     CODDEPTO    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               CODFORNECPRINC    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   CONTATOCOM   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  TELEFONECOM   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   CONTATOADM   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  TELEFONEADM   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               DIASEMANAATEND    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             PERIOCIDADEATEND    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  DTPROXATEND           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  CLASSEVENDA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     CLASSEMC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                CLASSEESTOQUE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 CLASSECOMPRA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                        EMAIL  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       PRAZO1    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       PRAZO2    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       PRAZO3    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       PRAZO4    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       PRAZO5    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       PRAZO6    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  PERCDESPFIN   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  PERCDESCFIN   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  NUMBANCODOC    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                NUMAGENCIADOC    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              NUMCCORRENTEDOC   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     FANTASIA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   NUMDEPIRRF    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             VALORDEDUCAOIRRF   NUMBER(14,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                           RG   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   CODDISTRIB    VARCHAR2(4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    VLFRETEKG   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013        PERCOUTROSCUSTOSFRETE    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      DISTRIB    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              INSCESTRANGEIRA   NUMBER(15,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               INDUSTRIALOCAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                GRUPOCAMPANHA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               PERCMAXBONIFIC    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   PERCPISRED    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      SUFRAMA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             CODPRODUTORRURAL   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                         DVAG    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                         DVCC    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          TIPOEMBALAGEMPEDIDO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              SUPERVISORVERBA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 CONTATOVERBA   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              CPFCONTATOVERBA   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               RGCONTATOVERBA   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            REP_DTANIVERSARIO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  ADM_CONTATO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            ADM_DTANIVERSARIO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 ADM_ENDERECO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   ADM_BAIRRO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   ADM_CIDADE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       ADM_UF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      ADM_CEP    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  COM_CONTATO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            COM_DTANIVERSARIO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 COM_ENDERECO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   COM_BAIRRO   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   COM_CIDADE   VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       COM_UF    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      COM_CEP    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            TRANSPORTEPROPRIO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    VLPEDAGIO   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      PERGRIS    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            ICMSSOBRETXMINIMA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      GATILHO   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                TIPOCALCFRETE    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                        TAXA0    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                        TAXA7    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TAXA14    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TAXA21    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TAXA28    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TAXA35    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       TAXA42    NUMBER(8,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              DTULTCONTATOCOB           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013         CODFUNCULTCONTATOCOB    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             DTPROXCONTATOCOB           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 CODMUNICIPIO   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    COM_EMAIL  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    REP_EMAIL  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    SUP_EMAIL  VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   DTVALIDADE           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   TIPOFORNEC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013           UTILIZADESCCALCIPI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          UTILIZAFRETECALCIPI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               VLMINPEDCOMPRA   NUMBER(10,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  SUP_CELULAR   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  COM_CELULAR   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013    DEDUZIRSUFRAMACALCCREDICM    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013    DEDUZIRSUFRAMACALCCREDPIS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013    UTILIZAOUTRASDESPCALCICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013     CALCSUFRAMASOBREPLIQUIDO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013      DEDUZIRSUFRAMABCSTALIQ1    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               CALCIPICOMDESC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            CALCIPICOMFRETENF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013       SOMAFRETEFOBNOSTFORANF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  LOCALIZACAO   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013       CALCULAPISCOFINSCOMIPI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013         ACEITAENTREGAANCECIP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    CODCIDADE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013         UTILIZAFRETECALCICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              TIPOFRETECIFFOB    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                DESTACASELONF    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               UTILIZAPERCBON    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   PERCBONDIN   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  PERCBONMERC   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 PERCCOMISSAO   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013     UTILIZAOUTRASDESPCALCIPI    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             VLLIMITEFRETEMIN   NUMBER(18,6)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  PERCFLUVIAL    NUMBER(6,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            CODCONTALANCFRETE    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                PERCBONOUTRAS   NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            UTILIZADESCCALCST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          UTILIZADESCCALCICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            CONSIPICALCBASEST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013       CONSIPICALCBASECREPRES    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       CLASSE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             EREABASTECIMENTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  EREDESPACHO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   CODPARCELA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      REP_OBS VARCHAR2(2000)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013           CALCIPICOMFRETEFOB    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013           DTIMPORTINTEGRACAO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   DTULTALTER           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013         USAPERCALTERCUSTOENT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                   TIPOPESSOA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     PERCIRRF    NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 CODCONTAIRRF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      PERCISS    NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  CODCONTAISS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 CODCONTACSRF   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 CODCONTAINSS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              EXIGEREDESPACHO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                PERFRETEVALOR   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013      CONSOLIDARDIFPRECOVERBA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          PERCIMPPRODUTORURAL   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  INSCMUNICIP   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013       USAPERCICMSNAALIQEXTST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013  CONSFRETEFOBCALCICMSANTECIP    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                         IEST   VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              CODFORNECSTGUIA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             USANUMNEGOCIACAO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     ISENTOST    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            CODUSUARIOWINTHOR    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             DTULTALTERSRVPRC           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            CALCSTGUIAALIQEXT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               CODFORNECFRETE    NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013           CALCULARIPIPESOLIQ    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              SIMPLESNACIONAL    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               COMPLEMENTOEND   VARCHAR2(80)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    NUMEROEND    VARCHAR2(6)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             CODPARCELASTGUIA    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                          CAE   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             GERACREDDIFPRECO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013    UTILIZAOUTDESPCALCSUFRAMA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            CONSSTNFPISCOFINS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                      CODPAIS    NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          CLASSIFICTIPOFORNEC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               TRANSPAUTONOMO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 REP_NEXTELID   VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             PERCPISNFSERVICO    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          PERCCOFINSNFSERVICO    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  CODCONTAPIS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               CODCONTACOFINS   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             FORNECIMPORTACAO    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                PESOMINTRANSP   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                TAXAEMISSAOCT   NUMBER(12,4)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                         INSS   NUMBER(12,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       CGCAUX   VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013      CODCONTACONTABADIANTFOR   NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013         CALCDESPFINPRAZOPGTO    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013 USAOUTRASDESPSEGUROPISCOFINS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013              NUMALVARAANVISA   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013           DTVENCALVARAANVISA           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                NUMALVARAFUNC   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             DTVENCALVARAFUNC           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               NUMALVARAPSICO   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            DTVENCALVARAPSICO           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                          CRF   VARCHAR2(30)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    DTVENCCRF           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       PERPIS    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    PERCOFINS    NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013    CODSITTRIBPISCOFINSCONHEC    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013   USACREDPISCOFINSENTBONIFIC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             CONTRIBUINTEICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                RECALCTRIBENT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013         CONSMAIORICMSVLPAUTA    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          BLOQUEIOSEFAZFORNEC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013        DTBLOQUEIOSEFAZFORNEC           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     PERCINSS    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     PERCCSRF    NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013      DEDFRETECIFCREDPRESICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                     EMITENFE    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013             ATUALIZASTULTENT    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                    CODCONTAB   VARCHAR2(12)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013       NUMCASASDECREDUCAOICMS    NUMBER(2,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013           UTILIZAIPICALCICMS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               AVALIACAOVENDA    VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                 DTPROXCOMPRA           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                  DTULTCOMPRA           DATE                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          PERIODICIDADECOMPRA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013           DIASAVALIACAOVENDA    NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013                       CODGLN   NUMBER(13,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013   CODSITTRIBPISCOFINSSERVICO    NUMBER(3,0)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          IDINTEGRACAOMYFROTA            RAW                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013          CONSSTGUIAPISCOFINS    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013               CONCEDCREDPRES    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013         USAFRETEFOBPORFORNEC    VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCFORNEC251013            VLMINPEDREPOSICAO   NUMBER(15,2)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| FORNECEDOR | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| REPRES | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CONTATO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ENDER | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CIDADE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| ESTADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEP | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| TELREP | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| TELFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| TELEXREP | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| TELEXFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| IE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CGC | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| FAXREP | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| FAXFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| BAIRRO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| PRAZOENTREGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTBLOQUEIO | DATE | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| REVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| REP_CONTATO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| REP_ENDERECO | VARCHAR2(23) | Sem descrição | OPERACIONAL | — |
+| REP_BAIRRO | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| REP_CIDADE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| REP_UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| REP_CEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| EXCLUIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LEDTIME | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| COBERTURA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| REGIONAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CENTRALIZACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCADASTRO | DATE | Sem descrição | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(35) | Sem descrição | OPERACIONAL | — |
+| PRAZOMIN | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DESCPAGTODUP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENDERCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| BAIRROCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MUNICOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ESTCOB | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CEPCOB | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
+| TELCOB | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| ESTRATEGICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| CODDEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNECPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CONTATOCOM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| TELEFONECOM | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CONTATOADM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| TELEFONEADM | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| DIASEMANAATEND | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| PERIOCIDADEATEND | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTPROXATEND | DATE | Sem descrição | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSECOMPRA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PRAZO1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZO6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| NUMBANCODOC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIADOC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCORRENTEDOC | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| FANTASIA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| NUMDEPIRRF | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VALORDEDUCAOIRRF | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| RG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VLFRETEKG | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| PERCOUTROSCUSTOSFRETE | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| DISTRIB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| INSCESTRANGEIRA | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
+| INDUSTRIALOCAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GRUPOCAMPANHA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCMAXBONIFIC | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERCPISRED | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| SUFRAMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPRODUTORRURAL | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| DVAG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DVCC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPOEMBALAGEMPEDIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SUPERVISORVERBA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CONTATOVERBA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CPFCONTATOVERBA | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| RGCONTATOVERBA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| REP_DTANIVERSARIO | DATE | Sem descrição | OPERACIONAL | — |
+| ADM_CONTATO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ADM_DTANIVERSARIO | DATE | Sem descrição | OPERACIONAL | — |
+| ADM_ENDERECO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ADM_BAIRRO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ADM_CIDADE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ADM_UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ADM_CEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| COM_CONTATO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| COM_DTANIVERSARIO | DATE | Sem descrição | OPERACIONAL | — |
+| COM_ENDERECO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| COM_BAIRRO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| COM_CIDADE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| COM_UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| COM_CEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| TRANSPORTEPROPRIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLPEDAGIO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PERGRIS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| ICMSSOBRETXMINIMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GATILHO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| TIPOCALCFRETE | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| TAXA0 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TAXA7 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TAXA14 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TAXA21 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TAXA28 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TAXA35 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| TAXA42 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DTULTCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTCONTATOCOB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTPROXCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| CODMUNICIPIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| COM_EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| REP_EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| SUP_EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| DTVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOFORNEC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZADESCCALCIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAFRETECALCIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLMINPEDCOMPRA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| SUP_CELULAR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| COM_CELULAR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| DEDUZIRSUFRAMACALCCREDICM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DEDUZIRSUFRAMACALCCREDPIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAOUTRASDESPCALCICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCSUFRAMASOBREPLIQUIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DEDUZIRSUFRAMABCSTALIQ1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCIPICOMDESC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCIPICOMFRETENF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SOMAFRETEFOBNOSTFORANF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CALCULAPISCOFINSCOMIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ACEITAENTREGAANCECIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZAFRETECALCICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOFRETECIFFOB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DESTACASELONF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAPERCBON | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBONDIN | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PERCBONMERC | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PERCCOMISSAO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| UTILIZAOUTRASDESPCALCIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLLIMITEFRETEMIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERCFLUVIAL | NUMBER(6,4) | Sem descrição | OPERACIONAL | — |
+| CODCONTALANCFRETE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| UTILIZADESCCALCST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZADESCCALCICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSIPICALCBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSIPICALCBASECREPRES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EREABASTECIMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EREDESPACHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPARCELA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| REP_OBS | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
+| CALCIPICOMFRETEFOB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTINTEGRACAO | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| USAPERCALTERCUSTOENT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOPESSOA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCIRRF | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| CODCONTAIRRF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PERCISS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| CODCONTAISS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTACSRF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTAINSS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| EXIGEREDESPACHO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERFRETEVALOR | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| CONSOLIDARDIFPRECOVERBA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCIMPPRODUTORURAL | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| INSCMUNICIP | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| USAPERCICMSNAALIQEXTST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSFRETEFOBCALCICMSANTECIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IEST | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODFORNECSTGUIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| USANUMNEGOCIACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTOST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODUSUARIOWINTHOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERSRVPRC | DATE | Sem descrição | OPERACIONAL | — |
+| CALCSTGUIAALIQEXT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFORNECFRETE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CALCULARIPIPESOLIQ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SIMPLESNACIONAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTOEND | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| NUMEROEND | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
+| CODPARCELASTGUIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CAE | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| GERACREDDIFPRECO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAOUTDESPCALCSUFRAMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSSTNFPISCOFINS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPAIS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CLASSIFICTIPOFORNEC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TRANSPAUTONOMO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| REP_NEXTELID | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| PERCPISNFSERVICO | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERCCOFINSNFSERVICO | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODCONTAPIS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTACOFINS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| FORNECIMPORTACAO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| PESOMINTRANSP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| TAXAEMISSAOCT | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| INSS | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| CGCAUX | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODCONTACONTABADIANTFOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CALCDESPFINPRAZOPGTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAOUTRASDESPSEGUROPISCOFINS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMALVARAANVISA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARAANVISA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMALVARAFUNC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARAFUNC | DATE | Sem descrição | OPERACIONAL | — |
+| NUMALVARAPSICO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCALVARAPSICO | DATE | Sem descrição | OPERACIONAL | — |
+| CRF | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| DTVENCCRF | DATE | Sem descrição | OPERACIONAL | — |
+| PERPIS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERCOFINS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODSITTRIBPISCOFINSCONHEC | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| USACREDPISCOFINSENTBONIFIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONTRIBUINTEICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| RECALCTRIBENT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSMAIORICMSVLPAUTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| BLOQUEIOSEFAZFORNEC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTBLOQUEIOSEFAZFORNEC | DATE | Sem descrição | OPERACIONAL | — |
+| PERCINSS | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERCCSRF | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| DEDFRETECIFCREDPRESICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMITENFE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATUALIZASTULTENT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCONTAB | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| NUMCASASDECREDUCAOICMS | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| UTILIZAIPICALCICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| AVALIACAOVENDA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTPROXCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
+| PERIODICIDADECOMPRA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DIASAVALIACAOVENDA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODGLN | NUMBER(13,0) | Sem descrição | OPERACIONAL | — |
+| CODSITTRIBPISCOFINSSERVICO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW | Sem descrição | OPERACIONAL | — |
+| CONSSTGUIAPISCOFINS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONCEDCREDPRES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAFRETEFOBPORFORNEC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLMINPEDREPOSICAO | NUMBER(15,2) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

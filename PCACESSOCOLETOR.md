@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela       Coluna Tipo/Tamanho            Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCACESSOCOLETOR    CODROTINA NUMBER(10,0)    Código da rotina do coletor            OPERACIONAL                        —
-PCACESSOCOLETOR CODPERMISSAO NUMBER(10,0)  Código da permissão da rotina            OPERACIONAL                        —
-PCACESSOCOLETOR   CODUSUARIO  NUMBER(8,0)              Código do usuário CHAVE ESTRANGEIRA (FK)                     PCEMPR
-PCACESSOCOLETOR       ACESSO  VARCHAR2(1) Se o usuário tem acesso ou não            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODROTINA | NUMBER(10,0) | Código da rotina do coletor | OPERACIONAL | — |
+| CODPERMISSAO | NUMBER(10,0) | Código da permissão da rotina | OPERACIONAL | — |
+| CODUSUARIO | NUMBER(8,0) | Código do usuário | CHAVE ESTRANGEIRA (FK) | [PCEMPR](PCEMPR.md) |
+| ACESSO | VARCHAR2(1) | Se o usuário tem acesso ou não | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

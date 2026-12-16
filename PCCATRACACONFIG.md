@@ -2,20 +2,21 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela           Coluna  Tipo/Tamanho                                     Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCATRACACONFIG           MODELO  VARCHAR2(30)                                       Modelo de catraca            OPERACIONAL                        —
-PCCATRACACONFIG        CODFILIAL   VARCHAR2(2)                                        Código da filial            OPERACIONAL                        —
-PCCATRACACONFIG        DIRETORIO VARCHAR2(300) Diretório onde será gravando os arquivos de comunicação            OPERACIONAL                        —
-PCCATRACACONFIG               IP VARCHAR2(150)             Endereço IP de comunicação com o webservice            OPERACIONAL                        —
-PCCATRACACONFIG            PORTA   NUMBER(6,0)                        Porta do endereço de comunicação            OPERACIONAL                        —
-PCCATRACACONFIG       OBSERVACAO VARCHAR2(300)                              Observação sobre a catraca            OPERACIONAL                        —
-PCCATRACACONFIG            ATIVO   VARCHAR2(1)                                           Catraca ativa            OPERACIONAL                        —
-PCCATRACACONFIG       DTCADASTRO          DATE                                        Data de cadastro            OPERACIONAL                        —
-PCCATRACACONFIG    CODUSUARIOINC   NUMBER(8,0)                            Código do usuário de incluiu            OPERACIONAL                        —
-PCCATRACACONFIG      DTALTERACAO          DATE                                       Data de alteração            OPERACIONAL                        —
-PCCATRACACONFIG    CODUSUARIOALT   NUMBER(8,0)                           Código do usuário que alterou            OPERACIONAL                        —
-PCCATRACACONFIG       CODCATRACA   NUMBER(6,0)                           Código do cadastro da catraca    CHAVE PRIMÁRIA (PK)                        —
-PCCATRACACONFIG RETIRARESPACOXML   VARCHAR2(1)                    Retirar espaço no arquivo XML gerado            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| MODELO | VARCHAR2(30) | Modelo de catraca | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | — |
+| DIRETORIO | VARCHAR2(300) | Diretório onde será gravando os arquivos de comunicação | OPERACIONAL | — |
+| IP | VARCHAR2(150) | Endereço IP de comunicação com o webservice | OPERACIONAL | — |
+| PORTA | NUMBER(6,0) | Porta do endereço de comunicação | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(300) | Observação sobre a catraca | OPERACIONAL | — |
+| ATIVO | VARCHAR2(1) | Catraca ativa | OPERACIONAL | — |
+| DTCADASTRO | DATE | Data de cadastro | OPERACIONAL | — |
+| CODUSUARIOINC | NUMBER(8,0) | Código do usuário de incluiu | OPERACIONAL | — |
+| DTALTERACAO | DATE | Data de alteração | OPERACIONAL | — |
+| CODUSUARIOALT | NUMBER(8,0) | Código do usuário que alterou | OPERACIONAL | — |
+| CODCATRACA | NUMBER(6,0) | Código do cadastro da catraca | CHAVE PRIMÁRIA (PK) | — |
+| RETIRARESPACOXML | VARCHAR2(1) | Retirar espaço no arquivo XML gerado | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

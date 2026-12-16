@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela       Coluna Tipo/Tamanho              Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMANIFESTOELETRONICOUF      NUMMDFE NUMBER(10,0)              NUMERO DO MANIFESTO            OPERACIONAL                        —
-PCMANIFESTOELETRONICOUF           UF  VARCHAR2(2)                UF DE INTINERARIO            OPERACIONAL                        —
-PCMANIFESTOELETRONICOUF       NUMSEQ  NUMBER(2,0)              SEQUENCIA DE VIAGEM            OPERACIONAL                        —
-PCMANIFESTOELETRONICOUF NUMTRANSACAO NUMBER(10,0) NUMERO DE TRANSAÇÃO DO MANIFESTO            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMMDFE | NUMBER(10,0) | NUMERO DO MANIFESTO | OPERACIONAL | — |
+| UF | VARCHAR2(2) | UF DE INTINERARIO | OPERACIONAL | — |
+| NUMSEQ | NUMBER(2,0) | SEQUENCIA DE VIAGEM | OPERACIONAL | — |
+| NUMTRANSACAO | NUMBER(10,0) | NUMERO DE TRANSAÇÃO DO MANIFESTO | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

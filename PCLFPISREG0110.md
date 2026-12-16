@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela      Coluna Tipo/Tamanho                                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLFPISREG0110   CODFILIAL  VARCHAR2(2)                                             Código da Filial.    CHAVE PRIMÁRIA (PK)                        —
-PCLFPISREG0110     DATAINI         DATE                          Data Inicial do Período Selecionado.    CHAVE PRIMÁRIA (PK)                        —
-PCLFPISREG0110     DATAFIM         DATE                            Data Final do Período Selecionado.    CHAVE PRIMÁRIA (PK)                        —
-PCLFPISREG0110  CODINCTRIB  NUMBER(1,0)         Código indicador da incidência tributária no período.            OPERACIONAL                        —
-PCLFPISREG0110 CODTIPOCONT  NUMBER(1,0)             Código indicador do Tipo de Contribuição Apurada.            OPERACIONAL                        —
-PCLFPISREG0110 INDAPROCRED  NUMBER(1,0) Código indicador de método de apropriação de créditos comuns.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da Filial. | CHAVE PRIMÁRIA (PK) | — |
+| DATAINI | DATE | Data Inicial do Período Selecionado. | CHAVE PRIMÁRIA (PK) | — |
+| DATAFIM | DATE | Data Final do Período Selecionado. | CHAVE PRIMÁRIA (PK) | — |
+| CODINCTRIB | NUMBER(1,0) | Código indicador da incidência tributária no período. | OPERACIONAL | — |
+| CODTIPOCONT | NUMBER(1,0) | Código indicador do Tipo de Contribuição Apurada. | OPERACIONAL | — |
+| INDAPROCRED | NUMBER(1,0) | Código indicador de método de apropriação de créditos comuns. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-            Tabela             Coluna Tipo/Tamanho                Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCADQUIRENTECARTAO          CODFILIAL  VARCHAR2(3)                   Código da Filial    CHAVE PRIMÁRIA (PK)                        —
-PCADQUIRENTECARTAO       CODOPERADORA  VARCHAR2(6)                Código da Operadora    CHAVE PRIMÁRIA (PK)                        —
-PCADQUIRENTECARTAO CODESTABELECIMENTO VARCHAR2(25) Codigo estabelecimento adiquerinte            OPERACIONAL                        —
-PCADQUIRENTECARTAO    CHAVEREQUISICAO VARCHAR2(50) Chave da requisição do adiquirente            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(3) | Código da Filial | CHAVE PRIMÁRIA (PK) | — |
+| CODOPERADORA | VARCHAR2(6) | Código da Operadora | CHAVE PRIMÁRIA (PK) | — |
+| CODESTABELECIMENTO | VARCHAR2(25) | Codigo estabelecimento adiquerinte | OPERACIONAL | — |
+| CHAVEREQUISICAO | VARCHAR2(50) | Chave da requisição do adiquirente | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

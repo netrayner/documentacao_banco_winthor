@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela    Coluna Tipo/Tamanho  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCPERFILUSUARIOS  PERFILID NUMBER(10,0)         ID do Perfil    CHAVE PRIMÁRIA (PK)                   PCPERFIL
-PCPERFILUSUARIOS USUARIOID  NUMBER(8,0) Matrícula do Usuário    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| PERFILID | NUMBER(10,0) | ID do Perfil | CHAVE PRIMÁRIA (PK) | [PCPERFIL](PCPERFIL.md) |
+| USUARIOID | NUMBER(8,0) | Matrícula do Usuário | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

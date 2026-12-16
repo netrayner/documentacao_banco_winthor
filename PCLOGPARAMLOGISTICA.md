@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-             Tabela        Coluna  Tipo/Tamanho                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGPARAMLOGISTICA        ROTINA  VARCHAR2(30) Rotina a que se refere o parâmetro.            OPERACIONAL                        —
-PCLOGPARAMLOGISTICA          DATA          DATE    Data de utilização do parâmetro.            OPERACIONAL                        —
-PCLOGPARAMLOGISTICA NUMTRANSVENDA  NUMBER(10,0)                  Transação de saída            OPERACIONAL                        —
-PCLOGPARAMLOGISTICA   NUMTRANSENT  NUMBER(10,0)                Transação de entrada            OPERACIONAL                        —
-PCLOGPARAMLOGISTICA     PARAMETRO VARCHAR2(100)                   Nome do parâmetro            OPERACIONAL                        —
-PCLOGPARAMLOGISTICA         VALOR VARCHAR2(100)                  Valor do parâmetro            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ROTINA | VARCHAR2(30) | Rotina a que se refere o parâmetro. | OPERACIONAL | — |
+| DATA | DATE | Data de utilização do parâmetro. | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Transação de saída | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Transação de entrada | OPERACIONAL | — |
+| PARAMETRO | VARCHAR2(100) | Nome do parâmetro | OPERACIONAL | — |
+| VALOR | VARCHAR2(100) | Valor do parâmetro | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

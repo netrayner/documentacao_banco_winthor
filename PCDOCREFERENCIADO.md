@@ -2,23 +2,24 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela          Coluna Tipo/Tamanho                                                                                                                                                                           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDOCREFERENCIADO          CODIGO NUMBER(10,0)                                                                                                                                                                                           Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCDOCREFERENCIADO    NUMTRANSACAO NUMBER(10,0)                                                                                                                                 TRANSAÇÃO DO REGISTRO ORIGINAL (NUMTRANSVENDA OU NUMTRANSENT)            OPERACIONAL                        —
-PCDOCREFERENCIADO            TIPO  VARCHAR2(1)                                                                                                                                    IDENTIFICADOR DO TIPO DE REGISTRO (E = ENTRADA/ S = SAIDA)            OPERACIONAL                        —
-PCDOCREFERENCIADO     CHAVENFEREF VARCHAR2(44)                                                                                                                                                                       CHAVE DA NFE REFENCIADA            OPERACIONAL                        —
-PCDOCREFERENCIADO      NUMNOTAREF NUMBER(10,0)                                                                                                                                                       NÚMERO DO DOCUMENTO FISCAL REFERENCIADO            OPERACIONAL                        —
-PCDOCREFERENCIADO        SERIEREF  VARCHAR2(3)                                                                                                                                                        SERIE DO DOCUMENTO FISCAL REFERENCIADO            OPERACIONAL                        —
-PCDOCREFERENCIADO       MODELOREF  VARCHAR2(2)                                                                                                                                                       MODELO DO DOCUMENTO FISCAL REFERENCIADO            OPERACIONAL                        —
-PCDOCREFERENCIADO    DTEMISSAOREF         DATE                                                                                                                                              DATA DE EMISSÃO DO DOCUMENTO FISCAL REFERENCIADO            OPERACIONAL                        —
-PCDOCREFERENCIADO     CNPJEMITREF VARCHAR2(18)                                                                                                                                             CNPJ DO EMITENTE DO DOCUMENTO FISCAL REFERENCIADO            OPERACIONAL                        —
-PCDOCREFERENCIADO       UFEMITREF  VARCHAR2(2)                                                                                                                                                UF DE EMISSÃO DO DOCUMENTO FISCAL REFERENCIADO            OPERACIONAL                        —
-PCDOCREFERENCIADO    NUMSEQECFREF  NUMBER(3,0)                                                                                                                                              NÚMERO DE SEQUENCIA DO CUPOM FISCAL REFERENCIADO            OPERACIONAL                        —
-PCDOCREFERENCIADO       COOECFREF NUMBER(10,0)                                                                                                                                                                  Número do cupom referenciado            OPERACIONAL                        —
-PCDOCREFERENCIADO      TIPODOCREF  VARCHAR2(1) TIPO DO DOCUMENTO FISCAL REFERENCIADO (0 = NFE, 1 = CTE, 2 = NOTA FISCAL, 3 = CONHECIMENTO DE TRANSPORTE, 4 = NOTA DE PRODUTOR RURAL, 5 = CUPOM FISCAL, 6 = NFCE, 7 = SAT, 8 = RESUMO DE IPI)            OPERACIONAL                        —
-PCDOCREFERENCIADO     IEPRODRURAL VARCHAR2(15)                                                                                                                              INSCRIÇÃO ESTADUAL DO PRODUTOR RURAL EMITENTE DA NOTA REFENCIADA            OPERACIONAL                        —
-PCDOCREFERENCIADO     CHAVECTEREF VARCHAR2(44)                                                                                                                                                                    Chave do CTE referenciado.            OPERACIONAL                        —
-PCDOCREFERENCIADO CHAVENFCESATREF VARCHAR2(44)                                                                                                                                                              CHAVE DO NFC-E/ SAT REFERENCIADO            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGO | NUMBER(10,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| NUMTRANSACAO | NUMBER(10,0) | TRANSAÇÃO DO REGISTRO ORIGINAL (NUMTRANSVENDA OU NUMTRANSENT) | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | IDENTIFICADOR DO TIPO DE REGISTRO (E = ENTRADA/ S = SAIDA) | OPERACIONAL | — |
+| CHAVENFEREF | VARCHAR2(44) | CHAVE DA NFE REFENCIADA | OPERACIONAL | — |
+| NUMNOTAREF | NUMBER(10,0) | NÚMERO DO DOCUMENTO FISCAL REFERENCIADO | OPERACIONAL | — |
+| SERIEREF | VARCHAR2(3) | SERIE DO DOCUMENTO FISCAL REFERENCIADO | OPERACIONAL | — |
+| MODELOREF | VARCHAR2(2) | MODELO DO DOCUMENTO FISCAL REFERENCIADO | OPERACIONAL | — |
+| DTEMISSAOREF | DATE | DATA DE EMISSÃO DO DOCUMENTO FISCAL REFERENCIADO | OPERACIONAL | — |
+| CNPJEMITREF | VARCHAR2(18) | CNPJ DO EMITENTE DO DOCUMENTO FISCAL REFERENCIADO | OPERACIONAL | — |
+| UFEMITREF | VARCHAR2(2) | UF DE EMISSÃO DO DOCUMENTO FISCAL REFERENCIADO | OPERACIONAL | — |
+| NUMSEQECFREF | NUMBER(3,0) | NÚMERO DE SEQUENCIA DO CUPOM FISCAL REFERENCIADO | OPERACIONAL | — |
+| COOECFREF | NUMBER(10,0) | Número do cupom referenciado | OPERACIONAL | — |
+| TIPODOCREF | VARCHAR2(1) | TIPO DO DOCUMENTO FISCAL REFERENCIADO (0 = NFE, 1 = CTE, 2 = NOTA FISCAL, 3 = CONHECIMENTO DE TRANSPORTE, 4 = NOTA DE PRODUTOR RURAL, 5 = CUPOM FISCAL, 6 = NFCE, 7 = SAT, 8 = RESUMO DE IPI) | OPERACIONAL | — |
+| IEPRODRURAL | VARCHAR2(15) | INSCRIÇÃO ESTADUAL DO PRODUTOR RURAL EMITENTE DA NOTA REFENCIADA | OPERACIONAL | — |
+| CHAVECTEREF | VARCHAR2(44) | Chave do CTE referenciado. | OPERACIONAL | — |
+| CHAVENFCESATREF | VARCHAR2(44) | CHAVE DO NFC-E/ SAT REFERENCIADO | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

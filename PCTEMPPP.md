@@ -2,19 +2,20 @@
 
 ### Estrutura de Colunas e Restrições
 
-  Tabela      Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCTEMPPP    TERMINAL VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP     USUARIO VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP    PROGRAMA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP     MAQUINA VARCHAR2(100)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP NUMTRANSENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP     CODOPER   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP  ROTINALANC  VARCHAR2(40)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP     NUMNOTA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP NUMNOTANOVA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP  NUMNOTAOLD  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP     CODPROD  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCTEMPPP    DATALANC          DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| TERMINAL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| USUARIO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PROGRAMA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MAQUINA | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODOPER | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTANOVA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMNOTAOLD | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATALANC | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-               Tabela                Coluna Tipo/Tamanho                         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGIAF_INDUSTRIA_PROD CODAPURGIAF_INDUSTRIA       NUMBER Código da Apuração do GIAF para a Indústria CHAVE ESTRANGEIRA (FK)           PCGIAF_INDUSTRIA
-PCGIAF_INDUSTRIA_PROD      CODGIAF_IND_PROD       NUMBER  Código do Produto do GIAF para a Indústria    CHAVE PRIMÁRIA (PK)                        —
-PCGIAF_INDUSTRIA_PROD               CODPROD  NUMBER(6,0)                           Código do Produto            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODAPURGIAF_INDUSTRIA | NUMBER | Código da Apuração do GIAF para a Indústria | CHAVE ESTRANGEIRA (FK) | [PCGIAF_INDUSTRIA](PCGIAF_INDUSTRIA.md) |
+| CODGIAF_IND_PROD | NUMBER | Código do Produto do GIAF para a Indústria | CHAVE PRIMÁRIA (PK) | — |
+| CODPROD | NUMBER(6,0) | Código do Produto | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

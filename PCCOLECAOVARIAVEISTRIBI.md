@@ -2,14 +2,15 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela         Coluna Tipo/Tamanho                                                         Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCOLECAOVARIAVEISTRIBI  CODCOLECAOVAR  NUMBER(4,0) Codigo da coleção de variaveis mesmo do cabeçalho PCCOLECAOVARIAVEISTRIBC              OPERACIONAL                        —
-PCCOLECAOVARIAVEISTRIBI   NOMEVARIAVEL VARCHAR2(80)                                                            NOME DA VARIAVEL            OPERACIONAL                        —
-PCCOLECAOVARIAVEISTRIBI DESCRICAOLIVRE VARCHAR2(80)                                                      Descrição da variavel             OPERACIONAL                        —
-PCCOLECAOVARIAVEISTRIBI          VALOR  NUMBER(8,4)                           Valor da variavel utilizado para o calculo do cmv            OPERACIONAL                        —
-PCCOLECAOVARIAVEISTRIBI      DTCRIACAO         DATE                                                  Data de criação da coleção            OPERACIONAL                        —
-PCCOLECAOVARIAVEISTRIBI       DTULTALT         DATE                                                    Data da ultima alteração            OPERACIONAL                        —
-PCCOLECAOVARIAVEISTRIBI         ROTINA VARCHAR2(40)                                              Rotina que realizou o cadastro            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCOLECAOVAR | NUMBER(4,0) | Codigo da coleção de variaveis mesmo do cabeçalho PCCOLECAOVARIAVEISTRIBC | OPERACIONAL | — |
+| NOMEVARIAVEL | VARCHAR2(80) | NOME DA VARIAVEL | OPERACIONAL | — |
+| DESCRICAOLIVRE | VARCHAR2(80) | Descrição da variavel | OPERACIONAL | — |
+| VALOR | NUMBER(8,4) | Valor da variavel utilizado para o calculo do cmv | OPERACIONAL | — |
+| DTCRIACAO | DATE | Data de criação da coleção | OPERACIONAL | — |
+| DTULTALT | DATE | Data da ultima alteração | OPERACIONAL | — |
+| ROTINA | VARCHAR2(40) | Rotina que realizou o cadastro | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,11 +2,12 @@
 
 ### Estrutura de Colunas e Restrições
 
-                    Tabela              Coluna Tipo/Tamanho          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCGERAICMSLIVROFISCALSAIDA             CODPROD  NUMBER(6,0)            CÓDIGO DO PRODUTO    CHAVE PRIMÁRIA (PK)                   PCPRODUT
-PCGERAICMSLIVROFISCALSAIDA           CODFILIAL  VARCHAR2(2)             CÓDIGO DA FILIAL    CHAVE PRIMÁRIA (PK)                   PCFILIAL
-PCGERAICMSLIVROFISCALSAIDA           CONDVENDA  NUMBER(5,0)        CONDIÇÃO DE PAGAMENTO    CHAVE PRIMÁRIA (PK)                        —
-PCGERAICMSLIVROFISCALSAIDA GERAICMSLIVROFISCAL  VARCHAR2(1) DEVE GERAR ICMS LIVRO FISCAL            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODPROD | NUMBER(6,0) | CÓDIGO DO PRODUTO | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) |
+| CODFILIAL | VARCHAR2(2) | CÓDIGO DA FILIAL | CHAVE PRIMÁRIA (PK) | [PCFILIAL](PCFILIAL.md) |
+| CONDVENDA | NUMBER(5,0) | CONDIÇÃO DE PAGAMENTO | CHAVE PRIMÁRIA (PK) | — |
+| GERAICMSLIVROFISCAL | VARCHAR2(1) | DEVE GERAR ICMS LIVRO FISCAL | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,70 +2,71 @@
 
 ### Estrutura de Colunas e Restrições
 
-     Tabela                      Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCLOGCLIENT                      CODCLI  NUMBER(6,0)                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCLOGCLIENT                        DATA         DATE                 Sem descrição    CHAVE PRIMÁRIA (PK)                        —
-PCLOGCLIENT        PRAZOADICIONAL_ANTES  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              PRAZOADICIONAL  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              PLPAGNEG_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                    PLPAGNEG  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              CODPLPAG_ANTES  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                    CODPLPAG  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT             CODPLPAG2_ANTES  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                   CODPLPAG2  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT        CODPLPAGPADRAO_ANTES  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              CODPLPAGPADRAO  NUMBER(4,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT               PERDESC_ANTES  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                     PERDESC  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              PERDESC2_ANTES  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                    PERDESC2  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              PERDESC3_ANTES  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                    PERDESC3  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              PERDESC4_ANTES  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                    PERDESC4  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT              PERDESC5_ANTES  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                    PERDESC5  NUMBER(6,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA1_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA1  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA3_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA3  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA4_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA4  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA5_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA5  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA6_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA6  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA7_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA7  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA8_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA8  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            CONDVENDA9_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  CONDVENDA9  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           CONDVENDA10_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 CONDVENDA10  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           CONDVENDA11_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 CONDVENDA11  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           CONDVENDA12_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 CONDVENDA12  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           CONDVENDA13_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 CONDVENDA13  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           CONDVENDA14_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 CONDVENDA14  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           CONDVENDA20_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 CONDVENDA20  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           CONDVENDA98_ANTES  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 CONDVENDA98  VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT           PERBASEVEND_ANTES  NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                 PERBASEVEND  NUMBER(5,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            PERDESCFIN_ANTES  NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                  PERDESCFIN  NUMBER(4,2)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT CODFUNCULTALTERCLIESP_ANTES  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT       CODFUNCULTALTERCLIESP  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT      DTULTALTERCLIESP_ANTES         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT            DTULTALTERCLIESP         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT  DTVENCPRAZOADICIONAL_ANTES         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT        DTVENCPRAZOADICIONAL         DATE                 Sem descrição            OPERACIONAL                        —
-PCLOGCLIENT                     CODFUNC  NUMBER(8,0)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DATA | DATE | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| PRAZOADICIONAL_ANTES | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PLPAGNEG_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PLPAGNEG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG_ANTES | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG2_ANTES | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGPADRAO_ANTES | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODPLPAGPADRAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERDESC_ANTES | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC2_ANTES | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC2 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC3_ANTES | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC3 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC4_ANTES | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC4 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC5_ANTES | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC5 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA1_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA3_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA3 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA4_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA4 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA5_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA5 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA6_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA6 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA7_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA7 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA8_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA8 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA9_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA9 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA10_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA10 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA11_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA11 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA12_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA12 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA13_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA13 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA14_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA14 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA20_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA20 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA98_ANTES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA98 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERBASEVEND_ANTES | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERBASEVEND | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN_ANTES | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTERCLIESP_ANTES | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTERCLIESP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERCLIESP_ANTES | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTERCLIESP | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCPRAZOADICIONAL_ANTES | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCPRAZOADICIONAL | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

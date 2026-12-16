@@ -2,13 +2,14 @@
 
 ### Estrutura de Colunas e Restrições
 
-           Tabela           Coluna Tipo/Tamanho                                                          Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCESTOQUETERCEIRO        CODFILIAL  VARCHAR2(2)                                   Código da filial de origem da venda TV-10.            OPERACIONAL                        —
-PCESTOQUETERCEIRO      CODDEPOSITO NUMBER(10,0)                       Código de depósito na filial de origem da venda TV-10.            OPERACIONAL                        —
-PCESTOQUETERCEIRO          CODPROD  NUMBER(6,0)                                               Código do produto em trânsito.            OPERACIONAL                        —
-PCESTOQUETERCEIRO       QUANTIDADE NUMBER(20,6)                                           Quantidade do produto em trânsito.            OPERACIONAL                        —
-PCESTOQUETERCEIRO CODFILIALDESTINO  VARCHAR2(2)                                  Código da filial de destino da venda TV-10.            OPERACIONAL                        —
-PCESTOQUETERCEIRO      CNPJDESTINO VARCHAR2(14) Informa o CNPJ relacionado ao CODFILIAL da filial de destino da venda TV-10.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(2) | Código da filial de origem da venda TV-10. | OPERACIONAL | — |
+| CODDEPOSITO | NUMBER(10,0) | Código de depósito na filial de origem da venda TV-10. | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código do produto em trânsito. | OPERACIONAL | — |
+| QUANTIDADE | NUMBER(20,6) | Quantidade do produto em trânsito. | OPERACIONAL | — |
+| CODFILIALDESTINO | VARCHAR2(2) | Código da filial de destino da venda TV-10. | OPERACIONAL | — |
+| CNPJDESTINO | VARCHAR2(14) | Informa o CNPJ relacionado ao CODFILIAL da filial de destino da venda TV-10. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

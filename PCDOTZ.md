@@ -2,19 +2,20 @@
 
 ### Estrutura de Colunas e Restrições
 
-Tabela              Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDOTZ           CODFILIAL VARCHAR2(10)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ      FATORCONVERSAO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ          IDPARCEIRO VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ         CODPARCEIRO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ         CODLOJADOTZ VARCHAR2(20)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ          DTCADASTRO         DATE                 Sem descrição            OPERACIONAL                        —
-PCDOTZ     CODFUNCCADASTRO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ      DTULTALTERACAO         DATE                 Sem descrição            OPERACIONAL                        —
-PCDOTZ CODFUNCULTALTERACAO NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ           ROTINACAD NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ     CODPROMOCAODOTZ NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCDOTZ        VLRPONTODOTZ NUMBER(20,6)                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIAL | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| FATORCONVERSAO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| IDPARCEIRO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODPARCEIRO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODLOJADOTZ | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| DTCADASTRO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCADASTRO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTULTALTERACAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTERACAO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| ROTINACAD | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODPROMOCAODOTZ | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLRPONTODOTZ | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

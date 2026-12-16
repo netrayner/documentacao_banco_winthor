@@ -2,12 +2,13 @@
 
 ### Estrutura de Colunas e Restrições
 
-      Tabela      Coluna Tipo/Tamanho                 Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDESDCRECLI  CODIGOORIG NUMBER(10,0)            CODIGO DO CREDITO ORIGEM            OPERACIONAL                        —
-PCDESDCRECLI  CODIGODEST NUMBER(10,0)           CODIGO DO CREDITO DESTINO            OPERACIONAL                        —
-PCDESDCRECLI      DTLANC         DATE                  DATA DO LANÇAMENTO            OPERACIONAL                        —
-PCDESDCRECLI CODFUNCLANC  NUMBER(8,0) CODIGO DO FUNCIONARIO DO LANÇAMENTO            OPERACIONAL                        —
-PCDESDCRECLI   CODROTINA  NUMBER(6,0)      CODIGO DA ROTINA DO LANÇAMENTO            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODIGOORIG | NUMBER(10,0) | CODIGO DO CREDITO ORIGEM | OPERACIONAL | — |
+| CODIGODEST | NUMBER(10,0) | CODIGO DO CREDITO DESTINO | OPERACIONAL | — |
+| DTLANC | DATE | DATA DO LANÇAMENTO | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | CODIGO DO FUNCIONARIO DO LANÇAMENTO | OPERACIONAL | — |
+| CODROTINA | NUMBER(6,0) | CODIGO DA ROTINA DO LANÇAMENTO | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

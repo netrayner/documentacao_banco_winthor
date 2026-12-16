@@ -2,38 +2,39 @@
 
 ### Estrutura de Colunas e Restrições
 
-        Tabela                  Coluna  Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMONITORNFENT             CODFILIALNF   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT               CODFILIAL   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                   DTENT          DATE                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                 NUMNOTA  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT             NUMTRANSENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT PCDEVFORNEC_NUMTRANSENT  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT           CODEXPORTADOR   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT             CODFORNECNF   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT               CODFORNEC   NUMBER(6,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT            TIPODESCARGA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT         NOTADUPLIQUESVC   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT             SITUACAONFE  NUMBER(10,0)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                CHAVENFE  VARCHAR2(45)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT             GERANFVENDA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                 ESPECIE   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT               DTEMISSAO          DATE                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                   SERIE   VARCHAR2(3)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT              FORNECEDOR  VARCHAR2(60)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                     CGC  VARCHAR2(18)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                      IE  VARCHAR2(15)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                      UF   VARCHAR2(2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                 VLTOTAL  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                 VLFRETE  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                VLOUTRAS  NUMBER(12,2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT    PERBASEREDOUTRASDESP   NUMBER(8,2)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT          OBSLIVROFISCAL VARCHAR2(500)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                     OBS VARCHAR2(255)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT         NFENTREGAFUTURA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT          EMISSAOPROPRIA   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT            IMPORTADOXML   VARCHAR2(1)                 Sem descrição            OPERACIONAL                        —
-PCMONITORNFENT                DTCANCEL          DATE                 Sem descrição            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTENT | DATE | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PCDEVFORNEC_NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODEXPORTADOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNECNF | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| TIPODESCARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NOTADUPLIQUESVC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITUACAONFE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CHAVENFE | VARCHAR2(45) | Sem descrição | OPERACIONAL | — |
+| GERANFVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ESPECIE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| SERIE | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| FORNECEDOR | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| CGC | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| IE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| VLTOTAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLFRETE | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLOUTRAS | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| PERBASEREDOUTRASDESP | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| OBSLIVROFISCAL | VARCHAR2(500) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(255) | Sem descrição | OPERACIONAL | — |
+| NFENTREGAFUTURA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMISSAOPROPRIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOXML | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

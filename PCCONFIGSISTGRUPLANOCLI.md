@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-                 Tabela     Coluna Tipo/Tamanho Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCCONFIGSISTGRUPLANOCLI CODSISTEMA VARCHAR2(20)   Código do Sistema    CHAVE PRIMÁRIA (PK)                        —
-PCCONFIGSISTGRUPLANOCLI   CODGRUPO  NUMBER(6,0)     Código do Grupo    CHAVE PRIMÁRIA (PK)                        —
-PCCONFIGSISTGRUPLANOCLI     CODCLI  NUMBER(8,0)   Código do Cliente    CHAVE PRIMÁRIA (PK)                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODSISTEMA | VARCHAR2(20) | Código do Sistema | CHAVE PRIMÁRIA (PK) | — |
+| CODGRUPO | NUMBER(6,0) | Código do Grupo | CHAVE PRIMÁRIA (PK) | — |
+| CODCLI | NUMBER(8,0) | Código do Cliente | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

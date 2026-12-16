@@ -2,9 +2,10 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela      Coluna  Tipo/Tamanho           Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCMENSAGEMCLE CODMENSAGEM  NUMBER(10,0) NUMERO SEQUENCIAL DA MENSAGEM    CHAVE PRIMÁRIA (PK)                        —
-PCMENSAGEMCLE   DESCRICAO VARCHAR2(180)         DESCRICAO DA MENSAGEM            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODMENSAGEM | NUMBER(10,0) | NUMERO SEQUENCIAL DA MENSAGEM | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(180) | DESCRICAO DA MENSAGEM | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

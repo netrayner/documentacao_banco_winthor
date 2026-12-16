@@ -2,14 +2,15 @@
 
 ### Estrutura de Colunas e Restrições
 
-         Tabela     Coluna Tipo/Tamanho                   Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCATRIBINVENTRF  NUMINVENT  NUMBER(8,0)                  Número do inventário            OPERACIONAL                        —
-PCATRIBINVENTRF    MATCONT  NUMBER(8,0)                 Matrícula do contador            OPERACIONAL                        —
-PCATRIBINVENTRF   CONTAGEM VARCHAR2(20)                    Número da contagem            OPERACIONAL                        —
-PCATRIBINVENTRF   CODLOCAL VARCHAR2(20)                       Código do local            OPERACIONAL                        —
-PCATRIBINVENTRF  DTINICONT         DATE            Data de início da contagem            OPERACIONAL                        —
-PCATRIBINVENTRF  DTFIMCONT         DATE                Data final da contagem            OPERACIONAL                        —
-PCATRIBINVENTRF ATUALIZADO  VARCHAR2(1) Se o inventario foi ou não atualizado            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMINVENT | NUMBER(8,0) | Número do inventário | OPERACIONAL | — |
+| MATCONT | NUMBER(8,0) | Matrícula do contador | OPERACIONAL | — |
+| CONTAGEM | VARCHAR2(20) | Número da contagem | OPERACIONAL | — |
+| CODLOCAL | VARCHAR2(20) | Código do local | OPERACIONAL | — |
+| DTINICONT | DATE | Data de início da contagem | OPERACIONAL | — |
+| DTFIMCONT | DATE | Data final da contagem | OPERACIONAL | — |
+| ATUALIZADO | VARCHAR2(1) | Se o inventario foi ou não atualizado | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -2,10 +2,11 @@
 
 ### Estrutura de Colunas e Restrições
 
-          Tabela      Coluna Tipo/Tamanho                            Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCDESCONTOFORNEC CODDESCONTO  NUMBER(8,0)                   Indica o código do desconto.    CHAVE PRIMÁRIA (PK)                        —
-PCDESCONTOFORNEC   CODFORNEC  NUMBER(6,0)                 Indica o código do fornecedor.    CHAVE PRIMÁRIA (PK)                        —
-PCDESCONTOFORNEC    PERCDESC NUMBER(10,4) Indica o percentual de desconto do fornecedor.            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODDESCONTO | NUMBER(8,0) | Indica o código do desconto. | CHAVE PRIMÁRIA (PK) | — |
+| CODFORNEC | NUMBER(6,0) | Indica o código do fornecedor. | CHAVE PRIMÁRIA (PK) | — |
+| PERCDESC | NUMBER(10,4) | Indica o percentual de desconto do fornecedor. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

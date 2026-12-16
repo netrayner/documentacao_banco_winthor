@@ -2,34 +2,35 @@
 
 ### Estrutura de Colunas e Restrições
 
-       Tabela               Coluna  Tipo/Tamanho                                                                                                                                                  Descrição da Coluna Restrição (Constraint) Tabela Relacionada (Se FK)
-PCINT_PRODUTO                  CGC  VARCHAR2(20)                                                                                                                                                     CNPJ Depositante            OPERACIONAL                        —
-PCINT_PRODUTO        CODREFERENCIA  VARCHAR2(20)                                                                                                               Código de Referência (Código do produto do fornecedor)            OPERACIONAL                        —
-PCINT_PRODUTO        CODIGOINTERNO  VARCHAR2(20)                                                                                                                                           Código Interno do  Produto            OPERACIONAL                        —
-PCINT_PRODUTO                DESCR  VARCHAR2(80)                                                                                                                                                 Descrição do Produto            OPERACIONAL                        —
-PCINT_PRODUTO             TIPOPROD  VARCHAR2(40)                                                                                                                    Tipo de Produto (LIVRO,  Utensílios, Alimento...)            OPERACIONAL                        —
-PCINT_PRODUTO          CNPJFAMILIA  VARCHAR2(20)                                                                                                                                           Familia (CNPJ da Produtor)            OPERACIONAL                        —
-PCINT_PRODUTO           SUBFAMILIA  VARCHAR2(60)                                                                                                                                                Subfamilia do Produto            OPERACIONAL                        —
-PCINT_PRODUTO                MARCA  VARCHAR2(60)                                                                                                                                                     Marca do Produto            OPERACIONAL                        —
-PCINT_PRODUTO             SUBMARCA  VARCHAR2(60)                                                                                                                                                  Submarca do Produto            OPERACIONAL                        —
-PCINT_PRODUTO                ATIVO   VARCHAR2(1)                                                                                                                                                        Produto Ativo            OPERACIONAL                        —
-PCINT_PRODUTO                  COR  VARCHAR2(20)                                                                                                                                                       Cor do Produto            OPERACIONAL                        —
-PCINT_PRODUTO         MANUFATURADO   VARCHAR2(1)                                                                                                                                                 Produto Manufaturado            OPERACIONAL                        —
-PCINT_PRODUTO              SAZONAL   VARCHAR2(1)                                                                                                                                                      Produto Sazonal            OPERACIONAL                        —
-PCINT_PRODUTO            SEGREGADO   VARCHAR2(1)                                                                                                                                                    Produto Segregado            OPERACIONAL                        —
-PCINT_PRODUTO        PRAZOVALIDADE  VARCHAR2(10)                                                                                                                                           Prazo de Validade  em dias            OPERACIONAL                        —
-PCINT_PRODUTO PRAZOCOMERCIALIZACAO  VARCHAR2(10)                                                                                                                                    Prazo de Comercialização  em dias            OPERACIONAL                        —
-PCINT_PRODUTO         PRAZOCRITICO  VARCHAR2(10)                                                                                                                                                Prazo Crítico em dias            OPERACIONAL                        —
-PCINT_PRODUTO          SUBTIPOPROD  VARCHAR2(40)                                                                                                                                                   Subtipo do produto            OPERACIONAL                        —
-PCINT_PRODUTO          PRECADASTRO   VARCHAR2(1)                                                                                                                                          Cadastro parcial do produto            OPERACIONAL                        —
-PCINT_PRODUTO               STATUS   VARCHAR2(1) Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração.            OPERACIONAL                        —
-PCINT_PRODUTO           OBSERVACAO VARCHAR2(500)                                                                                                       Observação a ser gravada quando a integração resultar em erro.            OPERACIONAL                        —
-PCINT_PRODUTO            PESOBRUTO  NUMBER(12,6)                                                                                                                                             Peso do bruto do produto            OPERACIONAL                        —
-PCINT_PRODUTO          PESOLIQUIDO  NUMBER(12,6)                                                                                                                                              Peso líquido do produto            OPERACIONAL                        —
-PCINT_PRODUTO               ALTURA  NUMBER(10,3)                                                                                                                                                    Altura do produto            OPERACIONAL                        —
-PCINT_PRODUTO              LARGURA  NUMBER(10,3)                                                                                                                                                   Largura do produto            OPERACIONAL                        —
-PCINT_PRODUTO          COMPRIMENTO  NUMBER(10,3)                                                                                                                                               Comprimento do produto            OPERACIONAL                        —
-PCINT_PRODUTO               VOLUME  NUMBER(20,8)                                                                                                                                                    Volume do produto            OPERACIONAL                        —
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CGC | VARCHAR2(20) | CNPJ Depositante | OPERACIONAL | — |
+| CODREFERENCIA | VARCHAR2(20) | Código de Referência (Código do produto do fornecedor) | OPERACIONAL | — |
+| CODIGOINTERNO | VARCHAR2(20) | Código Interno do  Produto | OPERACIONAL | — |
+| DESCR | VARCHAR2(80) | Descrição do Produto | OPERACIONAL | — |
+| TIPOPROD | VARCHAR2(40) | Tipo de Produto (LIVRO,  Utensílios, Alimento...) | OPERACIONAL | — |
+| CNPJFAMILIA | VARCHAR2(20) | Familia (CNPJ da Produtor) | OPERACIONAL | — |
+| SUBFAMILIA | VARCHAR2(60) | Subfamilia do Produto | OPERACIONAL | — |
+| MARCA | VARCHAR2(60) | Marca do Produto | OPERACIONAL | — |
+| SUBMARCA | VARCHAR2(60) | Submarca do Produto | OPERACIONAL | — |
+| ATIVO | VARCHAR2(1) | Produto Ativo | OPERACIONAL | — |
+| COR | VARCHAR2(20) | Cor do Produto | OPERACIONAL | — |
+| MANUFATURADO | VARCHAR2(1) | Produto Manufaturado | OPERACIONAL | — |
+| SAZONAL | VARCHAR2(1) | Produto Sazonal | OPERACIONAL | — |
+| SEGREGADO | VARCHAR2(1) | Produto Segregado | OPERACIONAL | — |
+| PRAZOVALIDADE | VARCHAR2(10) | Prazo de Validade  em dias | OPERACIONAL | — |
+| PRAZOCOMERCIALIZACAO | VARCHAR2(10) | Prazo de Comercialização  em dias | OPERACIONAL | — |
+| PRAZOCRITICO | VARCHAR2(10) | Prazo Crítico em dias | OPERACIONAL | — |
+| SUBTIPOPROD | VARCHAR2(40) | Subtipo do produto | OPERACIONAL | — |
+| PRECADASTRO | VARCHAR2(1) | Cadastro parcial do produto | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Determina se o status da linha de registro, podendo o status definir se houve integração, se houve erro na tentativa de integração ou se está aguardando integração. | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(500) | Observação a ser gravada quando a integração resultar em erro. | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(12,6) | Peso do bruto do produto | OPERACIONAL | — |
+| PESOLIQUIDO | NUMBER(12,6) | Peso líquido do produto | OPERACIONAL | — |
+| ALTURA | NUMBER(10,3) | Altura do produto | OPERACIONAL | — |
+| LARGURA | NUMBER(10,3) | Largura do produto | OPERACIONAL | — |
+| COMPRIMENTO | NUMBER(10,3) | Comprimento do produto | OPERACIONAL | — |
+| VOLUME | NUMBER(20,8) | Volume do produto | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*
