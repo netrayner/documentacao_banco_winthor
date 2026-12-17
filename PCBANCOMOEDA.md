@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBANCOMOEDA
 
+> **Descrição (Oracle):** Tabela para ligação entre os bancos, moedas e contas contábeis.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMANIFESTOELETRONICOC
 
+> **Descrição (Oracle):** Tabela de cabeçalho do manifesto eletônico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

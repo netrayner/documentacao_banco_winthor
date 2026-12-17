@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLISTAFALTAC
 
+> **Descrição (Oracle):** Sugestão de produtos para compras
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

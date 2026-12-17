@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSALDORCA
 
+> **Descrição (Oracle):** Tabela armazenar o saldo do conta corrente dos RCAs. Ela será utilizada caso o parâmetro em [Venda - C) Permissões - Processo de venda 1], (PCCONSUM.USASALDOCONTACORRENTEDESCFIN) estiver marcado.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

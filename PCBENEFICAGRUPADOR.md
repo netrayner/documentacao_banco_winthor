@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICAGRUPADOR
 
+> **Descrição (Oracle):** Tabela de Agrupamento de Itens de Pedidos Faturados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

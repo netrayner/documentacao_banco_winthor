@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSELOGRUPOI
 
+> **Descrição (Oracle):** Itens do Grupo. Vai armazenar todos os produtos escolhidos para fazer parte do grupo.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGCADASTRO
 
+> **Descrição (Oracle):** Log gerado na rotina de cadastro que utiliza o dicionário de dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

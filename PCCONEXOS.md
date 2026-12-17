@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONEXOS
 
+> **Descrição (Oracle):** Tabela de integração com o sistema CONEXOS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFERIADOFISCAL
 
+> **Descrição (Oracle):** Feriados Fiscais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

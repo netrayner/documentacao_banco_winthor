@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCARREGAGRUP
 
+> **Descrição (Oracle):** Tabela de itens de carregamento agrupados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

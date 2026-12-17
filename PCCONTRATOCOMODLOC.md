@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTRATOCOMODLOC
 
+> **Descrição (Oracle):** Tabela de contratos de comodato e locação.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

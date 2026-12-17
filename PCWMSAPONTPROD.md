@@ -1,5 +1,7 @@
 # 📊 Tabela: PCWMSAPONTPROD
 
+> **Descrição (Oracle):** Apontamento de produtos por sistema ERP externo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

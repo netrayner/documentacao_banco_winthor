@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMENSAGEMCTE
 
+> **Descrição (Oracle):** Tabela de mensagens CTE
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

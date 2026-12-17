@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDOCIMP
 
+> **Descrição (Oracle):** Relação de documentos e modalidades utilizados no pedido de compra
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

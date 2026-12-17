@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOBVENDA
 
+> **Descrição (Oracle):** Tabela de Relacionamento entre Cobranças e Vendas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

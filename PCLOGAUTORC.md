@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGAUTORC
 
+> **Descrição (Oracle):** Tabela de Log da tabela (PCAUTORC)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

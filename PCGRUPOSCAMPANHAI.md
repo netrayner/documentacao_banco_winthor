@@ -1,5 +1,7 @@
 # 📊 Tabela: PCGRUPOSCAMPANHAI
 
+> **Descrição (Oracle):** Tabela de Itens do grupo de campanha
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

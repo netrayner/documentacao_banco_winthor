@@ -1,5 +1,7 @@
 # 📊 Tabela: PCUSUARIOLICENCA
 
+> **Descrição (Oracle):** Lista de usuário logados no WinThor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCXML_PRODUTO
 
+> **Descrição (Oracle):** Tabela responsável por armazenar os itens do xml para comparação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

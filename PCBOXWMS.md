@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBOXWMS
 
+> **Descrição (Oracle):** Tabela de Box WMS (PCBOXWMS)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

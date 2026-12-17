@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRECFATURAECF
 
+> **Descrição (Oracle):** Tabela para Armazenar as informações de recebimento softcred
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

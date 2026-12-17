@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINFEXTRA
 
+> **Descrição (Oracle):** Cadastro de Informações Extras sobre produtos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCOPERADORACEL
 
+> **Descrição (Oracle):** Tabela armazenas as informações das Operadoras de Celular.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

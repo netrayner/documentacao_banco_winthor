@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTRIBFIGURA
 
+> **Descrição (Oracle):** Tabela de figura tributária
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

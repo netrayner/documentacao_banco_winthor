@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRETCONCILIACAOPIX
 
+> **Descrição (Oracle):** Tabela utilizada para armazenar as informações do retorno da conciliação do PIX da API
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

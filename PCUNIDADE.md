@@ -1,5 +1,7 @@
 # 📊 Tabela: PCUNIDADE
 
+> **Descrição (Oracle):** Tabela de cadastro de unidades (PCUNIDADES).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

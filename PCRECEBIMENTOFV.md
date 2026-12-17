@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRECEBIMENTOFV
 
+> **Descrição (Oracle):** Armazena cortes feitos em pedidos do Força de Vendas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

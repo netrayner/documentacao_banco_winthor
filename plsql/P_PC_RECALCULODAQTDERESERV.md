@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCFINANC](../PCFINANC.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Alteraçoes --------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_PC_RECALCULODAQTDERESERV`

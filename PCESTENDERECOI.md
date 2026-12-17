@@ -1,5 +1,7 @@
 # 📊 Tabela: PCESTENDERECOI
 
+> **Descrição (Oracle):** Controle de lote por endereço
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

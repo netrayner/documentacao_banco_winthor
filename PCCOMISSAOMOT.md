@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOMISSAOMOT
 
+> **Descrição (Oracle):** Tabela com as faixas de valores para cálculo de comissão para motoristas, freteiros e ajudantes. As faixas informadas poderão ser por Valor ou Peso do carregamento.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

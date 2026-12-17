@@ -1,5 +1,7 @@
 # 📊 Tabela: PCREDECLIENTE
 
+> **Descrição (Oracle):** Tabela de cadastro de Rede de Cliente.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

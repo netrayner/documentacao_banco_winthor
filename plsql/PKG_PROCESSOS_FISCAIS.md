@@ -2,6 +2,23 @@
 
 **Tabelas `PC*` referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBUT](../PCTRIBUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Este objeto tem por objetivo unificar e facilitar a manutenibiliadade das várias funções
+fiscais, que NÃO influenciam diretamente no preço da mercadoria, além de validar pontos
+específicos do sistema, como cadastro de produto e tributação
+types ----------------------------------
+Método que realiza todas as chamadas de objetos fiscais, calculos e afins, em um único
+local para NOTAS de SAIDA
+local para NOTAS de ENTRADA
+local para CONHECIMENTO DE TRANSPORTE de SAIDA
+Método que faz a validação completa do cadastro de produtos, deve ser chamado antes de
+gravar alterações/inclusções de produto na rotina 203
+Método que faz a validação completa da tributação de venda, deve ser chamado antes de
+gravar alterações/inclusoções na rotina 514
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PKG_PROCESSOS_FISCAIS`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGFATECF
 
+> **Descrição (Oracle):** Tabela de Cabeçalho de Log de Faturamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

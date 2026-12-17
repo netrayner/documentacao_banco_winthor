@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSELOOPERACAO
 
+> **Descrição (Oracle):** Manutenção de Operações.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

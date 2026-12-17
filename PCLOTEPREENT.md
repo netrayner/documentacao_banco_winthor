@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOTEPREENT
 
+> **Descrição (Oracle):** Tabela para armazenar os lotes registrados para os itens das pré-entradas de compras.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

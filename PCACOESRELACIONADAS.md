@@ -1,5 +1,7 @@
 # 📊 Tabela: PCACOESRELACIONADAS
 
+> **Descrição (Oracle):** Ações relacionado a tabela do dicionário de dados por rotina
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

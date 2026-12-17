@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBAIRRODELIV
 
+> **Descrição (Oracle):** Tabela de endereço de entrega do Autosserviço
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

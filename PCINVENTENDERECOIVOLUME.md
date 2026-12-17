@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINVENTENDERECOIVOLUME
 
+> **Descrição (Oracle):** Tabela para Gravar volumes do inventário (PCINVENTENDERECOIVOLUME)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

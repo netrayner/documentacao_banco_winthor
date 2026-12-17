@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBUT](../PCTRIBUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Historico ------------------------------------------------
+------------------- Historico ------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_DEFINIR_CODFISCALPCMOV`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVSELO
 
+> **Descrição (Oracle):** Armazenar movimentação de selos por Notas Fiscais, alimentada na venda balcão ou no Faturamento.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMENSAGEMMDFE
 
+> **Descrição (Oracle):** Tabela de mensagens MDF-e
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

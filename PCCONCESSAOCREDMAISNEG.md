@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONCESSAOCREDMAISNEG
 
+> **Descrição (Oracle):** Solicitações de concessão de credito mais negócios
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCENTREGA
 
+> **Descrição (Oracle):** Tabela de Endereços de Entrega.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINTEGRAFRETE
 
+> **Descrição (Oracle):** Tabela possui dados de conhecimento de transporte, estes são responsaveis pela confecção dos documentos de transporte e são advindos da integração entre fabricante e distribuidora.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

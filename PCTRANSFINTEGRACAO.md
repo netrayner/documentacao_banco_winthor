@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTRANSFINTEGRACAO
 
+> **Descrição (Oracle):** Transferências de produtos, integrado com sistema P2K.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

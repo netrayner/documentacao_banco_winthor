@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCGERENTE](../PCGERENTE.md), [PCLOGRCA](../PCLOGRCA.md), [PCNFENT](../PCNFENT.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRESTPREFAT](../PCPRESTPREFAT.md), [PCSUPERV](../PCSUPERV.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Histórico ***************************************
+```
+
 ### Assinaturas e Parâmetros
 
 #### `BUSCARVERSAO`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCGUIASELO
 
+> **Descrição (Oracle):** Armazenar informações dos cadastros das guias de selo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

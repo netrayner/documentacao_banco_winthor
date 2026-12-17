@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCDEVFORNEC](../PCDEVFORNEC.md), [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Função para retorno de movimentação de controle de produção
+Criado por: Gleibe em 23/04/2021
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_CONTROLE_PRODUCAO_MOV`

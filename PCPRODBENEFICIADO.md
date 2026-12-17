@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODBENEFICIADO
 
+> **Descrição (Oracle):** Cadastro de Estoque de Comodato por Cliente.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

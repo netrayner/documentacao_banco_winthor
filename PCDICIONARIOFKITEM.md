@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIOFKITEM
 
+> **Descrição (Oracle):** Relacionamento entre os campos para composição do relacionamento de tabelas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

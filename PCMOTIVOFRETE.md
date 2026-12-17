@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOTIVOFRETE
 
+> **Descrição (Oracle):** Tabela utilizada nas rotinas rotinas 988 e 989 para gravar os motivos de alteração
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

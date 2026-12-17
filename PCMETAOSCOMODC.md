@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMETAOSCOMODC
 
+> **Descrição (Oracle):** Tabela de cabeçalho das metas de comodato e ordem de serviço
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

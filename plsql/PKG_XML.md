@@ -2,6 +2,18 @@
 
 **Tabelas `PC*` referenciadas:** [PCCODFABRICA](../PCCODFABRICA.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCMOVPREENT](../PCMOVPREENT.md), [PCNFENTPREENT](../PCNFENTPREENT.md), [PCNFENTXML](../PCNFENTXML.md), [PCPRODUT](../PCPRODUT.md), [PCXMLEAN](../PCXMLEAN.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Executar no terminal antes de chamar no terminal.
+ALTER SESSION SET NLS_DATE_FORMAT = 'DD/MM/YYYY';
+ALTER SESSION SET NLS_NUMERIC_CHARACTERS = '.,';
+Modo de Usar. Deve existir o xml na tabela PCNFENTXML.
+SELECT V.* FROM TABLE(PKG_XML.LER_CABECALHO(:CHAVENFE)) V
+SELECT V.* FROM TABLE(PKG_XML.LER_ITENS(:CHAVENFE)) V
+SELECT V.* FROM TABLE(PKG_XML.LER_PARCELAS(:CHAVENFE)) V
+```
+
 ### Assinaturas e Parâmetros
 
 #### `LER_CABECALHO`

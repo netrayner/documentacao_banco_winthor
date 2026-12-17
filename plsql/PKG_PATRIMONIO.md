@@ -2,6 +2,23 @@
 
 **Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../PCDADOS1070_TEMP.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Paramêtros de execução
+Execução complenta
+Listando entradas
+Listando entradas canceladas
+Listando entradas de produção
+Listando ajustes de custo pela movimentação de importação.
+Listando saídas
+Listando saídas canceladas
+Registrar ID na tabela PCDADOS1070_TEMP
+Observações:
+Os parametros de imobilizado e consumo são utilizado na geração da tabela de itens a
+serem pesquisados, logo nas selects principais não é necessário informar esses dois parametros
+```
+
 ### Assinaturas e Parâmetros
 
 #### `EXECUTAR`

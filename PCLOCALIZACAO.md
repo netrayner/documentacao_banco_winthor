@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOCALIZACAO
 
+> **Descrição (Oracle):** Tabela das localizações possíveis para os veículos da empresa.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

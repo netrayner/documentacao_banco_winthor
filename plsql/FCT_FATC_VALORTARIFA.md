@@ -2,6 +2,16 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCPEDC](../PCPEDC.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------------  ----------------------------------------
+Parametros do Sistema
+Dados do Pedido
+Dados da cobranca
+Dados do cliente
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FCT_FATC_VALORTARIFA`

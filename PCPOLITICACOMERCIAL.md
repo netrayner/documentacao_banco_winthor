@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPOLITICACOMERCIAL
 
+> **Descrição (Oracle):** Tabela de Log de alterações de politicas comerciais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

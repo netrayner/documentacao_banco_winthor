@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCIAPSALDOINICIAL
 
+> **Descrição (Oracle):** Tabela de saldos iniciais para apuração do livro CIAP.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

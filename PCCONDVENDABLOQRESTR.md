@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONDVENDABLOQRESTR
 
+> **Descrição (Oracle):** Bloqueios e restrições para condições de vendas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

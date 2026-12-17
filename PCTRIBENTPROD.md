@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTRIBENTPROD
 
+> **Descrição (Oracle):** Tabela de tributação de entrada por produto / figura tributária.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEVENTOSPEDIDO
 
+> **Descrição (Oracle):** Tabela descontos/acréscimos/prazos médios do plano de pagamento variável
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

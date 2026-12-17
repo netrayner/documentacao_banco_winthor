@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONSOLIDAMES
 
+> **Descrição (Oracle):** Tabela de consolidação de movimentação de produtos por período.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

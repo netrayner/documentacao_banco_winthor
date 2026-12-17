@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDSLREMVARIAVELI
 
+> **Descrição (Oracle):** Tabela auxiliar apuração remuneração variável ¿ Itens
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

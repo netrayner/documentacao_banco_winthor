@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLFPISREG0111
 
+> **Descrição (Oracle):** RECEITA BRUTA MENSAL PARA FINS DE RATEIO DE CRÉDITOS COMUNS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

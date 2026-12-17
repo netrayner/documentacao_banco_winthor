@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDOCELETRONICO
 
+> **Descrição (Oracle):** Tabela armazena XML NFe / CTe.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

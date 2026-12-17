@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIOCHECKLIST
 
+> **Descrição (Oracle):** Checklist por tabela do dicionário de dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,16 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Parametros de Entrada
+Parametros de Saida
+-----------  -----------------------------------------------------------------
+Obtem o ultimo n. dado a uma nota fiscal e
+a uma transacao na tabela PCCONSUM.
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FATC_BUSCA_NUM_NOTA_TRANS`

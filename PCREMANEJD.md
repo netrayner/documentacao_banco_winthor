@@ -1,5 +1,7 @@
 # 📊 Tabela: PCREMANEJD
 
+> **Descrição (Oracle):** Tabela de Remessa de Remanejamento - Detalhes
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

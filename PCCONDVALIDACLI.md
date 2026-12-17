@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONDVALIDACLI
 
+> **Descrição (Oracle):** Condições de venda válidas para Clientes
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

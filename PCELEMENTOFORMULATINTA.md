@@ -1,5 +1,7 @@
 # 📊 Tabela: PCELEMENTOFORMULATINTA
 
+> **Descrição (Oracle):** Tabela de Elementos da Fórmula de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

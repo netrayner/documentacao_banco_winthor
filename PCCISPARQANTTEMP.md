@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCISPARQANTTEMP
 
+> **Descrição (Oracle):** Tabela temporaria de log de dados gerados para a CISP
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

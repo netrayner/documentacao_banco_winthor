@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCINVENT
 
+> **Descrição (Oracle):** Inventário do SNGPC
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

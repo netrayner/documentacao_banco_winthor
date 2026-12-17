@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICMPIFATURADOMOV
 
+> **Descrição (Oracle):** abela de Movimentação de Pedidos Faturados (
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

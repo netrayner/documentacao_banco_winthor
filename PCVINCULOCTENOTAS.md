@@ -1,5 +1,7 @@
 # 📊 Tabela: PCVINCULOCTENOTAS
 
+> **Descrição (Oracle):** Itens vinculo CTE carregamento notas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

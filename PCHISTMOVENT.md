@@ -1,5 +1,7 @@
 # 📊 Tabela: PCHISTMOVENT
 
+> **Descrição (Oracle):** Tabela de histórico das entradas do conta corrente Entrada/Saída.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

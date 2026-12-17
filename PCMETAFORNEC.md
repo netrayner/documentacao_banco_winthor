@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMETAFORNEC
 
+> **Descrição (Oracle):** Tabela de Metas por Fornecedor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

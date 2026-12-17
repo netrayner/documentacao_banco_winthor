@@ -1,5 +1,7 @@
 # 📊 Tabela: PCROTDESCONTINUADAS
 
+> **Descrição (Oracle):** Tabela de rotinas que foram descontinuadas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

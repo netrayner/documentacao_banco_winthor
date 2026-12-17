@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONFIGENTRADA
 
+> **Descrição (Oracle):** Configuração dos campos utilizados em pedidos e Nota Fiscais de Entrada
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

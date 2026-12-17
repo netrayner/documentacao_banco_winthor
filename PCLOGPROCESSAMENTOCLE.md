@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGPROCESSAMENTOCLE
 
+> **Descrição (Oracle):** Tabela de logs de processamento da capa de lote
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

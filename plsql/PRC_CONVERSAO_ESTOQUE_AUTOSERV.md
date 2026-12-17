@@ -2,6 +2,16 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCMOV](../PCMOV.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------- ----------------------------------------------------------
+Dados do Estoque do Produto em Unidade de Venda
+Dados do Estoque do Produto em Caixa
+Dados de Cadastro do Produto em unidade de venda
+Dados de Cadastro do Produto em caixa
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_CONVERSAO_ESTOQUE_AUTOSERV`

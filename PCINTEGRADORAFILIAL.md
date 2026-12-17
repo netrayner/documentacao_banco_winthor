@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINTEGRADORAFILIAL
 
+> **Descrição (Oracle):** Configuração das Integradoras de Operador Logístico e Pedidos Eletrônicos por Filial
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

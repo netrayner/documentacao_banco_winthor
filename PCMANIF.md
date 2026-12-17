@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMANIF
 
+> **Descrição (Oracle):** Tabela para registro de manifestação, criada na rotina 1902 e solucionada na rotina 1905.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

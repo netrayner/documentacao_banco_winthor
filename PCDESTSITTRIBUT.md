@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDESTSITTRIBUT
 
+> **Descrição (Oracle):** Tabela com a configuração do destino da geração de cada operação das Situações Tributárias.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

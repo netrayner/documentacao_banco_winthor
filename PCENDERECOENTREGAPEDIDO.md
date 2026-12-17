@@ -1,5 +1,7 @@
 # 📊 Tabela: PCENDERECOENTREGAPEDIDO
 
+> **Descrição (Oracle):** Endereço de entrega do pedido.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCONSUM](../PCCONSUM.md), [PCESTCR](../PCESTCR.md), [PCFILASUPPLI](../PCFILASUPPLI.md), [PCLANC](../PCLANC.md), [PCMOVCR](../PCMOVCR.md), [PCPREST](../PCPREST.md), [PCSUPPLICONTAGERENCIAL](../PCSUPPLICONTAGERENCIAL.md)
 
+### Comentários do Código (Oracle)
+
+```text
+VARIAVEIS DE ARMAZENAMENTO TEMPORARIO
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_BAIXA_TITULO`

@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCENTROCUSTO](../PCCENTROCUSTO.md), [PCCONTA](../PCCONTA.md), [PCCONTACENTROCUSTO](../PCCONTACENTROCUSTO.md), [PCLANC](../PCLANC.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCRATEIOCENTROCUSTO](../PCRATEIOCENTROCUSTO.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Variáveis Locais
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PROCESSACENTRODECUSTO`

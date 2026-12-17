@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGALTNUMEROSERIE
 
+> **Descrição (Oracle):** Tabela de log para registrar edições realizadas nos números de série.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

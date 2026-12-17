@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRECFATURA
 
+> **Descrição (Oracle):** Tabela para Gravação de Recebimento de Fatura.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

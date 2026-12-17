@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSPEDECFM305
 
+> **Descrição (Oracle):** Lançamento parte B do LALUR com reflexo na parte A
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

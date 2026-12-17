@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCENCERRAMENTO](../PCENCERRAMENTO.md), [PCFILASALDOCNB](../PCFILASALDOCNB.md), [PCLANCAMENTO](../PCLANCAMENTO.md), [PCMODELOPC](../PCMODELOPC.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Variáveis.
+Verificando se existe encerramento efetuados após ao que está sendo excluido
+dentro do próprio exercício.
+em exercícios posteriores.
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_CTBDELENCERRAMENTO`

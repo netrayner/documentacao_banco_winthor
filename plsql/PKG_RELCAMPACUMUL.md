@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCBRINDEEX](../PCBRINDEEX.md), [PCBRINDEEXPREMIO](../PCBRINDEEXPREMIO.md), [PCBRINDEEXVALIDACOES](../PCBRINDEEXVALIDACOES.md), [PCDEPTO](../PCDEPTO.md), [PCFORNEC](../PCFORNEC.md), [PCGRUPOSCAMPANHAC](../PCGRUPOSCAMPANHAC.md), [PCGRUPOSCAMPANHAI](../PCGRUPOSCAMPANHAI.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCSECAO](../PCSECAO.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Responsável  : Rodrigo Santos
+Dt. Criação  : 16/04/2013
+Objetivo     : Massa de dados inteligente para relatórios de campanhas acumulativas(Brinde Express)
+Tipos declarados externamente
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PKG_RELCAMPACUMUL`

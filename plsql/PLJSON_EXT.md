@@ -2,6 +2,22 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+<p>This package contains the path implementation and adds support for dates
+and binary lob's. Dates are not a part of the JSON standard, so it's up to
+you to specify how you would like to handle dates. The
+current implementation specifies a date to be a string which follows the
+format: <code>yyyy-mm-dd hh24:mi:ss</code>. If your needs differ from this,
+then you must rewrite the functions in the implementation.</p>
+@headercom
+This package contains extra methods to lookup types and
+JSON Path getters
+JSON Path putters
+Pretty print with JSON Path - obsolete in 0.9.4 - obj.path(v_path).(to_char,print,htp)
+```
+
 ### Assinaturas e Parâmetros
 
 #### `BASE64`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMANIFPROD
 
+> **Descrição (Oracle):** Tabela para seleção de produto de uma Manifestação, incluídos na rotina 1902.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

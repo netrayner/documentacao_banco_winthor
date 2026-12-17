@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLANCINTERMEDIARIA
 
+> **Descrição (Oracle):** Tabela de lançamentos intermediários para integração contábil.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

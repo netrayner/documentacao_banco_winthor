@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGROTINASDESATUALIZADAS
 
+> **Descrição (Oracle):** Log de rotinas desatualizadas sendo executada
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMAQUINATINTA
 
+> **Descrição (Oracle):** Tabela de Máquinas do Fabricante de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

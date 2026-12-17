@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVIMPOSTOS
 
+> **Descrição (Oracle):** Tabela para registrar os impostos da venda e ou entrada
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

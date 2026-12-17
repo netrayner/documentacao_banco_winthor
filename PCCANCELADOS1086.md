@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCANCELADOS1086
 
+> **Descrição (Oracle):** Tabela de Formulários Cancelados, necessários para exportação na rotina 1086.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

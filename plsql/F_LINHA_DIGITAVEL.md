@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+O CODIGO DE GERACAO DA LINHA DIGITAVEL PADRAO PARA TODOS OS BANCOS
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_LINHA_DIGITAVEL`

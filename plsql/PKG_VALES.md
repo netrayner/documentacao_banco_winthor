@@ -2,6 +2,19 @@
 
 **Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCONSUM](../PCCONSUM.md), [PCCONTA](../PCCONTA.md), [PCCORREN](../PCCORREN.md), [PCEMPR](../PCEMPR.md), [PCESTCR](../PCESTCR.md), [PCLANC](../PCLANC.md), [PCLIB](../PCLIB.md), [PCMOVCR](../PCMOVCR.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+MODIFICATION HISTORY
+Person      Date    Comments
+WATSON     09/01/2012 - CRIAÇÃO DA PKG
+---------   ------  ------------------------------------------
+Enter package declarations as shown below
+PROCESSO DE VALIDAÇÃO DE DADOS...
+PROCEDURE PARA GERAÇÃO DE MOVIMENTAÇÃO DE NUMERARIOS PARA O VALE GERADO;
+função de geração do contas a pagar;
+```
+
 ### Assinaturas e Parâmetros
 
 #### `GERAR_MOVIMENTACAO`

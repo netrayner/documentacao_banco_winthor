@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICMPC
 
+> **Descrição (Oracle):** Tabela de Cabecalho da Requisição de Insumo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

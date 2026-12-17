@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODUTNUTRICOMPLE
 
+> **Descrição (Oracle):** Gravar o complemento das informações nutricionais da embalagem de um produto
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

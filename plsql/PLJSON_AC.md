@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+json type methods
+E.I.Sarmas (github.com/dsnz)   2016-12-01   support for binary_double numbers
+json_list type methods
+```
+
 ### Assinaturas e Parâmetros
 
 #### `ARRAY_APPEND`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCVINCULARCSTPISCOFINS
 
+> **Descrição (Oracle):** Informar os CST e as alíquotas de PIS e de COFINS das aquisições de frete, correspondente a cada situação tributaria de PIS/COFINS das operações de venda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

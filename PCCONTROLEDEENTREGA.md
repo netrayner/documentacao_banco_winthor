@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTROLEDEENTREGA
 
+> **Descrição (Oracle):** Tabela de controle de entregas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

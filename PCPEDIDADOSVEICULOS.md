@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPEDIDADOSVEICULOS
 
+> **Descrição (Oracle):** Tabela p/ Armazenar Dados veículo novos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

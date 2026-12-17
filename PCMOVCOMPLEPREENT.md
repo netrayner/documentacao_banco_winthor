@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVCOMPLEPREENT
 
+> **Descrição (Oracle):** Tabela de complemento da movimentação de registros - Pré-entrada
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

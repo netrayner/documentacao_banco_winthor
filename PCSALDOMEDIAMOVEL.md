@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSALDOMEDIAMOVEL
 
+> **Descrição (Oracle):** Tabela de controle de saldos por média movel.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

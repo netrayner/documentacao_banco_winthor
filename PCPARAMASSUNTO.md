@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPARAMASSUNTO
 
+> **Descrição (Oracle):** Tabela de parâmetro por assunto.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

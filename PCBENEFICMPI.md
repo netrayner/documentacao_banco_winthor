@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICMPI
 
+> **Descrição (Oracle):** PCBENEFICMPI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

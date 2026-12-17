@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGCONTROLEFISCAL
 
+> **Descrição (Oracle):** Tabela de Log de Controle das Opções Acessórias
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDESCRDESCONTO
 
+> **Descrição (Oracle):** Tabela para armazenamento de descrições a ser utilizada na PCDESCONTO
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

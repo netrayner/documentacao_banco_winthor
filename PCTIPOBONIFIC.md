@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTIPOBONIFIC
 
+> **Descrição (Oracle):** Tabela de tipo de bonificação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

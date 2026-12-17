@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIOFILTRO
 
+> **Descrição (Oracle):** Cadastro de Filtros
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

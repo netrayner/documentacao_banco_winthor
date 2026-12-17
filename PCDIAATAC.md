@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDIAATAC
 
+> **Descrição (Oracle):** Dias de atacado
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

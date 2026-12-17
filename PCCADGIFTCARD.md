@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCADGIFTCARD
 
+> **Descrição (Oracle):** Tabela de cadastro de cartões de presente, que serão vendidos na frente de loja.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

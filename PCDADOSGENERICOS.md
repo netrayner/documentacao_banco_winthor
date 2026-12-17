@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDADOSGENERICOS
 
+> **Descrição (Oracle):** Tabela p/ grav.de qualquer tipo de informação, colunas em registros
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

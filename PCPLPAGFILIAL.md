@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPLPAGFILIAL
 
+> **Descrição (Oracle):** Tabela para cadastro de Plano e Pagamento da Filial
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

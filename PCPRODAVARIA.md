@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODAVARIA
 
+> **Descrição (Oracle):** Tabela de produtos avariados pela rotina 1182
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

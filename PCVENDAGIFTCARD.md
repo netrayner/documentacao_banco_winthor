@@ -1,5 +1,7 @@
 # 📊 Tabela: PCVENDAGIFTCARD
 
+> **Descrição (Oracle):** Tabela de venda de Cartão Presente(Gift Card)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

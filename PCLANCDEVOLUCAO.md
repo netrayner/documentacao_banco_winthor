@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLANCDEVOLUCAO
 
+> **Descrição (Oracle):** Gravar histórico de movimentações de devolução no contas a pagar
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

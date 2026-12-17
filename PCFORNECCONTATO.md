@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFORNECCONTATO
 
+> **Descrição (Oracle):** Tabela p/ Armazenar contatos relacionados ao fornecedor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

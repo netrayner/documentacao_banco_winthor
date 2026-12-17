@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCAIXA](../PCCAIXA.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCPEDC](../PCPEDC.md), [PCPRACA](../PCPRACA.md), [PCREGIAO](../PCREGIAO.md), [PCTABPRCLI](../PCTABPRCLI.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Recupera os dados do RCA
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FATC_BUSCARDADOSAUXILIARES`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLFPISREG0110
 
+> **Descrição (Oracle):** Tabela de log processamento NFE
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

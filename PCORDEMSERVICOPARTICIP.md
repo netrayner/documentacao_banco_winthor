@@ -1,5 +1,7 @@
 # 📊 Tabela: PCORDEMSERVICOPARTICIP
 
+> **Descrição (Oracle):** Tabela de Resposta (PCORDEMSERVICOPARTICIP)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

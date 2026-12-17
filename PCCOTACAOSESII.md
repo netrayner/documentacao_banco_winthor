@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOTACAOSESII
 
+> **Descrição (Oracle):** Tabela de itens da cotação para integração SESI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

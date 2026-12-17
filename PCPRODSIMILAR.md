@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODSIMILAR
 
+> **Descrição (Oracle):** Cadastro de Produtos Similares.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

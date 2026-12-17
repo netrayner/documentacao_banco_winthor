@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTEMP_SELECIONADOS
 
+> **Descrição (Oracle):** temporária de seleção para uso genérico.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

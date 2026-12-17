@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDEPTOWEB
 
+> **Descrição (Oracle):** Cadastro de departamento para WEB
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

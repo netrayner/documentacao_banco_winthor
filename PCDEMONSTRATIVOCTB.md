@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDEMONSTRATIVOCTB
 
+> **Descrição (Oracle):** Tabela que armazena as estruturas de demonstrativo contábil.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOMPOSICAOTINTA
 
+> **Descrição (Oracle):** Tabela de Composição de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

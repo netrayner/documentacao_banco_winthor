@@ -1,5 +1,7 @@
 # 📊 Tabela: PCWMSAUDITARCAIXA
 
+> **Descrição (Oracle):** Auditoria de caixas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLIMCREDCOB
 
+> **Descrição (Oracle):** Gravar limite de crédito por cobrança
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCAGENDAOBRIGFISCAL
 
+> **Descrição (Oracle):** Agenda de obrigações fiscais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

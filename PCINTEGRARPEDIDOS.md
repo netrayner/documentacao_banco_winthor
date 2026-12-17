@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINTEGRARPEDIDOS
 
+> **Descrição (Oracle):** Tabela grava status da integração de pedidos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

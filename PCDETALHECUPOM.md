@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDETALHECUPOM
 
+> **Descrição (Oracle):** Tabela de detalhe do documentos emitidos no cupom fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

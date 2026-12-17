@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOBPLPAG
 
+> **Descrição (Oracle):** Tabela de relacionamento entre cobrança e plano de pagamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

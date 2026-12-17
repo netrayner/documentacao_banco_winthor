@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+Isto é, obter o código da rotina sem sua versão
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_OBTER_CODIGO_ROTINA_DE`

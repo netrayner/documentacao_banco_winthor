@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEXECUCAOTECHFIN
 
+> **Descrição (Oracle):** Tabela PCEXECUCAOTECHFIN
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

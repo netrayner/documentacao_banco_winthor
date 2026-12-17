@@ -1,5 +1,7 @@
 # 📊 Tabela: PCETAPARECURSO
 
+> **Descrição (Oracle):** Cadastro de recursos na etapa de produção
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

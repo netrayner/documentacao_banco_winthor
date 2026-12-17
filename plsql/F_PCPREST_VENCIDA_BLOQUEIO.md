@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCPREST](../PCPREST.md)
 
+### Comentários do Código (Oracle)
+
+```text
+\*VERIFICANDO CLIENTES DA FAMILIA*\
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_PCPREST_VENCIDA_BLOQUEIO`

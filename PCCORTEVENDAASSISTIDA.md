@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCORTEVENDAASSISTIDA
 
+> **Descrição (Oracle):** Tabela para armazenar os produtos de venda assistida cujo tipo de entrega seja Retira imediata e que não tenham sido conferidos no chekout,
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

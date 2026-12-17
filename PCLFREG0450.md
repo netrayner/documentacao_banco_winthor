@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLFREG0450
 
+> **Descrição (Oracle):** Tabela de armazenamento do registro 0450 do livro eletronico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

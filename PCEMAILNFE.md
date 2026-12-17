@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEMAILNFE
 
+> **Descrição (Oracle):** Tabela de fila de e-mails NF-e
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

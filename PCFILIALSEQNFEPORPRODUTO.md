@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFILIALSEQNFEPORPRODUTO
 
+> **Descrição (Oracle):** Repositório de sequenciais de nota por produto e filial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

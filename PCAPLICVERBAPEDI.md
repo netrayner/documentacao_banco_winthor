@@ -1,5 +1,7 @@
 # 📊 Tabela: PCAPLICVERBAPEDI
 
+> **Descrição (Oracle):** GRAVAR DEMONSTRAÇÃO DE PROCESSO DE APLICAÇÃO DE VERBAS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

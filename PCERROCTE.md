@@ -1,5 +1,7 @@
 # 📊 Tabela: PCERROCTE
 
+> **Descrição (Oracle):** Tabela de erro CTE
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

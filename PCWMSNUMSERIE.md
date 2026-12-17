@@ -1,5 +1,7 @@
 # 📊 Tabela: PCWMSNUMSERIE
 
+> **Descrição (Oracle):** Tabela de controle de número de série de expedição de produto.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

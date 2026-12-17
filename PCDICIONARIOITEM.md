@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIOITEM
 
+> **Descrição (Oracle):** Campos das tabelas que compõe o dicionários de dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

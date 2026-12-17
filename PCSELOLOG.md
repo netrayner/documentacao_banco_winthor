@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSELOLOG
 
+> **Descrição (Oracle):** Grava log de movimentações, com quantidades divergentes do pedido de venda.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

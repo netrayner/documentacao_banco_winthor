@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPORTOS
 
+> **Descrição (Oracle):** Tabela de Cadastro de Portos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

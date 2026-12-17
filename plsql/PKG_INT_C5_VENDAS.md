@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCRECLI](../PCCRECLI.md), [PCFILAMENSAGEM](../PCFILAMENSAGEM.md), [PCFILAMENSAGEMERRO](../PCFILAMENSAGEMERRO.md), [PCFILAMENSAGEMHISTORICO](../PCFILAMENSAGEMHISTORICO.md), [PCORCAVENDAC](../PCORCAVENDAC.md)
 
+### Comentários do Código (Oracle)
+
+```text
+-----------          ------------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PKG_INT_C5_VENDAS`

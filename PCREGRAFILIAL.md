@@ -1,5 +1,7 @@
 # 📊 Tabela: PCREGRAFILIAL
 
+> **Descrição (Oracle):** Tabela contendo as filiais vinculadas a uma rega contábil.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

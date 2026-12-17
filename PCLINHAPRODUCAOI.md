@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLINHAPRODUCAOI
 
+> **Descrição (Oracle):** Tabela para Cadastro de Itens da Linha de Produção
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

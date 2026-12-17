@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONFERENCIAWMS
 
+> **Descrição (Oracle):** Tabela que registra a conferência dos produtos no WMS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

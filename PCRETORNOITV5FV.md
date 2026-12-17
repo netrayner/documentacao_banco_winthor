@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRETORNOITV5FV
 
+> **Descrição (Oracle):** Tabela que armazena os itens do pedido de brinde gerado pela package INTEGRADORA
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

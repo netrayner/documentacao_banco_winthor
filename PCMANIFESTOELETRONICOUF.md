@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMANIFESTOELETRONICOUF
 
+> **Descrição (Oracle):** Tabela de UF do manifesto eletronico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

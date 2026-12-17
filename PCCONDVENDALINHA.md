@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONDVENDALINHA
 
+> **Descrição (Oracle):** Condições de vendas por linha de prazo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCPEDC](../PCPEDC.md), [PCTABPR](../PCTABPR.md), [PCTABTRIB](../PCTABTRIB.md), [PCTRIBUT](../PCTRIBUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Historico ------------------------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_BUSCARTRIBUTACAO`

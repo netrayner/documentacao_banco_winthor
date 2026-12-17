@@ -1,5 +1,7 @@
 # 📊 Tabela: PCROTINAOPCOES
 
+> **Descrição (Oracle):** Tabela responsável por armazenar as opções específicas de uma rotina
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRESTDNI
 
+> **Descrição (Oracle):** Relacionamento de títulos recebidos através de DNI.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

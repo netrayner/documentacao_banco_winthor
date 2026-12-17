@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+Historico     ------------------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_FORMATAR_NUMERO_PARA_TEXTO`

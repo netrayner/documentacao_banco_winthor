@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINTEGRACAOPARAMETRO
 
+> **Descrição (Oracle):** Tabela para gravar parâmetros que serão utilizados pela integração.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

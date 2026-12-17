@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODCONVERSAO
 
+> **Descrição (Oracle):** Tabela para gravar log de conversão
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

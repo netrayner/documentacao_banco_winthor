@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFILIALATOCONCESSORIO
 
+> **Descrição (Oracle):** Tabela de atos concessórios
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

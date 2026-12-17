@@ -2,6 +2,19 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md), [PCPRAZOADICIONAL](../PCPRAZOADICIONAL.md), [PCREGIAO](../PCREGIAO.md), [PCSUPERV](../PCSUPERV.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Historico ------------------------------------------------------------------
+---------------   -------- --------------------------------------------------------------------
+Parametros de entrada
+Parametros de Saida
+Dados do Cliente
+Dados do RCA
+Variaveis de Controle
+Buscar dados do cliente
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_PC_VALIDAR_PCPRAZOADICIONAL`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONDVENDAINTEGRADORA
 
+> **Descrição (Oracle):** Condições de venda por integradora
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

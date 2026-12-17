@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------------  ----------------------------------------
+Tabela PCPLPAG
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FCT_FATC_CALCULARNUMPARCELAS`

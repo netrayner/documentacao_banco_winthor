@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMETAPARAMFILIAL
 
+> **Descrição (Oracle):** Tabela de parâmetro por filial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

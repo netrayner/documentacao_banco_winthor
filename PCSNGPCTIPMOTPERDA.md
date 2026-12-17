@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCTIPMOTPERDA
 
+> **Descrição (Oracle):** Tipo de Motivo de Perda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

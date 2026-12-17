@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDEVAVARIAI
 
+> **Descrição (Oracle):** Tabela para Cadastro de Trocas e Avarias de Fornecedor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

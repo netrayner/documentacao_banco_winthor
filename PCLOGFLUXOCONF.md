@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGFLUXOCONF
 
+> **Descrição (Oracle):** Tabela de log de fluxo de conferência de itens de pedido.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

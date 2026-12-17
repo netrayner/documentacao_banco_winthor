@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCLIENTTIPO
 
+> **Descrição (Oracle):** Tabela de Tipo de cliente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

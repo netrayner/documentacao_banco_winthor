@@ -1,5 +1,7 @@
 # 📊 Tabela: PCREGRACONTABIL
 
+> **Descrição (Oracle):** Tabela de cadastro das regras de contabilização(Mestre).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

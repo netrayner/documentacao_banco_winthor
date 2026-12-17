@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRECOMPOSICAOESTOQUE
 
+> **Descrição (Oracle):** Parâmetros para recomposição automatica de estoques
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

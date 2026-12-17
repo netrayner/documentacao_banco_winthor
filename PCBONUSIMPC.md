@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBONUSIMPC
 
+> **Descrição (Oracle):** Cabeçalho de Bonus importado
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

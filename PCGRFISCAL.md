@@ -1,5 +1,7 @@
 # 📊 Tabela: PCGRFISCAL
 
+> **Descrição (Oracle):** Gerador de relatório fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCOPCRECURSO
 
+> **Descrição (Oracle):** Tabela de recursos por produção.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

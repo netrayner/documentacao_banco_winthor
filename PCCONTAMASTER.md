@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTAMASTER
 
+> **Descrição (Oracle):** Tabela de Cadastro de Contas Master
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFORNECFILIAL
 
+> **Descrição (Oracle):** Tributação de fornecedor por filial
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

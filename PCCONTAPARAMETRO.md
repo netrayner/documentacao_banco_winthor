@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTAPARAMETRO
 
+> **Descrição (Oracle):** Tabela de parametrização de contas contabeis.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

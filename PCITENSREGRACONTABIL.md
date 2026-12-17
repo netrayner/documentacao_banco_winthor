@@ -1,5 +1,7 @@
 # 📊 Tabela: PCITENSREGRACONTABIL
 
+> **Descrição (Oracle):** Tabela de Cadastro das regras contábeis (Detalhe).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

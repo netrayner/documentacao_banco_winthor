@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLACREEDI
 
+> **Descrição (Oracle):** Tabela de cadastro de Lacre EDI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINUTILIZACAOCTE
 
+> **Descrição (Oracle):** Tabela de CTE"s inutilizados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

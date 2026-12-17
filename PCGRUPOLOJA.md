@@ -1,5 +1,7 @@
 # 📊 Tabela: PCGRUPOLOJA
 
+> **Descrição (Oracle):** Grupo de Lojas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMENUSESSAO
 
+> **Descrição (Oracle):** Tabele de usuário recebe msg rotina descontinuada
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

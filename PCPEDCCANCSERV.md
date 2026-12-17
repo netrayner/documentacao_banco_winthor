@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPEDCCANCSERV
 
+> **Descrição (Oracle):** Tabela p/ Armazenar inf. cancel. cupom fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

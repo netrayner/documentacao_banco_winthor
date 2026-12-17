@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPOLITICAVERBACMV
 
+> **Descrição (Oracle):** Tabela de políticas para aplicação de Verba no CMV de venda.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

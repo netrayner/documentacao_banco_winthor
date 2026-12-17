@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPEDIFVMANIF
 
+> **Descrição (Oracle):** Tabela de itens da nota fiscal de manifesto (Força de Vendas)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

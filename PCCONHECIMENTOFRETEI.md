@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONHECIMENTOFRETEI
 
+> **Descrição (Oracle):** Tabela das notas fiscais que compõem os conhecimentos de frete.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCREMESSAPRODUCAOI
 
+> **Descrição (Oracle):** Tabela de Itens da Remessa de produção gerada pela rotina 1605
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

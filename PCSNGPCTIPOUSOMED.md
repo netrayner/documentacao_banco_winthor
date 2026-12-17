@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCTIPOUSOMED
 
+> **Descrição (Oracle):** Tipo de Uso Médico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

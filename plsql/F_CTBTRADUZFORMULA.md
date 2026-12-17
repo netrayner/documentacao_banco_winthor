@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCREGRACONTABIL](../PCREGRACONTABIL.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Fato 1
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_CTBTRADUZFORMULA`

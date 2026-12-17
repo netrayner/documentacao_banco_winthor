@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCEXCTABESCRSPED](../PCEXCTABESCRSPED.md), [PCTABESCRSPED](../PCTABESCRSPED.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Função para verificar se existe exceções - PCEXCTABESCRSPED
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_NATUREZARECEITA`

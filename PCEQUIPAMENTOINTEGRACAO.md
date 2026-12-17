@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEQUIPAMENTOINTEGRACAO
 
+> **Descrição (Oracle):** Tabela irá conter os equipamentos da Danone
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

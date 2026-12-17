@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPARAMETRORF
 
+> **Descrição (Oracle):** Tabela de dados para o RF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

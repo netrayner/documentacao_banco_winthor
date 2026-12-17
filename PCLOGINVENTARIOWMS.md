@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGINVENTARIOWMS
 
+> **Descrição (Oracle):** Tabela usada para gravar os dados antes e depois da atualização do inventário no WMS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSPEDECFM310
 
+> **Descrição (Oracle):** Contas contábeis relacionadas ao lançamento da parte A do LALUR. Relaciona os saldos de contas contábeis ao M300
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCROTINADISPONIVEL
 
+> **Descrição (Oracle):** Lista de rotinas que tiveram correções de erro na versão atual do winthor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

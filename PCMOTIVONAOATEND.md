@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOTIVONAOATEND
 
+> **Descrição (Oracle):** Motivos de Não Atendimento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

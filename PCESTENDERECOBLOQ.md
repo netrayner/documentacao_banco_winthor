@@ -1,5 +1,7 @@
 # 📊 Tabela: PCESTENDERECOBLOQ
 
+> **Descrição (Oracle):** Tabela que Armazena Estoque de Eendereço Bloqueado
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

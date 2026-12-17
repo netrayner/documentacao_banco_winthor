@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBRINDEFV
 
+> **Descrição (Oracle):** Tabela de Brindes pelo Força de Venda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

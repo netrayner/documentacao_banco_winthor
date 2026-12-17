@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCMODELOPC](../PCMODELOPC.md), [PCPLANOCONTA](../PCPLANOCONTA.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Natanael 31/07/2012
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_RETORNADADOS`

@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+A data sera gravada sem horario.
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FN_AJUSTA_DATA_ENTRADA`

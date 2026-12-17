@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md), [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCCRECLI](../PCCRECLI.md), [PCDEPTO](../PCDEPTO.md), [PCDOCC](../PCDOCC.md), [PCEMPR](../PCEMPR.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCGIRO](../PCGIRO.md), [PCLOGFATUR](../PCLOGFATUR.md), [PCMOV](../PCMOV.md), [PCNFBASE](../PCNFBASE.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPLPAG](../PCPLPAG.md), [PCPRACA](../PCPRACA.md), [PCPREST](../PCPREST.md), [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md), [PCTRIBUT](../PCTRIBUT.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Obtem dados passados como parametros que sao :
+Historico -------------------------------------
+---------------  ---------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_PC_FATU_FATURA_ORCAMENTO`

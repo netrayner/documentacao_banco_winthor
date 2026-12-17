@@ -1,5 +1,7 @@
 # 📊 Tabela: PCOCORRENCIARF
 
+> **Descrição (Oracle):** Tabela de ocorrência dos coletores de RF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

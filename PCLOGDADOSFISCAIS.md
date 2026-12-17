@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGDADOSFISCAIS
 
+> **Descrição (Oracle):** Tabela de LOG para Dados Fiscais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

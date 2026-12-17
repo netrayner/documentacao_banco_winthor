@@ -1,5 +1,7 @@
 # 📊 Tabela: PCGERAICMSLIVROFISCALSAIDA
 
+> **Descrição (Oracle):** Tabela de configuração de ICMS para livro fiscal - Operações de venda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBOLETOTECHFIN
 
+> **Descrição (Oracle):** Tabela para armazenar boleto recebido da API do mais negócios em base64
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

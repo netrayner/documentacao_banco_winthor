@@ -20,7 +20,7 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 | Colunas documentadas | **55.736** |
 | Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.647 tabelas |
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
-| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 82.397 linhas, 4,95 MB |
+| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 83.295 linhas, 4,98 MB |
 | Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
 | Views do banco | [`views/_INDICE_VIEWS.md`](views/_INDICE_VIEWS.md) — **199** views com colunas e tabelas base |
 | Functions / Packages PL/SQL | [`plsql/_INDICE_PLSQL.md`](plsql/_INDICE_PLSQL.md) — **334** objetos com assinaturas e dependências |
@@ -63,7 +63,7 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ### No ChatGPT / Claude / Gemini (web)
 
 - Cole o conteúdo de `llms.txt` para contextualizar a IA sobre as regras do WinThor.
-- Ou anexe `llms-full.txt` (4,95 MB) para análises sobre o schema inteiro.
+- Ou anexe `llms-full.txt` (4,98 MB) para análises sobre o schema inteiro.
 
 ---
 

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCESTTRANSITO
 
+> **Descrição (Oracle):** Tabela de estoque em trânsito por empresa
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

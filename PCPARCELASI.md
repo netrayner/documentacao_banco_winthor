@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPARCELASI
 
+> **Descrição (Oracle):** Tabela de Itens das Parcelas .
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICORIGEM
 
+> **Descrição (Oracle):** Criar tabela para armazenar itens do pedido de beneficiamento, referente aos produtos de remessa.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

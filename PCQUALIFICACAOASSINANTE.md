@@ -1,5 +1,7 @@
 # 📊 Tabela: PCQUALIFICACAOASSINANTE
 
+> **Descrição (Oracle):** Tabela para registro de qualificação de Assinantes
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

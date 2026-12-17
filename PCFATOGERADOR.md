@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFATOGERADOR
 
+> **Descrição (Oracle):** Tabela de Fato gerador da integração.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

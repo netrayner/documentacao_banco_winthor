@@ -1,5 +1,7 @@
 # 📊 Tabela: PCITEMLOG
 
+> **Descrição (Oracle):** Tabela de log dos itens do pedido de compra.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

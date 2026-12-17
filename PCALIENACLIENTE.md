@@ -1,5 +1,7 @@
 # 📊 Tabela: PCALIENACLIENTE
 
+> **Descrição (Oracle):** Grava dados de alienação com cliente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

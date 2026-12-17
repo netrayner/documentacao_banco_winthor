@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBLOQUEIO
 
+> **Descrição (Oracle):** Tabela define quais usuários tem acesso a liberar pedidos conforme o bloqueio comercial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

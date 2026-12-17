@@ -1,5 +1,7 @@
 # 📊 Tabela: PCULTIMODIGITOVENDA
 
+> **Descrição (Oracle):** Tabela para Cadastrar os últimos digitos que seram aceitos nos preços das embalagens
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

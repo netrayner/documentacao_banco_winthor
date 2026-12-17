@@ -1,5 +1,7 @@
 # 📊 Tabela: PCROTINAVERSAO
 
+> **Descrição (Oracle):** Apresenta os dados para validação da versão das rotinas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

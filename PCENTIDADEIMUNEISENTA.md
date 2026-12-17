@@ -1,5 +1,7 @@
 # 📊 Tabela: PCENTIDADEIMUNEISENTA
 
+> **Descrição (Oracle):** Pessoas jurídicas imunes ou isentas obrigadas a entregar a ECF a partir de 2015
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

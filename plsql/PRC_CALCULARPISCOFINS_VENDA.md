@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCNFSAID](../PCNFSAID.md)
 
+### Comentários do Código (Oracle)
+
+```text
+commit;
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_CALCULARPISCOFINS_VENDA`

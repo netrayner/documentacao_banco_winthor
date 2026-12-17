@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTINTAVSDILUENTE
 
+> **Descrição (Oracle):** Tabelas de Relacionamento Tintas e Diluentes.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md), [PCPEDC](../PCPEDC.md), [PCPRACA](../PCPRACA.md), [PCTABPRCLI](../PCTABPRCLI.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Recupera os dados do RCA
+Recupera o num. da regiao
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_BUSCARDADOSAUXILIARES`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODUTINFADICIONAIS
 
+> **Descrição (Oracle):** Cadastro de informações adionais do produto
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

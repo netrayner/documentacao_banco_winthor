@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDANONEONDAMOV
 
+> **Descrição (Oracle):** Tabela irá conter as itens das ondas definidas pela Danone
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

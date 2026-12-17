@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICMPIFATURADO
 
+> **Descrição (Oracle):** Tabela de Pedidos Faturados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

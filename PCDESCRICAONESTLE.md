@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDESCRICAONESTLE
 
+> **Descrição (Oracle):** Irá gravar as descrições de terceiros por linha de produto da Nestlé. E servirá como alienação com dados da Nestlé
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

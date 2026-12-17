@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOTACAOMOEDAC
 
+> **Descrição (Oracle):** Tabela de Moedas Estrangeiras.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

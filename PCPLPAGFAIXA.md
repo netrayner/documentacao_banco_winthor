@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPLPAGFAIXA
 
+> **Descrição (Oracle):** Tabela de componentes para auto peças
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODUTOBS
 
+> **Descrição (Oracle):** Tabela de Observação do Produto
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+----------  -------------------------------------
+GENERATE JSON FROM REF CURSOR
+GENERATE JSON FROM SQL STATEMENT
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PKG_JSON_UTIL`

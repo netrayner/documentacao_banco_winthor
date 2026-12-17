@@ -1,5 +1,7 @@
 # 📊 Tabela: PCNFENTPISCOFINS
 
+> **Descrição (Oracle):** Tabela de tributação PISCOFINS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

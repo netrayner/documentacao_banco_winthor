@@ -1,5 +1,7 @@
 # 📊 Tabela: PCUNIDFORNEC
 
+> **Descrição (Oracle):** Tabela de Unidade de Venda X Unidade do Fornecedor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

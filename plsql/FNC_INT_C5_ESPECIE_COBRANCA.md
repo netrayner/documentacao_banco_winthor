@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+EXCEPTION
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_INT_C5_ESPECIE_COBRANCA`

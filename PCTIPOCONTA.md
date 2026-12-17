@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTIPOCONTA
 
+> **Descrição (Oracle):** Tabela de cadastro de tipo master.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

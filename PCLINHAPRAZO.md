@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLINHAPRAZO
 
+> **Descrição (Oracle):** Linha de prazo para medicametos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPEDGERABONIF
 
+> **Descrição (Oracle):** Dados de geração do pedido bonificado apartir do pedido normal.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

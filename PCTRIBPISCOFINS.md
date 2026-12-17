@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTRIBPISCOFINS
 
+> **Descrição (Oracle):** Cadastro de Tributação de PIS/COFINS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

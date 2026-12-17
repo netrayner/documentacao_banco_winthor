@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCDATAS](../PCDATAS.md)
 
+### Comentários do Código (Oracle)
+
+```text
+ESQUEMA PARA ACHAR ERRO NAS DATAS FOI MUITO UTIL DEIXEI O CÓDIGO AQUI
+delete teste_dias_roteiro;
+semana 1
+inicio
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_BUSCA_DIAS_ROTEIRO`

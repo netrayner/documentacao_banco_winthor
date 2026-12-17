@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCENCERRAMENTO](../PCENCERRAMENTO.md), [PCLANCAMENTO](../PCLANCAMENTO.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Verificação de duplicados. Se houver, a procedure não pode corrigir o NUMSEQ.
+Os lançamentos duplicados deverão ser corrigidos primeiro (correção manual via conexão remota).
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_CTB_CORRIGE_NUMSEQ`

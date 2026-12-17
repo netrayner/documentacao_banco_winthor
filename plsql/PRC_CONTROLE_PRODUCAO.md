@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCDADOS1070_TEMP](../PCDADOS1070_TEMP.md), [PCDEVFORNEC](../PCDEVFORNEC.md), [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Procedure para popular tabela PCDADOS1070_TEMP
+Criado por: Gleibe em 28/06/2016
+Será utilizada na função F_CONTROLE_PRODUCAO:
+Type de estrutura da tabela TR_MOV_1070
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_CONTROLE_PRODUCAO`

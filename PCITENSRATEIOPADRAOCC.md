@@ -1,5 +1,7 @@
 # 📊 Tabela: PCITENSRATEIOPADRAOCC
 
+> **Descrição (Oracle):** Tabela de Itens de Rateio padrão de Centro de Custo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

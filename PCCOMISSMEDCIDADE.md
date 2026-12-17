@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOMISSMEDCIDADE
 
+> **Descrição (Oracle):** Tabela de Cidades Atendidas pelos Profissionais de Propaganda MED
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

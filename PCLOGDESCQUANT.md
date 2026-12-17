@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGDESCQUANT
 
+> **Descrição (Oracle):** Tabela que armazenará os dados que forem excluídos da tabela PCDESCQUANT
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

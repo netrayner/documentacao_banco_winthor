@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPEDISELO
 
+> **Descrição (Oracle):** Tabela para armazenar a movimentação dos selos por pedido de venda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

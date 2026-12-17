@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFORMULA1031I
 
+> **Descrição (Oracle):** Tabela auxiliadora da tabela PCFORMULA1031 na rotina 1031
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

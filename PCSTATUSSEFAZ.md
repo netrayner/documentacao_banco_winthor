@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSTATUSSEFAZ
 
+> **Descrição (Oracle):** Mapa de status do serviço da Sefaz
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

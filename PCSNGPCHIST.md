@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCHIST
 
+> **Descrição (Oracle):** Histórico do processamento do SNGPC
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

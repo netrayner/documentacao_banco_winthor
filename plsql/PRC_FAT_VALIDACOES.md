@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** [PCEMPR](../PCEMPR.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Verificar dados do carregamento
+Pedidos ja faturados anteriormente
+0 - Seleciona a Matricula do funcionario
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_VALIDACOES`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDADOSXML
 
+> **Descrição (Oracle):** Tabela responsável por armazenar os dados conforme xml
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

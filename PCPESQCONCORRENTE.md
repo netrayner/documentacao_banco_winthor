@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPESQCONCORRENTE
 
+> **Descrição (Oracle):** Tabela grava pesq. de produtos do concorrente no varejo.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

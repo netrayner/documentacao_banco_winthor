@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIOITEMROTCUST
 
+> **Descrição (Oracle):** Campos do dicionário de dados por rotinas - Customizado pelo cliente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

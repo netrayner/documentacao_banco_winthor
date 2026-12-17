@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOBECF
 
+> **Descrição (Oracle):** Tabela de cadastro de cobranças parceladas. Alimentada através da rotina 2077.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

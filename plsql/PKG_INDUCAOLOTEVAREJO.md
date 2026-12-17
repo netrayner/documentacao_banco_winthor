@@ -2,6 +2,20 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEMPR](../PCEMPR.md), [PCEST](../PCEST.md), [PCLOTE](../PCLOTE.md), [PCLOTEDESD](../PCLOTEDESD.md), [PCLOTELOJA](../PCLOTELOJA.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVLOJA](../PCMOVLOJA.md), [PCMOVLOJAITEM](../PCMOVLOJAITEM.md), [PCMOVLOJAITEMLOTE](../PCMOVLOJAITEMLOTE.md), [PCPEDIECF](../PCPEDIECF.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+--Criação dos type necessários
+1º Serviço: Abastescimento
+2º Serviço: Abastescimento
+3º Serviço: Abastescimento
+6º Serviço: Abastescimento
+4º Serviço: Venda
+5º Serviço: Venda
+7º Serviço: Abastescimento
+?????
+```
+
 ### Assinaturas e Parâmetros
 
 #### `LOTEBAIXAR`

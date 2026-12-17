@@ -1,5 +1,7 @@
 # 📊 Tabela: PCATUALIZACAOBD
 
+> **Descrição (Oracle):** Informações sobre as rotinas que precisam ser atualizadas manualmente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

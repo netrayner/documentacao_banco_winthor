@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCTIPORECEIT
 
+> **Descrição (Oracle):** Tipo Receiturário
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

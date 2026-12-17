@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSELOCOR
 
+> **Descrição (Oracle):** Armazenar as cores dos selos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

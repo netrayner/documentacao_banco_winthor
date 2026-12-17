@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCROTACLI](../PCROTACLI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+--------------  ---------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_PC_GERAROTACLI`

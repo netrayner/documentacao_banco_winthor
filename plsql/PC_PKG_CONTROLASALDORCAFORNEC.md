@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMPR](../PCEMPR.md), [PCEST](../PCEST.md), [PCFORNEC](../PCFORNEC.md), [PCLOGSALDORCAFORNEC](../PCLOGSALDORCAFORNEC.md), [PCMOVSALDORCAFORNEC](../PCMOVSALDORCAFORNEC.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCROTINA](../PCROTINA.md), [PCSALDORCAFORNEC](../PCSALDORCAFORNEC.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Procedure utilizada realizar a movimentação, a mesma não faz chamada da função que retorna o saldo
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PC_PKG_CONTROLASALDORCAFORNEC`

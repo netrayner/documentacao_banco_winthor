@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDESDLANC
 
+> **Descrição (Oracle):** Tabela para gravar os títulos a pagar que foram desdobrados.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

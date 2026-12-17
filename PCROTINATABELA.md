@@ -1,5 +1,7 @@
 # 📊 Tabela: PCROTINATABELA
 
+> **Descrição (Oracle):** Relacionamento entre as rotinas e tabelas do dicionário de dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

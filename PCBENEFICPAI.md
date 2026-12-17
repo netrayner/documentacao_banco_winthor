@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICPAI
 
+> **Descrição (Oracle):** abela de Itens da Ordem de Beneficiamento (
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVSAID_SII](../PCMOVSAID_SII.md), [PCNFENT](../PCNFENT.md), [PCPRODUT](../PCPRODUT.md), [PCTABTRIBENT](../PCTABTRIBENT.md), [PCTRIBENTRADA](../PCTRIBENTRADA.md), [PCTRIBFIGURA](../PCTRIBFIGURA.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Busca os dados conforme foi calculado o PEPS
+Informações Entradas
+Informações Saída
+Valores Calculados e Ressarcimento
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_RESSARC_REL38_1017_N`

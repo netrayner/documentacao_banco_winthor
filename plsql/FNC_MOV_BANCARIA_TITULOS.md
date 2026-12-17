@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCONSUM](../PCCONSUM.md), [PCESTCR](../PCESTCR.md), [PCMOVCR](../PCMOVCR.md)
 
+### Comentários do Código (Oracle)
+
+```text
+VARIAVEIS DE ARMAZENAMENTO TEMPORARIO
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_MOV_BANCARIA_TITULOS`

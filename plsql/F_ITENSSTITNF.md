@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCDADOSGENERICOS](../PCDADOSGENERICOS.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+DECLARES
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_ITENSSTITNF`

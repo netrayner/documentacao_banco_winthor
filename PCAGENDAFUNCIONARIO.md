@@ -1,5 +1,7 @@
 # 📊 Tabela: PCAGENDAFUNCIONARIO
 
+> **Descrição (Oracle):** Tabela de registro da agenda do funcionário responsável pela execução da ordem de serviço
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

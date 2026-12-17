@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSECAOWEB
 
+> **Descrição (Oracle):** Cadastro de Seção para WEB
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

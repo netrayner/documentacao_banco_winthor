@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFAIXAIMPOSTOPFC
 
+> **Descrição (Oracle):** Faixa de impostos pessoa física cabeçalho
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

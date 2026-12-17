@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVSALDORCA
 
+> **Descrição (Oracle):** Tabela armazenar as movimentações que geraram alterações no saldo do conta corrente RCAs. Ela será utilizada somente se o parâmetro em [Venda - C], (PCCONSUM.USASALDOCONTACORRENTEDESCFIN) estiver marcado.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

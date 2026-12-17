@@ -2,6 +2,20 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONFIGCLASSECLIMED](../PCCONFIGCLASSECLIMED.md), [PCCONFIGCLASSECLIMEDRANK](../PCCONFIGCLASSECLIMEDRANK.md), [PCCONFIGPRECIFICMED](../PCCONFIGPRECIFICMED.md), [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCNFSAID](../PCNFSAID.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Tipo Chamada
+Tipo ConfiguraÃ§Ã£o
+ParÃ¢metro
+Controle da Ã¿ltima AtualizaÃ§Ã£o
+DeclaraÃ§Ã£o de Tipos de VariÃ¡veis
+DeclaraÃ§Ã£o de VariÃ¡veis
+Controle de Meses
+VariÃ¡veis da tabela
+Data Inicial e Final
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_MED_ATUALIZACAO_VLVENDAMES`

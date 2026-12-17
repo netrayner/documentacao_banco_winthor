@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLICENCA
 
+> **Descrição (Oracle):** Informações sobre a licença atual do cliente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFORNECAVALIAC
 
+> **Descrição (Oracle):** Tabela de ficha de avaliação do fornecedor - Cabeçalho.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

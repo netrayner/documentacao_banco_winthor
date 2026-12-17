@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLICENCAPRODUTO
 
+> **Descrição (Oracle):** Definição dos produtos em que o cliente tem acesso
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,20 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCEMPR](../PCEMPR.md), [PCFILIAL](../PCFILIAL.md), [PCLOGCR](../PCLOGCR.md), [PCMOV](../PCMOV.md), [PCNFBASE](../PCNFBASE.md), [PCNFCAN](../PCNFCAN.md), [PCNFSAID](../PCNFSAID.md), [PCPEDI](../PCPEDI.md), [PCPREST](../PCPREST.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Variaveis Auxiliares para colunas de tabelas
+(variaveis de memoria que abstraem as colunas selecionadas de uma tabela)
+Tabela PCMOV
+Tabela PCPEDC
+Tabela PCPEDI
+Tabela PCNFSAID
+Variaveis para Atualizacao do PCCARREG
+1-Selec?o dos dados "estaticos" para todos os produtos de uma nota, na tabela PCMOV
+2-Selec?o dos dados do cabecalho da nota, na tabela PCNFSAID
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_PC_CACELA_NF_CEARA`

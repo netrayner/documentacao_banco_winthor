@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTROLECX
 
+> **Descrição (Oracle):** Tabela para controle de abertura e fechamento de caixa.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBONUSIMPI
 
+> **Descrição (Oracle):** Itens de Bonus importado
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

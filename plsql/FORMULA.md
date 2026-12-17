@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCFORMULA](../PCFORMULA.md), [PCFORMULATIPO](../PCFORMULATIPO.md), [PCVARIAVEL](../PCVARIAVEL.md)
 
+### Comentários do Código (Oracle)
+
+```text
+G_SUBSTITUIR_FORMULA BOOLEAN DEFAULT TRUE;
+```
+
 ### Assinaturas e Parâmetros
 
 #### `ATRIBUIVALOR`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLFREGE115
 
+> **Descrição (Oracle):** Tabela de valores de ajustes adicionais para o SPED.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

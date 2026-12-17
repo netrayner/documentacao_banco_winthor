@@ -1,5 +1,7 @@
 # 📊 Tabela: PCOBSOP
 
+> **Descrição (Oracle):** Tabela de Observações da Produção (PCOBSOP)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

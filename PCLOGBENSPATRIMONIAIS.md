@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGBENSPATRIMONIAIS
 
+> **Descrição (Oracle):** Tabela de Log de alterações em Bens Patrimoniais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

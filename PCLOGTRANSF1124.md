@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGTRANSF1124
 
+> **Descrição (Oracle):** Log de transferências e cancelamento de transferências da rotina 1124.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVSERIE
 
+> **Descrição (Oracle):** Tabela que cadastra os números de série para cada um dos produtos contidos nos itens da nota de saída.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

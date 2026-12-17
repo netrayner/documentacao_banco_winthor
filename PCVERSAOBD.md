@@ -1,5 +1,7 @@
 # 📊 Tabela: PCVERSAOBD
 
+> **Descrição (Oracle):** Informações sobre as versões dos Objetos do Banco de Dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

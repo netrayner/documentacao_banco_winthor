@@ -11,6 +11,9 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 ### Adicionado
 
+- **Comentários do Oracle (`USER_TAB_COMMENTS` e `USER_SOURCE`):**
+  - Adicionados `scripts/extract_comments_oracle.sql` e `scripts/import_comments.py`.
+  - Importados **449** comentários de tabelas/views e **155** blocos de comentários de cabeçalho PL/SQL (objetos não-*wrapped*).
 - **Objetos Oracle (Views, PL/SQL e Triggers):**
   - Adicionados `scripts/extract_objects_oracle.sql` (otimizado com views `USER_*`) e `scripts/build_objects_docs.py`.
   - Documentadas **199 Views** (`views/`), **334 Functions/Procedures/Packages** (`plsql/`) e **429 Triggers** (`triggers/_INDICE_TRIGGERS.md`) com dependências cruzadas para as tabelas `PC*`.

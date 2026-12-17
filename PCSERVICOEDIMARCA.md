@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSERVICOEDIMARCA
 
+> **Descrição (Oracle):** Marcas do Serviço de EDI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

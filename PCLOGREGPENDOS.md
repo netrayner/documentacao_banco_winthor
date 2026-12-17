@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGREGPENDOS
 
+> **Descrição (Oracle):** Tabela de log de registro de pendencias de OS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLICENCAPERFIL
 
+> **Descrição (Oracle):** Tabelas de perfis disponível para o usuário informar na rotina 528
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

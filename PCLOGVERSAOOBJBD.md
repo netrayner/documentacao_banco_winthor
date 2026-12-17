@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGVERSAOOBJBD
 
+> **Descrição (Oracle):** Log de utilização de rotinas com objetos do banco de dados desatualizado.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCORDEMIMPRESSAONF
 
+> **Descrição (Oracle):** Tabela de ordem de impressão de NF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

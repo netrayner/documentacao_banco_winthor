@@ -1,5 +1,7 @@
 # 📊 Tabela: PCWMSPADRAOFORNEC
 
+> **Descrição (Oracle):** Tabela de Padrões de Código de Barra Por Fornecedor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

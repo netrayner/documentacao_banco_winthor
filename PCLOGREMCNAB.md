@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGREMCNAB
 
+> **Descrição (Oracle):** Tabela para gravação de log de arquivos magnéticos gerados pelas rotinas do módulo 15
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

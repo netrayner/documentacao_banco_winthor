@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEXCECAOPISCOFINS
 
+> **Descrição (Oracle):** Cadastro de Exceção do PIS/COFINS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

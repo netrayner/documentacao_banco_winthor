@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONTROLEINTERNO](../PCCONTROLEINTERNO.md), [PCLOGFISCAL](../PCLOGFISCAL.md), [PCMOV](../PCMOV.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+AUTHOR  : RUBENS.PAULO
+CREATED : 17/11/2020 11:04:43
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PKG_REG0205`

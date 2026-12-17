@@ -1,5 +1,7 @@
 # 📊 Tabela: PCHISTESTTRANSITO
 
+> **Descrição (Oracle):** Tabela de históricos do estoque em trânsito por data e empresa
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

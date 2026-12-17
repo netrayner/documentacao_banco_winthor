@@ -11,7 +11,7 @@
 
 ## Links Rápidos de Documentação
 - [llms.txt](llms.txt) - Índice Semântico e Mapeamento de Tabelas por Módulo Funcional.
-- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (82.397 linhas, 4,95 MB de definições de tabelas e colunas em Markdown).
+- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (83.295 linhas, 4,98 MB de definições de tabelas e colunas em Markdown).
 - [schema_metadata.json](schema_metadata.json) - Metadados da extração e versão do WinThor.
 - [views/_INDICE_VIEWS.md](views/_INDICE_VIEWS.md) - Índice das 199 Views do WinThor (colunas e tabelas base).
 - [plsql/_INDICE_PLSQL.md](plsql/_INDICE_PLSQL.md) - Índice dos 334 objetos PL/SQL (Functions, Procedures e Packages).

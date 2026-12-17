@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONFIGSISTCONDOPERLOG
 
+> **Descrição (Oracle):** Condições Comerciais geradas para o Sistema de Pedido Eletrônico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

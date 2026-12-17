@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCCOMPRADOR
 
+> **Descrição (Oracle):** Compradores no SNGPC
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

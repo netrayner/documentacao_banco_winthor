@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCLIENTENDENT](../PCCLIENTENDENT.md), [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPEDC](../PCPEDC.md), [PCPEDCVCTO](../PCPEDCVCTO.md), [PCPEDI](../PCPEDI.md), [PCPEDICESTA](../PCPEDICESTA.md), [PCPRECOPROM](../PCPRECOPROM.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBUT](../PCTRIBUT.md), [PCUSUARI](../PCUSUARI.md), [PCVENDACONSUM](../PCVENDACONSUM.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Variáveis para Tabela
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_GERARPEDTV8`

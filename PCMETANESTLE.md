@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMETANESTLE
 
+> **Descrição (Oracle):** Tabela de para gravar as metas de cobertura, positivação e prospecção por vendedor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

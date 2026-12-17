@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGBLOQUEIOPEDVENDA
 
+> **Descrição (Oracle):** Tabela para LOG de bloqueio de pedido de venda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

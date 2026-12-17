@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBAIRRO
 
+> **Descrição (Oracle):** Tabela de apuração do Livro de ICMS DIEF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

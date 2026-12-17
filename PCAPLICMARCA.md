@@ -1,5 +1,7 @@
 # 📊 Tabela: PCAPLICMARCA
 
+> **Descrição (Oracle):** Tabela de cadastro de marcas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

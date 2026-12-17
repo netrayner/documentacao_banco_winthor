@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOTACAOSESICLI
 
+> **Descrição (Oracle):** Tabela de Cadastro dos Clientes de Cotações do SESI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

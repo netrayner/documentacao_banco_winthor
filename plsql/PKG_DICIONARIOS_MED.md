@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+Historico     -----------------------------------------------------------
+Procedimento para Inserir os Grupos de Plano de Pagamento - DDVENDAS-35908
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_OBTER_VERSIONAMENTO`

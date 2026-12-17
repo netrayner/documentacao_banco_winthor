@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRIORIDADEPRODDANFE
 
+> **Descrição (Oracle):** abela de Cadastro prioridade de produto no DANFe (
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

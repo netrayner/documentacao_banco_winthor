@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSELOGRUPO
 
+> **Descrição (Oracle):** Grupo de produtos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

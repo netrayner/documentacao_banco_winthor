@@ -1,5 +1,7 @@
 # 📊 Tabela: PCQUALIDADETINTA
 
+> **Descrição (Oracle):** Tabela de Qualidade de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCWMSCODBARRAS
 
+> **Descrição (Oracle):** Cadastro de Códigos de barras WMS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

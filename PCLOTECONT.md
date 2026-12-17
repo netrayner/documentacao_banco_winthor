@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOTECONT
 
+> **Descrição (Oracle):** Tabela para controle de lotes contábeis.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

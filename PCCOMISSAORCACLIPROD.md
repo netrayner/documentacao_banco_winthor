@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOMISSAORCACLIPROD
 
+> **Descrição (Oracle):** Tabela para armazenar do registro de comissão para RCA por Cliente e Produto.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

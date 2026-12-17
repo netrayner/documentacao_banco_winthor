@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLINHATINTA
 
+> **Descrição (Oracle):** Tabela de Linhas de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTRATOCAMBIO
 
+> **Descrição (Oracle):** Tabela de Contratos de Câmbio
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCPEDC](../PCPEDC.md), [PCSALDORCA](../PCSALDORCA.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------------------  ------------------------------------
+Declaracao de Variaveis
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_SALDORCAMENOSDESCFIN`

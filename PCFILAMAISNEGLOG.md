@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFILAMAISNEGLOG
 
+> **Descrição (Oracle):** Representa as informações de posição do pedido e nota fiscal pela integração com Mais Negócios
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

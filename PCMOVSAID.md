@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVSAID
 
+> **Descrição (Oracle):** Tabela das saídas do contacorrente Entrada/Saída.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

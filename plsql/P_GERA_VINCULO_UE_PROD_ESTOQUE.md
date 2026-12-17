@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCCAPAVINCULOENTPRODESTOQUE](../PCCAPAVINCULOENTPRODESTOQUE.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCUEPSSALDOENT](../PCUEPSSALDOENT.md), [PCVINCULOENTPRODESTOQUE](../PCVINCULOENTPRODESTOQUE.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Programa criado para manter um conta corrente das saidas com relação
+às entradas - UEPS
+Deleção de movimentação do produto, período e filial
+Apaga os registros de entrada do período informado em diante
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_GERA_VINCULO_UE_PROD_ESTOQUE`

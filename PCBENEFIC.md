@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFIC
 
+> **Descrição (Oracle):** Tabela para armazenar informações do pedido de beneficiamento de produtos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

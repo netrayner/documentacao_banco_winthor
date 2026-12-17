@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRECARGACEL
 
+> **Descrição (Oracle):** Tabela para armazenar informações de recarga de celular
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

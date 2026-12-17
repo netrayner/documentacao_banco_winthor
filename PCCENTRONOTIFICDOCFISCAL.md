@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCENTRONOTIFICDOCFISCAL
 
+> **Descrição (Oracle):** Central de notificações do DocFiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

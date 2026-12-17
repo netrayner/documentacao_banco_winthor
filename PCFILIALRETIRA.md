@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFILIALRETIRA
 
+> **Descrição (Oracle):** Tabela de filiais retira
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

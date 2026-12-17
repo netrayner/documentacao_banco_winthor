@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDFESPROCESSADOS
 
+> **Descrição (Oracle):** Armazena as quantidades de documentos processados por status.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOMODMAPASEP
 
+> **Descrição (Oracle):** Tabela de registro de qtde. de vias do mapa de separação das notas de comodato
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

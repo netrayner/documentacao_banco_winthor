@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCCONTROI](../PCCONTROI.md), [PCCRECLI](../PCCRECLI.md), [PCMOVCR](../PCMOVCR.md), [PCORCAVENDAC](../PCORCAVENDAC.md), [PCPEDC](../PCPEDC.md), [PCPRESTANTECIPADA](../PCPRESTANTECIPADA.md), [PCROTINAI](../PCROTINAI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+DADOS PCPRESTANTECIPADA ------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `ATUALIZAR_STATUS`

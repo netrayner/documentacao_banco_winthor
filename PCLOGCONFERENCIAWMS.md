@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGCONFERENCIAWMS
 
+> **Descrição (Oracle):** Tabela que armazena o LOG das conferências de estoque no WMS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

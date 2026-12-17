@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLIMITECOMPRAPERIODO
 
+> **Descrição (Oracle):** Tabela de Limite de compra por período e comprador
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

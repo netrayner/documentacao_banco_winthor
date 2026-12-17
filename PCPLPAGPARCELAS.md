@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPLPAGPARCELAS
 
+> **Descrição (Oracle):** Tabela para gravação do plano de pagamento flexível
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODUTOTINTA
 
+> **Descrição (Oracle):** Tabelas de Produtos do Fabricante de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

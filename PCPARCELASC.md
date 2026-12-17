@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPARCELASC
 
+> **Descrição (Oracle):** Tabela de Cabeçalho das Parcelas .
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

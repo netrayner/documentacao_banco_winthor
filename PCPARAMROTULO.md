@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPARAMROTULO
 
+> **Descrição (Oracle):** Tabela de parâmetro rótulo.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

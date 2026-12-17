@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCFILIAL](../PCFILIAL.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Historico -----------------------------------------------------------
+---------------   ----------------------------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_DEFINIR_CODFISCAL_NF`

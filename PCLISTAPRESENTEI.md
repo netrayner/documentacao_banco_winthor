@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLISTAPRESENTEI
 
+> **Descrição (Oracle):** Tabela de Itens da lista de presente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

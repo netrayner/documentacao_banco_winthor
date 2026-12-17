@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCLANC](../PCLANC.md), [PCPREST](../PCPREST.md), [PCPRESTPREFAT](../PCPRESTPREFAT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Log da alteração será feito pela trigger de log da PCPREST
+Log da alteração será feito pela trigger de log da PCLANC
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_ALTERADTVENCTITULO`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDESPESAIMP
 
+> **Descrição (Oracle):** Tabela de Despesas de Importação.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

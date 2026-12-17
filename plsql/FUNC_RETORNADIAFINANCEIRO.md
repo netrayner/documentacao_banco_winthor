@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCAUXDIASFINANCEIRO](../PCAUXDIASFINANCEIRO.md), [PCDATAS](../PCDATAS.md), [PCDIASUTEIS](../PCDIASUTEIS.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Obtendo Parâmentros
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FUNC_RETORNADIAFINANCEIRO`

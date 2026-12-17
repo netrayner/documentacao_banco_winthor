@@ -1,5 +1,7 @@
 # 📊 Tabela: PCETAPAPRODUCAO
 
+> **Descrição (Oracle):** Cadastro de etapas de produção.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

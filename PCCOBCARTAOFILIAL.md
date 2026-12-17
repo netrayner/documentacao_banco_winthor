@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOBCARTAOFILIAL
 
+> **Descrição (Oracle):** Tabela de Taxa e Cobrança de Cartão da Filial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

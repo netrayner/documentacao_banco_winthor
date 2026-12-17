@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMANIFDESTINATARIO
 
+> **Descrição (Oracle):** Tebela de Manisfestação do destinatário.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

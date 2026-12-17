@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVROTACLI
 
+> **Descrição (Oracle):** Tabela irá conter informações diárias da rotina de visita do rca
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

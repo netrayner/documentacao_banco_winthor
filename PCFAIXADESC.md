@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFAIXADESC
 
+> **Descrição (Oracle):** Tabela para armazenamento das faixas de desconto e seus respectivos percentuais de acréscimo para cálculo de saldo do conta corrente do RCA .
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

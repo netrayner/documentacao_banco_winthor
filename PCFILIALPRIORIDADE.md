@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFILIALPRIORIDADE
 
+> **Descrição (Oracle):** Tabela que guardar os dados de definição de Prioridade de Atendimento da Filial Destino
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

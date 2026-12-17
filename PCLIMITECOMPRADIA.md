@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLIMITECOMPRADIA
 
+> **Descrição (Oracle):** Tabela para armazenar valor do limite de compra diário por comprador.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

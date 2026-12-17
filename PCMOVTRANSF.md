@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVTRANSF
 
+> **Descrição (Oracle):** Tabela responsável por armazenar as informações de vinculo para transferência
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

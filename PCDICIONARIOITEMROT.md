@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIOITEMROT
 
+> **Descrição (Oracle):** Campos do dicionário de dados por rotinas - Padrão PC Sistemas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

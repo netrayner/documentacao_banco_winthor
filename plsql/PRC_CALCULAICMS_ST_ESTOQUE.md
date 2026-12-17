@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCPRODUT](../PCPRODUT.md), [PCTEMP_ENTRADA_ESTOQUE](../PCTEMP_ENTRADA_ESTOQUE.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Variáveis
+selecionando a ultima data gerada no estoque anterior a 03-03-2008
+Lista de produtos com estoque da filial informada
+Obtendo valor de ICMS do dia (regredindo o estoque ate zerar)
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_CALCULAICMS_ST_ESTOQUE`

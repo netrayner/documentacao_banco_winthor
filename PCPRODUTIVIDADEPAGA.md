@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODUTIVIDADEPAGA
 
+> **Descrição (Oracle):** Registro de pagamento de produtividade para o separador.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

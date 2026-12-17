@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLISTAPRESENTEC
 
+> **Descrição (Oracle):** Tabela de cabeçalho da lista de presente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

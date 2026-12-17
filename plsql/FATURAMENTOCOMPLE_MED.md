@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md), [PCPRESTPREFAT](../PCPRESTPREFAT.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Historico --------------------------------------------------------------------
+-------------- ---------------- --------------------------------------------------------------------------
+Array de Parcelas
+```
+
 ### Assinaturas e Parâmetros
 
 #### `ATUALIZAR_PRAZOS_DATAVENC_FIXA`

@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCLANCINTERMEDIARIA](../PCLANCINTERMEDIARIA.md), [PCREGRACONTABIL](../PCREGRACONTABIL.md)
 
+### Comentários do Código (Oracle)
+
+```text
+TIPO TABELA_CONTABILXGESTAO := TABELA_CONTABILXGESTAO();
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_CTBRETORNAGESTAOXCONTABIL`

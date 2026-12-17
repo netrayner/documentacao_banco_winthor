@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEXCECAOIPI
 
+> **Descrição (Oracle):** Gravar as execeções utilizada para tributar o IPI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGPCPARAMFILIAL
 
+> **Descrição (Oracle):** Tabela de log da PCPARAMFILIAL.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

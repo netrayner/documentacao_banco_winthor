@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCTRANSITE
 
+> **Descrição (Oracle):** Itens das Transações para envio ao SNGPC
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

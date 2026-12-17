@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCFORMPROD](../PCFORMPROD.md), [PCMOV](../PCMOV.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Manutenção -----------------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_MONTAGEMKIT`

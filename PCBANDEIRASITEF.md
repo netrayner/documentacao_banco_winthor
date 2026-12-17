@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBANDEIRASITEF
 
+> **Descrição (Oracle):** Tabela que contém o cadastro de bandeiras do SITEF.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

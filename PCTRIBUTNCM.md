@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTRIBUTNCM
 
+> **Descrição (Oracle):** Tabela de tributação por NCM
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

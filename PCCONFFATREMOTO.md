@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONFFATREMOTO
 
+> **Descrição (Oracle):** Armazena validades de produtos de consumo humano e/ou animal que estão em oferta.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

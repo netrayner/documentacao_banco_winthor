@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTERMINALPORTUARIO
 
+> **Descrição (Oracle):** Tabela de Terminais Portuários.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

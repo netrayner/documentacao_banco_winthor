@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCMARCA](../PCMARCA.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCTRIBUT](../PCTRIBUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+VARIAVEIS - FILIAL
+VARIAVEIS - PARAMETROS (PARAMFILIAL)
+pesquisa embalagem
+Formatted on 25/05/2017 11:35:57 (QP5 v5.126)
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FN_INFO_PROD_PRECO`

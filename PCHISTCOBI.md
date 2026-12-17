@@ -1,5 +1,7 @@
 # 📊 Tabela: PCHISTCOBI
 
+> **Descrição (Oracle):** Tabela de itens de histórico de cobranças
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

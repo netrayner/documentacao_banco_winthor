@@ -1,5 +1,7 @@
 # 📊 Tabela: PCUSUARIOSESSAO
 
+> **Descrição (Oracle):** Lista de sessões dos usuários que estão logados no WinThor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

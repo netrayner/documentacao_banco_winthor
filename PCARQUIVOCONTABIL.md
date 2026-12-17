@@ -1,5 +1,7 @@
 # 📊 Tabela: PCARQUIVOCONTABIL
 
+> **Descrição (Oracle):** Tabela de histórico de geração de arquivos contábeis.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

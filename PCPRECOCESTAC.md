@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRECOCESTAC
 
+> **Descrição (Oracle):** Tabela para lançamento de preços fixos para cestas básicas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

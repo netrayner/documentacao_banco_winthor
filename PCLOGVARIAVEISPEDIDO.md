@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGVARIAVEISPEDIDO
 
+> **Descrição (Oracle):** Log de Variáveis do Pedido
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

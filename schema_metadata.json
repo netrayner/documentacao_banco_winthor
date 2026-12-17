@@ -5,7 +5,7 @@
   "last_build_at": "2026-12-17",
   "tables_count": 2647,
   "columns_count": 55736,
-  "llms_full_lines": 82397,
-  "llms_full_bytes": 5188241,
+  "llms_full_lines": 83295,
+  "llms_full_bytes": 5225362,
   "notes": "Schema convertido para tabelas Markdown reais; marcadores NaN removidos em 2026-12-06; llms-full.txt definido como arquivo consolidado canônico."
 }

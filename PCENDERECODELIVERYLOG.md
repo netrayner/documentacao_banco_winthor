@@ -1,5 +1,7 @@
 # 📊 Tabela: PCENDERECODELIVERYLOG
 
+> **Descrição (Oracle):** Tabela para gravação de log da geração do acerto de entrega da rotina 2081 - delivery do autosserviço.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

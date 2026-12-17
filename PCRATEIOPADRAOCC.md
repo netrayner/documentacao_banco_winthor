@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRATEIOPADRAOCC
 
+> **Descrição (Oracle):** Tabela de Rateio padrão de Centro de Custo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

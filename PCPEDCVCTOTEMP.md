@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPEDCVCTOTEMP
 
+> **Descrição (Oracle):** Tabela que recebe datas de vencimento quando o pedido tem plano de pagamento com forma parcelamento variavel
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

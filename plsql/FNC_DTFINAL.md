@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCDATAS](../PCDATAS.md), [PCDIASUTEIS](../PCDIASUTEIS.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------------------  ------------------------------------
+Declaracao de Variaveis
+Verificar a existência de PCDATAS
+Se tiver todas as datas do periodo
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_DTFINAL`

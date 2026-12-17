@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+newline_char varchar2(2) := chr(10); -- Mac style
+newline_char varchar2(2) := chr(13); -- Linux style
+made public just for testing/profiling...
+```
+
 ### Assinaturas e Parâmetros
 
 #### `DBMS_OUTPUT_CLOB`

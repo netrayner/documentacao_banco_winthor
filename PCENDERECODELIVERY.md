@@ -1,5 +1,7 @@
 # 📊 Tabela: PCENDERECODELIVERY
 
+> **Descrição (Oracle):** Tabela para gravação de endereço e informações sobre a rotina 2081 de delivery do autosserviço.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

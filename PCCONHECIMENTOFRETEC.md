@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONHECIMENTOFRETEC
 
+> **Descrição (Oracle):** Tabela do cabeçalho dos conhecimentos de frete gerados.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

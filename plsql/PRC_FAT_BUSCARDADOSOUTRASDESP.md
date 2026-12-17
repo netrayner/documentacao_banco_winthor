@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md), [PCPEDC](../PCPEDC.md), [PCTRIBOUTROS](../PCTRIBOUTROS.md)
 
+### Comentários do Código (Oracle)
+
+```text
+tabela PCFILIAL
+Tabela PCTRIBOUTROS
+Tarefa 19899: Definicao de aliquota de despesas acessorias por filial
+Tarefa 19899: Definicao de aliquota de desp. acessorias atraves de tabela
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_BUSCARDADOSOUTRASDESP`

@@ -2,6 +2,16 @@
 
 **Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../PCDADOS1070_TEMP.md), [PCDEVFORNEC](../PCDEVFORNEC.md), [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVSAID](../PCMOVSAID.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Função para retorno de movimentação de controle de produção
+Criado por: RICARDO em 25/10/2011
+Será utilizada para:
+Rotina 1070 - Controle de Produção
+Módulo contábil (para demonstrar o custo diário)
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_CONTROLE_PRODUCAO`

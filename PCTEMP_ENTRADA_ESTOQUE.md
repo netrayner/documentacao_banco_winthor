@@ -1,5 +1,7 @@
 # 📊 Tabela: PCTEMP_ENTRADA_ESTOQUE
 
+> **Descrição (Oracle):** Tabela temporaria para obtenção de entradas sobre estoque
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

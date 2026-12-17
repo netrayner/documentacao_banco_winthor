@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCDOCC](../PCDOCC.md), [PCFILIAL](../PCFILIAL.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------------  ------ ------------------------------------------
+4 - Selecao da serie da nota fiscal
+Selecao de UF
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_BUSCARSERIENF`

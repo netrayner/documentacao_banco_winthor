@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+Curto-circuito: sem desconto no item nao ha o que verificar (evita custo de consulta)
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_INT_C5_BRINDE`

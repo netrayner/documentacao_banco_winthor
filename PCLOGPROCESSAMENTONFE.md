@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGPROCESSAMENTONFE
 
+> **Descrição (Oracle):** Tabela de log processamento MDFe
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

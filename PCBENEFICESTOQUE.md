@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICESTOQUE
 
+> **Descrição (Oracle):** abela de Estoque do Beneficiamento (
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

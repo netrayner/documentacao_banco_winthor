@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPLPAGRESTRICAO
 
+> **Descrição (Oracle):** Restrições do plano de pagamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBANCOFORNEC
 
+> **Descrição (Oracle):** Tabela de Dados do Fornecedor para Operações Bancárias Internacionais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

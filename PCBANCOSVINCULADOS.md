@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBANCOSVINCULADOS
 
+> **Descrição (Oracle):** Tabela de cadastro de vinculo entre bancos cadastrados na PCBANCO.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

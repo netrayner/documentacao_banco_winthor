@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCLASSIFICMERC
 
+> **Descrição (Oracle):** Tabela armazena as inform. necessarias para calcular o preço sugerido.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

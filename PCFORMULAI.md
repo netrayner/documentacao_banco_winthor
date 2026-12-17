@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFORMULAI
 
+> **Descrição (Oracle):** Tabela com as rotinas e controles que utilizarão as fórmulas do WinThor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

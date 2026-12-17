@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRESTOBS
 
+> **Descrição (Oracle):** Tabela de observações de títulos a receber
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

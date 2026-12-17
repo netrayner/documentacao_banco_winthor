@@ -1,5 +1,7 @@
 # 📊 Tabela: PCVINCULOCTECARREG
 
+> **Descrição (Oracle):** Cabecalho vinculo CTE carregamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

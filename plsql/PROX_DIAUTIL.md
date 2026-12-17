@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** [PCDATAS](../PCDATAS.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------------------  ------------------------------------
+Declaracao de Variaveis
+Verificar a existência de PCDATAS
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PROX_DIAUTIL`

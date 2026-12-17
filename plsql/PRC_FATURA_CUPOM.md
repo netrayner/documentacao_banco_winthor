@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+Parametros de entrada
+Parametro de saida
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FATURA_CUPOM`

@@ -128,6 +128,8 @@
 
 # 📊 Tabela: PCACOESRELACIONADAS
 
+> **Descrição (Oracle):** Ações relacionado a tabela do dicionário de dados por rotina
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -333,6 +335,8 @@
 
 # 📊 Tabela: PCAGENDAFUNCIONARIO
 
+> **Descrição (Oracle):** Tabela de registro da agenda do funcionário responsável pela execução da ordem de serviço
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -367,6 +371,8 @@
 
 # 📊 Tabela: PCAGENDAOBRIGFISCAL
 
+> **Descrição (Oracle):** Agenda de obrigações fiscais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -399,6 +405,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCAGENDAOBRIGFISCALI
+
+> **Descrição (Oracle):** Agenda de obrigações fiscais
 
 ### Estrutura de Colunas e Restrições
 
@@ -761,6 +769,8 @@
 
 # 📊 Tabela: PCALIENACLIENTE
 
+> **Descrição (Oracle):** Grava dados de alienação com cliente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -980,6 +990,8 @@
 
 # 📊 Tabela: PCAPLICMARCA
 
+> **Descrição (Oracle):** Tabela de cadastro de marcas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -1093,6 +1105,8 @@
 
 # 📊 Tabela: PCAPLICVERBAPEDI
 
+> **Descrição (Oracle):** GRAVAR DEMONSTRAÇÃO DE PROCESSO DE APLICAÇÃO DE VERBAS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -1118,6 +1132,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCAPURACAMPANHA
+
+> **Descrição (Oracle):** Tabela de apuração de campanha
 
 ### Estrutura de Colunas e Restrições
 
@@ -1264,6 +1280,8 @@
 
 # 📊 Tabela: PCAPURACAOICMSDIEF
 
+> **Descrição (Oracle):** Tabela de apuração do Livro de ICMS DIEF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -1384,6 +1402,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCARQUIVOCONTABIL
+
+> **Descrição (Oracle):** Tabela de histórico de geração de arquivos contábeis.
 
 ### Estrutura de Colunas e Restrições
 
@@ -1573,6 +1593,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCATUALIZACAOBD
+
+> **Descrição (Oracle):** Informações sobre as rotinas que precisam ser atualizadas manualmente
 
 ### Estrutura de Colunas e Restrições
 
@@ -2616,6 +2638,8 @@
 
 # 📊 Tabela: PCBAIRRO
 
+> **Descrição (Oracle):** Tabela de apuração do Livro de ICMS DIEF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -2632,6 +2656,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBAIRRODELIV
+
+> **Descrição (Oracle):** Tabela de endereço de entrega do Autosserviço
 
 ### Estrutura de Colunas e Restrições
 
@@ -2969,6 +2995,8 @@
 
 # 📊 Tabela: PCBANCOFORNEC
 
+> **Descrição (Oracle):** Tabela de Dados do Fornecedor para Operações Bancárias Internacionais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -2986,6 +3014,8 @@
 
 # 📊 Tabela: PCBANCOMOEDA
 
+> **Descrição (Oracle):** Tabela para ligação entre os bancos, moedas e contas contábeis.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -3001,6 +3031,8 @@
 
 # 📊 Tabela: PCBANCOSVINCULADOS
 
+> **Descrição (Oracle):** Tabela de cadastro de vinculo entre bancos cadastrados na PCBANCO.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -3013,6 +3045,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBANDEIRASITEF
+
+> **Descrição (Oracle):** Tabela que contém o cadastro de bandeiras do SITEF.
 
 ### Estrutura de Colunas e Restrições
 
@@ -3063,6 +3097,8 @@
 
 # 📊 Tabela: PCBENEFIC
 
+> **Descrição (Oracle):** Tabela para armazenar informações do pedido de beneficiamento de produtos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -3085,6 +3121,8 @@
 
 # 📊 Tabela: PCBENEFICAGRUPADOR
 
+> **Descrição (Oracle):** Tabela de Agrupamento de Itens de Pedidos Faturados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -3098,6 +3136,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBENEFICDESTINO
+
+> **Descrição (Oracle):** Criar tabela para armazenar itens do pedido de beneficiamento, referente aos produtos de retorno.
 
 ### Estrutura de Colunas e Restrições
 
@@ -3115,6 +3155,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBENEFICESTOQUE
+
+> **Descrição (Oracle):** abela de Estoque do Beneficiamento (
 
 ### Estrutura de Colunas e Restrições
 
@@ -3200,6 +3242,8 @@
 
 # 📊 Tabela: PCBENEFICMPC
 
+> **Descrição (Oracle):** Tabela de Cabecalho da Requisição de Insumo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -3258,6 +3302,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBENEFICMPI
+
+> **Descrição (Oracle):** PCBENEFICMPI
 
 ### Estrutura de Colunas e Restrições
 
@@ -3336,6 +3382,8 @@
 
 # 📊 Tabela: PCBENEFICMPICOMPLE
 
+> **Descrição (Oracle):** Tabela de Movimentação da Materia Prima
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -3356,6 +3404,8 @@
 
 # 📊 Tabela: PCBENEFICMPIFATURADO
 
+> **Descrição (Oracle):** Tabela de Pedidos Faturados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -3373,6 +3423,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBENEFICMPIFATURADOMOV
+
+> **Descrição (Oracle):** abela de Movimentação de Pedidos Faturados (
 
 ### Estrutura de Colunas e Restrições
 
@@ -3393,6 +3445,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBENEFICORIGEM
+
+> **Descrição (Oracle):** Criar tabela para armazenar itens do pedido de beneficiamento, referente aos produtos de remessa.
 
 ### Estrutura de Colunas e Restrições
 
@@ -3474,6 +3528,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBENEFICPAI
+
+> **Descrição (Oracle):** abela de Itens da Ordem de Beneficiamento (
 
 ### Estrutura de Colunas e Restrições
 
@@ -4159,6 +4215,8 @@
 
 # 📊 Tabela: PCBLOQUEIO
 
+> **Descrição (Oracle):** Tabela define quais usuários tem acesso a liberar pedidos conforme o bloqueio comercial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -4309,6 +4367,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBOLETOTECHFIN
+
+> **Descrição (Oracle):** Tabela para armazenar boleto recebido da API do mais negócios em base64
 
 ### Estrutura de Colunas e Restrições
 
@@ -4577,6 +4637,8 @@
 
 # 📊 Tabela: PCBONUSIMPC
 
+> **Descrição (Oracle):** Cabeçalho de Bonus importado
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -4597,6 +4659,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBONUSIMPI
+
+> **Descrição (Oracle):** Itens de Bonus importado
 
 ### Estrutura de Colunas e Restrições
 
@@ -4620,6 +4684,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBONUSIVOLUME
+
+> **Descrição (Oracle):** Tabela de Volumes Ref. PCBONUSI.
 
 ### Estrutura de Colunas e Restrições
 
@@ -4699,6 +4765,8 @@
 
 # 📊 Tabela: PCBOXWMS
 
+> **Descrição (Oracle):** Tabela de Box WMS (PCBOXWMS)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -4774,6 +4842,8 @@
 
 # 📊 Tabela: PCBRINDEEXPREMIO
 
+> **Descrição (Oracle):** Tabela de prêmio do brinde express (PCBRINDEEXPREMIO)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -4839,6 +4909,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCBRINDEFV
+
+> **Descrição (Oracle):** Tabela de Brindes pelo Força de Venda
 
 ### Estrutura de Colunas e Restrições
 
@@ -4931,6 +5003,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCADGIFTCARD
+
+> **Descrição (Oracle):** Tabela de cadastro de cartões de presente, que serão vendidos na frente de loja.
 
 ### Estrutura de Colunas e Restrições
 
@@ -5304,6 +5378,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCANCELADOS1086
+
+> **Descrição (Oracle):** Tabela de Formulários Cancelados, necessários para exportação na rotina 1086.
 
 ### Estrutura de Colunas e Restrições
 
@@ -5717,6 +5793,8 @@
 
 # 📊 Tabela: PCCARREGAGRUP
 
+> **Descrição (Oracle):** Tabela de itens de carregamento agrupados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -5928,6 +6006,8 @@
 
 # 📊 Tabela: PCCATEGORIAWEB
 
+> **Descrição (Oracle):** Cadastro de Categoria para WEB
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -6092,6 +6172,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCENTRONOTIFICDOCFISCAL
+
+> **Descrição (Oracle):** Central de notificações do DocFiscal
 
 ### Estrutura de Colunas e Restrições
 
@@ -6382,6 +6464,8 @@
 
 # 📊 Tabela: PCCIAPSALDOINICIAL
 
+> **Descrição (Oracle):** Tabela de saldos iniciais para apuração do livro CIAP.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -6530,6 +6614,8 @@
 
 # 📊 Tabela: PCCISPARQANTTEMP
 
+> **Descrição (Oracle):** Tabela temporaria de log de dados gerados para a CISP
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -6587,6 +6673,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCLASSIFICMERC
+
+> **Descrição (Oracle):** Tabela armazena as inform. necessarias para calcular o preço sugerido.
 
 ### Estrutura de Colunas e Restrições
 
@@ -8124,6 +8212,8 @@
 
 # 📊 Tabela: PCCLIENTTIPO
 
+> **Descrição (Oracle):** Tabela de Tipo de cliente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -8388,6 +8478,8 @@
 
 # 📊 Tabela: PCCOBCARTAOFILIAL
 
+> **Descrição (Oracle):** Tabela de Taxa e Cobrança de Cartão da Filial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -8419,6 +8511,8 @@
 
 # 📊 Tabela: PCCOBECF
 
+> **Descrição (Oracle):** Tabela de cadastro de cobranças parceladas. Alimentada através da rotina 2077.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -8445,6 +8539,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOBPLPAG
+
+> **Descrição (Oracle):** Tabela de relacionamento entre cobrança e plano de pagamento
 
 ### Estrutura de Colunas e Restrições
 
@@ -8512,6 +8608,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOBVENDA
+
+> **Descrição (Oracle):** Tabela de Relacionamento entre Cobranças e Vendas
 
 ### Estrutura de Colunas e Restrições
 
@@ -8782,6 +8880,8 @@
 
 # 📊 Tabela: PCCOMISSAOMOT
 
+> **Descrição (Oracle):** Tabela com as faixas de valores para cálculo de comissão para motoristas, freteiros e ajudantes. As faixas informadas poderão ser por Valor ou Peso do carregamento.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -8825,6 +8925,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOMISSAORCACLIPROD
+
+> **Descrição (Oracle):** Tabela para armazenar do registro de comissão para RCA por Cliente e Produto.
 
 ### Estrutura de Colunas e Restrições
 
@@ -8921,6 +9023,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOMISSMEDCIDADE
+
+> **Descrição (Oracle):** Tabela de Cidades Atendidas pelos Profissionais de Propaganda MED
 
 ### Estrutura de Colunas e Restrições
 
@@ -9055,6 +9159,8 @@
 
 # 📊 Tabela: PCCOMODMAPASEP
 
+> **Descrição (Oracle):** Tabela de registro de qtde. de vias do mapa de separação das notas de comodato
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9181,6 +9287,8 @@
 
 # 📊 Tabela: PCCOMPONENTE
 
+> **Descrição (Oracle):** Tabela de componentes para auto peças
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9249,6 +9357,8 @@
 
 # 📊 Tabela: PCCOMPOSICAORECURSO
 
+> **Descrição (Oracle):** Tabela de Recursos de produção por Composição.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9264,6 +9374,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOMPOSICAOTINTA
+
+> **Descrição (Oracle):** Tabela de Composição de Tintas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -9524,6 +9636,8 @@
 
 # 📊 Tabela: PCCONCESSAOCREDMAISNEG
 
+> **Descrição (Oracle):** Solicitações de concessão de credito mais negócios
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9617,6 +9731,8 @@
 
 # 📊 Tabela: PCCONDVALIDACLI
 
+> **Descrição (Oracle):** Condições de venda válidas para Clientes
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9629,6 +9745,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONDVENDABLOQRESTR
+
+> **Descrição (Oracle):** Bloqueios e restrições para condições de vendas
 
 ### Estrutura de Colunas e Restrições
 
@@ -9644,6 +9762,8 @@
 
 # 📊 Tabela: PCCONDVENDAFILIAL
 
+> **Descrição (Oracle):** Condições de vendas por filial
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9656,6 +9776,8 @@
 
 # 📊 Tabela: PCCONDVENDAINTEGRADORA
 
+> **Descrição (Oracle):** Condições de venda por integradora
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9667,6 +9789,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONDVENDALINHA
+
+> **Descrição (Oracle):** Condições de vendas por linha de prazo
 
 ### Estrutura de Colunas e Restrições
 
@@ -9687,6 +9811,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONEXOS
+
+> **Descrição (Oracle):** Tabela de integração com o sistema CONEXOS.
 
 ### Estrutura de Colunas e Restrições
 
@@ -9727,6 +9853,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONFERENCIAWMS
+
+> **Descrição (Oracle):** Tabela que registra a conferência dos produtos no WMS
 
 ### Estrutura de Colunas e Restrições
 
@@ -9825,6 +9953,8 @@
 
 # 📊 Tabela: PCCONFFATREMOTO
 
+> **Descrição (Oracle):** Armazena validades de produtos de consumo humano e/ou animal que estão em oferta.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -9920,6 +10050,8 @@
 
 # 📊 Tabela: PCCONFIGCAMPANHA
 
+> **Descrição (Oracle):** Tabela de configuração de campanha
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -10002,6 +10134,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONFIGENTRADA
+
+> **Descrição (Oracle):** Configuração dos campos utilizados em pedidos e Nota Fiscais de Entrada
 
 ### Estrutura de Colunas e Restrições
 
@@ -10122,6 +10256,8 @@
 
 # 📊 Tabela: PCCONFIGIMPRESSORA
 
+> **Descrição (Oracle):** Tabela de configuração de impressoras por rua (Varejo).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -10182,6 +10318,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONFIGSISTCONDOPERLOG
+
+> **Descrição (Oracle):** Condições Comerciais geradas para o Sistema de Pedido Eletrônico
 
 ### Estrutura de Colunas e Restrições
 
@@ -10267,6 +10405,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONFIGSISTSITOPERLOG
+
+> **Descrição (Oracle):** Tabela de Situações do Sistema de Pedido Eletrônico
 
 ### Estrutura de Colunas e Restrições
 
@@ -10578,6 +10718,8 @@
 
 # 📊 Tabela: PCCONHECIMENTOFRETEC
 
+> **Descrição (Oracle):** Tabela do cabeçalho dos conhecimentos de frete gerados.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -10620,6 +10762,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONHECIMENTOFRETEI
+
+> **Descrição (Oracle):** Tabela das notas fiscais que compõem os conhecimentos de frete.
 
 ### Estrutura de Colunas e Restrições
 
@@ -10795,6 +10939,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONSOLIDAMES
+
+> **Descrição (Oracle):** Tabela de consolidação de movimentação de produtos por período.
 
 ### Estrutura de Colunas e Restrições
 
@@ -12616,6 +12762,8 @@
 
 # 📊 Tabela: PCCONTALANCTOPADRAO
 
+> **Descrição (Oracle):** Tabela contas movimentadas lançamentos padrões.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -12632,6 +12780,8 @@
 
 # 📊 Tabela: PCCONTAMASTER
 
+> **Descrição (Oracle):** Tabela de Cadastro de Contas Master
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -12645,6 +12795,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONTAPARAMETRO
+
+> **Descrição (Oracle):** Tabela de parametrização de contas contabeis.
 
 ### Estrutura de Colunas e Restrições
 
@@ -12826,6 +12978,8 @@
 
 # 📊 Tabela: PCCONTRATOCAMBIO
 
+> **Descrição (Oracle):** Tabela de Contratos de Câmbio
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -12850,6 +13004,8 @@
 
 # 📊 Tabela: PCCONTRATOCOMODLOC
 
+> **Descrição (Oracle):** Tabela de contratos de comodato e locação.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -12871,6 +13027,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONTRATOCOMODLOCI
+
+> **Descrição (Oracle):** Tabela de produtos do contrato.
 
 ### Estrutura de Colunas e Restrições
 
@@ -13001,6 +13159,8 @@
 
 # 📊 Tabela: PCCONTROBLOQUEIO
 
+> **Descrição (Oracle):** Tabela de definição de usuários com acesso a desbloquear bloqueios comerciais. Ela define quais usuários tem acesso a liberar pedidos conforme o bloqueio comercial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13064,6 +13224,8 @@
 
 # 📊 Tabela: PCCONTROLECX
 
+> **Descrição (Oracle):** Tabela para controle de abertura e fechamento de caixa.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13078,6 +13240,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCONTROLEDEENTREGA
+
+> **Descrição (Oracle):** Tabela de controle de entregas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -13309,6 +13473,8 @@
 
 # 📊 Tabela: PCCONTROLJOB
 
+> **Descrição (Oracle):** Tabela para controle de execução de JOBs (PCCONTROLJOB).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13335,6 +13501,8 @@
 
 # 📊 Tabela: PCCONVLISTAPRESENTE
 
+> **Descrição (Oracle):** Tabela de convidados que compraram itens da lista presente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13356,6 +13524,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOORDENADORVENDA
+
+> **Descrição (Oracle):** tabela para armazenar informações sobre os coordenadores de venda.
 
 ### Estrutura de Colunas e Restrições
 
@@ -13460,6 +13630,8 @@
 
 # 📊 Tabela: PCCORTEFILHO
 
+> **Descrição (Oracle):** Tabela de log da emissão do mapa das notas de simples remessa
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13553,6 +13725,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCORTEVENDAASSISTIDA
+
+> **Descrição (Oracle):** Tabela para armazenar os produtos de venda assistida cujo tipo de entrega seja Retira imediata e que não tenham sido conferidos no chekout,
 
 ### Estrutura de Colunas e Restrições
 
@@ -13699,6 +13873,8 @@
 
 # 📊 Tabela: PCCOTACAOMOEDAC
 
+> **Descrição (Oracle):** Tabela de Moedas Estrangeiras.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13717,6 +13893,8 @@
 
 # 📊 Tabela: PCCOTACAOMOEDAI
 
+> **Descrição (Oracle):** Tabela de Cotações de Moedas Estrangeiras.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13734,6 +13912,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOTACAOSESI
+
+> **Descrição (Oracle):** Tabela de cotações para integração SESI (
 
 ### Estrutura de Colunas e Restrições
 
@@ -13754,6 +13934,8 @@
 
 # 📊 Tabela: PCCOTACAOSESICLI
 
+> **Descrição (Oracle):** Tabela de Cadastro dos Clientes de Cotações do SESI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -13768,6 +13950,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOTACAOSESII
+
+> **Descrição (Oracle):** Tabela de itens da cotação para integração SESI
 
 ### Estrutura de Colunas e Restrições
 
@@ -13931,6 +14115,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCCOTAFV
+
+> **Descrição (Oracle):** Tabela com cotações feitas no palm
 
 ### Estrutura de Colunas e Restrições
 
@@ -14756,6 +14942,8 @@
 
 # 📊 Tabela: PCDADOSGENERICOS
 
+> **Descrição (Oracle):** Tabela p/ grav.de qualquer tipo de informação, colunas em registros
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -14844,6 +15032,8 @@
 
 # 📊 Tabela: PCDADOSXML
 
+> **Descrição (Oracle):** Tabela responsável por armazenar os dados conforme xml
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -14899,6 +15089,8 @@
 
 # 📊 Tabela: PCDANONEONDA
 
+> **Descrição (Oracle):** Tabela irá conter as ondas definidas pela Danone
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -14912,6 +15104,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDANONEONDAMOV
+
+> **Descrição (Oracle):** Tabela irá conter as itens das ondas definidas pela Danone
 
 ### Estrutura de Colunas e Restrições
 
@@ -15082,6 +15276,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDEMONSTRATIVOCTB
+
+> **Descrição (Oracle):** Tabela que armazena as estruturas de demonstrativo contábil.
 
 ### Estrutura de Colunas e Restrições
 
@@ -15303,6 +15499,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDEPTOWEB
+
+> **Descrição (Oracle):** Cadastro de departamento para WEB
 
 ### Estrutura de Colunas e Restrições
 
@@ -15953,6 +16151,8 @@
 
 # 📊 Tabela: PCDESCRDESCONTO
 
+> **Descrição (Oracle):** Tabela para armazenamento de descrições a ser utilizada na PCDESCONTO
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -15977,6 +16177,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDESCRICAONESTLE
+
+> **Descrição (Oracle):** Irá gravar as descrições de terceiros por linha de produto da Nestlé. E servirá como alienação com dados da Nestlé
 
 ### Estrutura de Colunas e Restrições
 
@@ -16031,6 +16233,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDESDLANC
+
+> **Descrição (Oracle):** Tabela para gravar os títulos a pagar que foram desdobrados.
 
 ### Estrutura de Colunas e Restrições
 
@@ -16175,6 +16379,8 @@
 
 # 📊 Tabela: PCDESPESAIMP
 
+> **Descrição (Oracle):** Tabela de Despesas de Importação.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16259,6 +16465,8 @@
 
 # 📊 Tabela: PCDESTSITTRIBUT
 
+> **Descrição (Oracle):** Tabela com a configuração do destino da geração de cada operação das Situações Tributárias.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16305,6 +16513,8 @@
 
 # 📊 Tabela: PCDETALHECUPOM
 
+> **Descrição (Oracle):** Tabela de detalhe do documentos emitidos no cupom fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16332,6 +16542,8 @@
 
 # 📊 Tabela: PCDEVAVARIAC
 
+> **Descrição (Oracle):** Tabela para Cadastro de Trocas e Avarias de Fornecedor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16352,6 +16564,8 @@
 
 # 📊 Tabela: PCDEVAVARIAI
 
+> **Descrição (Oracle):** Tabela para Cadastro de Trocas e Avarias de Fornecedor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16369,6 +16583,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDEVAVULSO
+
+> **Descrição (Oracle):** Tabela de relac das NFs devolvidas avulsas(PCDEVAVULSO)
 
 ### Estrutura de Colunas e Restrições
 
@@ -16487,6 +16703,8 @@
 
 # 📊 Tabela: PCDFESPROCESSADOS
 
+> **Descrição (Oracle):** Armazena as quantidades de documentos processados por status.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16501,6 +16719,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDIAATAC
+
+> **Descrição (Oracle):** Dias de atacado
 
 ### Estrutura de Colunas e Restrições
 
@@ -16564,6 +16784,8 @@
 
 # 📊 Tabela: PCDIASUTEIS
 
+> **Descrição (Oracle):** Tabela de ficha de avaliação do fornecedor - Perguntas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16580,6 +16802,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDICIONARIO
+
+> **Descrição (Oracle):** Lista de tabelas que compõe o dicionário de dados
 
 ### Estrutura de Colunas e Restrições
 
@@ -16613,6 +16837,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDICIONARIOCHECKLIST
+
+> **Descrição (Oracle):** Checklist por tabela do dicionário de dados
 
 ### Estrutura de Colunas e Restrições
 
@@ -16648,6 +16874,8 @@
 
 # 📊 Tabela: PCDICIONARIOFILTRO
 
+> **Descrição (Oracle):** Cadastro de Filtros
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16662,6 +16890,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDICIONARIOFK
+
+> **Descrição (Oracle):** Relacionamento entre tabelas
 
 ### Estrutura de Colunas e Restrições
 
@@ -16678,6 +16908,8 @@
 
 # 📊 Tabela: PCDICIONARIOFKITEM
 
+> **Descrição (Oracle):** Relacionamento entre os campos para composição do relacionamento de tabelas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16692,6 +16924,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDICIONARIOITEM
+
+> **Descrição (Oracle):** Campos das tabelas que compõe o dicionários de dados
 
 ### Estrutura de Colunas e Restrições
 
@@ -16741,6 +16975,8 @@
 
 # 📊 Tabela: PCDICIONARIOITEMROT
 
+> **Descrição (Oracle):** Campos do dicionário de dados por rotinas - Padrão PC Sistemas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -16775,6 +17011,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDICIONARIOITEMROTCUST
+
+> **Descrição (Oracle):** Campos do dicionário de dados por rotinas - Customizado pelo cliente
 
 ### Estrutura de Colunas e Restrições
 
@@ -17219,6 +17457,8 @@
 
 # 📊 Tabela: PCDOCELETRONICO
 
+> **Descrição (Oracle):** Tabela armazena XML NFe / CTe.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -17269,6 +17509,8 @@
 
 # 📊 Tabela: PCDOCEMITIDOS
 
+> **Descrição (Oracle):** Tabela de docto emitidos no cupom.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -17295,6 +17537,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDOCEMITIDOSECF
+
+> **Descrição (Oracle):** Armazena as informações dos cupons não fiscais
 
 ### Estrutura de Colunas e Restrições
 
@@ -17640,6 +17884,8 @@
 
 # 📊 Tabela: PCDOCIMP
 
+> **Descrição (Oracle):** Relação de documentos e modalidades utilizados no pedido de compra
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -17968,6 +18214,8 @@
 
 # 📊 Tabela: PCDSLREMVARIAVELC
 
+> **Descrição (Oracle):** Tabela auxiliar apuração remuneração variável ¿ Cabeçalho
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -17983,6 +18231,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCDSLREMVARIAVELI
+
+> **Descrição (Oracle):** Tabela auxiliar apuração remuneração variável ¿ Itens
 
 ### Estrutura de Colunas e Restrições
 
@@ -18521,6 +18771,8 @@
 
 # 📊 Tabela: PCELEMENTOFORMULATINTA
 
+> **Descrição (Oracle):** Tabela de Elementos da Fórmula de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -18627,6 +18879,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCEMAILNFE
+
+> **Descrição (Oracle):** Tabela de fila de e-mails NF-e
 
 ### Estrutura de Colunas e Restrições
 
@@ -19433,6 +19687,8 @@
 
 # 📊 Tabela: PCENDERECODELIVERY
 
+> **Descrição (Oracle):** Tabela para gravação de endereço e informações sobre a rotina 2081 de delivery do autosserviço.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -19475,6 +19731,8 @@
 
 # 📊 Tabela: PCENDERECODELIVERYLOG
 
+> **Descrição (Oracle):** Tabela para gravação de log da geração do acerto de entrega da rotina 2081 - delivery do autosserviço.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -19487,6 +19745,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCENDERECOENTREGAPEDIDO
+
+> **Descrição (Oracle):** Endereço de entrega do pedido.
 
 ### Estrutura de Colunas e Restrições
 
@@ -19527,6 +19787,8 @@
 
 # 📊 Tabela: PCENTIDADEIMUNEISENTA
 
+> **Descrição (Oracle):** Pessoas jurídicas imunes ou isentas obrigadas a entregar a ECF a partir de 2015
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -19538,6 +19800,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCENTREGA
+
+> **Descrição (Oracle):** Tabela de Endereços de Entrega.
 
 ### Estrutura de Colunas e Restrições
 
@@ -19612,6 +19876,8 @@
 
 # 📊 Tabela: PCEQUIFAX
 
+> **Descrição (Oracle):** Responsável em armazenar informações de consultas realizadas por tipo de produtos da equifax
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -19629,6 +19895,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCEQUIFAXALIENACAO
+
+> **Descrição (Oracle):** Responsável em armazenar o nomes das tags dos xmls
 
 ### Estrutura de Colunas e Restrições
 
@@ -19694,6 +19962,8 @@
 
 # 📊 Tabela: PCEQUIPAMENTOINTEGRACAO
 
+> **Descrição (Oracle):** Tabela irá conter os equipamentos da Danone
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -19705,6 +19975,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCEQUIPAMENTOINTEGRACAOCLI
+
+> **Descrição (Oracle):** Tabela irá conter a relação de equipamentos e clientes da Danone
 
 ### Estrutura de Colunas e Restrições
 
@@ -19791,6 +20063,8 @@
 
 # 📊 Tabela: PCERROCTE
 
+> **Descrição (Oracle):** Tabela de erro CTE
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -19805,6 +20079,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCERROMDFE
+
+> **Descrição (Oracle):** Tabela de erros MDF-e
 
 ### Estrutura de Colunas e Restrições
 
@@ -20796,6 +21072,8 @@
 
 # 📊 Tabela: PCESTCOMODCLI
 
+> **Descrição (Oracle):** Cadastro de Estoque de Comodato por Cliente.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -20993,6 +21271,8 @@
 
 # 📊 Tabela: PCESTENDERECOBLOQ
 
+> **Descrição (Oracle):** Tabela que Armazena Estoque de Eendereço Bloqueado
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -21013,6 +21293,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCESTENDERECOI
+
+> **Descrição (Oracle):** Controle de lote por endereço
 
 ### Estrutura de Colunas e Restrições
 
@@ -21335,6 +21617,8 @@
 
 # 📊 Tabela: PCESTRUTURABENEFIC
 
+> **Descrição (Oracle):** Cadastro de Estoque de Comodato por Cliente.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -21383,6 +21667,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCESTTRANSITO
+
+> **Descrição (Oracle):** Tabela de estoque em trânsito por empresa
 
 ### Estrutura de Colunas e Restrições
 
@@ -21925,6 +22211,8 @@
 
 # 📊 Tabela: PCETAPAPRODUCAO
 
+> **Descrição (Oracle):** Cadastro de etapas de produção.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -21938,6 +22226,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCETAPARECURSO
+
+> **Descrição (Oracle):** Cadastro de recursos na etapa de produção
 
 ### Estrutura de Colunas e Restrições
 
@@ -22105,6 +22395,8 @@
 
 # 📊 Tabela: PCEVENTOSPEDIDO
 
+> **Descrição (Oracle):** Tabela descontos/acréscimos/prazos médios do plano de pagamento variável
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -22186,6 +22478,8 @@
 
 # 📊 Tabela: PCEXCECAOIPI
 
+> **Descrição (Oracle):** Gravar as execeções utilizada para tributar o IPI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -22218,6 +22512,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCEXCECAOPISCOFINS
+
+> **Descrição (Oracle):** Cadastro de Exceção do PIS/COFINS.
 
 ### Estrutura de Colunas e Restrições
 
@@ -22336,6 +22632,8 @@
 
 # 📊 Tabela: PCEXECUCAOTECHFIN
 
+> **Descrição (Oracle):** Tabela PCEXECUCAOTECHFIN
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -22358,6 +22656,8 @@
 
 # 📊 Tabela: PCEXPISCOFINS
 
+> **Descrição (Oracle):** Gravar as exceções PIS/COFINS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -22369,6 +22669,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCEXPISCOFINSITEM
+
+> **Descrição (Oracle):** Gravar as exceções PIS/COFINS
 
 ### Estrutura de Colunas e Restrições
 
@@ -22419,6 +22721,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCEXPRESSAOESP
+
+> **Descrição (Oracle):** Gerador de relatório fiscal
 
 ### Estrutura de Colunas e Restrições
 
@@ -22503,6 +22807,8 @@
 
 # 📊 Tabela: PCFAIXADESC
 
+> **Descrição (Oracle):** Tabela para armazenamento das faixas de desconto e seus respectivos percentuais de acréscimo para cálculo de saldo do conta corrente do RCA .
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -22515,6 +22821,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFAIXAIMPOSTOPFC
+
+> **Descrição (Oracle):** Faixa de impostos pessoa física cabeçalho
 
 ### Estrutura de Colunas e Restrições
 
@@ -22534,6 +22842,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFAIXAIMPOSTOPFI
+
+> **Descrição (Oracle):** Faixa impostos pessoa física itens
 
 ### Estrutura de Colunas e Restrições
 
@@ -22661,6 +22971,8 @@
 
 # 📊 Tabela: PCFATOGERADOR
 
+> **Descrição (Oracle):** Tabela de Fato gerador da integração.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -22692,6 +23004,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFATURASLOC
+
+> **Descrição (Oracle):** Tabela de faturas do contrato de locação .
 
 ### Estrutura de Colunas e Restrições
 
@@ -22815,6 +23129,8 @@
 
 # 📊 Tabela: PCFERIADOFISCAL
 
+> **Descrição (Oracle):** Feriados Fiscais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -22874,6 +23190,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFIGURATRIBIPI
+
+> **Descrição (Oracle):** Tabela de Figura tributaria do IPI (PCFIGURATRIBIPI).
 
 ### Estrutura de Colunas e Restrições
 
@@ -22957,6 +23275,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFILAMAISNEGLOG
+
+> **Descrição (Oracle):** Representa as informações de posição do pedido e nota fiscal pela integração com Mais Negócios
 
 ### Estrutura de Colunas e Restrições
 
@@ -23714,6 +24034,8 @@
 
 # 📊 Tabela: PCFILIALATOCONCESSORIO
 
+> **Descrição (Oracle):** Tabela de atos concessórios
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -23787,6 +24109,8 @@
 
 # 📊 Tabela: PCFILIALPRIORIDADE
 
+> **Descrição (Oracle):** Tabela que guardar os dados de definição de Prioridade de Atendimento da Filial Destino
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -23824,6 +24148,8 @@
 
 # 📊 Tabela: PCFILIALRETIRA
 
+> **Descrição (Oracle):** Tabela de filiais retira
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -23851,6 +24177,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFILIALSEQNFEPORPRODUTO
+
+> **Descrição (Oracle):** Repositório de sequenciais de nota por produto e filial.
 
 ### Estrutura de Colunas e Restrições
 
@@ -25271,6 +25599,8 @@
 
 # 📊 Tabela: PCFORMULA1031
 
+> **Descrição (Oracle):** Tabela que contém as fórmulas dos relatórios da rotina 1031.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -25326,6 +25656,8 @@
 
 # 📊 Tabela: PCFORMULA1031I
 
+> **Descrição (Oracle):** Tabela auxiliadora da tabela PCFORMULA1031 na rotina 1031
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -25339,6 +25671,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFORMULAC
+
+> **Descrição (Oracle):** Tabela de controle dos parâmetros para cálculo de saldo do conta corrente dos RCAs.
 
 ### Estrutura de Colunas e Restrições
 
@@ -25371,6 +25705,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFORMULAI
+
+> **Descrição (Oracle):** Tabela com as rotinas e controles que utilizarão as fórmulas do WinThor.
 
 ### Estrutura de Colunas e Restrições
 
@@ -25405,6 +25741,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFORMULATINTA
+
+> **Descrição (Oracle):** Tabela de Fórmula de Tintas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -26121,6 +26459,8 @@
 
 # 📊 Tabela: PCFORNECAVALIAC
 
+> **Descrição (Oracle):** Tabela de ficha de avaliação do fornecedor - Cabeçalho.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -26137,6 +26477,8 @@
 
 # 📊 Tabela: PCFORNECAVALIAI
 
+> **Descrição (Oracle):** Tabela de ficha de avaliação do fornecedor - Perguntas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -26150,6 +26492,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFORNECCONTATO
+
+> **Descrição (Oracle):** Tabela p/ Armazenar contatos relacionados ao fornecedor
 
 ### Estrutura de Colunas e Restrições
 
@@ -26226,6 +26570,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCFORNECFILIAL
+
+> **Descrição (Oracle):** Tributação de fornecedor por filial
 
 ### Estrutura de Colunas e Restrições
 
@@ -26703,6 +27049,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCGERAICMSLIVROFISCALSAIDA
+
+> **Descrição (Oracle):** Tabela de configuração de ICMS para livro fiscal - Operações de venda
 
 ### Estrutura de Colunas e Restrições
 
@@ -27377,6 +27725,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCGMMETAGLOBALTEMP
+
+> **Descrição (Oracle):** Tabela Temporária de Apuração da Meta
 
 ### Estrutura de Colunas e Restrições
 
@@ -28086,6 +28436,8 @@
 
 # 📊 Tabela: PCGRFISCAL
 
+> **Descrição (Oracle):** Gerador de relatório fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -28099,6 +28451,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCGRFISCALESP
+
+> **Descrição (Oracle):** Gerador de relatório fiscal
 
 ### Estrutura de Colunas e Restrições
 
@@ -28312,6 +28666,8 @@
 
 # 📊 Tabela: PCGRUPOLOJA
 
+> **Descrição (Oracle):** Grupo de Lojas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -28352,6 +28708,8 @@
 
 # 📊 Tabela: PCGRUPOSCAMPANHAC
 
+> **Descrição (Oracle):** Tabela de Grupos de campanha
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -28370,6 +28728,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCGRUPOSCAMPANHAI
+
+> **Descrição (Oracle):** Tabela de Itens do grupo de campanha
 
 ### Estrutura de Colunas e Restrições
 
@@ -28397,6 +28757,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCGUIASELO
+
+> **Descrição (Oracle):** Armazenar informações dos cadastros das guias de selo
 
 ### Estrutura de Colunas e Restrições
 
@@ -28457,6 +28819,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCHELPUTILIZADO
+
+> **Descrição (Oracle):** Tabela de históricos do estoque em trânsito por data e empresa
 
 ### Estrutura de Colunas e Restrições
 
@@ -28573,6 +28937,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCHISTCOBI
+
+> **Descrição (Oracle):** Tabela de itens de histórico de cobranças
 
 ### Estrutura de Colunas e Restrições
 
@@ -28885,6 +29251,8 @@
 
 # 📊 Tabela: PCHISTESTTRANSITO
 
+> **Descrição (Oracle):** Tabela de históricos do estoque em trânsito por data e empresa
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -29026,6 +29394,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCHISTMOVENT
+
+> **Descrição (Oracle):** Tabela de histórico das entradas do conta corrente Entrada/Saída.
 
 ### Estrutura de Colunas e Restrições
 
@@ -29832,6 +30202,8 @@
 
 # 📊 Tabela: PCINFEXTRA
 
+> **Descrição (Oracle):** Cadastro de Informações Extras sobre produtos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -29932,6 +30304,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCINSTCARIDADE
+
+> **Descrição (Oracle):** Tabela para cadastro de instituições de caridade para doação de troco via TEF
 
 ### Estrutura de Colunas e Restrições
 
@@ -30580,6 +30954,8 @@
 
 # 📊 Tabela: PCINTEGRACAOPARAMETRO
 
+> **Descrição (Oracle):** Tabela para gravar parâmetros que serão utilizados pela integração.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -30900,6 +31276,8 @@
 
 # 📊 Tabela: PCINTEGRADORA
 
+> **Descrição (Oracle):** Integradoras do Operador Logístico e Pedidos Eletrônicos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -30963,6 +31341,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCINTEGRADORAFILIAL
+
+> **Descrição (Oracle):** Configuração das Integradoras de Operador Logístico e Pedidos Eletrônicos por Filial
 
 ### Estrutura de Colunas e Restrições
 
@@ -31080,6 +31460,8 @@
 
 # 📊 Tabela: PCINTEGRAFRETE
 
+> **Descrição (Oracle):** Tabela possui dados de conhecimento de transporte, estes são responsaveis pela confecção dos documentos de transporte e são advindos da integração entre fabricante e distribuidora.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -31146,6 +31528,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCINTEGRARPEDIDOS
+
+> **Descrição (Oracle):** Tabela grava status da integração de pedidos
 
 ### Estrutura de Colunas e Restrições
 
@@ -31761,6 +32145,8 @@
 
 # 📊 Tabela: PCINUTILIZACAOCTE
 
+> **Descrição (Oracle):** Tabela de CTE"s inutilizados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -31846,6 +32232,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCINUTILIZARNFE
+
+> **Descrição (Oracle):** Tabela de Número de NF-e para Inutilização .
 
 ### Estrutura de Colunas e Restrições
 
@@ -32152,6 +32540,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCINVENTENDERECOIVOLUME
+
+> **Descrição (Oracle):** Tabela para Gravar volumes do inventário (PCINVENTENDERECOIVOLUME)
 
 ### Estrutura de Colunas e Restrições
 
@@ -32869,6 +33259,8 @@
 
 # 📊 Tabela: PCITEMLOG
 
+> **Descrição (Oracle):** Tabela de log dos itens do pedido de compra.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -33176,6 +33568,8 @@
 
 # 📊 Tabela: PCITENSRATEIOPADRAOCC
 
+> **Descrição (Oracle):** Tabela de Itens de Rateio padrão de Centro de Custo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -33201,6 +33595,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCITENSREGRACONTABIL
+
+> **Descrição (Oracle):** Tabela de Cadastro das regras contábeis (Detalhe).
 
 ### Estrutura de Colunas e Restrições
 
@@ -33458,6 +33854,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLACREEDI
+
+> **Descrição (Oracle):** Tabela de cadastro de Lacre EDI
 
 ### Estrutura de Colunas e Restrições
 
@@ -34070,6 +34468,8 @@
 
 # 📊 Tabela: PCLANCDEVOLUCAO
 
+> **Descrição (Oracle):** Gravar histórico de movimentações de devolução no contas a pagar
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -34107,6 +34507,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLANCINTERMEDIARIA
+
+> **Descrição (Oracle):** Tabela de lançamentos intermediários para integração contábil.
 
 ### Estrutura de Colunas e Restrições
 
@@ -34155,6 +34557,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLANCINTERMEDIARIACC
+
+> **Descrição (Oracle):** Tabela de lançamentos intermediários de centro de custo - integração
 
 ### Estrutura de Colunas e Restrições
 
@@ -34932,6 +35336,8 @@
 
 # 📊 Tabela: PCLFPISREG0110
 
+> **Descrição (Oracle):** Tabela de log processamento NFE
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -34947,6 +35353,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLFPISREG0111
+
+> **Descrição (Oracle):** RECEITA BRUTA MENSAL PARA FINS DE RATEIO DE CRÉDITOS COMUNS
 
 ### Estrutura de Colunas e Restrições
 
@@ -34984,6 +35392,8 @@
 
 # 📊 Tabela: PCLFREG0450
 
+> **Descrição (Oracle):** Tabela de armazenamento do registro 0450 do livro eletronico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35002,6 +35412,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLFREG0455
+
+> **Descrição (Oracle):** Tabela de armazenamento do registro 0455 do livro eletronico
 
 ### Estrutura de Colunas e Restrições
 
@@ -35038,6 +35450,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLFREGE115
+
+> **Descrição (Oracle):** Tabela de valores de ajustes adicionais para o SPED.
 
 ### Estrutura de Colunas e Restrições
 
@@ -35178,6 +35592,8 @@
 
 # 📊 Tabela: PCLICENCA
 
+> **Descrição (Oracle):** Informações sobre a licença atual do cliente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35196,6 +35612,8 @@
 
 # 📊 Tabela: PCLICENCAHASH
 
+> **Descrição (Oracle):** Integridade das tabelas envolvidas no processo de autenticação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35212,6 +35630,8 @@
 
 # 📊 Tabela: PCLICENCAPERFIL
 
+> **Descrição (Oracle):** Tabelas de perfis disponível para o usuário informar na rotina 528
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35223,6 +35643,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLICENCAPRODUTO
+
+> **Descrição (Oracle):** Definição dos produtos em que o cliente tem acesso
 
 ### Estrutura de Colunas e Restrições
 
@@ -35242,6 +35664,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLICENCAROTINA
+
+> **Descrição (Oracle):** Definição das rotinas e módulos por perfil
 
 ### Estrutura de Colunas e Restrições
 
@@ -35373,6 +35797,8 @@
 
 # 📊 Tabela: PCLIMCREDCOB
 
+> **Descrição (Oracle):** Gravar limite de crédito por cobrança
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35388,6 +35814,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLIMITECOMPRADIA
+
+> **Descrição (Oracle):** Tabela para armazenar valor do limite de compra diário por comprador.
 
 ### Estrutura de Colunas e Restrições
 
@@ -35416,6 +35844,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLIMITECOMPRAPERIODO
+
+> **Descrição (Oracle):** Tabela de Limite de compra por período e comprador
 
 ### Estrutura de Colunas e Restrições
 
@@ -35466,6 +35896,8 @@
 
 # 📊 Tabela: PCLINHANESTLE
 
+> **Descrição (Oracle):** Irá gravar as linhas de produtos da Nestlé.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35477,6 +35909,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLINHAPRAZO
+
+> **Descrição (Oracle):** Linha de prazo para medicametos
 
 ### Estrutura de Colunas e Restrições
 
@@ -35511,6 +35945,8 @@
 
 # 📊 Tabela: PCLINHAPRODUCAO
 
+> **Descrição (Oracle):** Tabela para Cadastro de Linha de Produção.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35525,6 +35961,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLINHAPRODUCAOI
+
+> **Descrição (Oracle):** Tabela para Cadastro de Itens da Linha de Produção
 
 ### Estrutura de Colunas e Restrições
 
@@ -35542,6 +35980,8 @@
 
 # 📊 Tabela: PCLINHATINTA
 
+> **Descrição (Oracle):** Tabela de Linhas de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35554,6 +35994,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLISTACOTACAO
+
+> **Descrição (Oracle):** Tabela de Lista de Cotação
 
 ### Estrutura de Colunas e Restrições
 
@@ -35583,6 +36025,8 @@
 
 # 📊 Tabela: PCLISTAFALTAC
 
+> **Descrição (Oracle):** Sugestão de produtos para compras
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35598,6 +36042,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLISTAFALTAI
+
+> **Descrição (Oracle):** Sugestão de produtos para compras
 
 ### Estrutura de Colunas e Restrições
 
@@ -35634,6 +36080,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLISTAPRESENTEC
+
+> **Descrição (Oracle):** Tabela de cabeçalho da lista de presente
 
 ### Estrutura de Colunas e Restrições
 
@@ -35682,6 +36130,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLISTAPRESENTEI
+
+> **Descrição (Oracle):** Tabela de Itens da lista de presente
 
 ### Estrutura de Colunas e Restrições
 
@@ -35737,6 +36187,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOCALIZACAO
+
+> **Descrição (Oracle):** Tabela das localizações possíveis para os veículos da empresa.
 
 ### Estrutura de Colunas e Restrições
 
@@ -35881,6 +36333,8 @@
 
 # 📊 Tabela: PCLOGALTNUMEROSERIE
 
+> **Descrição (Oracle):** Tabela de log para registrar edições realizadas nos números de série.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -35994,6 +36448,8 @@
 
 # 📊 Tabela: PCLOGATRIBLOTE
 
+> **Descrição (Oracle):** Atribuíção de Lote na saída do carregamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -36050,6 +36506,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGAUTORC
+
+> **Descrição (Oracle):** Tabela de Log da tabela (PCAUTORC)
 
 ### Estrutura de Colunas e Restrições
 
@@ -36132,6 +36590,8 @@
 
 # 📊 Tabela: PCLOGBENSPATRIMONIAIS
 
+> **Descrição (Oracle):** Tabela de Log de alterações em Bens Patrimoniais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -36193,6 +36653,8 @@
 
 # 📊 Tabela: PCLOGBLOQUEIOPEDVENDA
 
+> **Descrição (Oracle):** Tabela para LOG de bloqueio de pedido de venda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -36240,6 +36702,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGCADASTRO
+
+> **Descrição (Oracle):** Log gerado na rotina de cadastro que utiliza o dicionário de dados
 
 ### Estrutura de Colunas e Restrições
 
@@ -36565,6 +37029,8 @@
 
 # 📊 Tabela: PCLOGCONFERENCIAWMS
 
+> **Descrição (Oracle):** Tabela que armazena o LOG das conferências de estoque no WMS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -36582,6 +37048,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGCONTROLEFISCAL
+
+> **Descrição (Oracle):** Tabela de Log de Controle das Opções Acessórias
 
 ### Estrutura de Colunas e Restrições
 
@@ -36712,6 +37180,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGDADOSFISCAIS
+
+> **Descrição (Oracle):** Tabela de LOG para Dados Fiscais
 
 ### Estrutura de Colunas e Restrições
 
@@ -36925,6 +37395,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGDESCQUANT
+
+> **Descrição (Oracle):** Tabela que armazenará os dados que forem excluídos da tabela PCDESCQUANT
 
 ### Estrutura de Colunas e Restrições
 
@@ -37186,6 +37658,8 @@
 
 # 📊 Tabela: PCLOGESTCR
 
+> **Descrição (Oracle):** Log para rastreamento de movimentação da tabela PCESTCR
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -37350,6 +37824,8 @@
 
 # 📊 Tabela: PCLOGEXCLUSAONFBONUS
 
+> **Descrição (Oracle):** Tabela de log da emissão do mapa das notas de simples remessa
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -37367,6 +37843,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGFATECF
+
+> **Descrição (Oracle):** Tabela de Cabeçalho de Log de Faturamento
 
 ### Estrutura de Colunas e Restrições
 
@@ -37417,6 +37895,8 @@
 
 # 📊 Tabela: PCLOGFATURAMENTO
 
+> **Descrição (Oracle):** Tabela de logs de processos do Faturamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -37439,6 +37919,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGFATVAREJO
+
+> **Descrição (Oracle):** Tabela de LOGs do Servidor de Faturamento Varejo
 
 ### Estrutura de Colunas e Restrições
 
@@ -37496,6 +37978,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGFLUXOCONF
+
+> **Descrição (Oracle):** Tabela de log de fluxo de conferência de itens de pedido.
 
 ### Estrutura de Colunas e Restrições
 
@@ -37743,6 +38227,8 @@
 
 # 📊 Tabela: PCLOGINTEGRACAOWMS
 
+> **Descrição (Oracle):** Tabela que armazena o LOG da integração com o WMS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -37780,6 +38266,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGINVENTARIOWMS
+
+> **Descrição (Oracle):** Tabela usada para gravar os dados antes e depois da atualização do inventário no WMS.
 
 ### Estrutura de Colunas e Restrições
 
@@ -38170,6 +38658,8 @@
 
 # 📊 Tabela: PCLOGPCPARAMFILIAL
 
+> **Descrição (Oracle):** Tabela de log da PCPARAMFILIAL.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -38364,6 +38854,8 @@
 
 # 📊 Tabela: PCLOGPROCESSAMENTOCCE
 
+> **Descrição (Oracle):** Tabela de logs de processamento da carta de correção
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -38378,6 +38870,8 @@
 
 # 📊 Tabela: PCLOGPROCESSAMENTOCLE
 
+> **Descrição (Oracle):** Tabela de logs de processamento da capa de lote
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -38391,6 +38885,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGPROCESSAMENTOCTE
+
+> **Descrição (Oracle):** Tabela de log processamento CTE
 
 ### Estrutura de Colunas e Restrições
 
@@ -38420,6 +38916,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGPROCESSAMENTONFE
+
+> **Descrição (Oracle):** Tabela de log processamento MDFe
 
 ### Estrutura de Colunas e Restrições
 
@@ -38765,6 +39263,8 @@
 
 # 📊 Tabela: PCLOGREGPENDOS
 
+> **Descrição (Oracle):** Tabela de log de registro de pendencias de OS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -38803,6 +39303,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGREMCNAB
+
+> **Descrição (Oracle):** Tabela para gravação de log de arquivos magnéticos gerados pelas rotinas do módulo 15
 
 ### Estrutura de Colunas e Restrições
 
@@ -38923,6 +39425,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGROTINASDESATUALIZADAS
+
+> **Descrição (Oracle):** Log de rotinas desatualizadas sendo executada
 
 ### Estrutura de Colunas e Restrições
 
@@ -39093,6 +39597,8 @@
 
 # 📊 Tabela: PCLOGTRANSF1124
 
+> **Descrição (Oracle):** Log de transferências e cancelamento de transferências da rotina 1124.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -39132,6 +39638,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGTRANSFNFCARREG
+
+> **Descrição (Oracle):** Tabela de log de transferência de NF entre carregamentos.
 
 ### Estrutura de Colunas e Restrições
 
@@ -39228,6 +39736,8 @@
 
 # 📊 Tabela: PCLOGVARIAVEISPEDIDO
 
+> **Descrição (Oracle):** Log de Variáveis do Pedido
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -39297,6 +39807,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCLOGVERSAOOBJBD
+
+> **Descrição (Oracle):** Log de utilização de rotinas com objetos do banco de dados desatualizado.
 
 ### Estrutura de Colunas e Restrições
 
@@ -39813,6 +40325,8 @@
 
 # 📊 Tabela: PCLOTECONT
 
+> **Descrição (Oracle):** Tabela para controle de lotes contábeis.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -39947,6 +40461,8 @@
 
 # 📊 Tabela: PCLOTEPREENT
 
+> **Descrição (Oracle):** Tabela para armazenar os lotes registrados para os itens das pré-entradas de compras.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -40056,6 +40572,8 @@
 
 # 📊 Tabela: PCMANIF
 
+> **Descrição (Oracle):** Tabela para registro de manifestação, criada na rotina 1902 e solucionada na rotina 1905.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -40119,6 +40637,8 @@
 
 # 📊 Tabela: PCMANIFDESTINATARIO
 
+> **Descrição (Oracle):** Tebela de Manisfestação do destinatário.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -40168,6 +40688,8 @@
 
 # 📊 Tabela: PCMANIFDESTINATARIOLOG
 
+> **Descrição (Oracle):** Tabela de log de manifestação de documentos eletrônicos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -40205,6 +40727,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMANIFESTOELETRONICOC
+
+> **Descrição (Oracle):** Tabela de cabeçalho do manifesto eletônico
 
 ### Estrutura de Colunas e Restrições
 
@@ -40301,6 +40825,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMANIFESTOELETRONICOI
+
+> **Descrição (Oracle):** Tabela de Itens do manifesto eletronico
 
 ### Estrutura de Colunas e Restrições
 
@@ -40415,6 +40941,8 @@
 
 # 📊 Tabela: PCMANIFESTOELETRONICOUF
 
+> **Descrição (Oracle):** Tabela de UF do manifesto eletronico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -40428,6 +40956,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMANIFPROD
+
+> **Descrição (Oracle):** Tabela para seleção de produto de uma Manifestação, incluídos na rotina 1902.
 
 ### Estrutura de Colunas e Restrições
 
@@ -40460,6 +40990,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMAQUINATINTA
+
+> **Descrição (Oracle):** Tabela de Máquinas do Fabricante de Tintas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -40500,6 +41032,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMARCAINTEGRADORA
+
+> **Descrição (Oracle):** Tabela de marcas por integradora
 
 ### Estrutura de Colunas e Restrições
 
@@ -40978,6 +41512,8 @@
 
 # 📊 Tabela: PCMEIOSPAGTO
 
+> **Descrição (Oracle):** Tabela de Meios de Pagamento do ECF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -41096,6 +41632,8 @@
 
 # 📊 Tabela: PCMENSAGEMCTE
 
+> **Descrição (Oracle):** Tabela de mensagens CTE
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -41135,6 +41673,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMENSAGEMMDFE
+
+> **Descrição (Oracle):** Tabela de mensagens MDF-e
 
 ### Estrutura de Colunas e Restrições
 
@@ -41288,6 +41828,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMENUSESSAO
+
+> **Descrição (Oracle):** Tabele de usuário recebe msg rotina descontinuada
 
 ### Estrutura de Colunas e Restrições
 
@@ -41456,6 +41998,8 @@
 
 # 📊 Tabela: PCMETAFORNEC
 
+> **Descrição (Oracle):** Tabela de Metas por Fornecedor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -41538,6 +42082,8 @@
 
 # 📊 Tabela: PCMETANESTLE
 
+> **Descrição (Oracle):** Tabela de para gravar as metas de cobertura, positivação e prospecção por vendedor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -41556,6 +42102,8 @@
 
 # 📊 Tabela: PCMETAOSCOMOD
 
+> **Descrição (Oracle):** Tabela das metas de comodato e ordem de serviço
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -41573,6 +42121,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMETAOSCOMODC
+
+> **Descrição (Oracle):** Tabela de cabeçalho das metas de comodato e ordem de serviço
 
 ### Estrutura de Colunas e Restrições
 
@@ -41596,6 +42146,8 @@
 
 # 📊 Tabela: PCMETAOSCOMODPARTICIP
 
+> **Descrição (Oracle):** Tabela de participantes das metas de comodato e ordem de serviço
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -41608,6 +42160,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMETAPARAMFILIAL
+
+> **Descrição (Oracle):** Tabela de parâmetro por filial.
 
 ### Estrutura de Colunas e Restrições
 
@@ -42744,6 +43298,8 @@
 
 # 📊 Tabela: PCMONTADORA
 
+> **Descrição (Oracle):** Tabela de Montadoras de Carro.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -42782,6 +43338,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMOTIVOAVARIA
+
+> **Descrição (Oracle):** Tabela de log da emissão do mapa das notas de simples remessa
 
 ### Estrutura de Colunas e Restrições
 
@@ -42832,6 +43390,8 @@
 
 # 📊 Tabela: PCMOTIVOFRETE
 
+> **Descrição (Oracle):** Tabela utilizada nas rotinas rotinas 988 e 989 para gravar os motivos de alteração
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -42845,6 +43405,8 @@
 
 # 📊 Tabela: PCMOTIVONAOATEND
 
+> **Descrição (Oracle):** Motivos de Não Atendimento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -42856,6 +43418,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMOTIVONAOATENDLAYOUT
+
+> **Descrição (Oracle):** Depara dos Motivos de Não Atendimento
 
 ### Estrutura de Colunas e Restrições
 
@@ -44014,6 +44578,8 @@
 
 # 📊 Tabela: PCMOVCOMPLE
 
+> **Descrição (Oracle):** Tabela de complemento da movimentação de registros
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -44610,6 +45176,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMOVCOMPLEPREENT
+
+> **Descrição (Oracle):** Tabela de complemento da movimentação de registros - Pré-entrada
 
 ### Estrutura de Colunas e Restrições
 
@@ -45905,6 +46473,8 @@
 
 # 📊 Tabela: PCMOVENDPENDCONFLOTE
 
+> **Descrição (Oracle):** Tabela para tratar a conferência feita em produtos que controlam lote (PCMOVENDPENDCONFLOTE)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -46094,6 +46664,8 @@
 
 # 📊 Tabela: PCMOVENT
 
+> **Descrição (Oracle):** Tabela das entradas do contacorrente Entrada/Saída.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -46259,6 +46831,8 @@
 
 # 📊 Tabela: PCMOVETAPA
 
+> **Descrição (Oracle):** Tabela de movimentação de etapa de produção.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -46363,6 +46937,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMOVIMPOSTOS
+
+> **Descrição (Oracle):** Tabela para registrar os impostos da venda e ou entrada
 
 ### Estrutura de Colunas e Restrições
 
@@ -48110,6 +48686,8 @@
 
 # 📊 Tabela: PCMOVROTACLI
 
+> **Descrição (Oracle):** Tabela irá conter informações diárias da rotina de visita do rca
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -48148,6 +48726,8 @@
 
 # 📊 Tabela: PCMOVSAID
 
+> **Descrição (Oracle):** Tabela das saídas do contacorrente Entrada/Saída.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -48180,6 +48760,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMOVSALDORCA
+
+> **Descrição (Oracle):** Tabela armazenar as movimentações que geraram alterações no saldo do conta corrente RCAs. Ela será utilizada somente se o parâmetro em [Venda - C], (PCCONSUM.USASALDOCONTACORRENTEDESCFIN) estiver marcado.
 
 ### Estrutura de Colunas e Restrições
 
@@ -48233,6 +48815,8 @@
 
 # 📊 Tabela: PCMOVSELO
 
+> **Descrição (Oracle):** Armazenar movimentação de selos por Notas Fiscais, alimentada na venda balcão ou no Faturamento.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -48264,6 +48848,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMOVSERIE
+
+> **Descrição (Oracle):** Tabela que cadastra os números de série para cada um dos produtos contidos nos itens da nota de saída.
 
 ### Estrutura de Colunas e Restrições
 
@@ -48428,6 +49014,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCMOVTRANSF
+
+> **Descrição (Oracle):** Tabela responsável por armazenar as informações de vinculo para transferência
 
 ### Estrutura de Colunas e Restrições
 
@@ -50032,6 +50620,8 @@
 
 # 📊 Tabela: PCMSGMENU
 
+> **Descrição (Oracle):** Tabela de usuário recebe msg rotina descontinuada
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -51621,6 +52211,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCNFENTPISCOFINS
+
+> **Descrição (Oracle):** Tabela de tributação PISCOFINS
 
 ### Estrutura de Colunas e Restrições
 
@@ -53366,6 +53958,8 @@
 
 # 📊 Tabela: PCNFSAIDPRE
 
+> **Descrição (Oracle):** Gravar dados de uma pre-devolução
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -54674,6 +55268,8 @@
 
 # 📊 Tabela: PCOBSOP
 
+> **Descrição (Oracle):** Tabela de Observações da Produção (PCOBSOP)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -54792,6 +55388,8 @@
 
 # 📊 Tabela: PCOCORRENCIARF
 
+> **Descrição (Oracle):** Tabela de ocorrência dos coletores de RF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -54836,6 +55434,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCOFERTAPROGRAMADAC
+
+> **Descrição (Oracle):** Tabela de Cadastro de Ofertas Programadas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -54899,6 +55499,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCOFERTAPROGRAMADAI
+
+> **Descrição (Oracle):** Tabela de Cadastro de Ofertas Programadas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -55076,6 +55678,8 @@
 
 # 📊 Tabela: PCOPCRECURSO
 
+> **Descrição (Oracle):** Tabela de recursos por produção.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -55128,6 +55732,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCOPERADORACEL
+
+> **Descrição (Oracle):** Tabela armazenas as informações das Operadoras de Celular.
 
 ### Estrutura de Colunas e Restrições
 
@@ -56207,6 +56813,8 @@
 
 # 📊 Tabela: PCORDEMIMPRESSAONF
 
+> **Descrição (Oracle):** Tabela de ordem de impressão de NF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -56285,6 +56893,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCORDEMSERVICOPARTICIP
+
+> **Descrição (Oracle):** Tabela de Resposta (PCORDEMSERVICOPARTICIP)
 
 ### Estrutura de Colunas e Restrições
 
@@ -56844,6 +57454,8 @@
 
 # 📊 Tabela: PCPAISTINTA
 
+> **Descrição (Oracle):** Tabelas de Formulações de Tintas por Pais.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -56906,6 +57518,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPARAMASSUNTO
+
+> **Descrição (Oracle):** Tabela de parâmetro por assunto.
 
 ### Estrutura de Colunas e Restrições
 
@@ -57088,6 +57702,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPARAMETRORF
+
+> **Descrição (Oracle):** Tabela de dados para o RF
 
 ### Estrutura de Colunas e Restrições
 
@@ -57385,6 +58001,8 @@
 
 # 📊 Tabela: PCPARAMFILIAL
 
+> **Descrição (Oracle):** Tabela parâmetro de filial.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -57413,6 +58031,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPARAMINTEGRACAOWMSSAAS
+
+> **Descrição (Oracle):** Tabela para armazenar parametros de integração do WMS SaaS.
 
 ### Estrutura de Colunas e Restrições
 
@@ -57501,6 +58121,8 @@
 
 # 📊 Tabela: PCPARAMROTULO
 
+> **Descrição (Oracle):** Tabela de parâmetro rótulo.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -57515,6 +58137,8 @@
 
 # 📊 Tabela: PCPARAMROTULOITEM
 
+> **Descrição (Oracle):** Tabela de paramêtro item rótulo.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -57527,6 +58151,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPARAMSALDO
+
+> **Descrição (Oracle):** Tabela das fórmulas que poderão ser utilizadas em diversos cálculos dentro do WinThor.
 
 ### Estrutura de Colunas e Restrições
 
@@ -57572,6 +58198,8 @@
 
 # 📊 Tabela: PCPARCELASC
 
+> **Descrição (Oracle):** Tabela de Cabeçalho das Parcelas .
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -57592,6 +58220,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPARCELASI
+
+> **Descrição (Oracle):** Tabela de Itens das Parcelas .
 
 ### Estrutura de Colunas e Restrições
 
@@ -58451,6 +59081,8 @@
 
 # 📊 Tabela: PCPEDCCANCSERV
 
+> **Descrição (Oracle):** Tabela p/ Armazenar inf. cancel. cupom fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -58762,6 +59394,8 @@
 
 # 📊 Tabela: PCPEDCFVMANIF
 
+> **Descrição (Oracle):** Tabela de Cabeçalho da nota fiscal de manifesto (Força de Vendas)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -59071,6 +59705,8 @@
 
 # 📊 Tabela: PCPEDCVCTOFV
 
+> **Descrição (Oracle):** Tabela que irá receber datas de vencimento de pedidos com plano de pagamento com forma de parcelamento variável
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -59086,6 +59722,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPEDCVCTOTEMP
+
+> **Descrição (Oracle):** Tabela que recebe datas de vencimento quando o pedido tem plano de pagamento com forma parcelamento variavel
 
 ### Estrutura de Colunas e Restrições
 
@@ -59640,6 +60278,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPEDGERABONIF
+
+> **Descrição (Oracle):** Dados de geração do pedido bonificado apartir do pedido normal.
 
 ### Estrutura de Colunas e Restrições
 
@@ -60508,6 +61148,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPEDIDADOSVEICULOS
+
+> **Descrição (Oracle):** Tabela p/ Armazenar Dados veículo novos
 
 ### Estrutura de Colunas e Restrições
 
@@ -61527,6 +62169,8 @@
 
 # 📊 Tabela: PCPEDIFILHO
 
+> **Descrição (Oracle):** Tabela de log da emissão do mapa das notas de simples remessa
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -61663,6 +62307,8 @@
 
 # 📊 Tabela: PCPEDIFVMANIF
 
+> **Descrição (Oracle):** Tabela de itens da nota fiscal de manifesto (Força de Vendas)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -61747,6 +62393,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPEDISELO
+
+> **Descrição (Oracle):** Tabela para armazenar a movimentação dos selos por pedido de venda
 
 ### Estrutura de Colunas e Restrições
 
@@ -62278,6 +62926,8 @@
 
 # 📊 Tabela: PCPEDRETORNO
 
+> **Descrição (Oracle):** Pedidos de Operador Logístico e Eletrônicos para geração de retorno de faltas e espelho de nota fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -62534,6 +63184,8 @@
 
 # 📊 Tabela: PCPERGUNTAS
 
+> **Descrição (Oracle):** Tabela de perguntas para questionário de qualificação(Fornecedor ou Clientes)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -62625,6 +63277,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPESQCONCORRENTE
+
+> **Descrição (Oracle):** Tabela grava pesq. de produtos do concorrente no varejo.
 
 ### Estrutura de Colunas e Restrições
 
@@ -63045,6 +63699,8 @@
 
 # 📊 Tabela: PCPLPAGFAIXA
 
+> **Descrição (Oracle):** Tabela de componentes para auto peças
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -63058,6 +63714,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPLPAGFILIAL
+
+> **Descrição (Oracle):** Tabela para cadastro de Plano e Pagamento da Filial
 
 ### Estrutura de Colunas e Restrições
 
@@ -63103,6 +63761,8 @@
 
 # 📊 Tabela: PCPLPAGPARCELAS
 
+> **Descrição (Oracle):** Tabela para gravação do plano de pagamento flexível
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -63115,6 +63775,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPLPAGRESTRICAO
+
+> **Descrição (Oracle):** Restrições do plano de pagamento
 
 ### Estrutura de Colunas e Restrições
 
@@ -63130,6 +63792,8 @@
 
 # 📊 Tabela: PCPLPAGVARIAVELJUROS
 
+> **Descrição (Oracle):** Tabela descontos/acréscimos/prazos médios do plano de pagamento variável
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -63144,6 +63808,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPOLITICACOMERCIAL
+
+> **Descrição (Oracle):** Tabela de Log de alterações de politicas comerciais
 
 ### Estrutura de Colunas e Restrições
 
@@ -63260,6 +63926,8 @@
 
 # 📊 Tabela: PCPOLITICAVERBACMV
 
+> **Descrição (Oracle):** Tabela de políticas para aplicação de Verba no CMV de venda.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -63279,6 +63947,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPONTOVENDAINT
+
+> **Descrição (Oracle):** Tabela de Cadastro de Ponto de Venda.
 
 ### Estrutura de Colunas e Restrições
 
@@ -63304,6 +63974,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPORTOS
+
+> **Descrição (Oracle):** Tabela de Cadastro de Portos.
 
 ### Estrutura de Colunas e Restrições
 
@@ -63635,6 +64307,8 @@
 
 # 📊 Tabela: PCPRECOCESTAC
 
+> **Descrição (Oracle):** Tabela para lançamento de preços fixos para cestas básicas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -63666,6 +64340,8 @@
 
 # 📊 Tabela: PCPRECOCESTAI
 
+> **Descrição (Oracle):** Tabela para lançamento de itens de preços fixos para cestas básicas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -63685,6 +64361,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRECOFIXOAUTO
+
+> **Descrição (Oracle):** Tabela de componentes para auto peças
 
 ### Estrutura de Colunas e Restrições
 
@@ -64655,6 +65333,8 @@
 
 # 📊 Tabela: PCPRESTDNI
 
+> **Descrição (Oracle):** Relacionamento de títulos recebidos através de DNI.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -64779,6 +65459,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRESTOBS
+
+> **Descrição (Oracle):** Tabela de observações de títulos a receber
 
 ### Estrutura de Colunas e Restrições
 
@@ -65176,6 +65858,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRESTTEMP
+
+> **Descrição (Oracle):** Tabela Temporária de Títulos de Contas a Receber
 
 ### Estrutura de Colunas e Restrições
 
@@ -65633,6 +66317,8 @@
 
 # 📊 Tabela: PCPRIORIDADEPRODDANFE
 
+> **Descrição (Oracle):** abela de Cadastro prioridade de produto no DANFe (
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -65741,6 +66427,8 @@
 
 # 📊 Tabela: PCPRODAVARIA
 
+> **Descrição (Oracle):** Tabela de produtos avariados pela rotina 1182
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -65767,6 +66455,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRODBENEFICIADO
+
+> **Descrição (Oracle):** Cadastro de Estoque de Comodato por Cliente.
 
 ### Estrutura de Colunas e Restrições
 
@@ -65865,6 +66555,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRODCONVERSAO
+
+> **Descrição (Oracle):** Tabela para gravar log de conversão
 
 ### Estrutura de Colunas e Restrições
 
@@ -66304,6 +66996,8 @@
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRODSIMILAR
+
+> **Descrição (Oracle):** Cadastro de Produtos Similares.
 
 ### Estrutura de Colunas e Restrições
 
@@ -67909,6 +68603,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCPRODUTINFADICIONAIS
 
+> **Descrição (Oracle):** Cadastro de informações adionais do produto
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -67923,6 +68619,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRODUTIVIDADEPAGA
+
+> **Descrição (Oracle):** Registro de pagamento de produtividade para o separador.
 
 ### Estrutura de Colunas e Restrições
 
@@ -68025,6 +68723,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCPRODUTNUTRICOMPLE
 
+> **Descrição (Oracle):** Gravar o complemento das informações nutricionais da embalagem de um produto
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -68045,6 +68745,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRODUTOBS
+
+> **Descrição (Oracle):** Tabela de Observação do Produto
 
 ### Estrutura de Colunas e Restrições
 
@@ -68145,6 +68847,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCPRODUTOPOREQUIP
 
+> **Descrição (Oracle):** Tabela de cadastro de produtos por equipamentos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -68187,6 +68891,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCPRODUTOTINTA
+
+> **Descrição (Oracle):** Tabelas de Produtos do Fabricante de Tintas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -68645,6 +69351,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCQUALIDADETINTA
 
+> **Descrição (Oracle):** Tabela de Qualidade de Tintas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -68659,6 +69367,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCQUALIFICACAOASSINANTE
+
+> **Descrição (Oracle):** Tabela para registro de qualificação de Assinantes
 
 ### Estrutura de Colunas e Restrições
 
@@ -68861,6 +69571,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRATEIOPADRAOCC
 
+> **Descrição (Oracle):** Tabela de Rateio padrão de Centro de Custo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -69025,6 +69737,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRECARGACEL
 
+> **Descrição (Oracle):** Tabela para armazenar informações de recarga de celular
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -69053,6 +69767,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCRECEBIMENTOFV
+
+> **Descrição (Oracle):** Armazena cortes feitos em pedidos do Força de Vendas
 
 ### Estrutura de Colunas e Restrições
 
@@ -69249,6 +69965,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRECFATURA
 
+> **Descrição (Oracle):** Tabela para Gravação de Recebimento de Fatura.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -69292,6 +70010,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCRECFATURAECF
+
+> **Descrição (Oracle):** Tabela para Armazenar as informações de recebimento softcred
 
 ### Estrutura de Colunas e Restrições
 
@@ -69379,6 +70099,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRECOMPOSICAOESTOQUE
 
+> **Descrição (Oracle):** Parâmetros para recomposição automatica de estoques
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -69406,6 +70128,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCRECURSOPRODUCAO
+
+> **Descrição (Oracle):** Tabela de recursos de produção
 
 ### Estrutura de Colunas e Restrições
 
@@ -69476,6 +70200,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCREDECLIENTE
+
+> **Descrição (Oracle):** Tabela de cadastro de Rede de Cliente.
 
 ### Estrutura de Colunas e Restrições
 
@@ -69731,6 +70457,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCREGRACONTABIL
 
+> **Descrição (Oracle):** Tabela de cadastro das regras de contabilização(Mestre).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -69780,6 +70508,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCREGRAFILIAL
+
+> **Descrição (Oracle):** Tabela contendo as filiais vinculadas a uma rega contábil.
 
 ### Estrutura de Colunas e Restrições
 
@@ -70564,6 +71294,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRELCAMPOSSEL
 
+> **Descrição (Oracle):** Gerador de relatório fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -70579,6 +71311,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRELCAMPOSSELESP
 
+> **Descrição (Oracle):** Gerador de relatório fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -70593,6 +71327,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCRELFILTRO
+
+> **Descrição (Oracle):** Gerador de relatório fiscal
 
 ### Estrutura de Colunas e Restrições
 
@@ -70702,6 +71438,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCREMANEJ
 
+> **Descrição (Oracle):** Tabela de Remessa de Remanejamento - Cabeçalho
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -70713,6 +71451,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCREMANEJD
+
+> **Descrição (Oracle):** Tabela de Remessa de Remanejamento - Detalhes
 
 ### Estrutura de Colunas e Restrições
 
@@ -70737,6 +71477,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCREMANEJITENS
 
+> **Descrição (Oracle):** Tabela de Remessa de Remanejamento - Itens (PCREMANEJITENS)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -70749,6 +71491,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCREMESSAPRODUCAO
+
+> **Descrição (Oracle):** Tabela de Remessa de produção gerada pela rotina 1605
 
 ### Estrutura de Colunas e Restrições
 
@@ -70767,6 +71511,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCREMESSAPRODUCAOI
+
+> **Descrição (Oracle):** Tabela de Itens da Remessa de produção gerada pela rotina 1605
 
 ### Estrutura de Colunas e Restrições
 
@@ -71442,6 +72188,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRETCONCILIACAOPIX
 
+> **Descrição (Oracle):** Tabela utilizada para armazenar as informações do retorno da conciliação do PIX da API
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -71512,6 +72260,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRETORNOCTV5FV
 
+> **Descrição (Oracle):** Tabela que armazena cabecalho de pedido de brinde gerado pela package INTEGRADORA
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -71538,6 +72288,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCRETORNOIMPORTARVENDAS
 
+> **Descrição (Oracle):** Tabela que armazena mensagens de retorno da package IMPORTARVENDAS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -71550,6 +72302,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCRETORNOITV5FV
+
+> **Descrição (Oracle):** Tabela que armazena os itens do pedido de brinde gerado pela package INTEGRADORA
 
 ### Estrutura de Colunas e Restrições
 
@@ -71924,6 +72678,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCROTDESCONTINUADAS
 
+> **Descrição (Oracle):** Tabela de rotinas que foram descontinuadas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72028,6 +72784,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCROTINADISPONIVEL
 
+> **Descrição (Oracle):** Lista de rotinas que tiveram correções de erro na versão atual do winthor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72082,6 +72840,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCROTINAOPCOES
 
+> **Descrição (Oracle):** Tabela responsável por armazenar as opções específicas de uma rotina
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72126,6 +72886,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCROTINATABELA
 
+> **Descrição (Oracle):** Relacionamento entre as rotinas e tabelas do dicionário de dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72146,6 +72908,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCROTINAVERSAO
 
+> **Descrição (Oracle):** Apresenta os dados para validação da versão das rotinas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72162,6 +72926,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCROTULO
 
+> **Descrição (Oracle):** Cadastro de rótulo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72177,6 +72943,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCROTULOITEM
+
+> **Descrição (Oracle):** Cadastro de rótulo
 
 ### Estrutura de Colunas e Restrições
 
@@ -72310,6 +73078,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSALDOMEDIAMOVEL
+
+> **Descrição (Oracle):** Tabela de controle de saldos por média movel.
 
 ### Estrutura de Colunas e Restrições
 
@@ -72445,6 +73215,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSALDORCA
 
+> **Descrição (Oracle):** Tabela armazenar o saldo do conta corrente dos RCAs. Ela será utilizada caso o parâmetro em [Venda - C) Permissões - Processo de venda 1], (PCCONSUM.USASALDOCONTACORRENTEDESCFIN) estiver marcado.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72568,6 +73340,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSECAOWEB
 
+> **Descrição (Oracle):** Cadastro de Seção para WEB
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72599,6 +73373,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSELOCOR
 
+> **Descrição (Oracle):** Armazenar as cores dos selos
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72611,6 +73387,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSELOGRUPO
+
+> **Descrição (Oracle):** Grupo de produtos
 
 ### Estrutura de Colunas e Restrições
 
@@ -72625,6 +73403,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSELOGRUPOI
 
+> **Descrição (Oracle):** Itens do Grupo. Vai armazenar todos os produtos escolhidos para fazer parte do grupo.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72636,6 +73416,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSELOLOG
+
+> **Descrição (Oracle):** Grava log de movimentações, com quantidades divergentes do pedido de venda.
 
 ### Estrutura de Colunas e Restrições
 
@@ -72653,6 +73435,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSELOOPERACAO
+
+> **Descrição (Oracle):** Manutenção de Operações.
 
 ### Estrutura de Colunas e Restrições
 
@@ -72937,6 +73721,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSERVICOEDI
 
+> **Descrição (Oracle):** Serviços de EDI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72955,6 +73741,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSERVICOEDIFIL
 
+> **Descrição (Oracle):** Filiais do Serviço de EDI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72970,6 +73758,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSERVICOEDIFORNEC
 
+> **Descrição (Oracle):** Fornecedores do Serviço de EDI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -72984,6 +73774,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSERVICOEDIMARCA
+
+> **Descrição (Oracle):** Marcas do Serviço de EDI
 
 ### Estrutura de Colunas e Restrições
 
@@ -73058,6 +73850,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSERVIDORDELOJA
+
+> **Descrição (Oracle):** Tabela de Servidores de Loja
 
 ### Estrutura de Colunas e Restrições
 
@@ -73186,6 +73980,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSETOR
 
+> **Descrição (Oracle):** Tabela de Cadastro de setor dos funcionarios
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -73239,6 +74035,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSIMULADO
+
+> **Descrição (Oracle):** Essa tabela visa registrar perguntas a serem realizadas no simulado dos usuários, separando
 
 ### Estrutura de Colunas e Restrições
 
@@ -73346,6 +74144,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSNGPCCOMPRADOR
 
+> **Descrição (Oracle):** Compradores no SNGPC
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -73361,6 +74161,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSNGPCHIST
+
+> **Descrição (Oracle):** Histórico do processamento do SNGPC
 
 ### Estrutura de Colunas e Restrições
 
@@ -73383,6 +74185,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSNGPCINVENT
 
+> **Descrição (Oracle):** Inventário do SNGPC
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -73396,6 +74200,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSNGPCPRESCRITOR
+
+> **Descrição (Oracle):** Prescritores no SNGPC
 
 ### Estrutura de Colunas e Restrições
 
@@ -73411,6 +74217,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSNGPCTIPMOTPERDA
 
+> **Descrição (Oracle):** Tipo de Motivo de Perda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -73422,6 +74230,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSNGPCTIPOCONSPROF
+
+> **Descrição (Oracle):** Tipo de Conselho Profissional
 
 ### Estrutura de Colunas e Restrições
 
@@ -73447,6 +74257,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSNGPCTIPOORGAOEXP
 
+> **Descrição (Oracle):** Tipo de Órgão Expedidor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -73458,6 +74270,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSNGPCTIPOPERFIS
+
+> **Descrição (Oracle):** Tipo de Operação Fiscal
 
 ### Estrutura de Colunas e Restrições
 
@@ -73471,6 +74285,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSNGPCTIPORECEIT
 
+> **Descrição (Oracle):** Tipo Receiturário
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -73482,6 +74298,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSNGPCTIPOUSOMED
+
+> **Descrição (Oracle):** Tipo de Uso Médico
 
 ### Estrutura de Colunas e Restrições
 
@@ -73531,6 +74349,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSNGPCTRANSITE
+
+> **Descrição (Oracle):** Itens das Transações para envio ao SNGPC
 
 ### Estrutura de Colunas e Restrições
 
@@ -73724,6 +74544,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSPEDECFM305
 
+> **Descrição (Oracle):** Lançamento parte B do LALUR com reflexo na parte A
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -73742,6 +74564,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSPEDECFM310
+
+> **Descrição (Oracle):** Contas contábeis relacionadas ao lançamento da parte A do LALUR. Relaciona os saldos de contas contábeis ao M300
 
 ### Estrutura de Colunas e Restrições
 
@@ -74023,6 +74847,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCSTATUSSEFAZ
 
+> **Descrição (Oracle):** Mapa de status do serviço da Sefaz
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -74060,6 +74886,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCSUBCATEGORIAWEB
+
+> **Descrição (Oracle):** Cadastro de Sub - Categoria para WEB
 
 ### Estrutura de Colunas e Restrições
 
@@ -76051,6 +76879,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTEMP_ENTRADA_ESTOQUE
 
+> **Descrição (Oracle):** Tabela temporaria para obtenção de entradas sobre estoque
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -76104,6 +76934,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTEMP_SELECIONADOS
 
+> **Descrição (Oracle):** temporária de seleção para uso genérico.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -76147,6 +76979,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCTERMINALPORTUARIO
+
+> **Descrição (Oracle):** Tabela de Terminais Portuários.
 
 ### Estrutura de Colunas e Restrições
 
@@ -76342,6 +77176,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTINTAVSDILUENTE
 
+> **Descrição (Oracle):** Tabelas de Relacionamento Tintas e Diluentes.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -76386,6 +77222,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTIPOBONIFIC
 
+> **Descrição (Oracle):** Tabela de tipo de bonificação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -76404,6 +77242,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCTIPOCLIENT
+
+> **Descrição (Oracle):** Tabela de componentes para auto peças
 
 ### Estrutura de Colunas e Restrições
 
@@ -76429,6 +77269,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCTIPOCONTA
+
+> **Descrição (Oracle):** Tabela de cadastro de tipo master.
 
 ### Estrutura de Colunas e Restrições
 
@@ -76784,6 +77626,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCTITCOB
+
+> **Descrição (Oracle):** Tabela de Relacionamento entre Cobranças e Vendas.
 
 ### Estrutura de Colunas e Restrições
 
@@ -77421,6 +78265,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTRANSFINTEGRACAO
 
+> **Descrição (Oracle):** Transferências de produtos, integrado com sistema P2K.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -77792,6 +78638,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTRIBENTPROD
 
+> **Descrição (Oracle):** Tabela de tributação de entrada por produto / figura tributária.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -77811,6 +78659,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCTRIBENTRADA
+
+> **Descrição (Oracle):** Tabela tributação por figura tributária na entrada
 
 ### Estrutura de Colunas e Restrições
 
@@ -77832,6 +78682,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTRIBENTRADAIMP
 
+> **Descrição (Oracle):** Tabela de Terminais Portuários.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -77851,6 +78703,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCTRIBFIGURA
+
+> **Descrição (Oracle):** Tabela de figura tributária
 
 ### Estrutura de Colunas e Restrições
 
@@ -78132,6 +78986,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCTRIBPISCOFINS
+
+> **Descrição (Oracle):** Cadastro de Tributação de PIS/COFINS.
 
 ### Estrutura de Colunas e Restrições
 
@@ -78991,6 +79847,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCTRIBUTNCM
 
+> **Descrição (Oracle):** Tabela de tributação por NCM
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -79815,6 +80673,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCULTIMODIGITOVENDA
 
+> **Descrição (Oracle):** Tabela para Cadastrar os últimos digitos que seram aceitos nos preços das embalagens
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -79829,6 +80689,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCUNIDADE
 
+> **Descrição (Oracle):** Tabela de cadastro de unidades (PCUNIDADES).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -79842,6 +80704,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCUNIDFORNEC
+
+> **Descrição (Oracle):** Tabela de Unidade de Venda X Unidade do Fornecedor.
 
 ### Estrutura de Colunas e Restrições
 
@@ -80076,6 +80940,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCUSUARIOLICENCA
 
+> **Descrição (Oracle):** Lista de usuário logados no WinThor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -80091,6 +80957,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCUSUARIOSESSAO
+
+> **Descrição (Oracle):** Lista de sessões dos usuários que estão logados no WinThor
 
 ### Estrutura de Colunas e Restrições
 
@@ -80267,6 +81135,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCVALIDADEPRODOFERTA
+
+> **Descrição (Oracle):** Armazena validades de produtos de consumo humano e/ou animal que estão em oferta.
 
 ### Estrutura de Colunas e Restrições
 
@@ -80611,6 +81481,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCVENDAGIFTCARD
 
+> **Descrição (Oracle):** Tabela de venda de Cartão Presente(Gift Card)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -80857,6 +81729,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCVERSAOBD
 
+> **Descrição (Oracle):** Informações sobre as versões dos Objetos do Banco de Dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -80873,6 +81747,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCVERSAOOBJBD
+
+> **Descrição (Oracle):** Tabela de versionamento de objetos no banco de dados.
 
 ### Estrutura de Colunas e Restrições
 
@@ -80953,6 +81829,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCVINCULARCSTPISCOFINS
 
+> **Descrição (Oracle):** Informar os CST e as alíquotas de PIS e de COFINS das aquisições de frete, correspondente a cada situação tributaria de PIS/COFINS das operações de venda
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -81005,6 +81883,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCVINCULOCTECARREG
 
+> **Descrição (Oracle):** Cabecalho vinculo CTE carregamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -81020,6 +81900,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCVINCULOCTENOTAS
+
+> **Descrição (Oracle):** Itens vinculo CTE carregamento notas
 
 ### Estrutura de Colunas e Restrições
 
@@ -81483,6 +82365,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCWMSAPONTPROD
 
+> **Descrição (Oracle):** Apontamento de produtos por sistema ERP externo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -81502,6 +82386,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCWMSAUDITARCAIXA
+
+> **Descrição (Oracle):** Auditoria de caixas
 
 ### Estrutura de Colunas e Restrições
 
@@ -81596,6 +82482,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCWMSCODBARRAS
 
+> **Descrição (Oracle):** Cadastro de Códigos de barras WMS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -81671,6 +82559,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCWMSCORTE
+
+> **Descrição (Oracle):** Tabela de Corte WNS
 
 ### Estrutura de Colunas e Restrições
 
@@ -81882,6 +82772,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCWMSNUMSERIE
 
+> **Descrição (Oracle):** Tabela de controle de número de série de expedição de produto.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -81957,6 +82849,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCWMSPADRAOFORNEC
+
+> **Descrição (Oracle):** Tabela de Padrões de Código de Barra Por Fornecedor
 
 ### Estrutura de Colunas e Restrições
 
@@ -82136,6 +83030,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 # 📊 Tabela: PCXML_NOTAFISCAL
 
+> **Descrição (Oracle):** Tabela responsável por armazenar dados de xml para a comparação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
@@ -82207,6 +83103,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 *Documentação gerada automaticamente.*
 
 # 📊 Tabela: PCXML_PRODUTO
+
+> **Descrição (Oracle):** Tabela responsável por armazenar os itens do xml para comparação
 
 ### Estrutura de Colunas e Restrições
 

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSERVICOEDIFIL
 
+> **Descrição (Oracle):** Filiais do Serviço de EDI
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

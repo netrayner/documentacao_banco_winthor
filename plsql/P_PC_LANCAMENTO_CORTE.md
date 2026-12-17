@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md), [PCCARREGI](../PCCARREGI.md), [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCCORTE](../PCCORTE.md), [PCCORTEI](../PCCORTEI.md), [PCCRECLI](../PCCRECLI.md), [PCDISTRIB](../PCDISTRIB.md), [PCEMPR](../PCEMPR.md), [PCENDERECO](../PCENDERECO.md), [PCEST](../PCEST.md), [PCLOTE](../PCLOTE.md), [PCMENS](../PCMENS.md), [PCMOVEND](../PCMOVEND.md), [PCNFCAN](../PCNFCAN.md), [PCNFCANITEM](../PCNFCANITEM.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPEDICESTA](../PCPEDICESTA.md), [PCPRODUT](../PCPRODUT.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+---------------  --------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_PC_LANCAMENTO_CORTE`

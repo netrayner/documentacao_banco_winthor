@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+Historico     -----------------------------------------------------------
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PKG_MEDICAMENTOS`

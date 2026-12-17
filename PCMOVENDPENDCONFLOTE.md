@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVENDPENDCONFLOTE
 
+> **Descrição (Oracle):** Tabela para tratar a conferência feita em produtos que controlam lote (PCMOVENDPENDCONFLOTE)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

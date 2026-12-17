@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCHISTEST](../PCHISTEST.md), [PCLISTAPROD_TMP](../PCLISTAPROD_TMP.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Programa criado para manter um conta corrente das saidas com relação
+às entradas - UEPS
+V_DIFERENCA_QT_ESTOQUE   NUMBER;
+AND V.CODPROD IN ()
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_CALCULA_MEDIA_IMPOSTO_EST`

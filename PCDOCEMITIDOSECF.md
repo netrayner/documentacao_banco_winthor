@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDOCEMITIDOSECF
 
+> **Descrição (Oracle):** Armazena as informações dos cupons não fiscais
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONFIGSISTSITOPERLOG
 
+> **Descrição (Oracle):** Tabela de Situações do Sistema de Pedido Eletrônico
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

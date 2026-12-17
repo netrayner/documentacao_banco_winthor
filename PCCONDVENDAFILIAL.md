@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONDVENDAFILIAL
 
+> **Descrição (Oracle):** Condições de vendas por filial
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

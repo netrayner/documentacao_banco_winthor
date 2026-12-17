@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTRATOCOMODLOCI
 
+> **Descrição (Oracle):** Tabela de produtos do contrato.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCNFSAIDPRE
 
+> **Descrição (Oracle):** Gravar dados de uma pre-devolução
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

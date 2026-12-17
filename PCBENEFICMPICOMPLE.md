@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBENEFICMPICOMPLE
 
+> **Descrição (Oracle):** Tabela de Movimentação da Materia Prima
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

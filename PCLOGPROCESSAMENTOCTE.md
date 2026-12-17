@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGPROCESSAMENTOCTE
 
+> **Descrição (Oracle):** Tabela de log processamento CTE
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

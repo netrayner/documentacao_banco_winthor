@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONVLISTAPRESENTE
 
+> **Descrição (Oracle):** Tabela de convidados que compraram itens da lista presente
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

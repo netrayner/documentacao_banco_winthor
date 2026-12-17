@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGEXCLUSAONFBONUS
 
+> **Descrição (Oracle):** Tabela de log da emissão do mapa das notas de simples remessa
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

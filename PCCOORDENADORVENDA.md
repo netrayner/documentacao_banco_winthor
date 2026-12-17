@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOORDENADORVENDA
 
+> **Descrição (Oracle):** tabela para armazenar informações sobre os coordenadores de venda.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

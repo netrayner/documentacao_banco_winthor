@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRESTTEMP
 
+> **Descrição (Oracle):** Tabela Temporária de Títulos de Contas a Receber
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

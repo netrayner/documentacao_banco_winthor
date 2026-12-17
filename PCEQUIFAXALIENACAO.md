@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEQUIFAXALIENACAO
 
+> **Descrição (Oracle):** Responsável em armazenar o nomes das tags dos xmls
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

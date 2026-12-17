@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPERGUNTAS
 
+> **Descrição (Oracle):** Tabela de perguntas para questionário de qualificação(Fornecedor ou Clientes)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

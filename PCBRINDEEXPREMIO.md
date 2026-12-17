@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBRINDEEXPREMIO
 
+> **Descrição (Oracle):** Tabela de prêmio do brinde express (PCBRINDEEXPREMIO)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIOFK
 
+> **Descrição (Oracle):** Relacionamento entre tabelas
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

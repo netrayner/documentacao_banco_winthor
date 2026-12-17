@@ -1,5 +1,7 @@
 # 📊 Tabela: PCRETORNOIMPORTARVENDAS
 
+> **Descrição (Oracle):** Tabela que armazena mensagens de retorno da package IMPORTARVENDAS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

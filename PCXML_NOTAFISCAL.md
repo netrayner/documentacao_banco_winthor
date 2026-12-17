@@ -1,5 +1,7 @@
 # 📊 Tabela: PCXML_NOTAFISCAL
 
+> **Descrição (Oracle):** Tabela responsável por armazenar dados de xml para a comparação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

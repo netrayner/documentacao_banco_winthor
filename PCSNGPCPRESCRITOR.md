@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCPRESCRITOR
 
+> **Descrição (Oracle):** Prescritores no SNGPC
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONFIGCAMPANHA
 
+> **Descrição (Oracle):** Tabela de configuração de campanha
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

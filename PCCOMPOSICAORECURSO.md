@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOMPOSICAORECURSO
 
+> **Descrição (Oracle):** Tabela de Recursos de produção por Composição.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

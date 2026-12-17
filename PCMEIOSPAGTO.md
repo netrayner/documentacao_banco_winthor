@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMEIOSPAGTO
 
+> **Descrição (Oracle):** Tabela de Meios de Pagamento do ECF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

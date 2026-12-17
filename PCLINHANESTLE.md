@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLINHANESTLE
 
+> **Descrição (Oracle):** Irá gravar as linhas de produtos da Nestlé.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+TABELA DE CENTENAS --
+TABELA DE DEZENAS --
+TABELA DE UNIDADES --
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_PC_OBTERVALORPOREXTENSO`

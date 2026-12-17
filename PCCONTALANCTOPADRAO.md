@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONTALANCTOPADRAO
 
+> **Descrição (Oracle):** Tabela contas movimentadas lançamentos padrões.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

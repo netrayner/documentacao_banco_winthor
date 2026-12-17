@@ -2,6 +2,17 @@
 
 **Tabelas `PC*` referenciadas:** [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCUEPSSALDOENT](../PCUEPSSALDOENT.md), [PCUEPSSALDOSAID](../PCUEPSSALDOSAID.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Programa criado para manter um conta corrente das saidas com relação
+às entradas - UEPS
+Deleção de movimentação do produto, período e filial
+Apaga os registros de entrada do período informado em diante
+Apaga os registros de saída do período informado em diante
+Insere registro de controle de saída
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_GERA_UEPS_CONTA_CORRENTE`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCOTAFV
 
+> **Descrição (Oracle):** Tabela com cotações feitas no palm
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

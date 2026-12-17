@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDOCEMITIDOS
 
+> **Descrição (Oracle):** Tabela de docto emitidos no cupom.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

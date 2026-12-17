@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSERVIDORDELOJA
 
+> **Descrição (Oracle):** Tabela de Servidores de Loja
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

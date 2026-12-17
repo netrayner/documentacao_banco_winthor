@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVETAPA
 
+> **Descrição (Oracle):** Tabela de movimentação de etapa de produção.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

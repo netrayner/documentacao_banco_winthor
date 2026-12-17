@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFORMULAC
 
+> **Descrição (Oracle):** Tabela de controle dos parâmetros para cálculo de saldo do conta corrente dos RCAs.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

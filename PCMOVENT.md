@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMOVENT
 
+> **Descrição (Oracle):** Tabela das entradas do contacorrente Entrada/Saída.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCROTULOITEM
 
+> **Descrição (Oracle):** Cadastro de rótulo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** [PCMOV](../PCMOV.md), [PCNFSAID](../PCNFSAID.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Historico ------------------------------------------------------------------
+---------------   ------- -----------------------------------------------------------------------
+Parametros de entrada
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_PC_VALIDAR_CFOP_ITENS`

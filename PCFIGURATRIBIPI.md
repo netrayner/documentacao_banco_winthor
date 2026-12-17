@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFIGURATRIBIPI
 
+> **Descrição (Oracle):** Tabela de Figura tributaria do IPI (PCFIGURATRIBIPI).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGPROCESSAMENTOCCE
 
+> **Descrição (Oracle):** Tabela de logs de processamento da carta de correção
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

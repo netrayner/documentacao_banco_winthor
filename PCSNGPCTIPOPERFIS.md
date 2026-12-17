@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCTIPOPERFIS
 
+> **Descrição (Oracle):** Tipo de Operação Fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

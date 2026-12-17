@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCONFIGIMPRESSORA
 
+> **Descrição (Oracle):** Tabela de configuração de impressoras por rua (Varejo).
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGFATURAMENTO
 
+> **Descrição (Oracle):** Tabela de logs de processos do Faturamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

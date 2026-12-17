@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCTIPOCONSPROF
 
+> **Descrição (Oracle):** Tipo de Conselho Profissional
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

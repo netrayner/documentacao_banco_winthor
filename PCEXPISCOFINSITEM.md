@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEXPISCOFINSITEM
 
+> **Descrição (Oracle):** Gravar as exceções PIS/COFINS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

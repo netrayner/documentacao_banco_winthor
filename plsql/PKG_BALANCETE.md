@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCCONFEXERCICIO](../PCCONFEXERCICIO.md), [PCMODELOPC](../PCMODELOPC.md), [PCPLANOCONTA](../PCPLANOCONTA.md), [PCSALDO](../PCSALDO.md)
 
+### Comentários do Código (Oracle)
+
+```text
+PORDEMIMPRESSAO IN VARCHAR2,
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FNC_RETORNADADOS`

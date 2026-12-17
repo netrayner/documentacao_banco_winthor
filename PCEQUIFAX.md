@@ -1,5 +1,7 @@
 # 📊 Tabela: PCEQUIFAX
 
+> **Descrição (Oracle):** Responsável em armazenar informações de consultas realizadas por tipo de produtos da equifax
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

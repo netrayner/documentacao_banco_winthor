@@ -2,6 +2,15 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCCONTA](../PCCONTA.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCHIST](../PCHIST.md), [PCLANC](../PCLANC.md), [PCUSUARI](../PCUSUARI.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Autor      : LUCIANO.LIMA
+Criado em  : 09/08/2010
+Descrição  : Criação de Package para lançamento de contas a pagar na tabela PCLANC
+Tarefa     : 110816
+```
+
 ### Assinaturas e Parâmetros
 
 #### `INSERIRREGISTRO`

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCAPURACAMPANHA
 
+> **Descrição (Oracle):** Tabela de apuração de campanha
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

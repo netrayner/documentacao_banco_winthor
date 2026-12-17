@@ -1,5 +1,7 @@
 # 📊 Tabela: PCREMANEJITENS
 
+> **Descrição (Oracle):** Tabela de Remessa de Remanejamento - Itens (PCREMANEJITENS)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINUTILIZARNFE
 
+> **Descrição (Oracle):** Tabela de Número de NF-e para Inutilização .
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

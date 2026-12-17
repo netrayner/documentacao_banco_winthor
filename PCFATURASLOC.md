@@ -1,5 +1,7 @@
 # 📊 Tabela: PCFATURASLOC
 
+> **Descrição (Oracle):** Tabela de faturas do contrato de locação .
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

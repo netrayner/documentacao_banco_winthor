@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLICENCAROTINA
 
+> **Descrição (Oracle):** Definição das rotinas e módulos por perfil
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

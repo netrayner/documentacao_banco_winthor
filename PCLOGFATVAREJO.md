@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGFATVAREJO
 
+> **Descrição (Oracle):** Tabela de LOGs do Servidor de Faturamento Varejo
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

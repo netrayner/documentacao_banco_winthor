@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGTRANSFNFCARREG
 
+> **Descrição (Oracle):** Tabela de log de transferência de NF entre carregamentos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

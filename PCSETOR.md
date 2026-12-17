@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSETOR
 
+> **Descrição (Oracle):** Tabela de Cadastro de setor dos funcionarios
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

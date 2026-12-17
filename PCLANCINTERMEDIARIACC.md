@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLANCINTERMEDIARIACC
 
+> **Descrição (Oracle):** Tabela de lançamentos intermediários de centro de custo - integração
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

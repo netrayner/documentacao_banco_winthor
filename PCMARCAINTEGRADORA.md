@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMARCAINTEGRADORA
 
+> **Descrição (Oracle):** Tabela de marcas por integradora
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

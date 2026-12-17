@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPARAMINTEGRACAOWMSSAAS
 
+> **Descrição (Oracle):** Tabela para armazenar parametros de integração do WMS SaaS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

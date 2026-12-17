@@ -1,5 +1,7 @@
 # 📊 Tabela: PCCATEGORIAWEB
 
+> **Descrição (Oracle):** Cadastro de Categoria para WEB
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

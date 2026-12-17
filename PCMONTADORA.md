@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMONTADORA
 
+> **Descrição (Oracle):** Tabela de Montadoras de Carro.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

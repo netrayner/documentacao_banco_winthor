@@ -1,5 +1,7 @@
 # 📊 Tabela: PCVERSAOOBJBD
 
+> **Descrição (Oracle):** Tabela de versionamento de objetos no banco de dados.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

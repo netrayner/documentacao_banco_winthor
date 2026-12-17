@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPEDRETORNO
 
+> **Descrição (Oracle):** Pedidos de Operador Logístico e Eletrônicos para geração de retorno de faltas e espelho de nota fiscal
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

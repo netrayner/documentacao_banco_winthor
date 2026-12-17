@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPONTOVENDAINT
 
+> **Descrição (Oracle):** Tabela de Cadastro de Ponto de Venda.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

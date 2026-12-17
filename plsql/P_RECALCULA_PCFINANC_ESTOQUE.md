@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCDEPTO](../PCDEPTO.md), [PCFINANC](../PCFINANC.md), [PCFINANC2](../PCFINANC2.md), [PCFORNEC](../PCFORNEC.md), [PCHISTEST](../PCHISTEST.md), [PCPRODUT](../PCPRODUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+(TRATAMENTO PARA NOVO PROCESSO DE BANCOS/CAIXAS COM MULTIPLAS FILIAIS)
+```
+
 ### Assinaturas e Parâmetros
 
 #### `P_RECALCULA_PCFINANC_ESTOQUE`

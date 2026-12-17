@@ -2,6 +2,17 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+Internal type for processing.
+scanner tokens:
+<p>Primary parsing method. It can parse a JSON object.</p>
+@return An instance of <code>pljson</code>.
+@throws PARSER_ERROR -20101 when invalid input found.
+@throws SCANNER_ERROR -20100 when lexing fails.
+```
+
 ### Assinaturas e Parâmetros
 
 #### `GET_VERSION`

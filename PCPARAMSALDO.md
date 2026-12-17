@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPARAMSALDO
 
+> **Descrição (Oracle):** Tabela das fórmulas que poderão ser utilizadas em diversos cálculos dentro do WinThor.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

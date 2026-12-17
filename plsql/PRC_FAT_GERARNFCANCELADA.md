@@ -2,6 +2,18 @@
 
 **Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md), [PCLOGFATUR](../PCLOGFATUR.md), [PCNFBASE](../PCNFBASE.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md), [PCTABTRIB](../PCTABTRIB.md), [PCTRIBUT](../PCTRIBUT.md)
 
+### Comentários do Código (Oracle)
+
+```text
+----------  -----------------------------------------------------
+Declaracao de variaveis
+Parametros do Sistema
+Dados Filial
+Dados Pedido
+Dados Cliente
+Dados Tributacao
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_FAT_GERARNFCANCELADA`

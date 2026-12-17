@@ -1,5 +1,7 @@
 # 📊 Tabela: PCMANIFDESTINATARIOLOG
 
+> **Descrição (Oracle):** Tabela de log de manifestação de documentos eletrônicos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

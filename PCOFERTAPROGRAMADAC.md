@@ -1,5 +1,7 @@
 # 📊 Tabela: PCOFERTAPROGRAMADAC
 
+> **Descrição (Oracle):** Tabela de Cadastro de Ofertas Programadas.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

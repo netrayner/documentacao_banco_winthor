@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGESTCR
 
+> **Descrição (Oracle):** Log para rastreamento de movimentação da tabela PCESTCR
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

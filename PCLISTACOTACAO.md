@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLISTACOTACAO
 
+> **Descrição (Oracle):** Tabela de Lista de Cotação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

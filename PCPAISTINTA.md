@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPAISTINTA
 
+> **Descrição (Oracle):** Tabelas de Formulações de Tintas por Pais.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

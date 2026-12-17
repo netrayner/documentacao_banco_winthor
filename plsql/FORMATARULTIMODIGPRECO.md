@@ -2,6 +2,14 @@
 
 **Tabelas `PC*` referenciadas:** [PCFAIXAULTDIGITOVENDA](../PCFAIXAULTDIGITOVENDA.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCULTIMODIGITOVENDA](../PCULTIMODIGITOVENDA.md)
 
+### Comentários do Código (Oracle)
+
+```text
+Parametro para arredondamento
+Parametro para indicar apartir de qual valor irá começar a alterar o último digito
+Parametro para indicar apartir de qual valor irá considerar a variação em unidade e não mais em decimais
+```
+
 ### Assinaturas e Parâmetros
 
 #### `FORMATARULTIMODIGPRECO`

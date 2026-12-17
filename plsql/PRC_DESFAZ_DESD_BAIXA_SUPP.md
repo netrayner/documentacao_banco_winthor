@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** [PCDESD](../PCDESD.md), [PCDESDPREST](../PCDESDPREST.md), [PCFECHAMENTOMAP](../PCFECHAMENTOMAP.md), [PCNFSAID](../PCNFSAID.md), [PCPARAMCANCEL](../PCPARAMCANCEL.md), [PCPEDC](../PCPEDC.md), [PCPREST](../PCPREST.md)
 
+### Comentários do Código (Oracle)
+
+```text
+1. VARIAVEIS
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_DESFAZ_DESD_BAIXA_SUPP`

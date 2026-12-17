@@ -1,5 +1,7 @@
 # 📊 Tabela: PCPRODUTOPOREQUIP
 
+> **Descrição (Oracle):** Tabela de cadastro de produtos por equipamentos.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

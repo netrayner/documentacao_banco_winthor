@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGATRIBLOTE
 
+> **Descrição (Oracle):** Atribuíção de Lote na saída do carregamento
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

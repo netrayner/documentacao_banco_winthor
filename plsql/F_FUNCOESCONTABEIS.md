@@ -2,6 +2,12 @@
 
 **Tabelas `PC*` referenciadas:** —
 
+### Comentários do Código (Oracle)
+
+```text
+DESCONTINUADA, SUBSTITUIDA POR: PKG_CTBFUNCOESCONTEIS
+```
+
 ### Assinaturas e Parâmetros
 
 #### `F_FUNCOESCONTABEIS`

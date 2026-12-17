@@ -1,5 +1,7 @@
 # 📊 Tabela: PCBONUSIVOLUME
 
+> **Descrição (Oracle):** Tabela de Volumes Ref. PCBONUSI.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

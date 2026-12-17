@@ -2,6 +2,13 @@
 
 **Tabelas `PC*` referenciadas:** [PCDDA706](../PCDDA706.md), [PCLANC](../PCLANC.md)
 
+### Comentários do Código (Oracle)
+
+```text
+PRAGMA AUTONOMOUS_TRANSACTION;
+CONSULTANDO LANCAMENTOS QUE FORAM IMPORTADOS PELA PCSIS706 E NÃO FORAM LOCALIZADAS SUAS PCLANCS.
+```
+
 ### Assinaturas e Parâmetros
 
 #### `PRC_DDA706_AUTOMATICA`

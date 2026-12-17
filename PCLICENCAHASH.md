@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLICENCAHASH
 
+> **Descrição (Oracle):** Integridade das tabelas envolvidas no processo de autenticação
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

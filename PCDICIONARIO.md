@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDICIONARIO
 
+> **Descrição (Oracle):** Lista de tabelas que compõe o dicionário de dados
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

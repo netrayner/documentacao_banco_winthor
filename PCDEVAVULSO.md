@@ -1,5 +1,7 @@
 # 📊 Tabela: PCDEVAVULSO
 
+> **Descrição (Oracle):** Tabela de relac das NFs devolvidas avulsas(PCDEVAVULSO)
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

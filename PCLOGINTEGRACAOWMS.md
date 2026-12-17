@@ -1,5 +1,7 @@
 # 📊 Tabela: PCLOGINTEGRACAOWMS
 
+> **Descrição (Oracle):** Tabela que armazena o LOG da integração com o WMS.
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

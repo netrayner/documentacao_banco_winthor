@@ -1,5 +1,7 @@
 # 📊 Tabela: PCINSTCARIDADE
 
+> **Descrição (Oracle):** Tabela para cadastro de instituições de caridade para doação de troco via TEF
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

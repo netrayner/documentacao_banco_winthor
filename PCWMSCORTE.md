@@ -1,5 +1,7 @@
 # 📊 Tabela: PCWMSCORTE
 
+> **Descrição (Oracle):** Tabela de Corte WNS
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

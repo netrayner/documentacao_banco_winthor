@@ -1,5 +1,7 @@
 # 📊 Tabela: PCGMMETAGLOBALTEMP
 
+> **Descrição (Oracle):** Tabela Temporária de Apuração da Meta
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |

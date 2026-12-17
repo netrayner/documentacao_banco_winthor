@@ -1,5 +1,7 @@
 # 📊 Tabela: PCSNGPCTIPOORGAOEXP
 
+> **Descrição (Oracle):** Tipo de Órgão Expedidor
+
 ### Estrutura de Colunas e Restrições
 
 | Coluna | Tipo | Descrição | Restrição | FK |
