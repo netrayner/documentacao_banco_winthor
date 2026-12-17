@@ -4,11 +4,11 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODSEC | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| QTMAX | NUMBER(10,3) | Sem descrição | OPERACIONAL | — |
-| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(40) | Descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Código do identificador do departamento ¿ Cód. Departamento | OPERACIONAL | — |
+| QTMAX | NUMBER(10,3) | Quantidade máxima | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Tipo ¿ Tipo de seção | OPERACIONAL | — |
 | CODSECNESTLE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | LINHA | VARCHAR2(20) | Linha do produto | OPERACIONAL | — |
 | DTEXCLUSAO | DATE | Data exclusão produto | OPERACIONAL | — |

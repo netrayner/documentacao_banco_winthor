@@ -537,4 +537,27 @@
 | IMPXML | VARCHAR2(1) | Indica se NFe foi gerada a partir de importação direta de um arquivo XML. | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Notas não canceladas:** verifique `NVL(E.OBS, 'X') <> 'NF CANCELADA'` além de `M.DTCANCEL IS NULL` na `PCMOV`.
+- **Devoluções de venda (para abater do faturamento):**
+  - Ligação com os itens e com a nota de saída original:
+    ```sql
+    FROM PCNFENT E
+    JOIN PCESTCOM EC ON E.NUMTRANSENT = EC.NUMTRANSENT
+    JOIN PCMOV M ON EC.NUMTRANSENT = M.NUMTRANSENT
+    LEFT JOIN PCNFSAID S ON EC.NUMTRANSVENDA = S.NUMTRANSVENDA
+    ```
+  - Filtros padrão de devolução de cliente:
+    ```sql
+    WHERE M.CODOPER = 'ED'
+      AND M.DTCANCEL IS NULL
+      AND E.TIPODESCARGA IN ('6', '7', 'T')
+      AND NVL(E.CODFISCAL, 0) IN (131, 132, 231, 232, 199, 299)
+      AND NVL(E.TIPOMOVGARANTIA, -1) = -1
+      AND NVL(E.OBS, 'X') <> 'NF CANCELADA'
+    ```
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

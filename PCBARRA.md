@@ -4,14 +4,14 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODBARRA | NUMBER(20,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DTULTALT | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCALT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DTCADASTRO | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCCAD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DTEXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCEXCLUSAO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código produto | CHAVE PRIMÁRIA (PK) | — |
+| CODBARRA | NUMBER(20,0) | Código de barras ¿ Indica qual é o código de barras do produto na unidade de venda. | CHAVE PRIMÁRIA (PK) | — |
+| DTULTALT | DATE | Dt.Ult.Alteração | OPERACIONAL | — |
+| CODFUNCALT | NUMBER(8,0) | Cód.Func.Alteração | OPERACIONAL | — |
+| DTCADASTRO | DATE | Dt.Cadastro | OPERACIONAL | — |
+| CODFUNCCAD | NUMBER(8,0) | Cód.Func.Cadastro | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Dt.Exclusão | OPERACIONAL | — |
+| CODFUNCEXCLUSAO | NUMBER(8,0) | Cód.Func.Exclusão | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

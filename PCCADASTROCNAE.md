@@ -10,7 +10,7 @@
 | NCM | VARCHAR2(60) | Código NCM | OPERACIONAL | — |
 | ALIQUOTA | NUMBER(18,2) | Alíquota Referencia | OPERACIONAL | — |
 | MESANO | VARCHAR2(7) | Mês/Ano Referencia | OPERACIONAL | — |
-| CODIGOCNAE | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| CODIGOCNAE | VARCHAR2(8) | Código de Atividade | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

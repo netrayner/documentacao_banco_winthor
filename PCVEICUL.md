@@ -4,25 +4,25 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODVEICULO | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| PLACA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
-| MARCA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| QTPALETE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| VOLUME | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
-| PESOCARGAKG | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| PESOCARGAKG2 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| SITUACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODVEICULO | NUMBER(4,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(40) | Nome | OPERACIONAL | — |
+| PLACA | VARCHAR2(10) | Placa | OPERACIONAL | — |
+| MARCA | VARCHAR2(20) | Marca | OPERACIONAL | — |
+| QTPALETE | NUMBER(4,0) | Quantidade palete | OPERACIONAL | — |
+| VOLUME | NUMBER(10,4) | Volume(m3) | OPERACIONAL | — |
+| PESOCARGAKG | NUMBER(10,2) | Peso carga (kg) | OPERACIONAL | — |
+| PESOCARGAKG2 | NUMBER(10,2) | Peso carga (kg)2. | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Situação | OPERACIONAL | — |
 | TIPOVEICULO | VARCHAR2(1) | Tipo veiculo | OPERACIONAL | — |
-| PROPRIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| VALORKMRODADO | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
-| ALTURA | NUMBER(10,3) | Sem descrição | OPERACIONAL | — |
-| LARGURA | NUMBER(10,3) | Sem descrição | OPERACIONAL | — |
-| COMPRIMENTO | NUMBER(10,3) | Sem descrição | OPERACIONAL | — |
-| VLDIARIA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| OBS | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
-| CODFUNCALTSIT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PROPRIO | VARCHAR2(1) | Veículo próprio | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Filial | OPERACIONAL | — |
+| VALORKMRODADO | NUMBER(10,4) | Valor Km rodado | OPERACIONAL | — |
+| ALTURA | NUMBER(10,3) | Altura(m) | OPERACIONAL | — |
+| LARGURA | NUMBER(10,3) | Largura(m) | OPERACIONAL | — |
+| COMPRIMENTO | NUMBER(10,3) | Comprimento(m) | OPERACIONAL | — |
+| VLDIARIA | NUMBER(10,2) | Valor diaria | OPERACIONAL | — |
+| OBS | VARCHAR2(50) | Observação | OPERACIONAL | — |
+| CODFUNCALTSIT | NUMBER(8,0) | Codfuncaltsit | OPERACIONAL | — |
 | RASTREADO | VARCHAR2(1) | Campo (S ou N), para indicar se a rota possui rastreamento, caso esteja marcada (S), na montagem de carga ou faturamento | OPERACIONAL | — |
 | CODLOCALIZACAO | NUMBER(8,0) | Indica a localização do veículo, que poderá ser alterado no cadastro, no registro de saída ou entrada de veículos. | OPERACIONAL | — |
 | MEDIAKM | NUMBER(12,2) | Valor médio de quilômetros rodados pelo veículo. | OPERACIONAL | — |

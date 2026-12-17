@@ -4,171 +4,171 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODFORNEC | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| FORNECEDOR | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
-| REPRES | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CONTATO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ENDER | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CIDADE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| ESTADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| CEP | VARCHAR2(11) | Sem descrição | OPERACIONAL | — |
-| TELREP | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| TELFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| TELEXREP | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| TELEXFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| IE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| CGC | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
-| FAXREP | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| FAXFAB | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| BAIRRO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| PRAZOENTREGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| BLOQUEIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DTBLOQUEIO | DATE | Sem descrição | OPERACIONAL | — |
-| OBS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| REVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODCOMPRADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| REP_CONTATO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
-| REP_ENDERECO | VARCHAR2(23) | Sem descrição | OPERACIONAL | — |
-| REP_BAIRRO | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
-| REP_CIDADE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| REP_UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| REP_CEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| EXCLUIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| LEDTIME | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| COBERTURA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| REGIONAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CENTRALIZACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DTCADASTRO | DATE | Sem descrição | OPERACIONAL | — |
-| DTEXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
-| OBS2 | VARCHAR2(35) | Sem descrição | OPERACIONAL | — |
-| PRAZOMIN | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| DESCPAGTODUP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ENDERCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| BAIRROCOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| MUNICOB | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ESTCOB | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| CEPCOB | VARCHAR2(11) | Sem descrição | OPERACIONAL | — |
-| TELCOB | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
-| ESTRATEGICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| OBSERVACAO | VARCHAR2(2000) | Sem descrição | OPERACIONAL | — |
-| CODDEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODFORNECPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CONTATOCOM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| TELEFONECOM | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| CONTATOADM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| TELEFONEADM | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| DIASEMANAATEND | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| PERIOCIDADEATEND | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| DTPROXATEND | DATE | Sem descrição | OPERACIONAL | — |
-| CLASSEVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CLASSEMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CLASSEESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CLASSECOMPRA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| PRAZO1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERCDESPFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| NUMBANCODOC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NUMAGENCIADOC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMCCORRENTEDOC | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| FANTASIA | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
-| NUMDEPIRRF | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| VALORDEDUCAOIRRF | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| RG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| CODDISTRIB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
-| VLFRETEKG | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCOUTROSCUSTOSFRETE | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| DISTRIB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| INSCESTRANGEIRA | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
-| INDUSTRIALOCAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| GRUPOCAMPANHA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| PERCMAXBONIFIC | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| PERCPISRED | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| SUFRAMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODPRODUTORRURAL | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| DVAG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| DVCC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| TIPOEMBALAGEMPEDIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| SUPERVISORVERBA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CONTATOVERBA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CPFCONTATOVERBA | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
-| RGCONTATOVERBA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| REP_DTANIVERSARIO | DATE | Sem descrição | OPERACIONAL | — |
-| ADM_CONTATO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ADM_DTANIVERSARIO | DATE | Sem descrição | OPERACIONAL | — |
-| ADM_ENDERECO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ADM_BAIRRO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ADM_CIDADE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ADM_UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| ADM_CEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| COM_CONTATO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| COM_DTANIVERSARIO | DATE | Sem descrição | OPERACIONAL | — |
-| COM_ENDERECO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| COM_BAIRRO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| COM_CIDADE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| COM_UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| COM_CEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| TRANSPORTEPROPRIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VLPEDAGIO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| PERGRIS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ICMSSOBRETXMINIMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| GATILHO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| TIPOCALCFRETE | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| TAXA0 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TAXA7 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TAXA14 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TAXA21 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TAXA28 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TAXA35 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TAXA42 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| DTULTCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCULTCONTATOCOB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DTPROXCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
-| CODMUNICIPIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| COM_EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| REP_EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| SUP_EMAIL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| DTVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
-| TIPOFORNEC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| UTILIZADESCCALCIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| UTILIZAFRETECALCIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VLMINPEDCOMPRA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| SUP_CELULAR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| COM_CELULAR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| DEDUZIRSUFRAMACALCCREDICM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DEDUZIRSUFRAMACALCCREDPIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| UTILIZAOUTRASDESPCALCICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CALCSUFRAMASOBREPLIQUIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DEDUZIRSUFRAMABCSTALIQ1 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CALCIPICOMDESC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CALCIPICOMFRETENF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| SOMAFRETEFOBNOSTFORANF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| LOCALIZACAO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| CALCULAPISCOFINSCOMIPI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ACEITAENTREGAANCECIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODCIDADE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| UTILIZAFRETECALCICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| TIPOFRETECIFFOB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DESTACASELONF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| UTILIZAPERCBON | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERCBONDIN | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| PERCBONMERC | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| PERCCOMISSAO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| FORNECEDOR | VARCHAR2(60) | Fornecedor | OPERACIONAL | — |
+| REPRES | VARCHAR2(40) | Representante | OPERACIONAL | — |
+| CONTATO | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| ENDER | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| CIDADE | VARCHAR2(15) | Cidade | OPERACIONAL | — |
+| ESTADO | VARCHAR2(2) | UF | OPERACIONAL | — |
+| CEP | VARCHAR2(11) | CEP | OPERACIONAL | — |
+| TELREP | VARCHAR2(20) | Telefone | OPERACIONAL | — |
+| TELFAB | VARCHAR2(20) | Fone | OPERACIONAL | — |
+| TELEXREP | VARCHAR2(20) | Celular | OPERACIONAL | — |
+| TELEXFAB | VARCHAR2(20) | Telefax | OPERACIONAL | — |
+| IE | VARCHAR2(15) | Inscrição Estadual | OPERACIONAL | — |
+| CGC | VARCHAR2(18) | CNPJ/CPF | OPERACIONAL | — |
+| FAXREP | VARCHAR2(20) | Fax | OPERACIONAL | — |
+| FAXFAB | VARCHAR2(20) | Fax | OPERACIONAL | — |
+| BAIRRO | VARCHAR2(20) | Bairro | OPERACIONAL | — |
+| PRAZOENTREGA | NUMBER(4,0) | Prazo entrega - Lead Time (dias) | OPERACIONAL | — |
+| BLOQUEIO | VARCHAR2(1) | Bloqueado | OPERACIONAL | — |
+| DTBLOQUEIO | DATE | Data | OPERACIONAL | — |
+| OBS | VARCHAR2(20) | Observação | OPERACIONAL | — |
+| REVENDA | VARCHAR2(1) | Revenda | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Cód.Cliente | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Comprador | OPERACIONAL | — |
+| REP_CONTATO | VARCHAR2(10) | Contato | OPERACIONAL | — |
+| REP_ENDERECO | VARCHAR2(23) | Endereço | OPERACIONAL | — |
+| REP_BAIRRO | VARCHAR2(13) | Bairro | OPERACIONAL | — |
+| REP_CIDADE | VARCHAR2(15) | Cidade | OPERACIONAL | — |
+| REP_UF | VARCHAR2(2) | UF | OPERACIONAL | — |
+| REP_CEP | NUMBER(8,0) | CEP | OPERACIONAL | — |
+| EXCLUIDO | VARCHAR2(1) | Excluido | OPERACIONAL | — |
+| LEDTIME | NUMBER(4,0) | Ledtime | OPERACIONAL | — |
+| COBERTURA | NUMBER(4,0) | Cobertura | OPERACIONAL | — |
+| REGIONAL | VARCHAR2(1) | Regional | OPERACIONAL | — |
+| CENTRALIZACAO | VARCHAR2(1) | Centralização | OPERACIONAL | — |
+| DTCADASTRO | DATE | Data Cadastro | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Data Exclusão | OPERACIONAL | — |
+| OBS2 | VARCHAR2(35) | Observação | OPERACIONAL | — |
+| PRAZOMIN | NUMBER(4,0) | Prazo mín. pagto(dias) | OPERACIONAL | — |
+| DESCPAGTODUP | VARCHAR2(1) | Aceita negociar desconto para pagamento antecipado (Permitido apenas após recebimento da mercadoria) | OPERACIONAL | — |
+| ENDERCOB | VARCHAR2(40) | Endereço de cobrança | OPERACIONAL | — |
+| BAIRROCOB | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| MUNICOB | VARCHAR2(40) | Município | OPERACIONAL | — |
+| ESTCOB | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| CEPCOB | VARCHAR2(11) | CEP | OPERACIONAL | — |
+| TELCOB | VARCHAR2(13) | Telefone | OPERACIONAL | — |
+| ESTRATEGICO | VARCHAR2(1) | Estratégico (Para Filtrar Rel. Gerenciais) | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(2000) | Observações | OPERACIONAL | — |
+| CODDEPTO | NUMBER(6,0) | Departamento | OPERACIONAL | — |
+| CODFORNECPRINC | NUMBER(6,0) | Cod.Fornec.Princ | OPERACIONAL | — |
+| CONTATOCOM | VARCHAR2(40) | Supervisor/Gerente | OPERACIONAL | — |
+| TELEFONECOM | VARCHAR2(20) | Telefone | OPERACIONAL | — |
+| CONTATOADM | VARCHAR2(40) | Contato Administrativo | OPERACIONAL | — |
+| TELEFONEADM | VARCHAR2(20) | Telefone | OPERACIONAL | — |
+| DIASEMANAATEND | NUMBER(2,0) | Dia semana atend | OPERACIONAL | — |
+| PERIOCIDADEATEND | NUMBER(4,0) | Periocidadeatend | OPERACIONAL | — |
+| DTPROXATEND | DATE | Dt prox atend | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Classe venda | OPERACIONAL | — |
+| CLASSEMC | VARCHAR2(1) | Classe MC | OPERACIONAL | — |
+| CLASSEESTOQUE | VARCHAR2(1) | Classe Estoque | OPERACIONAL | — |
+| CLASSECOMPRA | VARCHAR2(1) | Classe Compra | OPERACIONAL | — |
+| EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| PRAZO1 | NUMBER(4,0) | Condições Pagto. 1 | OPERACIONAL | — |
+| PRAZO2 | NUMBER(4,0) | Condições Pagto. 2 | OPERACIONAL | — |
+| PRAZO3 | NUMBER(4,0) | Condições Pagto. 3 | OPERACIONAL | — |
+| PRAZO4 | NUMBER(4,0) | Condições Pagto. 4 | OPERACIONAL | — |
+| PRAZO5 | NUMBER(4,0) | Condições Pagto. 5 | OPERACIONAL | — |
+| PRAZO6 | NUMBER(4,0) | Condições Pagto. 6 | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(12,4) | % Desp. financ. (Vendor) | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(12,4) | % Desc. financ. duplic. | OPERACIONAL | — |
+| NUMBANCODOC | NUMBER(4,0) | Nº Banco | OPERACIONAL | — |
+| NUMAGENCIADOC | NUMBER(6,0) | Agência | OPERACIONAL | — |
+| NUMCCORRENTEDOC | VARCHAR2(15) | Conta Corrente | OPERACIONAL | — |
+| FANTASIA | VARCHAR2(60) | Fantasia | OPERACIONAL | — |
+| NUMDEPIRRF | NUMBER(4,0) | Nº Dependentes IRRF: | OPERACIONAL | — |
+| VALORDEDUCAOIRRF | NUMBER(14,2) | Vl Dedução para IRRF: | OPERACIONAL | — |
+| RG | VARCHAR2(20) | RG | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Distribuidora | OPERACIONAL | — |
+| VLFRETEKG | NUMBER(12,4) | Valor do frete/KG | OPERACIONAL | — |
+| PERCOUTROSCUSTOSFRETE | NUMBER(5,2) | Percoutroscustosfrete | OPERACIONAL | — |
+| DISTRIB | VARCHAR2(1) | Distrib.Exclusivo | OPERACIONAL | — |
+| INSCESTRANGEIRA | NUMBER(15,0) | Insc. entrangeira | OPERACIONAL | — |
+| INDUSTRIALOCAL | VARCHAR2(1) | Indústria local | OPERACIONAL | — |
+| GRUPOCAMPANHA | NUMBER(6,0) | Grupo Campanha | OPERACIONAL | — |
+| PERCMAXBONIFIC | NUMBER(5,2) | Percmaxbonific | OPERACIONAL | — |
+| PERCPISRED | NUMBER(5,2) | Percpisred | OPERACIONAL | — |
+| SUFRAMA | VARCHAR2(1) | Fornecedor Suframa | OPERACIONAL | — |
+| CODPRODUTORRURAL | VARCHAR2(20) | Inscrição do Prod. Rural | OPERACIONAL | — |
+| DVAG | VARCHAR2(2) | DvAg | OPERACIONAL | — |
+| DVCC | VARCHAR2(2) | DvCC | OPERACIONAL | — |
+| TIPOEMBALAGEMPEDIDO | VARCHAR2(1) | Emitir pedido na unidade master | OPERACIONAL | — |
+| SUPERVISORVERBA | VARCHAR2(40) | Supervisor | OPERACIONAL | — |
+| CONTATOVERBA | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| CPFCONTATOVERBA | VARCHAR2(18) | CPF | OPERACIONAL | — |
+| RGCONTATOVERBA | VARCHAR2(20) | RG | OPERACIONAL | — |
+| REP_DTANIVERSARIO | DATE | Data Aniversário | OPERACIONAL | — |
+| ADM_CONTATO | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| ADM_DTANIVERSARIO | DATE | Data Aniversário | OPERACIONAL | — |
+| ADM_ENDERECO | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| ADM_BAIRRO | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| ADM_CIDADE | VARCHAR2(40) | Cidade | OPERACIONAL | — |
+| ADM_UF | VARCHAR2(2) | UF | OPERACIONAL | — |
+| ADM_CEP | NUMBER(8,0) | CEP | OPERACIONAL | — |
+| COM_CONTATO | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| COM_DTANIVERSARIO | DATE | Data Aniversário | OPERACIONAL | — |
+| COM_ENDERECO | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| COM_BAIRRO | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| COM_CIDADE | VARCHAR2(40) | Cidade | OPERACIONAL | — |
+| COM_UF | VARCHAR2(2) | UF | OPERACIONAL | — |
+| COM_CEP | NUMBER(8,0) | CEP | OPERACIONAL | — |
+| TRANSPORTEPROPRIO | VARCHAR2(1) | Transporte próprio | OPERACIONAL | — |
+| VLPEDAGIO | NUMBER(12,2) | Valor do pedágio | OPERACIONAL | — |
+| PERGRIS | NUMBER(8,4) | % GRIS | OPERACIONAL | — |
+| ICMSSOBRETXMINIMA | VARCHAR2(1) | ICMS sobre taxa minima | OPERACIONAL | — |
+| GATILHO | NUMBER(12,4) | Peso limite (gatilho) | OPERACIONAL | — |
+| TIPOCALCFRETE | NUMBER(2,0) | Tipo de cálculo de frete | OPERACIONAL | — |
+| TAXA0 | NUMBER(8,4) | Taxa à vista | OPERACIONAL | — |
+| TAXA7 | NUMBER(8,4) | Taxa 7 dias | OPERACIONAL | — |
+| TAXA14 | NUMBER(8,4) | Taxa 14 dias | OPERACIONAL | — |
+| TAXA21 | NUMBER(8,4) | Taxa 21 dias | OPERACIONAL | — |
+| TAXA28 | NUMBER(8,4) | Taxa 28 dias | OPERACIONAL | — |
+| TAXA35 | NUMBER(8,4) | Taxa 35 dias | OPERACIONAL | — |
+| TAXA42 | NUMBER(8,4) | Taxa 42 dias | OPERACIONAL | — |
+| DTULTCONTATOCOB | DATE | Dt ult contato cob | OPERACIONAL | — |
+| CODFUNCULTCONTATOCOB | NUMBER(8,0) | Cod func ult contato cob | OPERACIONAL | — |
+| DTPROXCONTATOCOB | DATE | Dt prox contato cob | OPERACIONAL | — |
+| CODMUNICIPIO | NUMBER(10,0) | Cód. Municipio/IBGE: | OPERACIONAL | — |
+| COM_EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| REP_EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| SUP_EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| DTVALIDADE | DATE | Data de validade | OPERACIONAL | — |
+| TIPOFORNEC | VARCHAR2(1) | Tipo fornecedor | OPERACIONAL | — |
+| UTILIZADESCCALCIPI | VARCHAR2(1) | Utiliza descontos para cálculo do IPI | OPERACIONAL | — |
+| UTILIZAFRETECALCIPI | VARCHAR2(1) | Utiliza frete calc IPI | OPERACIONAL | — |
+| VLMINPEDCOMPRA | NUMBER(10,2) | Vl. mín. pedido compra | OPERACIONAL | — |
+| SUP_CELULAR | VARCHAR2(20) | Celular | OPERACIONAL | — |
+| COM_CELULAR | VARCHAR2(20) | Celular | OPERACIONAL | — |
+| DEDUZIRSUFRAMACALCCREDICM | VARCHAR2(1) | Deduzir Suframa Crédito ICMS | OPERACIONAL | — |
+| DEDUZIRSUFRAMACALCCREDPIS | VARCHAR2(1) | Deduzir Suframa Crédito PIS/COFINS | OPERACIONAL | — |
+| UTILIZAOUTRASDESPCALCICMS | VARCHAR2(1) | Considera Outras Desp.(Selo) p/Calc. ICMS | OPERACIONAL | — |
+| CALCSUFRAMASOBREPLIQUIDO | VARCHAR2(1) | Deduzir Descontos p/Calc. Suframa | OPERACIONAL | — |
+| DEDUZIRSUFRAMABCSTALIQ1 | VARCHAR2(1) | Deduzir Suframa Base ST Aliquota Interna | OPERACIONAL | — |
+| CALCIPICOMDESC | VARCHAR2(1) | Utiliza Descontos para Cálculo do IPI | OPERACIONAL | — |
+| CALCIPICOMFRETENF | VARCHAR2(1) | Utiliza Frete CIF para Cálculo do IPI | OPERACIONAL | — |
+| SOMAFRETEFOBNOSTFORANF | VARCHAR2(1) | Soma frete FOB no ST Guia | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(20) | Tipo de pagamento | OPERACIONAL | — |
+| CALCULAPISCOFINSCOMIPI | VARCHAR2(1) | Considera IPI para cálculo PIS/COFINS | OPERACIONAL | — |
+| ACEITAENTREGAANCECIP | VARCHAR2(1) | Aceita Entrega Antecipada | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | Cidade IBGE ¿ Código da cidade IBGE, onde ao ser preenchido, no momento da gravação do cadastro, será atualizado os campos: Cidade, Cód.Município IBGE, UF e País conforme cadastro de cidade rotina 577. | OPERACIONAL | — |
+| UTILIZAFRETECALCICMS | VARCHAR2(1) | Considera FRETE para cálculo ICMS | OPERACIONAL | — |
+| TIPOFRETECIFFOB | VARCHAR2(1) | Tipo frete | OPERACIONAL | — |
+| DESTACASELONF | VARCHAR2(1) | Destaca Selo na Nota Fiscal | OPERACIONAL | — |
+| UTILIZAPERCBON | VARCHAR2(1) | Utilizar percentual de bonitifcação por fornecedor | OPERACIONAL | — |
+| PERCBONDIN | NUMBER(12,2) | Dinheiro | OPERACIONAL | — |
+| PERCBONMERC | NUMBER(12,2) | Mercadoria | OPERACIONAL | — |
+| PERCCOMISSAO | NUMBER(12,2) | Percentual de comissão | OPERACIONAL | — |
 | UTILIZAOUTRASDESPCALCIPI | VARCHAR2(1) | Utilizado na rotina 209 e 1301, caso o valor seja igual a "S" será utilizado o valor de outras despesas para cálculo de IPI. | OPERACIONAL | — |
-| VLLIMITEFRETEMIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCFLUVIAL | NUMBER(6,4) | Sem descrição | OPERACIONAL | — |
-| CODCONTALANCFRETE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| PERCBONOUTRAS | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| VLLIMITEFRETEMIN | NUMBER(18,6) | Valor limite NF | OPERACIONAL | — |
+| PERCFLUVIAL | NUMBER(6,4) | % acréscimo fluvial | OPERACIONAL | — |
+| CODCONTALANCFRETE | NUMBER(6,0) | Conta lançamento do frete | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(12,2) | Outras verbas | OPERACIONAL | — |
 | UTILIZADESCCALCST | VARCHAR2(1) | Esse campo será utilizada pelas rotinas de pedido de compra, fornecedor e entrada de mercadoria quando esse campo possuir o valor igual a [S] os descontos comerciais serão utilizados Substituição Tributária (ST). | OPERACIONAL | — |
 | UTILIZADESCCALCICMS | VARCHAR2(1) | Esse campo será utilizada pelas rotinas de pedido de compra, fornecedor e entrada de mercadoria quando esse campo possuir o valor igual a [S] os descontos comerciais serão utilizados ICMS. | OPERACIONAL | — |
-| CONSIPICALCBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CONSIPICALCBASECREPRES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONSIPICALCBASEST | VARCHAR2(1) | Considera IPI Calc. Base ST | OPERACIONAL | — |
+| CONSIPICALCBASECREPRES | VARCHAR2(1) | Considera IPI Calc. Base Créd Presumido | OPERACIONAL | — |
 | CLASSE | VARCHAR2(1) | Classe do Fornecedor. | OPERACIONAL | — |
 | EREABASTECIMENTO | VARCHAR2(1) | Indica se é de reabastecimento. | OPERACIONAL | — |
 | EREDESPACHO | VARCHAR2(1) | Indica que transportadora é redespacho. | OPERACIONAL | — |
@@ -247,7 +247,7 @@
 | DEDFRETECIFCREDPRESICMS | VARCHAR2(1) | FRETE CIF CREDITO PRESUMIDO ICMS. | OPERACIONAL | — |
 | EMITENFE | VARCHAR2(1) | IDENTIFICA SE O FORNECEDOR E EMITENTE DE NFE. | OPERACIONAL | — |
 | ATUALIZASTULTENT | VARCHAR2(1) | Atualizar valores de ST da última entrada. | OPERACIONAL | — |
-| CODCONTAB | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| CODCONTAB | VARCHAR2(12) | Cód. contábil | OPERACIONAL | — |
 | NUMCASASDECREDUCAOICMS | NUMBER(2,0) | Campo usado para gravar a quantidade de casas decimais originarios do fornecedor | OPERACIONAL | — |
 | UTILIZAIPICALCICMS | VARCHAR2(1) | Utiliza IPI no calculo de ICMS | OPERACIONAL | — |
 | AVALIACAOVENDA | VARCHAR2(2) | Período utilizado no calculo da sugestão de compra. | OPERACIONAL | — |
@@ -259,7 +259,7 @@
 | CODSITTRIBPISCOFINSSERVICO | NUMBER(3,0) | Código da situação tributária de Pis/Cofins para nota fiscal de serviço. | OPERACIONAL | — |
 | IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
 | CONSSTGUIAPISCOFINS | VARCHAR2(1) | Considera ST Guia Base do PISCOFINS. | OPERACIONAL | — |
-| CONCEDCREDPRES | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONCEDCREDPRES | VARCHAR2(1) | Concedente Crédito Presumido ¿ Informa se o fornecedor é concedente de crédito presumido | OPERACIONAL | — |
 | USAFRETEFOBPORFORNEC | VARCHAR2(1) | Define se o Frete FOB é por Fornecedor, onde os valores serão definidos no cadastro do Fornecedor(Auto Peças). | OPERACIONAL | — |
 | VLMINPEDREPOSICAO | NUMBER(15,2) | Vl. Mín. Pedido Reposição. | OPERACIONAL | — |
 | GERAPEDBONIFIC | VARCHAR2(1) | Gera Pedido Bonificado Automático | OPERACIONAL | — |
@@ -291,14 +291,14 @@
 | CONSFRETEFOBBASESTNF | VARCHAR2(1) | Indica se o frete FOB irá compor a base de calculo do ST NF. | OPERACIONAL | — |
 | CODPARCELAFUNRURAL | NUMBER(6,0) | Cód. parcela FUNRURAL | OPERACIONAL | — |
 | CONSCAPATAZIAICMS | VARCHAR2(1) | Considerar o valor da Capatazia para cálculo do ICMS Normal, ST, presumido e Antecipado na importação | OPERACIONAL | — |
-| DEDUZIRSUFRAMAALIQEXT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| EMAILNFE | VARCHAR2(3500) | Sem descrição | OPERACIONAL | — |
-| TRANSPCREDENCIADOSEFAZ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NUMCREDENCIAMENTOSEFAZ | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| CONSIPICALCICMSANT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DEDUZIRSUFRAMAALIQEXT | VARCHAR2(1) | Deduzir Suframa Créd. ICMS Aliq. Ext. ST ¿ Caso esse parâmetro esteja "Sim", será desconsiderado a opção "Deduzir Suframa Crédito ICMS", para que o calculo seja somente na alíquota externa do ST. | OPERACIONAL | — |
+| EMAILNFE | VARCHAR2(3500) | E-mail NF-e ¿ Ao acrescentar mais de um e-mail, estes deverão ser separados por ponto e vírgula (;) | OPERACIONAL | — |
+| TRANSPCREDENCIADOSEFAZ | VARCHAR2(1) | Transportador Credenciado na SEFAZ ¿ Se Revenda-Transportador e com credenciamento na SEFAZ igual a "SIM", deve informar o Nº Credenciamento na SEFAZ para gerar em Inf Complementares da NF-e (Legislação de Goiás). Utilizar caso o campo "Revenda" = "Transportadora(T)" | OPERACIONAL | — |
+| NUMCREDENCIAMENTOSEFAZ | VARCHAR2(30) | Nº do Credenciamento SEFAZ ¿ Número do Credenciamento na SEFAZ. Utilizar quando o campo "Transportador Credenciado na SEFAZ" = "Sim" | OPERACIONAL | — |
+| CONSIPICALCICMSANT | VARCHAR2(1) | Considera IPI no calc. do ICMS Antecipado ¿ Se marcado como SIM, será considerado o valor do IPI no calculo do ICMS Antecipado. | OPERACIONAL | — |
 | HORACOLETA | NUMBER(2,0) | Determina a hora da coleta da transportadora | OPERACIONAL | — |
 | CREDITARSALDOESTVERBA | VARCHAR2(1) | 202/VERBA | OPERACIONAL | — |
-| USAECOMMERCEUNILEVER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAECOMMERCEUNILEVER | VARCHAR2(1) | Usa no E-commerce da Unilever ¿ Com essa opção marcada o registro será enviado para o E-Commerce da Unilever | OPERACIONAL | — |
 | USADEBCREDOPERLOG | VARCHAR2(1) | Utilizar déb./créd. de conta corrente de Operador Logístico | OPERACIONAL | — |
 | DIAPGVERBAOPERLOG | NUMBER(2,0) | Dia de Pagamento da Verba de Operador Logístico | OPERACIONAL | — |
 | CONTRIBUINTEDOCPRB | VARCHAR2(1) | Indicativo se o fornecedor é contribuinte da contribuição previdenciária sobre a receita bruta (CPRB) | OPERACIONAL | — |
@@ -336,9 +336,9 @@
 | TIPOFRETEDESPACHO | VARCHAR2(1) | Tipo de Frete Despacho | OPERACIONAL | — |
 | TIPOVENCIMENTO | VARCHAR2(1) | Campo para armazenar o tipo de Vencimento (F- Faturamento, S - Data Embarque,  E- Data Entrega,  X- Data Fixa,  P- Emissão Pedido). | OPERACIONAL | — |
 | APLICREBCUSTOMULTIFILIAL | VARCHAR2(1) | Aplica Rebaixa Custo 1301 - Multifilial | OPERACIONAL | — |
-| FORMATRIBPRODRURAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| INDAQPRODRURAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PRODUTORRURAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FORMATRIBPRODRURAL | VARCHAR2(1) | Forma de tributação para Produtores Rurais ¿ Forma de tributação da contribuição previdenciária sobre a folha de pagamento ¿ para Produtores Rurais | OPERACIONAL | — |
+| INDAQPRODRURAL | VARCHAR2(1) | Indicativo da aquisição da produção rural | OPERACIONAL | — |
+| PRODUTORRURAL | VARCHAR2(1) | Produtor Rural ¿ Informa se o fornecedor é produtor rural | OPERACIONAL | — |
 | CPFPRODUTORRURAL | VARCHAR2(18) | CPF referente ao produtor rural | OPERACIONAL | — |
 | PERCCONTRIBPREVDESC | NUMBER(12,4) | Percentual do Valor Contribuição Prev. Desc. | OPERACIONAL | — |
 | PERCCONTRIBBEMCONC | NUMBER(12,4) | Percentual do Valor Contribuição Bem. Concedido | OPERACIONAL | — |

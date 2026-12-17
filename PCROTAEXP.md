@@ -4,20 +4,20 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODROTA | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODROTA | NUMBER(4,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(40) | Descrição | OPERACIONAL | — |
 | PERCOMMOT | NUMBER(6,3) | Descricao coluna PERCOMMOT | OPERACIONAL | — |
-| SITUACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VLCOMVEICLEVE | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLCOMVEICMEDIO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLCOMVEICPESADO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLKMADICIONAL | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| KMROTA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| KMEXCLUIDO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLMINCARREG | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| DTSITUACAO | DATE | Sem descrição | OPERACIONAL | — |
-| VLFRETETON | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
-| VLFRETEENTREGA | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Situação | OPERACIONAL | — |
+| VLCOMVEICLEVE | NUMBER(10,2) | Vlcomveicleve | OPERACIONAL | — |
+| VLCOMVEICMEDIO | NUMBER(10,2) | Vlcomveicmedio | OPERACIONAL | — |
+| VLCOMVEICPESADO | NUMBER(10,2) | Vlcomveicpesado | OPERACIONAL | — |
+| VLKMADICIONAL | NUMBER(10,2) | Km máxima adicional | OPERACIONAL | — |
+| KMROTA | NUMBER(10,2) | Km | OPERACIONAL | — |
+| KMEXCLUIDO | NUMBER(10,2) | Kmexcluido | OPERACIONAL | — |
+| VLMINCARREG | NUMBER(10,2) | Valor mínimo de carregamento | OPERACIONAL | — |
+| DTSITUACAO | DATE | Dtsituacao | OPERACIONAL | — |
+| VLFRETETON | NUMBER(10,4) | Valor frete por tonelada | OPERACIONAL | — |
+| VLFRETEENTREGA | NUMBER(10,4) | Valor frete por entrega | OPERACIONAL | — |
 | PERCOMMOT2 | NUMBER(6,3) | Descricao coluna PERCOMMOT2 | OPERACIONAL | — |
 | PERCOMMOT3 | NUMBER(6,3) | Descricao coluna PERCOMMOT3 | OPERACIONAL | — |
 | DIASEG | VARCHAR2(1) | Descricao coluna DIASEG | OPERACIONAL | — |
@@ -27,14 +27,14 @@
 | DIASEX | VARCHAR2(1) | Descricao coluna DIASEX | OPERACIONAL | — |
 | DIASAB | VARCHAR2(1) | Descricao coluna DIASAB | OPERACIONAL | — |
 | DIADOM | VARCHAR2(1) | Descricao coluna DIADOM | OPERACIONAL | — |
-| PRAZOPREVENT | NUMBER(5,1) | Sem descrição | OPERACIONAL | — |
-| QTENTREGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERFRETEVALOR | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| ALIQICMSFRETE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TIPOCOMISSAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VALORCOMMOT | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| SEQENTREGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| VLDIARIA | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| PRAZOPREVENT | NUMBER(5,1) | Prazo estipulado | OPERACIONAL | — |
+| QTENTREGA | NUMBER(4,0) | Quantidade por entrega | OPERACIONAL | — |
+| PERFRETEVALOR | NUMBER(5,2) | % Frete / Valor | OPERACIONAL | — |
+| ALIQICMSFRETE | NUMBER(8,4) | Alíquota de ICMS por frete | OPERACIONAL | — |
+| TIPOCOMISSAO | VARCHAR2(1) | Tipo de comissão | OPERACIONAL | — |
+| VALORCOMMOT | NUMBER(10,2) | Valor da comissão | OPERACIONAL | — |
+| SEQENTREGA | NUMBER(4,0) | Sequência de entrega | OPERACIONAL | — |
+| VLDIARIA | NUMBER(10,4) | Valor da diária | OPERACIONAL | — |
 | NUMDIARIA | NUMBER(5,1) | Descricao coluna NUMDIARIA | OPERACIONAL | — |
 | RASTREADA | VARCHAR2(1) | Indica se a rota possui rastreamento, caso a carga possua pelo menos uma rota rastreada, será exibida mensagem de alerta caso o veículo selecionado não seja rastreado. | OPERACIONAL | — |
 | CODROTAPRINCIPAL | NUMBER(4,0) | Indica o código da rotina principal. | OPERACIONAL | — |

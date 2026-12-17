@@ -675,4 +675,22 @@
 | IMPXML | VARCHAR2(1) | Indica se NFe foi gerada a partir de importação direta de um arquivo XML. | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Notas válidas (não canceladas):** sempre filtre `N.DTCANCEL IS NULL`.
+- **Faturamento líquido (padrão WinThor):**
+  - Junção com itens: `JOIN PCMOV M ON N.NUMTRANSVENDA = M.NUMTRANSVENDA AND N.CODFILIAL = M.CODFILIAL` (e `LEFT JOIN PCMOVCOMPLE MC ON M.NUMTRANSITEM = MC.NUMTRANSITEM`).
+  - Filtros usuais para excluir simples remessa, devoluções/transferências e operações não comerciais:
+    ```sql
+    WHERE N.DTCANCEL IS NULL
+      AND M.CODOPER NOT IN ('SR', 'SO')
+      AND NVL(N.TIPOVENDA, 'X') NOT IN ('SR', 'DF')
+      AND N.CODFISCAL NOT IN (522, 622, 722, 532, 632, 732)
+      AND N.CONDVENDA NOT IN (4, 8, 10, 13, 20, 98, 99)
+    ```
+  - **Bonificações:** identificadas tipicamente por `N.CONDVENDA IN (5, 6, 11, 12)` (ou `1, 14` quando há `M.PBONIFIC`).
+  - **Datas:** trate `N.DTSAIDA` com `TRUNC(N.DTSAIDA)` ou `BETWEEN DATE '...' AND DATE '...'` conforme a granularidade desejada.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

@@ -4,18 +4,18 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODFILIALNF | VARCHAR2(2) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| UFDESTINO | VARCHAR2(2) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| ALIQICMOUTRASDESP | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
-| CODFISCALOUTRASDESP | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERCICMFRETE | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
-| CODFISCALFRETE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| ALIQICMOUTRASDESPPF | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
-| CODFISCALOUTRASDESPPF | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVOUTRASDESP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVOUTRASDESPPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| PERCICMFRETEPF | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
-| PERBASEREDOUTRASDESP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | — |
+| UFDESTINO | VARCHAR2(2) | UF | CHAVE PRIMÁRIA (PK) | — |
+| ALIQICMOUTRASDESP | NUMBER(4,2) | Aliquota de outras despesas (saída) | OPERACIONAL | — |
+| CODFISCALOUTRASDESP | NUMBER(4,0) | CFOP de outras despesas (saída) | OPERACIONAL | — |
+| PERCICMFRETE | NUMBER(4,2) | Aliquota de frete (saída) | OPERACIONAL | — |
+| CODFISCALFRETE | NUMBER(6,0) | CFOP de frete (saída) | OPERACIONAL | — |
+| ALIQICMOUTRASDESPPF | NUMBER(4,2) | Aliquota de outras despesas pessoa física (saída) | OPERACIONAL | — |
+| CODFISCALOUTRASDESPPF | NUMBER(4,0) | CFOP de outras despesas pessoa física (saída) | OPERACIONAL | — |
+| CODFISCALDEVOUTRASDESP | NUMBER(8,0) | CFOP de devolução de outras despesas (saída) | OPERACIONAL | — |
+| CODFISCALDEVOUTRASDESPPF | NUMBER(8,0) | CFOP de devolução de outras despesas pessoa física (saída) | OPERACIONAL | — |
+| PERCICMFRETEPF | NUMBER(4,2) | Aliquota de frete pessoa física (saída) | OPERACIONAL | — |
+| PERBASEREDOUTRASDESP | NUMBER(8,4) | % de redução de base de ICMS despesa acessória | OPERACIONAL | — |
 | CODFISCALOUTRASDESPENT | NUMBER(4,0) | Indicar a CFOP a ser utilizado para tributação do valor de outras despesas informado na entrada de mercadoria. | OPERACIONAL | — |
 | ALIQICMOUTRASDESPENT | NUMBER(4,2) | Indicar a alíquota a ser utilizado para tributação do valor de outras despesas informado na entrada de mercadoria. | OPERACIONAL | — |
 | CODFISCALFRETEENT | NUMBER(4,0) | Indicar CFOP a ser utilizado para tributação do valor de frete CIF informado na entrada de mercadoria | OPERACIONAL | — |

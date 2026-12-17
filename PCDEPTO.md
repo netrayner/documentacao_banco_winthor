@@ -4,13 +4,13 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODEPTO | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DESCRICAO | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
-| PERCPARTVENDAPREV | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCMARGEMPREV | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TIPOMERC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Código ¿ Identificação do departamento | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(25) | Descrição | OPERACIONAL | — |
+| PERCPARTVENDAPREV | NUMBER(8,4) | Percpartvendaprev | OPERACIONAL | — |
+| PERCMARGEMPREV | NUMBER(8,4) | Percmargemprev | OPERACIONAL | — |
+| TIPOMERC | VARCHAR2(2) | Tipo mercadoria | OPERACIONAL | — |
 | EMITEQTUNIT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ATUALIZAINVGERAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ATUALIZAINVGERAL | VARCHAR2(1) | Departamento - atualizar inventário geral | OPERACIONAL | — |
 | MARGEMPREVISTA | NUMBER(6,2) | % de margem prevista padrão de lucratividade | OPERACIONAL | — |
 | REFERENCIA | VARCHAR2(20) | Referência | OPERACIONAL | — |
 | PERDESCMAXIDEAL | NUMBER(10,2) | % Desconto máximo ideal | OPERACIONAL | — |

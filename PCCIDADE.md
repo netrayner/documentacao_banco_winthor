@@ -4,10 +4,10 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODCIDADE | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| NOMECIDADE | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
-| CODIBGE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | codcidade ¿ Ajuda para o campo | CHAVE PRIMÁRIA (PK) | — |
+| NOMECIDADE | VARCHAR2(80) | Nome | OPERACIONAL | — |
+| CODIBGE | NUMBER(10,0) | Código do IBGE | OPERACIONAL | — |
+| UF | VARCHAR2(2) | UF | OPERACIONAL | — |
 | POPULACAO | NUMBER(8,0) | Indica o numero de habitantes da cidade. | OPERACIONAL | — |
 | CODMUNESTADUAL | NUMBER(8,0) | Indica o código do município no estado. | OPERACIONAL | — |
 | UTILIZAFRETETRANSP | VARCHAR2(1) | Identifica se irá utilizar o o processo de frete de transportadora para a cidade | OPERACIONAL | — |

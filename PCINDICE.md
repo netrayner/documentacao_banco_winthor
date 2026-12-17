@@ -4,9 +4,9 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| DATA | DATE | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DOLARPAR | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| DOLARCOM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Data | CHAVE PRIMÁRIA (PK) | — |
+| DOLARPAR | NUMBER(12,4) | Dólar paralelo | OPERACIONAL | — |
+| DOLARCOM | NUMBER(12,4) | Dólar comercial | OPERACIONAL | — |
 | OURO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
 | UFIR | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
 | TRD | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
@@ -25,8 +25,8 @@
 | DEDUCAOIR3 | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
 | DEDUCAOIR4 | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
 | DEDUCAODEP | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| BOLIVIANO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| EURO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
+| BOLIVIANO | NUMBER(12,4) | Boliviano | OPERACIONAL | — |
+| EURO | NUMBER(12,4) | Euro | OPERACIONAL | — |
 | IENE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 
 ---

@@ -4,104 +4,104 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| MATRICULA | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| NOME | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| DT_EXCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
-| NOME_GUERRA | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| ADMISSAO | DATE | Sem descrição | OPERACIONAL | — |
-| ENDERECO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| MATRICULA | NUMBER(8,0) | Matrícula | CHAVE PRIMÁRIA (PK) | — |
+| NOME | VARCHAR2(40) | Nome | OPERACIONAL | — |
+| DT_EXCLUSAO | DATE | Data de Exclusão | OPERACIONAL | — |
+| NOME_GUERRA | VARCHAR2(15) | Nome_guerra | OPERACIONAL | — |
+| ADMISSAO | DATE | Data de admissão | OPERACIONAL | — |
+| ENDERECO | VARCHAR2(40) | Endereço | OPERACIONAL | — |
 | BAIRRO | VARCHAR2(25) | Bairro do cadastro de usuário | OPERACIONAL | — |
-| CIDADE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| ESTADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| FONE | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
-| CODSETOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| USUARIOBD | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| SENHABD | VARCHAR2(32) | Sem descrição | OPERACIONAL | — |
-| SITUACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CPF | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| TIPOVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CELULAR | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
-| NUMBANCO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
-| NUMAGENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NUMCCORRENTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| NUMCENTRALPA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NUMCENTRALTEL | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| PERMITEALTJUROSBX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VLAUMENTOLIMCRED | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| RG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| CTPS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| PIS | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| FUNCAO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| EMAIL | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
-| FATORCOMISSAO | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| DTEXPIRASENHA | DATE | Sem descrição | OPERACIONAL | — |
-| VLCOMISSTON | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| VLCOMISSENT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| VLLIMCREDCOMPRA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| DTINICIOLIMCREDCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
-| DTFIMLIMCREDCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
-| CODCONFERENTE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFUNCAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| SERIECTPS | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| GERACCCARD | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| MATRICULACCCARD | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| VLSALCARTEIRA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLSALARIO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| RESCISAO | DATE | Sem descrição | OPERACIONAL | — |
-| NUMFILHOS | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| COMPLEMENTO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| OBSERVACAO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| PERCVT | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| VLPLANOSAUDE | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLSALFAMILIA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| PERCINSS | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| VLPENSAOALIMENTICIA | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLADICIONAL | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLVALES | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| VLMAXLIBPEDIDO | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| CNH | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| UFCNH | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| TIPOENVIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| PERCOMMOT | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| VLFRETEENTREGA | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
-| CODVEICULO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERMITEALTDESCBX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| REFERENCIAPESSOAL | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| DDDTEL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
-| NOMEPAI | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
-| NOMEMAE | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
-| CATEGORIACNH | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| TIPOMOTORISTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| SEXO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DTNASC | DATE | Sem descrição | OPERACIONAL | — |
-| DTVALIDADECNH | DATE | Sem descrição | OPERACIONAL | — |
-| ORGAOEMISSORRG | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| NACIONALIDADE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ESTADOCIVIL | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
-| PROFISSAO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| USUARIOLOGADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NUMDVAGENCIA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| NUMCONEXOES | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NUMCONEXOESATUAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| GRUPOEMAIL | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
-| NOMEEMAIL | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| PERCMINJUROSMORA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCMAXJUROSMORA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODIDIOMA | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
-| PERCEXCLIMCRED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ENVIAFV | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERCREDUZCOMISRCA | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| VLSALDOLIMALTCREDITO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| DTINICIO | DATE | Sem descrição | OPERACIONAL | — |
-| TIPOATENDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| IPRF | VARCHAR2(14) | Sem descrição | OPERACIONAL | — |
-| GRUPOOS | NUMBER(15,0) | Sem descrição | OPERACIONAL | — |
-| CODBARRA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| OBSINATIVO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| CIDADE | VARCHAR2(20) | Cidade | OPERACIONAL | — |
+| ESTADO | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| FONE | VARCHAR2(13) | Fone | OPERACIONAL | — |
+| CODSETOR | NUMBER(6,0) | Cód. do setor | OPERACIONAL | — |
+| USUARIOBD | VARCHAR2(15) | Usuário (login) | OPERACIONAL | — |
+| SENHABD | VARCHAR2(32) | Senhabd | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Situação | OPERACIONAL | — |
+| CPF | VARCHAR2(20) | CPF | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(1) | Tipo de venda | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Cód. da filial | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Cód. do usuário | OPERACIONAL | — |
+| CELULAR | VARCHAR2(13) | Celular | OPERACIONAL | — |
+| NUMBANCO | NUMBER(3,0) | Numbanco | OPERACIONAL | — |
+| NUMAGENCIA | NUMBER(4,0) | Numagencia | OPERACIONAL | — |
+| NUMCCORRENTE | VARCHAR2(15) | Numccorrente | OPERACIONAL | — |
+| NUMCENTRALPA | NUMBER(4,0) | Numcentralpa | OPERACIONAL | — |
+| NUMCENTRALTEL | VARCHAR2(20) | Numcentraltel | OPERACIONAL | — |
+| PERMITEALTJUROSBX | VARCHAR2(1) | Permitealtjurosbx | OPERACIONAL | — |
+| VLAUMENTOLIMCRED | NUMBER(14,2) | Vlaumentolimcred | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Tipo | OPERACIONAL | — |
+| RG | VARCHAR2(20) | Rg | OPERACIONAL | — |
+| CTPS | VARCHAR2(20) | Ctps | OPERACIONAL | — |
+| PIS | VARCHAR2(20) | Pis | OPERACIONAL | — |
+| FUNCAO | VARCHAR2(30) | Funcao | OPERACIONAL | — |
+| EMAIL | VARCHAR2(50) | Email | OPERACIONAL | — |
+| FATORCOMISSAO | NUMBER(10,6) | Fator de comissão | OPERACIONAL | — |
+| DTEXPIRASENHA | DATE | Dtexpirasenha | OPERACIONAL | — |
+| VLCOMISSTON | NUMBER(14,2) | Vlcomisston | OPERACIONAL | — |
+| VLCOMISSENT | NUMBER(14,2) | Vlcomissent | OPERACIONAL | — |
+| VLLIMCREDCOMPRA | NUMBER(14,2) | Vllimcredcompra | OPERACIONAL | — |
+| DTINICIOLIMCREDCOMPRA | DATE | Dtiniciolimcredcompra | OPERACIONAL | — |
+| DTFIMLIMCREDCOMPRA | DATE | Dtfimlimcredcompra | OPERACIONAL | — |
+| CODCONFERENTE | NUMBER(8,0) | Cód. do conferente | OPERACIONAL | — |
+| CODFUNCAO | NUMBER(4,0) | Codfuncao | OPERACIONAL | — |
+| SERIECTPS | VARCHAR2(15) | Seriectps | OPERACIONAL | — |
+| GERACCCARD | VARCHAR2(1) | Geracccard | OPERACIONAL | — |
+| MATRICULACCCARD | NUMBER(10,0) | Matricula cccard | OPERACIONAL | — |
+| VLSALCARTEIRA | NUMBER(10,2) | Vlsalcarteira | OPERACIONAL | — |
+| VLSALARIO | NUMBER(10,2) | Vlsalario | OPERACIONAL | — |
+| RESCISAO | DATE | Rescisao | OPERACIONAL | — |
+| NUMFILHOS | NUMBER(2,0) | Numfilhos | OPERACIONAL | — |
+| COMPLEMENTO | VARCHAR2(40) | Complemento | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(100) | Observacao | OPERACIONAL | — |
+| PERCVT | NUMBER(5,2) | Percvt | OPERACIONAL | — |
+| VLPLANOSAUDE | NUMBER(10,2) | Vlplanosaude | OPERACIONAL | — |
+| VLSALFAMILIA | NUMBER(10,2) | Vlsalfamilia | OPERACIONAL | — |
+| PERCINSS | NUMBER(5,2) | Percinss | OPERACIONAL | — |
+| VLPENSAOALIMENTICIA | NUMBER(10,2) | Vlpensaoalimenticia | OPERACIONAL | — |
+| VLADICIONAL | NUMBER(10,2) | Vladicional | OPERACIONAL | — |
+| VLVALES | NUMBER(10,2) | Vlvales | OPERACIONAL | — |
+| VLMAXLIBPEDIDO | NUMBER(16,3) | Vlmaxlibpedido | OPERACIONAL | — |
+| CNH | VARCHAR2(15) | Cnh | OPERACIONAL | — |
+| UFCNH | VARCHAR2(2) | Ufcnh | OPERACIONAL | — |
+| TIPOENVIO | VARCHAR2(1) | Tipoenvio | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Codfornec | OPERACIONAL | — |
+| PERCOMMOT | NUMBER(5,2) | Percommot | OPERACIONAL | — |
+| VLFRETEENTREGA | NUMBER(10,4) | Vlfreteentrega | OPERACIONAL | — |
+| CODVEICULO | NUMBER(4,0) | Veículo | OPERACIONAL | — |
+| PERMITEALTDESCBX | VARCHAR2(1) | Permitealtdescbx | OPERACIONAL | — |
+| REFERENCIAPESSOAL | VARCHAR2(100) | Referenciapessoal | OPERACIONAL | — |
+| DDDTEL | NUMBER(3,0) | DDD | OPERACIONAL | — |
+| NOMEPAI | VARCHAR2(60) | Nomepai | OPERACIONAL | — |
+| NOMEMAE | VARCHAR2(60) | Nomemae | OPERACIONAL | — |
+| CATEGORIACNH | VARCHAR2(3) | Categoria CNH | OPERACIONAL | — |
+| TIPOMOTORISTA | VARCHAR2(1) | Tipomotorista | OPERACIONAL | — |
+| SEXO | VARCHAR2(1) | Sexo | OPERACIONAL | — |
+| DTNASC | DATE | Data de nascimento | OPERACIONAL | — |
+| DTVALIDADECNH | DATE | Data de validade da CNH | OPERACIONAL | — |
+| ORGAOEMISSORRG | VARCHAR2(20) | Orgaoemissorrg | OPERACIONAL | — |
+| NACIONALIDADE | VARCHAR2(40) | Nacionalidade | OPERACIONAL | — |
+| ESTADOCIVIL | VARCHAR2(25) | Estado civil | OPERACIONAL | — |
+| PROFISSAO | VARCHAR2(30) | Profissao | OPERACIONAL | — |
+| USUARIOLOGADO | VARCHAR2(1) | Usuariologado | OPERACIONAL | — |
+| NUMDVAGENCIA | VARCHAR2(2) | Numdvagencia | OPERACIONAL | — |
+| NUMCONEXOES | NUMBER(4,0) | Numconexoes | OPERACIONAL | — |
+| NUMCONEXOESATUAL | NUMBER(4,0) | Numconexoesatual | OPERACIONAL | — |
+| GRUPOEMAIL | VARCHAR2(10) | Grupo email | OPERACIONAL | — |
+| NOMEEMAIL | VARCHAR2(40) | Nomeemail | OPERACIONAL | — |
+| PERCMINJUROSMORA | NUMBER(8,4) | Percminjurosmora | OPERACIONAL | — |
+| PERCMAXJUROSMORA | NUMBER(8,4) | Percmaxjurosmora | OPERACIONAL | — |
+| CODIDIOMA | VARCHAR2(6) | Codidioma | OPERACIONAL | — |
+| PERCEXCLIMCRED | NUMBER(8,4) | Percexclimcred | OPERACIONAL | — |
+| ENVIAFV | VARCHAR2(1) | Enviafv | OPERACIONAL | — |
+| PERCREDUZCOMISRCA | NUMBER(6,2) | Percreduzcomisrca | OPERACIONAL | — |
+| VLSALDOLIMALTCREDITO | NUMBER(14,2) | Vlsaldolimaltcredito | OPERACIONAL | — |
+| DTINICIO | DATE | Dtinicio | OPERACIONAL | — |
+| TIPOATENDE | VARCHAR2(1) | Tipoatende | OPERACIONAL | — |
+| IPRF | VARCHAR2(14) | IPRF | OPERACIONAL | — |
+| GRUPOOS | NUMBER(15,0) | Grupo OS | OPERACIONAL | — |
+| CODBARRA | VARCHAR2(20) | Cód. de barras | OPERACIONAL | — |
+| OBSINATIVO | VARCHAR2(100) | Obsinativo | OPERACIONAL | — |
 | NUMDIASPAGTORETROATIVO | NUMBER(4,0) | Número de Dias Máximo permitido ao usuário para pagamento retroativo de título através da rotina 1207. | OPERACIONAL | — |
 | VENDAASSISTIDA | VARCHAR2(1) | Indica que o usuário é de venda assistida (a rotina 316 irá pedir Usuário e senha ao iniciar o Pedido). | OPERACIONAL | — |
 | NUMCAIXABALCAO | NUMBER(8,0) | Número do Caixa Balcão. Usado na rotina 528 e 1432. | OPERACIONAL | — |
@@ -154,7 +154,7 @@
 | AREAATUACAO_CONTABIL | VARCHAR2(1) | Aréa de atuação do funcionario: contabil | OPERACIONAL | — |
 | AREAATUACAO_OUTROS | VARCHAR2(1) | Aréa de atuação do funcionario: outros | OPERACIONAL | — |
 | TIPOCARGO | VARCHAR2(100) | Cargo atual | OPERACIONAL | — |
-| CEP | VARCHAR2(8) | Sem descrição | OPERACIONAL | — |
+| CEP | VARCHAR2(8) | CEP | OPERACIONAL | — |
 | LIM_REDUCAOCREDITO | NUMBER(12,6) | % limite de redução de crédito de cliente por determinado funcionário | OPERACIONAL | — |
 | LIM_AUMENTOCREDITO | NUMBER(12,6) | % limite de aumento de crédito de cliente por determinado funcionário | OPERACIONAL | — |
 | PERIODO_ALTERACAOCREDITO | NUMBER(3,0) | Período mínimo entre alterações de crédito de certo cliente por determinado funcionário | OPERACIONAL | — |
@@ -198,4 +198,12 @@
 | CHAVEPIX | VARCHAR2(100) | Chave do PIX | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Colaboradores ativos:** filtre `E.SITUACAO = 'A'`, `E.DTDEMISSAO IS NULL` e `E.CODIGOPERFIL <> 6`.
+- **Domínio de `SITUACAO`:** `'A'` = Ativo, `'D'` = Demitido, `'F'` = Férias / Afastado.
+- **Vínculo em operações WMS e Transporte:** `MATRICULA` é referenciada por `PCMOVENDPEND.CODFUNCOS` / `CODFUNCCONF` e `PCCARREG.CODMOTORISTA` / `CODFUNCAJUD`.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

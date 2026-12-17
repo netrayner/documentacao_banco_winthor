@@ -4,134 +4,134 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODST | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS1 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| IVATAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS1TAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS2TAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERDESTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERDESCCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PAUTATAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| INDICEST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODICM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODICMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCBASERED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| MENSAGEM | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CODICMANTECIPADO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| OBS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| CALCBCICMSNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODICMTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| SITTRIBUTTRANSF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| CALCSTTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| IVATRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PAUTATRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS1TRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS2TRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODICMPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODICMPRODRURAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
-| CODICMCONSUMIDOR | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
-| PERACRESCISMOPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODECF | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
-| CODFISCALPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALINTERPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLI | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALTRANSF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALTRANSFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALBONIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALBONIFICINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIBONIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIBONIFICINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| IVAFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS1FONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS2FONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| OBSPF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| CALCBASEREDICMSTRANSF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERDESCSUFRAMA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| SITTRIBUTTRANSFENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| PERBASEREDTRANSFENT | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFISCALINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALINTERNASCPF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALTRANSFINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALBONIFICINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIBONINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVCLIPROENTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALPRONTAENTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| SITTRIBUTPF | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| PERDESCICMISENCAO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
-| CODFISCALVENDACONSIG | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALVENDACONSIGINTER | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALVENDACONSIGINTERNASC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| OBSTRANSF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| CODFISCALVENDAENTFUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALVENDAENTFUTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALSIMPENTFUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALSIMPENTFUTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALMERCCONSIG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALMERCCONSIGINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALMERCCONSIGINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| PERCBASEREDCONSUMIDOR | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| OBS2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| OBSPF2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| PERBASEREDNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| SITTRIBUTNRPA | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| CODICMNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODICMTABNRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERACRESCIMONRPA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVTRANSF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVTRANSFINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| UTILIZAPERCBASEREDPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAREDBASEICMSFONTEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| APLICAACRESCPJISENTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| TIPOCALCULOGNRE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| TIPOCALCULOGNRETAB | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERCBASEREDST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCBASEREDSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCBASEREDSTTRANSF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFISCALVENDAPRONTAENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALVENDAPRONTAENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| ALIQISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVMERCCONSIG | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVMERCCONSIGINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| PERDESCREPASSE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODICMTABPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFISCALISENTOST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALISENTOSTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALISENTOSTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| SITTRIBUTISENTOST | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| PERCACRESCBASEPFEST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVISENTOST | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVISENTOSTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALDEVISENTOSTINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDHOSP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDFARMA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDOPF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDOPE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDOPM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDASSOC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDDIST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERDESCPISSUFRAMA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| USAPERCBASEREDMEDICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
-| CODFISCALTRANSFENT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALTRANSFENTINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| USAVALORULTENTBASEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODFISCALTROCA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALTROCAINTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCALTROCAINTERNASC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODST | NUMBER(4,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| IVA | NUMBER(8,4) | Iva | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(8,4) | 1 | OPERACIONAL | — |
+| ALIQICMS2 | NUMBER(8,4) | 4 | OPERACIONAL | — |
+| IVATAB | NUMBER(8,4) | % IVA Subst.Tributária | OPERACIONAL | — |
+| ALIQICMS1TAB | NUMBER(8,4) | Aliq. Icms 1 (Interna) | OPERACIONAL | — |
+| ALIQICMS2TAB | NUMBER(8,4) | Aliq. Icms 2 (Externa) | OPERACIONAL | — |
+| PERDESTAB | NUMBER(8,4) | % Desc. Tabela | OPERACIONAL | — |
+| PERDESCCUSTO | NUMBER(8,4) | % Desc. Custo | OPERACIONAL | — |
+| PAUTA | NUMBER(18,6) | 8 | OPERACIONAL | — |
+| PAUTATAB | NUMBER(18,6) | Vl. Pauta | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Situação Tributária Pessoa Juridica | OPERACIONAL | — |
+| INDICEST | NUMBER(8,4) | Indicest | OPERACIONAL | — |
+| CODICM | NUMBER(8,4) | % ICMS NF | OPERACIONAL | — |
+| CODICMTAB | NUMBER(8,4) | % Impostos CMV | OPERACIONAL | — |
+| PERCBASERED | NUMBER(8,4) | % Base Red. ICMS | OPERACIONAL | — |
+| MENSAGEM | VARCHAR2(40) | Descrição | OPERACIONAL | — |
+| CODICMANTECIPADO | NUMBER(8,4) | Codicmantecipado | OPERACIONAL | — |
+| OBS | VARCHAR2(100) | Pessoa juridica - mensagem 1 | OPERACIONAL | — |
+| CALCBCICMSNF | VARCHAR2(1) | Calcbcicmsnf | OPERACIONAL | — |
+| CODFISCAL | NUMBER(8,0) | CodFiscal Venda Estadual | OPERACIONAL | — |
+| CODFISCALINTER | NUMBER(8,0) | CodFiscal Venda Interestadual | OPERACIONAL | — |
+| CODICMTRANSF | NUMBER(8,4) | % ICMS Transferencia | OPERACIONAL | — |
+| SITTRIBUTTRANSF | VARCHAR2(3) | Sittributtransf | OPERACIONAL | — |
+| CALCSTTRANSF | VARCHAR2(1) | Calcsttransf | OPERACIONAL | — |
+| IVATRANSF | NUMBER(8,4) | % IVA Transferencia | OPERACIONAL | — |
+| PAUTATRANSF | NUMBER(8,4) | Valor Pauta Transferencia | OPERACIONAL | — |
+| ALIQICMS1TRANSF | NUMBER(8,4) | Aliq. ICMS Transf 1 (interna) | OPERACIONAL | — |
+| ALIQICMS2TRANSF | NUMBER(8,4) | Aliq. ICMS Transf 2 (externa) | OPERACIONAL | — |
+| CODICMPF | NUMBER(8,4) | % ICMS PF | OPERACIONAL | — |
+| CODICMPRODRURAL | NUMBER(10,4) | % ICMS Prod. Rural | OPERACIONAL | — |
+| CODICMCONSUMIDOR | NUMBER(8,2) | Codicmconsumidor | OPERACIONAL | — |
+| PERACRESCISMOPF | NUMBER(8,4) | % Acrésc. P. Física | OPERACIONAL | — |
+| CODECF | VARCHAR2(4) | Código de ECF | OPERACIONAL | — |
+| CODFISCALPF | NUMBER(8,0) | CodFiscal Pessoa Fisica Estadual | OPERACIONAL | — |
+| CODFISCALINTERPF | NUMBER(8,0) | CodFiscal Pessoa Fisica Interestadual | OPERACIONAL | — |
+| CODFISCALDEVCLI | NUMBER(8,0) | CodFiscal Dev. de Cliente Estadual | OPERACIONAL | — |
+| CODFISCALDEVCLIINTER | NUMBER(8,0) | CodFiscal Dev. de Cliente Interestadual | OPERACIONAL | — |
+| CODFISCALTRANSF | NUMBER(8,0) | CodFiscal Transferência (rot 316) Estadual | OPERACIONAL | — |
+| CODFISCALTRANSFINTER | NUMBER(8,0) | CodFiscal Transferência (rot 316) Interestadual | OPERACIONAL | — |
+| CODFISCALBONIFIC | NUMBER(8,0) | CodFiscal Bonificação Estadual | OPERACIONAL | — |
+| CODFISCALBONIFICINTER | NUMBER(8,0) | CodFiscal Bonificação Interestadual | OPERACIONAL | — |
+| CODFISCALDEVCLIBONIFIC | NUMBER(8,0) | CodFiscal Dev. de Client. Bonific. Estadual | OPERACIONAL | — |
+| CODFISCALDEVCLIBONIFICINTER | NUMBER(8,0) | CodFiscal Dev. de Client. Bonific. Interestadual | OPERACIONAL | — |
+| CODFISCALDEVCLIPRONTAENT | NUMBER(8,0) | CodFiscal Dev. Manifesto Estadual | OPERACIONAL | — |
+| CODFISCALDEVCLIPRONTAENTINTER | NUMBER(8,0) | CodFiscal Dev. Manifesto Interestadual | OPERACIONAL | — |
+| CODFISCALPRONTAENT | NUMBER(8,0) | CodFiscal Manifesto Estadual | OPERACIONAL | — |
+| CODFISCALPRONTAENTINTER | NUMBER(8,0) | CodFiscal Manifesto Interestadual | OPERACIONAL | — |
+| IVAFONTE | NUMBER(8,4) | % IVA Fonte | OPERACIONAL | — |
+| ALIQICMS1FONTE | NUMBER(8,4) | Aliq. Icms 1 Fonte | OPERACIONAL | — |
+| ALIQICMS2FONTE | NUMBER(8,4) | Aliq. Icms 2 Fonte | OPERACIONAL | — |
+| OBSPF | VARCHAR2(100) | Pessoa física - mensagem 1 | OPERACIONAL | — |
+| CALCBASEREDICMSTRANSF | VARCHAR2(1) | Calc. da Base Red.ICMS da Transferência | OPERACIONAL | — |
+| PERDESCSUFRAMA | NUMBER(8,4) | % Desc. Suframa | OPERACIONAL | — |
+| SITTRIBUTTRANSFENT | VARCHAR2(3) | Sittributtransfent | OPERACIONAL | — |
+| PERBASEREDTRANSFENT | NUMBER(8,4) | % Base Rec. ICMS Transferencia Entrada | OPERACIONAL | — |
+| CODFISCALINTERNASC | NUMBER(8,0) | CodFiscal Venda Internacional | OPERACIONAL | — |
+| CODFISCALINTERNASCPF | NUMBER(8,0) | CodFiscal Pessoa Fisica Internacional | OPERACIONAL | — |
+| CODFISCALDEVCLIINTERNASC | NUMBER(8,0) | CodFiscal Dev. de Cliente Internacional | OPERACIONAL | — |
+| CODFISCALTRANSFINTERNASC | NUMBER(8,0) | CodFiscal Transferência (rot 316) Internacional | OPERACIONAL | — |
+| CODFISCALBONIFICINTERNASC | NUMBER(8,0) | CodFiscal Bonificação Internacional | OPERACIONAL | — |
+| CODFISCALDEVCLIBONINTERNASC | NUMBER(8,0) | CodFiscal Dev. de Client. Bonific. Internacional | OPERACIONAL | — |
+| CODFISCALDEVCLIPROENTINTERNASC | NUMBER(8,0) | CodFiscal Dev. Manifesto Internacional | OPERACIONAL | — |
+| CODFISCALPRONTAENTINTERNASC | NUMBER(8,0) | CodFiscal Manifesto Internacional | OPERACIONAL | — |
+| SITTRIBUTPF | VARCHAR2(3) | Situação tributária pessoa física | OPERACIONAL | — |
+| PERDESCICMISENCAO | NUMBER(8,4) | % Desc. ICMS Isenção | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Codfuncultalter | OPERACIONAL | — |
+| DTULTALTER | DATE | Dtultalter | OPERACIONAL | — |
+| CODFISCALVENDACONSIG | NUMBER(10,0) | CodFiscal Venda Consignada Estadual | OPERACIONAL | — |
+| CODFISCALVENDACONSIGINTER | NUMBER(10,0) | CodFiscal Venda Consignada Interestadual | OPERACIONAL | — |
+| CODFISCALVENDACONSIGINTERNASC | NUMBER(10,0) | CodFiscal Venda Consignada Internacional | OPERACIONAL | — |
+| OBSTRANSF | VARCHAR2(100) | Transferência | OPERACIONAL | — |
+| CODFISCALVENDAENTFUT | NUMBER(8,0) | CodFiscal Venda Ent. Futura Estadual | OPERACIONAL | — |
+| CODFISCALVENDAENTFUTINTER | NUMBER(8,0) | CodFiscal Venda Ent. Futura Interestadual | OPERACIONAL | — |
+| CODFISCALSIMPENTFUT | NUMBER(8,0) | CodFiscal Simples Entrega Futura Estadual | OPERACIONAL | — |
+| CODFISCALSIMPENTFUTINTER | NUMBER(8,0) | CodFiscal Simples Entrega Futura Interestadual | OPERACIONAL | — |
+| CODFISCALMERCCONSIG | NUMBER(8,0) | CodFiscal Venda Merc. Consignada Estadual | OPERACIONAL | — |
+| CODFISCALMERCCONSIGINTER | NUMBER(8,0) | CodFiscal Venda Merc. Consignada Interestadual | OPERACIONAL | — |
+| CODFISCALMERCCONSIGINTERNASC | NUMBER(8,0) | CodFiscal Venda Merc. Consignada Internacional | OPERACIONAL | — |
+| PERCBASEREDCONSUMIDOR | NUMBER(8,4) | % Base Red. ICMS Consumidor Final | OPERACIONAL | — |
+| OBS2 | VARCHAR2(100) | Pessoa jurídica - mensagem 2 | OPERACIONAL | — |
+| OBSPF2 | VARCHAR2(100) | Pessoa física - mensagem 2 | OPERACIONAL | — |
+| PERBASEREDNRPA | NUMBER(8,4) | % Base Red. ICMS NRPA | OPERACIONAL | — |
+| SITTRIBUTNRPA | VARCHAR2(3) | Situação tributária NRPA | OPERACIONAL | — |
+| CODICMNRPA | NUMBER(8,4) | Codicmnrpa | OPERACIONAL | — |
+| CODICMTABNRPA | NUMBER(8,4) | Codicmtabnrpa | OPERACIONAL | — |
+| PERACRESCIMONRPA | NUMBER(8,4) | Peracrescimonrpa | OPERACIONAL | — |
+| CODFISCALDEVTRANSF | NUMBER(8,0) | CodFiscal Dev. Transf. | OPERACIONAL | — |
+| CODFISCALDEVTRANSFINTER | NUMBER(8,0) | CodFiscal Dev. Transf. Interestadual | OPERACIONAL | — |
+| UTILIZAPERCBASEREDPF | VARCHAR2(1) | Usa % Base Red. p/ Pessoa Física | OPERACIONAL | — |
+| USAREDBASEICMSFONTEST | VARCHAR2(1) | Usaredbaseicmsfontest | OPERACIONAL | — |
+| APLICAACRESCPJISENTA | VARCHAR2(1) | Aplica Acrésc. de PF p/ PJ Isenta? | OPERACIONAL | — |
+| TIPOCALCULOGNRE | VARCHAR2(1) | Tipocalculognre | OPERACIONAL | — |
+| TIPOCALCULOGNRETAB | VARCHAR2(1) | Tipo de Cálculo GNRE | OPERACIONAL | — |
+| PERCBASEREDST | NUMBER(8,4) | % Red. Base Cálc. ST | OPERACIONAL | — |
+| PERCBASEREDSTFONTE | NUMBER(8,4) | % Red. Base Cálc. ST Fonte | OPERACIONAL | — |
+| PERCBASEREDSTTRANSF | NUMBER(8,4) | % Red. Base Calc. ST | OPERACIONAL | — |
+| CODFISCALVENDAPRONTAENT | NUMBER(8,0) | CodFiscal Venda de Manifesto Estadual | OPERACIONAL | — |
+| CODFISCALVENDAPRONTAENTINTER | NUMBER(8,0) | CodFiscal Venda de Manifesto Interestadual | OPERACIONAL | — |
+| ALIQISS | NUMBER(8,4) | % Aliquota ISS | OPERACIONAL | — |
+| CODFISCALDEVMERCCONSIG | NUMBER(8,0) | CodFiscal Dev. Merc. Consig. Estadual | OPERACIONAL | — |
+| CODFISCALDEVMERCCONSIGINTER | NUMBER(8,0) | CodFiscal Dev. Merc. Consig. Interestadual | OPERACIONAL | — |
+| PERDESCREPASSE | NUMBER(8,4) | Perdescrepasse | OPERACIONAL | — |
+| CODICMTABPF | NUMBER(8,4) | % Impostos CMV PF | OPERACIONAL | — |
+| CODFISCALISENTOST | NUMBER(8,0) | CodFiscal Venda p/ Isento ST Estadual | OPERACIONAL | — |
+| CODFISCALISENTOSTINTER | NUMBER(8,0) | CodFiscal Venda p/ Isento ST Interestadual | OPERACIONAL | — |
+| CODFISCALISENTOSTINTERNASC | NUMBER(8,0) | CodFiscal Venda p/ Isento ST Internacional | OPERACIONAL | — |
+| SITTRIBUTISENTOST | VARCHAR2(3) | Situação tributária isento ST | OPERACIONAL | — |
+| PERCACRESCBASEPFEST | NUMBER(8,4) | % acréscimo base ICMS estadual para pessoa física | OPERACIONAL | — |
+| CODFISCALDEVISENTOST | NUMBER(8,0) | CodFiscal Dev. Cli. Isento ST Estadual | OPERACIONAL | — |
+| CODFISCALDEVISENTOSTINTER | NUMBER(8,0) | CodFiscal Dev. Cli. Isento ST Interestadual | OPERACIONAL | — |
+| CODFISCALDEVISENTOSTINTERNASC | NUMBER(8,0) | CodFiscal Dev. Cli. Isento ST Internacional | OPERACIONAL | — |
+| USAPERCBASEREDHOSP | VARCHAR2(1) | Usapercbaseredhosp | OPERACIONAL | — |
+| USAPERCBASEREDFARMA | VARCHAR2(1) | Usapercbaseredfarma | OPERACIONAL | — |
+| USAPERCBASEREDOPF | VARCHAR2(1) | Usapercbaseredopf | OPERACIONAL | — |
+| USAPERCBASEREDOPE | VARCHAR2(1) | Usapercbaseredope | OPERACIONAL | — |
+| USAPERCBASEREDOPM | VARCHAR2(1) | Usapercbaseredopm | OPERACIONAL | — |
+| USAPERCBASEREDASSOC | VARCHAR2(1) | Usapercbaseredassoc | OPERACIONAL | — |
+| USAPERCBASEREDDIST | VARCHAR2(1) | Usapercbasereddist | OPERACIONAL | — |
+| PERDESCPISSUFRAMA | NUMBER(8,4) | Perdescpissuframa | OPERACIONAL | — |
+| USAPERCBASEREDMEDICO | VARCHAR2(1) | Usapercbaseredmedico | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Numseqatu | OPERACIONAL | — |
+| CODFISCALTRANSFENT | NUMBER(8,0) | CFOP de Entrada Estadual | OPERACIONAL | — |
+| CODFISCALTRANSFENTINTER | NUMBER(8,0) | CFOP de Entrada Interestadual | OPERACIONAL | — |
+| USAVALORULTENTBASEST | VARCHAR2(1) | Utilizar Valor da Última Entrada como Base ST (Decreto Nº 40.016/2006 RJ.) | OPERACIONAL | — |
+| CODFISCALTROCA | NUMBER(8,0) | CodFiscal Troca de Mercadoria Estadual | OPERACIONAL | — |
+| CODFISCALTROCAINTER | NUMBER(8,0) | CodFiscal Troca de Mercadoria Interestadual | OPERACIONAL | — |
+| CODFISCALTROCAINTERNASC | NUMBER(8,0) | CodFiscal Troca de Mercadoria Internacional | OPERACIONAL | — |
 | CODFISCALSRESTSR | NUMBER(8,0) | CFOP Simples Remessa Estadual\|Código Fiscal de Simples Remessa para Operações Estaduais (dentro do estado). | OPERACIONAL | — |
 | CODFISCALSRINTE | NUMBER(8,0) | CFOP Simples Remessa Interestadual\|Código Fiscal de Simples Remessa para Operações Interestaduais (fora do estado) | OPERACIONAL | — |
 | CODFISCALSREXT | NUMBER(8,0) | CFOP Simples Remessa Exterior\|Código Fiscal de Simples Remessa para Operações no Exterior (fora do país) | OPERACIONAL | — |

@@ -149,4 +149,15 @@
 | TEMPO_OCIOSO | DATE | Tempo ocioso na convocação ativa após aceitar a ordem de serviço | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **OS finalizadas e válidas:** filtre `M.DTFIMOS IS NOT NULL AND M.DTESTORNO IS NULL`.
+- **Relacionamentos principais:**
+  - Produto: `JOIN PCPRODUT P ON M.CODPROD = P.CODPROD` (cubagem/pontuação via `M.QTSEPARADA * P.VOLUME`).
+  - Executor e conferente: `CODFUNCOS` e `CODFUNCCONF` referenciam `PCEMPR.MATRICULA`.
+  - Acertos/ocorrências WMS: `JOIN PCWMSERRO W ON W.NUMOS = M.NUMOS`.
+- **Tipos de OS (`TIPOOS`) comuns:** `9..22` (Expedição / Separação / Conferência), `58, 61` (Reabastecimento), `59` (Transferência), `97, 98` (Recebimento / Armazenagem).
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

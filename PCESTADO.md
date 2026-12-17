@@ -4,12 +4,12 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| UF | VARCHAR2(2) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| ESTADO | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| UF | VARCHAR2(2) | UF | CHAVE PRIMÁRIA (PK) | — |
+| ESTADO | VARCHAR2(15) | Estado | OPERACIONAL | — |
 | CODIGO | VARCHAR2(2) | Código da UF. | OPERACIONAL | — |
-| IESUBSTTRIBUT | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| CODIBGE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODPAIS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| IESUBSTTRIBUT | VARCHAR2(20) | Iesubsttribut | OPERACIONAL | — |
+| CODIBGE | NUMBER(10,0) | Código IBGE | OPERACIONAL | — |
+| CODPAIS | NUMBER(4,0) | País | OPERACIONAL | — |
 | CALCVLCONTABILNFCF | VARCHAR2(1) | Indica se gera notas de cupom fiscal com valores zerados no livro fiscal. | OPERACIONAL | — |
 | CODFORNECGERACAOGNRE | NUMBER(6,0) | Indica o código do fornecedor da GNRE. | OPERACIONAL | — |
 | CODFORNECGERACAOFECP | NUMBER(6,0) | Indica o código do fornecedor do FECP ¿ Fundo Estadual de Combate a Pobreza | OPERACIONAL | — |

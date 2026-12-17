@@ -4,28 +4,28 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NOMECONTATO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| TIPOCONTATO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CGCCPF | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
-| DTNASCIMENTO | DATE | Sem descrição | OPERACIONAL | — |
-| HOBBIE | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
-| TIME | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| NOMECONJUGE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| DTNASCCONJUGE | DATE | Sem descrição | OPERACIONAL | — |
-| ENDERECO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| BAIRRO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| CIDADE | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| CEP | VARCHAR2(9) | Sem descrição | OPERACIONAL | — |
-| CARGO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| TELEFONE | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
-| CELULAR | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
-| EMAIL | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
-| AUTORCH | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ESTADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| DOC | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| CODCONTATO | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| PARTICIPSOCIO | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Código Cliente | OPERACIONAL | — |
+| NOMECONTATO | VARCHAR2(40) | Nome Contato | OPERACIONAL | — |
+| TIPOCONTATO | VARCHAR2(1) | Tipo Contato | OPERACIONAL | — |
+| CGCCPF | VARCHAR2(18) | CGC_CPF ¿ Indica CNPJ/CPF sem mascara. | OPERACIONAL | — |
+| DTNASCIMENTO | DATE | Data Nascimento | OPERACIONAL | — |
+| HOBBIE | VARCHAR2(50) | Hobbie | OPERACIONAL | — |
+| TIME | VARCHAR2(30) | Time | OPERACIONAL | — |
+| NOMECONJUGE | VARCHAR2(40) | Nome Cônjuge | OPERACIONAL | — |
+| DTNASCCONJUGE | DATE | Data Nasc. Cônjuge | OPERACIONAL | — |
+| ENDERECO | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| BAIRRO | VARCHAR2(30) | Bairro | OPERACIONAL | — |
+| CIDADE | VARCHAR2(30) | Cidade | OPERACIONAL | — |
+| CEP | VARCHAR2(9) | CEP | OPERACIONAL | — |
+| CARGO | VARCHAR2(30) | Cargo | OPERACIONAL | — |
+| TELEFONE | VARCHAR2(18) | Telefone | OPERACIONAL | — |
+| CELULAR | VARCHAR2(18) | Celular | OPERACIONAL | — |
+| EMAIL | VARCHAR2(50) | Email | OPERACIONAL | — |
+| AUTORCH | VARCHAR2(1) | Auto. CH ¿ Autorizado Assinar Cheque | OPERACIONAL | — |
+| ESTADO | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| DOC | VARCHAR2(20) | Documento | OPERACIONAL | — |
+| CODCONTATO | NUMBER(6,0) | Código Contato | CHAVE PRIMÁRIA (PK) | — |
+| PARTICIPSOCIO | NUMBER(5,2) | Participação Sócio | OPERACIONAL | — |
 | DTSOCIEDADE | DATE | Data de entrada do socio no contrato social. | OPERACIONAL | — |
 | OBS | VARCHAR2(1000) | Indica a observação do contrato. | OPERACIONAL | — |
 | CGCCPFAUX | VARCHAR2(14) | Indica CNPJ/CPF sem mascara. | OPERACIONAL | — |

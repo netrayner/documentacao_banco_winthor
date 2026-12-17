@@ -4,52 +4,52 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPLPAG | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODPLPAG | NUMBER(4,0) | Código | CHAVE PRIMÁRIA (PK) | — |
 | DESCRICAO | VARCHAR2(40) | Indica a descrição. | OPERACIONAL | — |
-| NUMDIAS | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| TIPOPRAZO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PRAZO1 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| DTVENC1 | DATE | Sem descrição | OPERACIONAL | — |
-| DTVENC2 | DATE | Sem descrição | OPERACIONAL | — |
-| DTVENC3 | DATE | Sem descrição | OPERACIONAL | — |
-| NUMPR | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| TIPOVENDA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| PERTXFIM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| OBS | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMDIAS | NUMBER(4,0) | Prazo médio | OPERACIONAL | — |
+| TIPOPRAZO | VARCHAR2(1) | Tipo de prazo | OPERACIONAL | — |
+| PRAZO1 | NUMBER(4,0) | Número de dias 1 | OPERACIONAL | — |
+| PRAZO2 | NUMBER(4,0) | Número de dias 2 | OPERACIONAL | — |
+| PRAZO3 | NUMBER(4,0) | Número de dias 3 | OPERACIONAL | — |
+| DTVENC1 | DATE | Data fixa 1 | OPERACIONAL | — |
+| DTVENC2 | DATE | Data fixa 2 | OPERACIONAL | — |
+| DTVENC3 | DATE | Data fixa 3 | OPERACIONAL | — |
+| NUMPR | NUMBER(6,2) | Coluna tabela de preço | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(2) | Tipo de venda | OPERACIONAL | — |
+| PERTXFIM | NUMBER(8,4) | % acréscimo ou desconto | OPERACIONAL | — |
+| OBS | VARCHAR2(2) | Observação | OPERACIONAL | — |
 | OFERTA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PRAZO4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO7 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO8 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO9 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO10 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO11 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PRAZO12 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| VENDABK | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VLMINPEDIDO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
-| TIPOENTRADA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
-| LETRAPLPAG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| MARGEMMIN | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| NUMITENSMINIMO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| OBSPLPAG | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| PRAZO4 | NUMBER(4,0) | Número de dias 4 | OPERACIONAL | — |
+| PRAZO5 | NUMBER(4,0) | Número de dias 5 | OPERACIONAL | — |
+| PRAZO6 | NUMBER(4,0) | Número de dias 6 | OPERACIONAL | — |
+| PRAZO7 | NUMBER(4,0) | Número de dias 7 | OPERACIONAL | — |
+| PRAZO8 | NUMBER(4,0) | Número de dias 8 | OPERACIONAL | — |
+| PRAZO9 | NUMBER(4,0) | Número de dias 9 | OPERACIONAL | — |
+| PRAZO10 | NUMBER(4,0) | Número de dias 10 | OPERACIONAL | — |
+| PRAZO11 | NUMBER(4,0) | Número de dias 11 | OPERACIONAL | — |
+| PRAZO12 | NUMBER(4,0) | Número de dias 12 | OPERACIONAL | — |
+| VENDABK | VARCHAR2(1) | Aceita venda BK | OPERACIONAL | — |
+| VLMINPEDIDO | NUMBER(12,2) | Valor mínimo para pedido | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Cobrança para planos com mais de 3 parcelas | OPERACIONAL | — |
+| TIPOENTRADA | NUMBER(1,0) | Tipo de entrada | OPERACIONAL | — |
+| LETRAPLPAG | VARCHAR2(2) | Letra | OPERACIONAL | — |
+| MARGEMMIN | NUMBER(5,2) | Margem mínima | OPERACIONAL | — |
+| NUMITENSMINIMO | NUMBER(4,0) | Quantidade minima de itens por pedido | OPERACIONAL | — |
+| OBSPLPAG | VARCHAR2(100) | Observação plano pagamento | OPERACIONAL | — |
 | PERTXFIMPALM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
 | CODEQUIPE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| TIPORESTRICAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| CODRESTRICAO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODPLPAGKRAFT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| ENVIAPLANOFV | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPORESTRICAO | VARCHAR2(2) | Tipo de restrição | OPERACIONAL | — |
+| CODRESTRICAO | NUMBER(8,0) | Código restrição ¿ Origem Pedido 1 - Telemarketing 2 - Balcão 3 - Balcão Reserva 4 - Força de Vendas | OPERACIONAL | — |
+| CODPLPAGKRAFT | VARCHAR2(3) | Condição pagamento (Kraft) | OPERACIONAL | — |
+| ENVIAPLANOFV | VARCHAR2(1) | Envia para força de vendas | OPERACIONAL | — |
 | PRAZOPONDERADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| USAPLPAGAUTOSERVICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| USAPLPAGAUTOSERVICO | VARCHAR2(1) | Usa plano de pagamento de auto serviço | OPERACIONAL | — |
 | USADESCLINHAPROD | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | ENTRADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| FORMAPARCELAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NUMPARCELAS | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| NUMDIASCARENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NUMDIASCARTAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| FORMAPARCELAMENTO | VARCHAR2(1) | Tipo parcelamento | OPERACIONAL | — |
+| NUMPARCELAS | NUMBER(2,0) | Quantidade de parcelas | OPERACIONAL | — |
+| NUMDIASCARENCIA | NUMBER(4,0) | Quantidade de dias de carência | OPERACIONAL | — |
+| NUMDIASCARTAO | NUMBER(4,0) | Tipo parcelamento varejo | OPERACIONAL | — |
 | CODFILIAL | VARCHAR2(2) | Indica qual filial o plano de pagamento poderá ser usado. É opcional, logo, se estiver vazio, pode ser utilizado em todas as filiais. | OPERACIONAL | — |
 | USAPRAZOADICIONALPCCLIENT | VARCHAR2(1) | Indica se usa prazo adicional do cadastro do cliente. | OPERACIONAL | — |
 | DESCRICAO2 | VARCHAR2(45) | Indica a descrição. | OPERACIONAL | — |

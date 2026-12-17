@@ -2,9 +2,9 @@
 
 - **Tabelas operacionais mapeadas:** **2505**
 - **Colunas documentadas:** **52188**
-- **Versão do WinThor:** Não registrada (registrar na próxima extração do Oracle)
-- **Data da extração do schema:** 2026-10-07
-- **Última geração:** 2026-12-16
+- **Versão do WinThor:** 9.0.17.000
+- **Data da extração do schema:** 2026-12-14
+- **Última geração:** 2026-12-17
 
 ## 🗂️ Lista de Tabelas (Clique para acessar a estrutura)
 

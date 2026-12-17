@@ -4,9 +4,9 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODVASILHAME | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| QTUNITCX | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODVASILHAME | NUMBER(6,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(40) | Descricao | OPERACIONAL | — |
+| QTUNITCX | NUMBER(8,0) | Qt. Unit. Cx | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

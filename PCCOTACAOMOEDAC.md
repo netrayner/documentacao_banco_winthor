@@ -4,9 +4,9 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODIGO | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| MOEDA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| PAIS | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODIGO | NUMBER(6,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| MOEDA | VARCHAR2(40) | Moeda | OPERACIONAL | — |
+| PAIS | VARCHAR2(40) | Pais | OPERACIONAL | — |
 | SIMBOLO | VARCHAR2(10) | Símbolo da moeda. Ex.: US$. | OPERACIONAL | — |
 | CODSISCOMEX | NUMBER(10,0) | Código SISCOMEX da Moeda. | OPERACIONAL | — |
 | CODPAIS | NUMBER(6,0) | Código do Pais | OPERACIONAL | — |

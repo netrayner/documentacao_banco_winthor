@@ -15,7 +15,7 @@
 | DTVENC | DATE | Sem descrição | OPERACIONAL | — |
 | VPAGO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
 | DTPAGTO | DATE | Sem descrição | OPERACIONAL | — |
-| LOCALIZACAO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(20) | Descricao coluna LOCALIZACAO | OPERACIONAL | — |
 | NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | VALORDEV | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
 | CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
@@ -48,7 +48,7 @@
 | NUMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | CODFORNECPRINC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | HISTORICO2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
-| MOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| MOEDA | VARCHAR2(1) | Descricao coluna MOEDA | OPERACIONAL | — |
 | DTMOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | VLIRRF | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
 | VLSESTSENAT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |

@@ -4,21 +4,21 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPRACA | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| PRACA | VARCHAR2(25) | Sem descrição | OPERACIONAL | — |
-| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| ROTA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| SEQROTA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| POPULACAO | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| CODPRACA | NUMBER(4,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| PRACA | VARCHAR2(25) | Praça | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Região | OPERACIONAL | — |
+| ROTA | NUMBER(4,0) | Rota | OPERACIONAL | — |
+| SEQROTA | NUMBER(4,0) | Sequência na rota | OPERACIONAL | — |
+| POPULACAO | NUMBER(14,0) | População | OPERACIONAL | — |
 | PERFRETEPROGRESS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
 | CODPRACAORIG | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| DISTANCIA | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DISTANCIA | NUMBER(12,2) | Distância | OPERACIONAL | — |
 | VLPAUTAFRETE | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
 | CODPRACAORIG2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | CODPRACAORIG3 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | CODPRACAORIG4 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | CODMUNIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| SITUACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SITUACAO | VARCHAR2(1) | Situação | OPERACIONAL | — |
 | NUMREGIAO2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
 | DTCADASTRO | DATE | Data em que foi efetuado o cadastro da praça. | OPERACIONAL | — |
 | CEPINICIAL | VARCHAR2(9) | Código do CEP Inicial da Praça. | OPERACIONAL | — |

@@ -4,48 +4,48 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODCOB | VARCHAR2(4) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| COBRANCA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| PAGCOMISSAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| TXJUROS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| CODMOEDA | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
-| BAIXACXBANCO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NIVELVENDA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| FLUXOCX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| COLUNAFLUXOCX | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| NUMDIASVENCFLUXOCX | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| BLOQAUTOMATICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NUMDIASBLOQAUTOMATIC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| EXIBIRCXMOT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| EXIBIRBK | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Código | CHAVE PRIMÁRIA (PK) | — |
+| COBRANCA | VARCHAR2(30) | Nome | OPERACIONAL | — |
+| PAGCOMISSAO | VARCHAR2(1) | Comissão | OPERACIONAL | — |
+| TXJUROS | NUMBER(6,2) | Taxa de juros | OPERACIONAL | — |
+| CODMOEDA | VARCHAR2(4) | Moeda | OPERACIONAL | — |
+| BAIXACXBANCO | VARCHAR2(1) | Baixar no contas a receber | OPERACIONAL | — |
+| NIVELVENDA | NUMBER(2,0) | Nível de venda | OPERACIONAL | — |
+| FLUXOCX | VARCHAR2(1) | Fluxo de caixa | OPERACIONAL | — |
+| COLUNAFLUXOCX | NUMBER(2,0) | Coluna fluxo | OPERACIONAL | — |
+| NUMDIASVENCFLUXOCX | NUMBER(2,0) | Dias fluxo | OPERACIONAL | — |
+| BLOQAUTOMATICO | VARCHAR2(1) | Bloqueio automático | OPERACIONAL | — |
+| NUMDIASBLOQAUTOMATIC | NUMBER(4,0) | Nº de dias para bloqueio automático | OPERACIONAL | — |
+| EXIBIRCXMOT | VARCHAR2(1) | Exibe no acerto de caixa | OPERACIONAL | — |
+| EXIBIRBK | VARCHAR2(1) | Exibir no faturamento | OPERACIONAL | — |
 | PERCACRESVENDA | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| PRAZOMAXIMOVENDA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| LETRACOB | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| BOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CUSTODIA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERMITEALTCOBDESD | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PRAZOMAXIMOVENDA | NUMBER(4,0) | Prazo máximo de venda | OPERACIONAL | — |
+| LETRACOB | VARCHAR2(2) | Letra cobrança | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | Boleto bancário | OPERACIONAL | — |
+| CUSTODIA | VARCHAR2(1) | Cobrança de custódia | OPERACIONAL | — |
+| PERMITEALTCOBDESD | VARCHAR2(1) | Altera no desdobramento | OPERACIONAL | — |
 | PERCOM | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| VLTARIFA | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| CODECF | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
-| CARTAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| OBSNF | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
-| NUMDIASLIBERACAOCREDITO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| CODCLICC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| PRAZOCC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERCTXADMINCC | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| CODCONTACC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODCOBCC | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
-| ENVIACOBRANCAFV | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VALIDALIMCREDECF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DIASCARENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLTARIFA | NUMBER(14,2) | Valor tarifa bancária varejo ¿ Utilizado em faturamento varejo. | OPERACIONAL | — |
+| CODECF | VARCHAR2(6) | Forma de pagamento ECF | OPERACIONAL | — |
+| CARTAO | VARCHAR2(1) | Cartão de crédito | OPERACIONAL | — |
+| OBSNF | VARCHAR2(100) | Observação para nota fiscal | OPERACIONAL | — |
+| NUMDIASLIBERACAOCREDITO | NUMBER(2,0) | Nº de dias para liberação de crédito | OPERACIONAL | — |
+| CODCLICC | NUMBER(6,0) | Cliente (bandeira cartão) | OPERACIONAL | — |
+| PRAZOCC | NUMBER(4,0) | Prazo (dias) | OPERACIONAL | — |
+| PERCTXADMINCC | NUMBER(5,2) | % Taxa administração | OPERACIONAL | — |
+| CODCONTACC | NUMBER(10,0) | Conta | OPERACIONAL | — |
+| CODCOBCC | VARCHAR2(4) | Cobrança | OPERACIONAL | — |
+| ENVIACOBRANCAFV | VARCHAR2(1) | Envia para força de vendas | OPERACIONAL | — |
+| VALIDALIMCREDECF | VARCHAR2(1) | Valida limite de crédito ECF | OPERACIONAL | — |
+| DIASCARENCIA | NUMBER(4,0) | Dias carência | OPERACIONAL | — |
 | ACERTOAUTOCXMOT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODPARAPROTESTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODPARAPROTESTO | VARCHAR2(2) | Código do protesto | OPERACIONAL | — |
 | ENVIOPARAPROTESTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NUMDIASPROTESTO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERMITEDESCDEVCLI | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMDIASPROTESTO | VARCHAR2(2) | Prazo protesto | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Nº do Banco C.M. ¿ Utilizado na cobrança magnética, rotina 1504. | OPERACIONAL | — |
+| PERMITEDESCDEVCLI | VARCHAR2(1) | Exibe devolução de cliente | OPERACIONAL | — |
 | PERCOMMOT | NUMBER(5,2) | Percentual de Comissão da Cobrança para Motorista. Serão verificadas as cobranças existentes nos carregamento do Motorista, e aplicado este percentual sobre o valor dos títulos da cobrança | OPERACIONAL | — |
-| COBRANCABROKER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| COBRANCABROKER | VARCHAR2(1) | Cobrança broker | OPERACIONAL | — |
 | VLMINPEDIDO | NUMBER(12,2) | Valor minimo de venda permitido para a cobrança. | OPERACIONAL | — |
 | DEPOSITOBANCARIO | VARCHAR2(1) | Indica se a cobrança é relativa a Depósito Bancário. Caso positivo, no desdobramento das rotinas 1210 e 402, será obrigatório informar (Banco, Agência, Conta), seguindo o mesmo conceito de Cheques. | OPERACIONAL | — |
 | TIPOCOMISSAO | VARCHAR2(1) | Indica qual o tipo de comissão da cobrança usado na apuração, que podem ser: [V] Vendas (1249, 1266), [L] Liquidez (1248) ou [A] Ambas (1248, 1249, 1266). | OPERACIONAL | — |

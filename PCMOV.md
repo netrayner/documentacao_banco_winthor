@@ -517,4 +517,15 @@
 | VCBSCREDPRES | NUMBER(23,10) | Valor do Crédito Presumido referente ao CBS | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Movimentações válidas:** filtre `M.DTCANCEL IS NULL`.
+- **Complemento de item:** valores detalhados de subtotal e ST de transferência ficam em `PCMOVCOMPLE` (`LEFT JOIN PCMOVCOMPLE MC ON M.NUMTRANSITEM = MC.NUMTRANSITEM`).
+- **Operações (`CODOPER`):**
+  - Em apurações de faturamento junto com `PCNFSAID`, exclua `M.CODOPER NOT IN ('SR', 'SO')`.
+  - Para devoluções de entrada de clientes, filtre `M.CODOPER = 'ED'` (em conjunto com `PCNFENT` e `PCESTCOM`).
+  - Em bonificações (`CODOPER = 'SB'` ou `CONDVENDA IN (5, 6, 11, 12)`), IPI/ST não compõem o valor líquido da venda.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

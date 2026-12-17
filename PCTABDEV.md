@@ -4,11 +4,11 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODDEVOL | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| MOTIVO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| PERCESTCOM | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| ESTORNACOMISSAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| TIPO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODDEVOL | NUMBER(4,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| MOTIVO | VARCHAR2(30) | Motivo | OPERACIONAL | — |
+| PERCESTCOM | NUMBER(6,2) | % de estorno da comissão | OPERACIONAL | — |
+| ESTORNACOMISSAO | VARCHAR2(1) | Estornar comissão | OPERACIONAL | — |
+| TIPO | VARCHAR2(2) | Tipo | OPERACIONAL | — |
 | CODCONTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | CODMOTNESTLE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | CODMOTFORNECNESTLE | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |

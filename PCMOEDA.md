@@ -4,8 +4,8 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODMOEDA | VARCHAR2(4) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| MOEDA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODMOEDA | VARCHAR2(4) | Código | CHAVE PRIMÁRIA (PK) | — |
+| MOEDA | VARCHAR2(40) | Descrição | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

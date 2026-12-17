@@ -4,9 +4,9 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODSEC | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODCATEGORIA | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CATEGORIA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Cod. Seção | CHAVE PRIMÁRIA (PK) | — |
+| CODCATEGORIA | NUMBER(6,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| CATEGORIA | VARCHAR2(40) | Categoria | OPERACIONAL | — |
 | IDINTEGRACAOCIASHOP | VARCHAR2(250) | Referência da categoria no E-commerce CiaShop | OPERACIONAL | — |
 | ENVIAECOMMERCE | VARCHAR2(1) | Identifica se o produto será enviado ao e-commerce | OPERACIONAL | — |
 | DTULTALTER | DATE | Data da ultima alteração | OPERACIONAL | — |

@@ -4,15 +4,15 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODFAIXA | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERDESCINI | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
-| PERDESCFIM | NUMBER(12,6) | Sem descrição | OPERACIONAL | — |
-| PERCOM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TIPO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODFAIXA | NUMBER(8,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| NUMREGIAO | NUMBER(4,0) | Número da região | OPERACIONAL | — |
+| PERDESCINI | NUMBER(12,6) | % desconto inicial | OPERACIONAL | — |
+| PERDESCFIM | NUMBER(12,6) | % desconto final | OPERACIONAL | — |
+| PERCOM | NUMBER(8,4) | % comissão | OPERACIONAL | — |
+| TIPO | VARCHAR2(2) | Tipo de comissão | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Código do departamento | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Código da seção | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código do produto | OPERACIONAL | — |
 | CODFILIAL | VARCHAR2(2) | Código da filial na qual a comissão será válida. | OPERACIONAL | — |
 | DTINICIO | DATE | Data do início de vigência. | OPERACIONAL | — |
 | DTFIM | DATE | Data do final de vigência. | OPERACIONAL | — |

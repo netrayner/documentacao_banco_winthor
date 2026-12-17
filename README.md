@@ -23,7 +23,7 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 | Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 77.289 linhas, 4,62 MB |
 | Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
 
-Última atualização do repositório: **16/12/2026** (última extração conhecida do schema: **07/10/2026**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
+Última atualização do repositório: **17/12/2026** (WinThor **`9.0.17.000`**, referência Oracle **`2026-12-14`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
 
 ---
 

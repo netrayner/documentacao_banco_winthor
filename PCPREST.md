@@ -312,4 +312,14 @@
 | DESDINICIAL | NUMBER(10,0) | Desdobramento inicial(primeira desdobra) | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos principais:**
+  - Cliente: `INNER JOIN PCCLIENT C ON P.CODCLI = C.CODCLI`
+  - Cobrança: `CODCOB` → `PCCOB.CODCOB`
+  - Vendedor: `CODUSUR` → `PCUSUARI.CODUSUR`
+- **Títulos em aberto vs. liquidados:** `DTPAG IS NULL` (ou `NVL(VPAGO, 0) < NVL(VALOR, 0)`) indica saldo em aberto; `DTPAG IS NOT NULL` indica baixa/pagamento registrado.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

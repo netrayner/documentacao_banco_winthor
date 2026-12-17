@@ -4,34 +4,34 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODDESCONTO | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODCATEGORIA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| PERCDESC | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
-| DTINICIO | DATE | Sem descrição | OPERACIONAL | — |
-| DTFIM | DATE | Sem descrição | OPERACIONAL | — |
-| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| BASECREDDEBRCA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| UTILIZADESCREDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODSUPERVISOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODDESCONTO | NUMBER(8,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| CODCLI | NUMBER(6,0) | Cliente | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Departamento | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Seção | OPERACIONAL | — |
+| CODCATEGORIA | NUMBER(6,0) | Categoria | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Produto | OPERACIONAL | — |
+| PERCDESC | NUMBER(10,4) | % de desconto comercial | OPERACIONAL | — |
+| DTINICIO | DATE | Data de início | OPERACIONAL | — |
+| DTFIM | DATE | Data de fim | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | RCA | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Plano de pagamento | OPERACIONAL | — |
+| BASECREDDEBRCA | VARCHAR2(1) | Altera base para cálculo de débito/crédito de RCA | OPERACIONAL | — |
+| UTILIZADESCREDE | VARCHAR2(1) | Utiliza desconto na rede de clientes | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Fornecedor | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(4,0) | Supervisor | OPERACIONAL | — |
 | TIPOVENDA | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODFUNCLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DATALANC | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DATAULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Região | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | Funcionário que cadastrou | OPERACIONAL | — |
+| DATALANC | DATE | Data de cadastro | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Funcionário da última alteração | OPERACIONAL | — |
+| DATAULTALTER | DATE | Data da última alteração | OPERACIONAL | — |
 | UF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| CODATIV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| ORIGEMPED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODPRACA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODPRODPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODATIV | NUMBER(6,0) | Ramo de atividade | OPERACIONAL | — |
+| ORIGEMPED | VARCHAR2(1) | Origem do pedido | OPERACIONAL | — |
+| CODPRACA | NUMBER(4,0) | Praça | OPERACIONAL | — |
+| CODPRODPRINC | NUMBER(6,0) | Produto principal | OPERACIONAL | — |
 | NUMORCA | NUMBER(10,0) | Indica política de desconto somente para certo orçamento. | OPERACIONAL | — |
-| CLASSEVENDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Classe de venda | OPERACIONAL | — |
 | APLICADESCONTO | VARCHAR2(1) | Indica se é aplicado o desconto. Opções: S (Sim) e N (Não) | OPERACIONAL | — |
 | TIPOCARGA | VARCHAR2(1) | Indica a restrição de desconto por Tipo de Entrega de Pedidos Call Center. | OPERACIONAL | — |
 | CREDITASOBREPOLITICA | VARCHAR2(1) | Indica se credita RCA na venda com preço maior que política de desconto que altera base de cálculo de débito/crédito. | OPERACIONAL | — |

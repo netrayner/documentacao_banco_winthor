@@ -4,8 +4,18 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 ## [Próximos passos]
 
-- Preencher gradualmente as colunas marcadas como `Sem descrição` nas tabelas principais (`PCPEDC`, `PCPEDI`, `PCPRODUT`, `PCEST`, `PCCLIENT`, `PCPREST`, `PCNFSAID`).
-- Preencher `winthor_version` e `extraction_routine` em `schema_metadata.json` na próxima extração direta do Oracle via `scripts/build_dictionary.py`.
+- Preencher gradualmente as colunas que não possuem comentário no Oracle (`Sem descrição`) nas tabelas principais (`PCPEDC`, `PCPEDI`, `PCPRODUT`, `PCEST`, `PCCLIENT`, `PCPREST`, `PCNFSAID`).
+- Mapear FKs lógicas adicionais (sem constraint física no Oracle) nas tabelas principais.
+
+## 2026-12-17
+
+### Adicionado
+
+- **Extração e importação do Oracle (WinThor `9.0.17.000`, extração `2026-12-14`):**
+  - Adicionados `scripts/extract_winthor_oracle.sql` e `scripts/import_descriptions.py`.
+  - Importados 55.727 registros do Oracle: **1.744 descrições** e **4 FKs** preenchidas em **76 tabelas**, além do registro oficial da versão (`9.0.17.000`) e data (`2026-12-14`) em `schema_metadata.json`.
+- **GitHub Actions (CI):** adicionado `.github/workflows/validate-dictionary.yml` executando `build_dictionary.py --check` e `normalize_dictionary.py --dry-run` em push/PR.
+- **Regras de negócio e boas práticas SQL:** enriquecidas 13 tabelas centrais (`PCNFSAID`, `PCMOV`, `PCNFENT`, `PCCONTA`, `PCGRUPO`, `PCAUXLAN`, `PCCLIENT`, `PCUSUARI`, `PCPREST`, `PCFILIAL`, `PCEMPR`, `PCMOVENDPEND`, `PCCARREG`) com joins, filtros de cancelamento/estorno e regras de rotinas (124, 125, WMS e Transporte).
 
 ## 2026-12-16
 

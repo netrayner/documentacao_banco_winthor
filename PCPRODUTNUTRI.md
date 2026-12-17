@@ -4,29 +4,29 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODAUXILIAR | NUMBER(16,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| PORCAO | VARCHAR2(35) | Sem descrição | OPERACIONAL | — |
-| VALORCALORICO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDVALORCALORICO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| CARBOIDRATOS | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDCARBOIDRATOS | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| PROTEINAS | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDPROTEINAS | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| GORDURATOTAL | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDGORDURATOTAL | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| GORDURASATURADA | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDGORDURASATURADA | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| COLESTEROL | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDCOLESTEROL | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| FIBRAALIMENTAR | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDFIBRAALIMENTAR | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| CALCIO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDCALCIO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| FERRO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDFERRO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| SODIO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| VDSODIO | NUMBER(8,3) | Sem descrição | OPERACIONAL | — |
-| UNIDADEPORCAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(16,0) | codauxiliar | CHAVE PRIMÁRIA (PK) | — |
+| PORCAO | VARCHAR2(35) | porcao | OPERACIONAL | — |
+| VALORCALORICO | NUMBER(8,3) | valorcalorico | OPERACIONAL | — |
+| VDVALORCALORICO | NUMBER(8,3) | vdvalorcalorico | OPERACIONAL | — |
+| CARBOIDRATOS | NUMBER(8,3) | carboidratos | OPERACIONAL | — |
+| VDCARBOIDRATOS | NUMBER(8,3) | vdcarboidratos | OPERACIONAL | — |
+| PROTEINAS | NUMBER(8,3) | proteinas | OPERACIONAL | — |
+| VDPROTEINAS | NUMBER(8,3) | vdproteinas | OPERACIONAL | — |
+| GORDURATOTAL | NUMBER(8,3) | gorduratotal | OPERACIONAL | — |
+| VDGORDURATOTAL | NUMBER(8,3) | vdgorduratotal | OPERACIONAL | — |
+| GORDURASATURADA | NUMBER(8,3) | gordurasaturada | OPERACIONAL | — |
+| VDGORDURASATURADA | NUMBER(8,3) | vdgordurasaturada | OPERACIONAL | — |
+| COLESTEROL | NUMBER(8,3) | colesterol | OPERACIONAL | — |
+| VDCOLESTEROL | NUMBER(8,3) | vdcolesterol | OPERACIONAL | — |
+| FIBRAALIMENTAR | NUMBER(8,3) | fibraalimentar | OPERACIONAL | — |
+| VDFIBRAALIMENTAR | NUMBER(8,3) | vdfibraalimentar | OPERACIONAL | — |
+| CALCIO | NUMBER(8,3) | calcio | OPERACIONAL | — |
+| VDCALCIO | NUMBER(8,3) | vdcalcio | OPERACIONAL | — |
+| FERRO | NUMBER(8,3) | ferro | OPERACIONAL | — |
+| VDFERRO | NUMBER(8,3) | vdferro | OPERACIONAL | — |
+| SODIO | NUMBER(8,3) | sodio | OPERACIONAL | — |
+| VDSODIO | NUMBER(8,3) | vdsodio | OPERACIONAL | — |
+| UNIDADEPORCAO | VARCHAR2(2) | unidadeporcao | OPERACIONAL | — |
 | GORDURATRANS | NUMBER(8,3) | Indica o valor nutricional da gordura tans. | OPERACIONAL | — |
 | VDGORDURATRANS | NUMBER(8,3) | Indica o valor para consumo diario de gordura trans | OPERACIONAL | — |
 | CODIGO | VARCHAR2(6) | Código da informação nutricional | OPERACIONAL | — |

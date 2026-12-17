@@ -4,15 +4,15 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODRESTRICAO | NUMBER(10,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODPRACA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODATIV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CLASSEPRODUTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODRESTRICAO | NUMBER(10,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| CODCLI | NUMBER(6,0) | Código do cliente | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código do produto | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Número da região | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | — |
+| CODPRACA | NUMBER(4,0) | Código da praça | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Código do rca | OPERACIONAL | — |
+| CODATIV | NUMBER(6,0) | Código da atividade | OPERACIONAL | — |
+| CLASSEPRODUTO | VARCHAR2(1) | Classe do produto | OPERACIONAL | — |
 | CODEPTO | NUMBER(6,0) | Indica a restrição de venda por departamento. | OPERACIONAL | — |
 | CODSEC | NUMBER(6,0) | Indica a restrição de venda por seção. | OPERACIONAL | — |
 | CODSUPERVISOR | NUMBER(4,0) | Código do Supervisor. | OPERACIONAL | — |

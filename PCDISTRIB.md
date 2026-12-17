@@ -4,10 +4,10 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODDISTRIB | VARCHAR2(4) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DESCRICAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| TIPOMAPASEQ | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODDISTRIBDEC | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Código | CHAVE PRIMÁRIA (PK) | — |
+| DESCRICAO | VARCHAR2(40) | Descrição | OPERACIONAL | — |
+| TIPOMAPASEQ | VARCHAR2(1) | Tipo de separação | OPERACIONAL | — |
+| CODDISTRIBDEC | VARCHAR2(10) | Código de distribuição DEC | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
 
 ---

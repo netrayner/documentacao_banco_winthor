@@ -4,14 +4,14 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPLANOCONTA | NUMBER(5,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODREDUZIDO_PC | VARCHAR2(12) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODCONTA_PC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| NOME_CONTA | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
-| NATUREZA | CHAR(1) | Sem descrição | OPERACIONAL | — |
-| NATUREZAGRUPO | CHAR(1) | Sem descrição | OPERACIONAL | — |
-| ULT_CODREDUZIDO | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
-| RECEBE_LANCTO | CHAR(1) | Sem descrição | OPERACIONAL | — |
+| CODPLANOCONTA | NUMBER(5,0) | codplanoconta | CHAVE PRIMÁRIA (PK) | — |
+| CODREDUZIDO_PC | VARCHAR2(12) | codreduzido_pc | CHAVE PRIMÁRIA (PK) | — |
+| CODCONTA_PC | VARCHAR2(40) | codconta_pc | OPERACIONAL | — |
+| NOME_CONTA | VARCHAR2(50) | nome_conta | OPERACIONAL | — |
+| NATUREZA | CHAR(1) | natureza | OPERACIONAL | — |
+| NATUREZAGRUPO | CHAR(1) | naturezagrupo | OPERACIONAL | — |
+| ULT_CODREDUZIDO | NUMBER(5,0) | ult_codreduzido | OPERACIONAL | — |
+| RECEBE_LANCTO | CHAR(1) | recebe_lancto | OPERACIONAL | — |
 | CODFORNEC | NUMBER(6,0) | Indica se a Conta Contábil é Analítica de Fornecedor, e qual o Fornecedor ela referencia. | OPERACIONAL | — |
 | CODCONTAGER | NUMBER(10,0) | Relaciona o plano de contas contábil com o plano de contas gerencial. | OPERACIONAL | — |
 | COMPORBALANCO | VARCHAR2(1) | Indica as contas que vão compor o balanco. | OPERACIONAL | — |

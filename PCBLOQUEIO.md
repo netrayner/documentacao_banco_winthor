@@ -4,13 +4,13 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODMOTBLOQUEIO | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DTMOTBLOQUEIO | DATE | Sem descrição | OPERACIONAL | — |
-| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CONDVENDA | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
-| CODPRACA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODMOTBLOQUEIO | NUMBER(8,0) | Código do bloqueio | CHAVE PRIMÁRIA (PK) | — |
+| DTMOTBLOQUEIO | DATE | Data do bloqueio | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código do produto | OPERACIONAL | — |
+| CONDVENDA | NUMBER(5,0) | Condição de venda | OPERACIONAL | — |
+| CODPRACA | NUMBER(4,0) | Código da praça | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Código do plano de pagamento | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Código do cliente | OPERACIONAL | — |
 | CODMOTIVO | NUMBER(6,0) | Indica o código do motivo do bloqueio do pedido de venda. | OPERACIONAL | — |
 | CODCOB | VARCHAR2(4) | Indica o código da cobrança de venda. | OPERACIONAL | — |
 | CLIENTEMONITORADO | VARCHAR2(1) | Indica o cliente monitorado. | OPERACIONAL | — |

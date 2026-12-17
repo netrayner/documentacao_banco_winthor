@@ -4,7 +4,7 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(10,0) | Código do Produto. | CHAVE PRIMÁRIA (PK) | — |
+| CODPROD | NUMBER(10,0) | Código do Produto. | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) |
 | CODFILIAL | VARCHAR2(2) | Código da Filial. | CHAVE PRIMÁRIA (PK) | — |
 | CODCOMPRADOR | NUMBER(8,0) | Código do Comprador responsável pelo produto na filial. | OPERACIONAL | — |
 | PROIBIDAVENDA | VARCHAR2(1) | Indica se o produto está com venda proibida na filial. | OPERACIONAL | — |
@@ -29,29 +29,29 @@
 | CLASSEESTOQUE | VARCHAR2(1) | Classe Estoque. | OPERACIONAL | — |
 | PERDESCRETENCAO | NUMBER(8,4) | Indica o percentual de desconto retenção. | OPERACIONAL | — |
 | CONSIDERASTNFCUSTO | VARCHAR2(1) | Indica se considera ST no custo do produto. | OPERACIONAL | — |
-| ABASTEPALETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ABASTEPALETECX | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ABASTEPALETE | VARCHAR2(1) | Abastece palete | OPERACIONAL | — |
+| ABASTEPALETECX | VARCHAR2(1) | Abastepaletecx | OPERACIONAL | — |
 | CODCARACPROD | NUMBER(6,0) | Descricao coluna CODCARACPROD | OPERACIONAL | — |
-| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODROTINAULTALTER | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CODTIPOESTRUTURAPUL | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
-| FRACIONADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| LASTROPAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
-| NIVELMAXIMOARM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NIVELMINIMOARM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NORMAPALETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PCKROTATIVO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERCTOLERANCIAVAL | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
-| PESOPALETE | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| PRAZOVAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| QTPULMAOREGULADOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| RESTRICAOBLOCADO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
-| TIPOCARGA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| TIPOPALPUL | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| TIPOPROD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| USAPULMAOREGULADOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| QTTOTPAL | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
-| ALTURAPAL | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Codfuncultalter | OPERACIONAL | — |
+| CODROTINAULTALTER | NUMBER(4,0) | Codrotinaultalter | OPERACIONAL | — |
+| CODTIPOESTRUTURAPUL | NUMBER(3,0) | Codtipoestruturapul | OPERACIONAL | — |
+| FRACIONADO | VARCHAR2(1) | Fracionado | OPERACIONAL | — |
+| LASTROPAL | NUMBER(10,4) | Lastropal | OPERACIONAL | — |
+| NIVELMAXIMOARM | NUMBER(4,0) | Nivelmaximoarm | OPERACIONAL | — |
+| NIVELMINIMOARM | NUMBER(4,0) | Nivelminimoarm | OPERACIONAL | — |
+| NORMAPALETE | VARCHAR2(1) | Normapalete | OPERACIONAL | — |
+| PCKROTATIVO | VARCHAR2(1) | Pckrotativo | OPERACIONAL | — |
+| PERCTOLERANCIAVAL | NUMBER(6,3) | Perctoleranciaval | OPERACIONAL | — |
+| PESOPALETE | NUMBER(10,6) | Pesopalete | OPERACIONAL | — |
+| PRAZOVAL | NUMBER(4,0) | Prazoval | OPERACIONAL | — |
+| QTPULMAOREGULADOR | NUMBER(4,0) | Qtpulmaoregulador | OPERACIONAL | — |
+| RESTRICAOBLOCADO | NUMBER(3,0) | Restricaoblocado | OPERACIONAL | — |
+| TIPOCARGA | NUMBER(4,0) | Tipocarga | OPERACIONAL | — |
+| TIPOPALPUL | NUMBER(2,0) | Tipopalpul | OPERACIONAL | — |
+| TIPOPROD | NUMBER(2,0) | Tipo do Produto ¿ Determina o tipo de produto e que pode ser usado na ordenação da separação, mapa impresso ou rádio frequência. | OPERACIONAL | — |
+| USAPULMAOREGULADOR | VARCHAR2(1) | Usapulmaoregulador | OPERACIONAL | — |
+| QTTOTPAL | NUMBER(8,2) | Qttotpal | OPERACIONAL | — |
+| ALTURAPAL | NUMBER(10,4) | Alturapal | OPERACIONAL | — |
 | ESTOQUEPORSERIE | VARCHAR2(1) | Indica o estoque do produto por série. | OPERACIONAL | — |
 | USANUMEROSERIE | VARCHAR2(1) | Utilizado para informar se irá controlar número de série na expedição. | OPERACIONAL | — |
 | PERCTOLERANCIACORTE | NUMBER(3,0) | Indica o percentual de tolerância de corte. | OPERACIONAL | — |
@@ -82,13 +82,13 @@
 | DIGITARQTMASTER | VARCHAR2(1) | Conversor para Unidade de Venda CX para UN | OPERACIONAL | — |
 | PERCMAXVARPVENDA | NUMBER(8,4) | Percentual máximo de variação do preço de compra | OPERACIONAL | — |
 | TIPOARREDUNIDMASTER | VARCHAR2(1) | Arredondamento, Unidade Master | OPERACIONAL | — |
-| ESTOQUEMIN | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| TIPOESTOQUEMINIMO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| TIPOESTOQUEMAXIMO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| SUBCLASSE | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| PERCARREDONDA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| TIPOSUGESTAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ESTOQUEMAX | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| ESTOQUEMIN | NUMBER(16,3) | Quantidade Estoque Mínimo ¿ Quantidade mínima de estoque para fazer reposição de estoque nas lojas | OPERACIONAL | — |
+| TIPOESTOQUEMINIMO | VARCHAR2(1) | Tipo Estoque Mínimo ¿ Tipo de calculo do estoque mínimo para fazer reposição de estoque nas lojas | OPERACIONAL | — |
+| TIPOESTOQUEMAXIMO | VARCHAR2(1) | Tipo Estoque Máximo ¿ Tipo de calculo do estoque mínimo para fazer reposição de estoque nas lojas | OPERACIONAL | — |
+| SUBCLASSE | VARCHAR2(2) | Sub-Classe ¿ Sub-Classe do Produto. Será calculada pela rotina 506 de acordo com os parâmetros informados no cadastro da filial. | OPERACIONAL | — |
+| PERCARREDONDA | NUMBER(5,2) | % Arredondamento Reposição ¿ Percentual que define cálculo de arredondamento para reposição do estoque de lojas. | OPERACIONAL | — |
+| TIPOSUGESTAO | VARCHAR2(1) | Tipo Sugestão ¿ Tipo que define como será o cálculo da sugestão de reposição para o produto | OPERACIONAL | — |
+| ESTOQUEMAX | NUMBER(16,3) | Quantidade Estoque Máxima ¿ Quantidade máxima de estoque para fazer reposição de estoque nas lojas | OPERACIONAL | — |
 | USARQTOSUN | VARCHAR2(2) | Usar Qtd. da Os em Unidade | OPERACIONAL | — |
 | CODAUXILIARFAV | VARCHAR2(250) | Código Auxiliar Favorito | OPERACIONAL | — |
 | EMITIRETQENT | CHAR(1) | Emitir Etiqueta na Entrada | OPERACIONAL | — |
@@ -109,7 +109,7 @@
 | PERCREDPMC | NUMBER(12,4) | Percentual de redução do PMC | OPERACIONAL | — |
 | CODUSUULTALTCOM | NUMBER(8,0) | Usuário altera | OPERACIONAL | — |
 | ENVIARFORCAVENDAS | VARCHAR2(1) | Enviar para Força de Vendas | OPERACIONAL | — |
-| QTMINSUGCOMPRA | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTMINSUGCOMPRA | NUMBER(22,8) | Quantidade mínima de compra embalagem do fornecedor. ¿ Qtde Mínima para compra | OPERACIONAL | — |
 | USAPMCBASEST | VARCHAR2(1) | Indica se usa PMC na base do ST | OPERACIONAL | — |
 | GERABASEPISCOFINSSEMALIQ | VARCHAR2(1) | Defina se deve gerar base de PIS/CONFINS mesmo quando não for informado aliquotas de PIS/CONFINS | OPERACIONAL | — |
 | PERCDESC1TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
@@ -173,7 +173,7 @@
 | PERCARGAEFETIVA | NUMBER(18,6) | Percentual de Carga Efetiva | OPERACIONAL | — |
 | PERCMARGEMMIN | NUMBER(18,2) | Margem de lucratividade mínima | OPERACIONAL | — |
 | SEPARARPORET | CHAR(1) | Produto separa por Equipamento Transitável | OPERACIONAL | — |
-| DESCONSIDERARCEST | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DESCONSIDERARCEST | VARCHAR2(1) | Desconsiderar CEST ¿ Opção para não enviar o CEST nos casos em que o produto não se enquadrar nas situações descritas na legislação Estadual | OPERACIONAL | — |
 | CODLOCALARMAZENAGEM | NUMBER(10,0) | Codigo do Local de armazenagem | OPERACIONAL | — |
 | GERARPCHISTEST | VARCHAR2(1) | Verificar se o produto irá gerar PCHISTEST | OPERACIONAL | — |
 | CONFPEDPDV | VARCHAR2(1) | CONFERIR PRODUTO NA IMPORTAÇÃO PEDIDO PDV | OPERACIONAL | — |

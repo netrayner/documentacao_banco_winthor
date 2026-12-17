@@ -1,0 +1,31 @@
+name: Validar Dicionário WinThor
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validar integridade do dicionário e links
+        run: python3 scripts/build_dictionary.py --check
+
+      - name: Verificar normalização e idempotência
+        run: |
+          python3 scripts/normalize_dictionary.py --dry-run
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "Erro: arquivos fora do padrão."
+            git status --short
+            exit 1
+          fi

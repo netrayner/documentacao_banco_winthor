@@ -34,4 +34,12 @@
 | TV10MES12 | NUMBER(16,4) | Transações do tipo TV10 no Mês 12 | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Balancete 12 Meses (Rotina 125):**
+  - Contas sintéticas de topo usadas para conciliação de períodos fechados: `101` (Venda Faturada), `102` (CMV Venda), `105` (Devolução), `106` (CMV Devolução) e `990` (Total de Despesas).
+  - Preserve o sinal algébrico dos valores (sem `ABS`) para que recuperações de despesas e descontos obtidos abatam o saldo conforme a Rotina 125.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

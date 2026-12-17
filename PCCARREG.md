@@ -153,4 +153,14 @@
 | CODCOB | VARCHAR2(4) | Define qual a cobrança foi utilizada no faturamento da carga | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Carregamentos válidos:** filtre `C.NUMCAR > 0 AND C.CODMOTORISTA > 0 AND C.KMINICIAL > 0 AND C.DT_CANCEL IS NULL`.
+- **Relacionamentos principais:**
+  - Motorista e ajudante: `CODMOTORISTA` e `CODFUNCAJUD` referenciam `PCEMPR.MATRICULA`.
+  - Itens da carga: `PCPEDI.NUMCAR = C.NUMCAR` (join com `PCPRODUT` para peso/volume).
+  - Pedidos e notas da carga: `PCPEDC.NUMCAR = C.NUMCAR` e `PCNFSAID.NUMCAR = C.NUMCAR`.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

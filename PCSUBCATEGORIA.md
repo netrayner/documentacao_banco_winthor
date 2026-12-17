@@ -4,10 +4,10 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODSEC | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODCATEGORIA | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODSUBCATEGORIA | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| SUBCATEGORIA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Código da Seção | CHAVE PRIMÁRIA (PK) | — |
+| CODCATEGORIA | NUMBER(6,0) | Código da Categoria | CHAVE PRIMÁRIA (PK) | — |
+| CODSUBCATEGORIA | NUMBER(6,0) | Código da Sub-Categoria | CHAVE PRIMÁRIA (PK) | — |
+| SUBCATEGORIA | VARCHAR2(40) | Descrição da Sub-Categoria | OPERACIONAL | — |
 | IDINTEGRACAOCIASHOP | VARCHAR2(250) | Referência da sub-categoria no E-commerce CiaShop | OPERACIONAL | — |
 | ENVIAECOMMERCE | VARCHAR2(1) | Identifica se o produto será enviado ao e-commerce | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |

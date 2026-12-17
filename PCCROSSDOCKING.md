@@ -7,7 +7,7 @@
 | CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | CODCLI | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | QT | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
-| NUMBONUS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMBONUS | NUMBER(6,0) | Descricao coluna NUMBONUS | OPERACIONAL | — |
 | CODENDERECO | NUMBER(10,0) | Indica o código do endereço reservado. | OPERACIONAL | — |
 | NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
 | DESPACHADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |

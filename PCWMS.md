@@ -5,7 +5,7 @@
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
 | CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMBONUS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMBONUS | NUMBER(6,0) | Descricao coluna NUMBONUS | OPERACIONAL | — |
 | QT | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
 | CODOPER | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 | NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
