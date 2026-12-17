@@ -1,0 +1,30 @@
+# 👁️ View: VW_INT_C5_VALES
+
+**Tabelas base referenciadas:** —
+
+### Colunas Expostas
+
+| Coluna | Tipo |
+| --- | --- |
+| CODBANCO | NUMBER |
+| DTLANC | VARCHAR2(10) |
+| NUMCAIXA | NUMBER(3,0) |
+| DTMOVIMENTOCX | VARCHAR2(10) |
+| NUMFECHAMENTOMOVCX | NUMBER(3,0) |
+| ESPECIE | VARCHAR2(2) |
+| NUMSERIEEQUIP | CHAR(10) |
+| VALOR | NUMBER |
+| CODCOB | VARCHAR2(8) |
+| SEQDOCTO | NUMBER |
+| IDEXTERNO | VARCHAR2(84) |
+| NUMVALE | NUMBER |
+| HISTORICO | VARCHAR2(222) |
+| CODFUNC | NUMBER |
+| TIPO | CHAR(1) |
+| CODFILIAL | VARCHAR2(2) |
+| ROWID_TB_DOCTO | ROWID |
+| NROCHECKOUT | NUMBER(3,0) |
+| NROEMPRESA | NUMBER(3,0) |
+
+---
+*Documentação gerada automaticamente.*

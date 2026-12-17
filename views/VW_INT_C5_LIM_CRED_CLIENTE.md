@@ -1,0 +1,19 @@
+# 👁️ View: VW_INT_C5_LIM_CRED_CLIENTE
+
+**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCFINALIZADORA](../PCFINALIZADORA.md), [PCLIMCREDCOB](../PCLIMCREDCOB.md)
+
+### Colunas Expostas
+
+| Coluna | Tipo |
+| --- | --- |
+| SEQPESSOA | NUMBER(6,0) |
+| NROFORMAPAGTO | NUMBER(4,0) |
+| VLRLIMITE | NUMBER |
+| VLRUTILIZADO | NUMBER |
+| SITUACAOCREDITO | CHAR(1) |
+| COBRATAXA | CHAR(1) |
+| ATIVO | CHAR(1) |
+| VLRLIMITEPARCELADO | VARCHAR2(0) |
+
+---
+*Documentação gerada automaticamente.*

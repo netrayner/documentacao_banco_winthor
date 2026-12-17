@@ -1,0 +1,197 @@
+# ⚙️ PACKAGE: PKG_CREDITOCLIENTE
+
+**Tabelas `PC*` referenciadas:** [PCCRECLI](../PCCRECLI.md), [PCDESDCRECLI](../PCDESDCRECLI.md), [PCLOGALTERACAODADOS](../PCLOGALTERACAODADOS.md), [PCPRESTECF](../PCPRESTECF.md), [PCVERSAOBD](../PCVERSAOBD.md)
+
+### Assinaturas e Parâmetros
+
+#### `FC_RETORNA_VERSAO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+
+#### `FNC_ATUALIZABAIXACREDITOVAREJO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | PL/SQL BOOLEAN |
+| 1 | PFCODIGOCREDITO | IN | NUMBER |
+| 2 | PFCODIGOROTINA | IN | NUMBER |
+| 3 | PFMATRICULAUSUARIO | IN | NUMBER |
+
+#### `FNC_BAIXADECREDITOVAREJO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | TABLE |
+| 1 | PFCODIGOCREDITO | IN | NUMBER |
+| 2 | PFVALORBAIXAR | IN | NUMBER |
+| 3 | PFNUMPEDECF | IN | NUMBER |
+| 4 | PSNUMSERIEEQUIP | IN | VARCHAR2 |
+| 5 | PFNUMCAIXA | IN | NUMBER |
+| 6 | PFNUMCUPOM | IN | NUMBER |
+| 7 | PSHISTORICO | IN | VARCHAR2 |
+| 8 | PFCODIGOROTINA | IN | NUMBER |
+| 9 | PFMATRICULAUSUARIO | IN | NUMBER |
+| 10 | PSCODIGOFILIALDESCONTO | IN | VARCHAR2 |
+| 11 | PSCODIGOSCREDITOGERADO | IN/OUT | VARCHAR2 |
+| 12 | PSSEQDOCTO | IN | NUMBER |
+| 13 | PSNROEMPRESA | IN | NUMBER |
+| 14 | PSNROCHECKOUT | IN | NUMBER |
+
+#### `FNC_BAIXAR1CREDITONTITULOS`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | PL/SQL BOOLEAN |
+| 1 | PFCODIGOCREDITO | IN | NUMBER |
+| 2 | POLISTA_PC_CONTASRECEBER | IN | TABLE |
+| 3 | PFCODIGOROTINA | IN | NUMBER |
+| 4 | PFMATRICULAUSUARIO | IN | NUMBER |
+
+#### `FNC_BAIXAR1TITULONCREDITOS`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | PL/SQL BOOLEAN |
+| 1 | POCONTARECEBER | IN/OUT | OBJECT |
+| 2 | POLISTA_PC_CREDITOCLIENTE | IN | TABLE |
+| 3 | PFCODIGOROTINA | IN | NUMBER |
+| 4 | PFMATRICULAUSUARIO | IN | NUMBER |
+
+#### `FNC_BAIXARCREDITOCLIENTE`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | NUMBER |
+| 1 | PSFILIAL | IN | VARCHAR2 |
+| 2 | PFCODCLI | IN | NUMBER |
+| 3 | PFNUMNOTA | IN | NUMBER |
+| 4 | PFNUMTRANSVENDA | IN | NUMBER |
+| 5 | PFNUMPED | IN | NUMBER |
+| 6 | PFVALORNOTA | IN | NUMBER |
+| 7 | PFCODIGOROTINA | IN | NUMBER |
+| 8 | PFMATRICULAUSUARIO | IN | NUMBER |
+
+#### `FNC_BUSCACREDITO_CODIGO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | NUMBER |
+| 1 | PFCODIGOCREDITO | IN | NUMBER |
+| 2 | PSFILIAL | IN | VARCHAR2 |
+
+#### `FNC_CANCELARCREDITOCLIENTE`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | NUMBER |
+| 1 | PSFILIAL | IN | VARCHAR2 |
+| 2 | PFNUMTRANSVENDA | IN | NUMBER |
+| 3 | PFVALOR | IN | NUMBER |
+| 4 | PFCODIGOROTINA | IN | NUMBER |
+| 5 | PFMATRICULAUSUARIO | IN | NUMBER |
+| 6 | PFNUMTRANSENT | IN | NUMBER |
+
+#### `FNC_CANCELARESTORCREDITOVAREJO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | PL/SQL BOOLEAN |
+| 1 | PFCODIGOCREDITO | IN | NUMBER |
+| 2 | PULTIMOCREDITO | IN | VARCHAR2 |
+| 3 | PNUMCUPOM | IN | NUMBER |
+| 4 | PFCODIGOROTINA | IN | NUMBER |
+| 5 | PFMATRICULAUSUARIO | IN | NUMBER |
+| 6 | PCODIGODEST | IN | NUMBER |
+| 7 | PNUMPEDECF | IN | NUMBER |
+| 8 | PNUMSERIEEQUIP | IN | VARCHAR2 |
+| 9 | PNUMCAIXA | IN | NUMBER |
+| 10 | PSEQDOCTO | IN | NUMBER |
+| 11 | PNROEMPRESA | IN | NUMBER |
+| 12 | PNROCHECKOUT | IN | NUMBER |
+
+#### `FNC_CHECKOUT_BAIXA_CREDITO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | CODIGO | IN | NUMBER |
+| 2 | VALORBAIXAR | IN | NUMBER |
+| 3 | NUMPEDECF | IN | NUMBER |
+| 4 | NUMSERIEEQUIP | IN | VARCHAR2 |
+| 5 | NUMCAIXA | IN | NUMBER |
+| 6 | NUMCUPOM | IN | NUMBER |
+| 7 | MATRICULAOPERADOR | IN | NUMBER |
+| 8 | FILIAL | IN | VARCHAR2 |
+| 9 | PSHISTORICO | IN | VARCHAR2 |
+
+#### `FNC_ESTORNARBAIXACREDITOVAREJO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | PFNUMPEDECF | IN | NUMBER |
+| 2 | PSNUMSERIEEQUIP | IN | VARCHAR2 |
+| 3 | PFNUMCAIXA | IN | NUMBER |
+| 4 | PFNUMCUPOM | IN | NUMBER |
+| 5 | PSHISTORICO | IN | VARCHAR2 |
+| 6 | PFCODIGOROTINA | IN | NUMBER |
+| 7 | PFMATRICULAUSUARIO | IN | NUMBER |
+| 8 | PSCODIGOSCREDITOGERADO | IN/OUT | VARCHAR2 |
+| 9 | PSCAIXAVENDAABERTA | IN | VARCHAR2 |
+| 10 | PSSEQDOCTO | IN | NUMBER |
+| 11 | PSNROEMPRESA | IN | NUMBER |
+| 12 | PSNROCHECKOUT | IN | NUMBER |
+
+#### `FNC_ESTORNARCREDITOBAIXADO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | NUMBER |
+| 1 | PFNUMTRANSVENDA | IN | NUMBER |
+| 2 | PFCODIGOROTINA | IN | NUMBER |
+| 3 | PFMATRICULAUSUARIO | IN | NUMBER |
+| 4 | PFPRESTACAO | IN | VARCHAR2 |
+| 5 | PBGERARPCPRESTAUTOMATICAMENTE | IN | PL/SQL BOOLEAN |
+
+#### `FNC_TOTALCREDITODISPONIVEL`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | NUMBER |
+| 1 | PSFILIAL | IN | VARCHAR2 |
+| 2 | PFCODCLI | IN | NUMBER |
+| 3 | PFNUMPED | IN | NUMBER |
+
+#### `INSERELOG`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PMETODO | IN | VARCHAR2 |
+| 2 | PCODFILIAL | IN | VARCHAR2 |
+| 3 | PNUMTRANSENT | IN | NUMBER |
+| 4 | PNUMTRANSVENDA | IN | NUMBER |
+| 5 | PNUMTRANSVENDADESC | IN | NUMBER |
+| 6 | PVALORNOTA | IN | NUMBER |
+| 7 | PVALORCRED | IN | NUMBER |
+| 8 | PVALORBAIXA | IN | NUMBER |
+| 9 | POBSERVACAO | IN | VARCHAR2 |
+| 10 | PNUMCRED | IN | NUMBER |
+| 11 | PNUMPED | IN | NUMBER |
+| 12 | PCODROTINA | IN | NUMBER |
+
+#### `INSERIRREGISTROSVAREJO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PCODIGO | IN | NUMBER |
+| 2 | PFCODIGOROTINA | IN | NUMBER |
+| 3 | PFMATRICULAUSUARIO | IN | NUMBER |
+
+#### `PKG_CREDITOCLIENTE`
+
+*Sem parâmetros.*
+
+---
+*Documentação gerada automaticamente.*

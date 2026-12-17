@@ -1,0 +1,16 @@
+# 👁️ View: VW_INT_C5_DESC2048GRUPOPESSOA
+
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDESCONTOFIDELIDADE](../PCDESCONTOFIDELIDADE.md), [PCGRUPOFIDELIDADEDESCONTO](../PCGRUPOFIDELIDADEDESCONTO.md)
+
+### Colunas Expostas
+
+| Coluna | Tipo |
+| --- | --- |
+| SEQREGRA | NUMBER |
+| SEQGRUPOPESSOA | NUMBER |
+| ATIVO | CHAR(1) |
+| IDREF | VARCHAR2(46) |
+| PERCDESCONTO | NUMBER |
+
+---
+*Documentação gerada automaticamente.*

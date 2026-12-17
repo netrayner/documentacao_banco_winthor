@@ -1,0 +1,25 @@
+# ⚙️ PROCEDURE: PRC_FATC_BUSCARSERIENF
+
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCDOCC](../PCDOCC.md), [PCFILIAL](../PCFILIAL.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md)
+
+### Assinaturas e Parâmetros
+
+#### `PRC_FATC_BUSCARSERIENF`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PSCODFILIALNF | IN | VARCHAR2 |
+| 2 | PNCONDVENDA | IN | NUMBER |
+| 3 | PNPERCVENDA | IN | NUMBER |
+| 4 | PSGERANFTIPO8 | IN | VARCHAR2 |
+| 5 | VC2UF_FILIAL | IN/OUT | VARCHAR2 |
+| 6 | VSNUMIDF | IN/OUT | VARCHAR2 |
+| 7 | VNCODDOCNF | IN/OUT | NUMBER |
+| 8 | VNALIQICMOUTRASDESP_FI | IN/OUT | NUMBER |
+| 9 | VNALIQICMINTEROUTRASDESP_FI | IN/OUT | NUMBER |
+| 10 | VSINDUSTRIA | IN/OUT | VARCHAR2 |
+| 11 | PSMSG | IN/OUT | VARCHAR2 |
+| 12 | VC2SERIE | IN/OUT | VARCHAR2 |
+
+---
+*Documentação gerada automaticamente.*

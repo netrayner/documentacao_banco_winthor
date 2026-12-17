@@ -1,0 +1,101 @@
+# ⚙️ PACKAGE: PKG_CTBFUNCOESCONTEIS
+
+**Tabelas `PC*` referenciadas:** [PCDMPL](../PCDMPL.md), [PCDMPLCODAGLUTINACAO](../PCDMPLCODAGLUTINACAO.md), [PCDMPLFATOAGLUCONTA](../PCDMPLFATOAGLUCONTA.md), [PCDMPLFATOAGLUTINACAO](../PCDMPLFATOAGLUTINACAO.md), [PCDMPLFATOCONTABIL](../PCDMPLFATOCONTABIL.md), [PCMODELOPC](../PCMODELOPC.md)
+
+### Assinaturas e Parâmetros
+
+#### `F_RETORNACONTASSINTETICA`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | PS_CODCONTA_PC | IN | VARCHAR2 |
+| 2 | PNIVEL | IN | NUMBER |
+
+#### `F_RETORNA_NIVEL_CONTA`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | NUMBER |
+| 1 | PS_CONTA | IN | VARCHAR2 |
+
+#### `GERAR_PCDMPLFATOAGLUCONTA`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PCODDMPL | IN | NUMBER |
+| 2 | PANO | IN | NUMBER |
+| 3 | PCODFILIAL | IN | VARCHAR2 |
+| 4 | PCONSOLIDAR | IN | VARCHAR2 |
+
+#### `GERAR_PCDMPLFATOAGLUTINACAO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PCODDMPL | IN | NUMBER |
+
+#### `PKG_CTBFUNCOESCONTEIS`
+
+*Sem parâmetros.*
+
+#### `PSALDOCONTAPCLANCAMENTO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PCODFILIAL | IN | VARCHAR2 |
+| 2 | PCONSOLIDAR | IN | VARCHAR2 |
+| 3 | PAGRUPAFILIAL | IN | VARCHAR2 |
+| 4 | PCODPLANOCONTA | IN | NUMBER |
+| 5 | PDATAINICIAL | IN | DATE |
+| 6 | PDATAFINAL | IN | DATE |
+| 7 | PCODCONTA_PC | IN | VARCHAR2 |
+| 8 | PANTESENCERRAMENTO | IN | VARCHAR2 |
+| 9 | PCONSIDERACOMPORBALANCO | IN | VARCHAR2 |
+| 10 | PLANCTOCONCILIADOS | IN | VARCHAR2 |
+| 11 | POUTVLRDEBITO | OUT | NUMBER |
+| 12 | POUTVLRCREDITO | OUT | NUMBER |
+
+#### `P_SALDOCONTA`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PCODFILIAL | IN | VARCHAR2 |
+| 2 | PCONSOLIDAR | IN | VARCHAR2 |
+| 3 | PAGRUPAFILIAL | IN | VARCHAR2 |
+| 4 | PCODPLANOCONTA | IN | NUMBER |
+| 5 | PMESINICIAL | IN | NUMBER |
+| 5 | PDATAINICIAL | IN | DATE |
+| 6 | PDATAFINAL | IN | DATE |
+| 6 | FORCAR_INICIO_MES | IN | PL/SQL BOOLEAN |
+| 7 | PMESFINAL | IN | NUMBER |
+| 7 | PCODREDUZIDO_PC | IN | VARCHAR2 |
+| 8 | PCONSIDERACOMPORBALANCO | IN | VARCHAR2 |
+| 8 | PANO | IN | NUMBER |
+| 9 | PVLRSALDOINICIAL | OUT | NUMBER |
+| 9 | PCODREDUZIDO_PC | IN | VARCHAR2 |
+| 10 | PVLRDEBITO | OUT | NUMBER |
+| 10 | PCONSIDERACOMPORBALANCO | IN | VARCHAR2 |
+| 11 | PVLRCREDITO | OUT | NUMBER |
+| 11 | PVLRSALDOINICIAL | OUT | NUMBER |
+| 12 | PVLRSALDOFINAL | OUT | NUMBER |
+| 12 | PVLRDEBITO | OUT | NUMBER |
+| 13 | PVLRCREDITO | OUT | NUMBER |
+| 14 | PVLRSALDOFINAL | OUT | NUMBER |
+
+#### `TRATARMULTIFILIAL`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 0 | (RETORNO) | OUT | CLOB |
+| 1 | PCODFILIAL | IN | VARCHAR2 |
+| 2 | PCAMPO | IN | VARCHAR2 |
+| 3 | ASPASEXTRA | IN | VARCHAR2 |
+| 3 | ASPASEXTRA | IN | PL/SQL BOOLEAN |
+| 4 | PSQL | IN | VARCHAR2 |
+| 4 | PSQL | IN | CLOB |
+| 4 | PSQL | IN/OUT | VARCHAR2 |
+| 4 | PSQL | IN/OUT | CLOB |
+
+---
+*Documentação gerada automaticamente.*

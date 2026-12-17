@@ -22,6 +22,9 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
 | Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 82.397 linhas, 4,95 MB |
 | Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
+| Views do banco | [`views/_INDICE_VIEWS.md`](views/_INDICE_VIEWS.md) — **199** views com colunas e tabelas base |
+| Functions / Packages PL/SQL | [`plsql/_INDICE_PLSQL.md`](plsql/_INDICE_PLSQL.md) — **334** objetos com assinaturas e dependências |
+| Triggers | [`triggers/_INDICE_TRIGGERS.md`](triggers/_INDICE_TRIGGERS.md) — **429** triggers mapeadas por tabela |
 
 Última atualização do repositório: **17/12/2026** (WinThor **`9.0.17.000`**, extração Oracle **`2026-12-17`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
 
@@ -93,7 +96,14 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ├── llms-full.txt                      # Dicionário consolidado canônico (Markdown)
 ├── scripts/
 │   ├── normalize_dictionary.py        # Normaliza NaN/LF e converte para Markdown
-│   └── build_dictionary.py            # Regenera llms-full.txt, _INDICE_GERAL.md e valida integridade
+│   ├── build_dictionary.py            # Regenera llms-full.txt, _INDICE_GERAL.md e valida integridade
+│   ├── extract_schema_oracle.sql      # Extração completa de tabelas/colunas do Oracle
+│   ├── sync_schema.py                 # Diff e sincronização automática do schema Oracle
+│   ├── extract_objects_oracle.sql     # Extração de Views, PL/SQL e Triggers (USER_*)
+│   └── build_objects_docs.py          # Gera docs em views/, plsql/ e triggers/
+├── views/                             # 199 views do WinThor + _INDICE_VIEWS.md
+├── plsql/                             # 334 functions/procedures/packages + _INDICE_PLSQL.md
+├── triggers/                          # _INDICE_TRIGGERS.md (429 triggers)
 ├── PCPEDC.md                          # Exemplo: uma tabela por arquivo
 ├── PCPRODUT.md
 └── ... (2.647 arquivos PC*.md)

@@ -11,6 +11,9 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 ### Adicionado
 
+- **Objetos Oracle (Views, PL/SQL e Triggers):**
+  - Adicionados `scripts/extract_objects_oracle.sql` (otimizado com views `USER_*`) e `scripts/build_objects_docs.py`.
+  - Documentadas **199 Views** (`views/`), **334 Functions/Procedures/Packages** (`plsql/`) e **429 Triggers** (`triggers/_INDICE_TRIGGERS.md`) com dependências cruzadas para as tabelas `PC*`.
 - **Sincronização completa do schema Oracle (WinThor `9.0.17.000`, extração `2026-12-17`):**
   - Adicionados `scripts/extract_schema_oracle.sql` e `scripts/sync_schema.py` para diff e atualização estrutural automática.
   - **142 tabelas novas** adicionadas (total agora em **2.647 tabelas** e **55.736 colunas**), **336 colunas novas** em tabelas existentes (`PCITEM`, `PCNFBASE`, `PCEMBALAGEM`, `PCMOV`, `PCNFENT`, `PCNFSAID`, `PCPRODUT`, `PCTABPR`, `PCPEDI`, etc.), **61 alterações de tipo/tamanho** e **225 novos itens da Reforma Tributária (IBS / CBS / IS / Crédito Presumido)**.

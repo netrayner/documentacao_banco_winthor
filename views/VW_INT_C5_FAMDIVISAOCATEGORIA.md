@@ -1,0 +1,16 @@
+# 👁️ View: VW_INT_C5_FAMDIVISAOCATEGORIA
+
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDEPARACATEGORIAC5](../PCDEPARACATEGORIAC5.md), [PCDEPARAREGIAOC5](../PCDEPARAREGIAOC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODUT](../PCPRODUT.md)
+
+### Colunas Expostas
+
+| Coluna | Tipo |
+| --- | --- |
+| NRODIVISAO | NUMBER(3,0) |
+| SEQFAMILIA | NUMBER |
+| SEQCATEGORIA | NUMBER |
+| ATIVO | CHAR(1) |
+| IDREF | VARCHAR2(80) |
+
+---
+*Documentação gerada automaticamente.*

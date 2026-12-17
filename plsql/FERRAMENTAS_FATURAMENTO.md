@@ -1,0 +1,55 @@
+# ⚙️ PACKAGE: FERRAMENTAS_FATURAMENTO
+
+**Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md), [PCCLIENT](../PCCLIENT.md), [PCDADOSXML](../PCDADOSXML.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCGIRO](../PCGIRO.md), [PCLOGTRANSFNFCARREG](../PCLOGTRANSFNFCARREG.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVCOMPLEPREFAT](../PCMOVCOMPLEPREFAT.md), [PCMOVIMPOSTOS](../PCMOVIMPOSTOS.md), [PCMOVPREFAT](../PCMOVPREFAT.md), [PCNFSAID](../PCNFSAID.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPARAMFAT](../PCPARAMFAT.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCTRANSFVIRT](../PCTRANSFVIRT.md), [PCTRANSFVIRTDEV](../PCTRANSFVIRTDEV.md), [PCTRANSFVIRTFAT](../PCTRANSFVIRTFAT.md)
+
+### Assinaturas e Parâmetros
+
+#### `BUSCAREATUALIZARTOTAISVENDA`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | PNUMTRANSVENDA | IN | NUMBER |
+| 2 | PMENSAGEMRETORNO | OUT | VARCHAR2 |
+
+#### `CALCULAR_VITEM`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PNUMTRANSVENDA | IN | NUMBER |
+
+#### `FERRAMENTAS_FATURAMENTO`
+
+*Sem parâmetros.*
+
+#### `GRAVARLOG`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PPARAMS | IN/OUT | PL/SQL RECORD |
+| 2 | PSLINHAMSG | IN | VARCHAR2 |
+
+#### `SINC_INFOXML_SAIDA_ENTRADA`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | PNUMTRANSVENDA | IN | NUMBER |
+| 2 | PMENSAGEMRETORNO | OUT | VARCHAR2 |
+
+#### `TRANSF_CARREGAMENTO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | PNUMCARORIGEM | IN | NUMBER |
+| 2 | PNUMCARDESTINO | IN | NUMBER |
+| 3 | PMSGRETORNO | OUT | VARCHAR2 |
+| 4 | PCODFUNCTRANSF | IN | NUMBER |
+| 5 | PCODMOTIVO | IN | NUMBER |
+| 6 | PMOTIVOTRANSF | IN | VARCHAR2 |
+| 7 | PNUMPED | IN | NUMBER |
+| 8 | PNUMTRANSVENDA | IN | NUMBER |
+
+---
+*Documentação gerada automaticamente.*

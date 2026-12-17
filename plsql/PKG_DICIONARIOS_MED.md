@@ -1,0 +1,45 @@
+# ⚙️ PACKAGE: PKG_DICIONARIOS_MED
+
+**Tabelas `PC*` referenciadas:** —
+
+### Assinaturas e Parâmetros
+
+#### `F_OBTER_VERSIONAMENTO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+
+#### `PKG_DICIONARIOS_MED`
+
+*Sem parâmetros.*
+
+#### `P_CONDCOMERC_SISTOPERLOG`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PI_VCODSISTEMA | IN | VARCHAR2 |
+| 2 | PI_VESTOQUE | IN | VARCHAR2 |
+
+#### `P_CONDCOMERC_SISTOPERLOG_HYPER`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PI_VCODSISTEMA | IN | VARCHAR2 |
+| 2 | PI_VCODFILIAL | IN | VARCHAR2 |
+
+#### `P_CONDCOMERC_SISTOPERLOG_SERV`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PI_VCODSISTEMA | IN | VARCHAR2 |
+| 2 | PI_VESTOQUE | IN | VARCHAR2 |
+
+#### `P_INSERE_GRUPO_PLANO`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PI_VCODSISTEMA | IN | VARCHAR2 |
+
+---
+*Documentação gerada automaticamente.*

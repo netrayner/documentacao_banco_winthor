@@ -1,0 +1,249 @@
+# ⚙️ PACKAGE: PKG_FWPC_FISCAL
+
+**Tabelas `PC*` referenciadas:** [PCCEST](../PCCEST.md), [PCCESTEXCECAO](../PCCESTEXCECAO.md), [PCCESTPRODUTO](../PCCESTPRODUTO.md), [PCCIDADE](../PCCIDADE.md), [PCCLIENT](../PCCLIENT.md), [PCCLIENTENDENT](../PCCLIENTENDENT.md), [PCCONTROLETRIBUT](../PCCONTROLETRIBUT.md), [PCESTCOM](../PCESTCOM.md), [PCEXCECAOCATEGORIZACAO](../PCEXCECAOCATEGORIZACAO.md), [PCEXCECAODOCFISCAL](../PCEXCECAODOCFISCAL.md), [PCEXCECAOITEM](../PCEXCECAOITEM.md), [PCEXCECAOTIPO](../PCEXCECAOTIPO.md), [PCFILIAL](../PCFILIAL.md), [PCFWREPOSITORIO](../PCFWREPOSITORIO.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVCOMPLEPREFAT](../PCMOVCOMPLEPREFAT.md), [PCMOVPREFAT](../PCMOVPREFAT.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPEDC](../PCPEDC.md), [PCPRACA](../PCPRACA.md), [PCPRODCIAP](../PCPRODCIAP.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md), [PCTABTRIB](../PCTABTRIB.md), [PCTRIBUT](../PCTRIBUT.md), [PCTRIBUTPARTILHA](../PCTRIBUTPARTILHA.md)
+
+### Assinaturas e Parâmetros
+
+#### `CEST_OBTERCODIGO_1_0`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | P_CODPROD | IN | NUMBER |
+| 2 | P_CSTICMS | IN | VARCHAR2 |
+| 3 | P_TIPOMOV | IN | VARCHAR2 |
+| 4 | P_TIPOOPERACAO | IN | VARCHAR2 |
+| 5 | P_CODOPER | IN | VARCHAR2 |
+| 6 | P_CFOP | IN | NUMBER |
+| 7 | P_CODPART | IN | NUMBER |
+| 8 | P_VLST | IN | NUMBER |
+| 9 | P_CODCEST | OUT | VARCHAR2 |
+| 10 | P_CODMSG | OUT | NUMBER |
+| 11 | P_MSG | OUT | VARCHAR2 |
+
+#### `CEST_OBTERCODIGO_1_1`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | P_CODPROD | IN | NUMBER |
+| 2 | P_CSTICMS | IN | VARCHAR2 |
+| 3 | P_TIPOMOV | IN | VARCHAR2 |
+| 4 | P_TIPOOPERACAO | IN | VARCHAR2 |
+| 5 | P_CODOPER | IN | VARCHAR2 |
+| 6 | P_CFOP | IN | NUMBER |
+| 7 | P_CODPART | IN | NUMBER |
+| 8 | P_VLST | IN | NUMBER |
+| 9 | P_CODFILIAL | IN | VARCHAR2 |
+| 10 | P_CODCEST | OUT | VARCHAR2 |
+| 11 | P_CODMSG | OUT | NUMBER |
+| 12 | P_MSG | OUT | VARCHAR2 |
+
+#### `CEST_OBTERCODIGO_1_3`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODPROD | IN | NUMBER |
+| 2 | P_CSTICMS | IN | VARCHAR2 |
+| 3 | P_TIPOMOV | IN | VARCHAR2 |
+| 4 | P_TIPOOPERACAO | IN | VARCHAR2 |
+| 5 | P_CODOPER | IN | VARCHAR2 |
+| 6 | P_CFOP | IN | NUMBER |
+| 7 | P_CODPART | IN | NUMBER |
+| 8 | P_VLST | IN | NUMBER |
+| 9 | P_CODFILIAL | IN | VARCHAR2 |
+| 10 | P_CODCEST | OUT | VARCHAR2 |
+| 11 | P_CODMSG | OUT | NUMBER |
+| 12 | P_MSG | OUT | VARCHAR2 |
+
+#### `F_CALCULAR_PARTILHA_ICMS_1_9`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | VARCHAR2 |
+| 1 | P_NUMTRANSACAO | IN | NUMBER |
+| 2 | P_TIPOMOV | IN | VARCHAR2 |
+| 3 | P_ATIVARLOG | IN | VARCHAR2 |
+| 4 | P_CODMSG | OUT | VARCHAR2 |
+| 5 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_0`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_DATAOPER | IN | DATE |
+| 5 | P_VLPRODUTO | IN | NUMBER |
+| 6 | P_CODTRIBUT | IN | NUMBER |
+| 7 | P_RETORNO | OUT | OBJECT |
+| 8 | P_CODMSG | OUT | NUMBER |
+| 9 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_1`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_DATAOPER | IN | DATE |
+| 5 | P_VLPRODUTO | IN | NUMBER |
+| 6 | P_CODTRIBUT | IN | NUMBER |
+| 7 | P_CODPROD | IN | NUMBER |
+| 8 | P_RETORNO | OUT | OBJECT |
+| 9 | P_CODMSG | OUT | NUMBER |
+| 10 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_2`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_UFENTREGA | IN | VARCHAR2 |
+| 5 | P_DATAOPER | IN | DATE |
+| 6 | P_VLPRODUTO | IN | NUMBER |
+| 7 | P_CODTRIBUT | IN | NUMBER |
+| 8 | P_CODPROD | IN | NUMBER |
+| 9 | P_RETORNO | OUT | OBJECT |
+| 10 | P_CODMSG | OUT | NUMBER |
+| 11 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_3`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_UFENTREGA | IN | VARCHAR2 |
+| 5 | P_DATAOPER | IN | DATE |
+| 6 | P_VLPRODUTO | IN | NUMBER |
+| 7 | P_CODTRIBUT | IN | NUMBER |
+| 8 | P_CODPROD | IN | NUMBER |
+| 9 | P_RETORNO | OUT | OBJECT |
+| 10 | P_CODMSG | OUT | NUMBER |
+| 11 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_4`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_UFENTREGA | IN | VARCHAR2 |
+| 5 | P_DATAOPER | IN | DATE |
+| 6 | P_VLPRODUTO | IN | NUMBER |
+| 7 | P_CODTRIBUT | IN | NUMBER |
+| 8 | P_CODPROD | IN | NUMBER |
+| 9 | P_CFOP | IN | NUMBER |
+| 10 | P_CST | IN | VARCHAR2 |
+| 11 | P_RETORNO | OUT | OBJECT |
+| 12 | P_CODMSG | OUT | NUMBER |
+| 13 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_5`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_UFENTREGA | IN | VARCHAR2 |
+| 5 | P_DATAOPER | IN | DATE |
+| 6 | P_VLPRODUTO | IN | NUMBER |
+| 7 | P_CODTRIBUT | IN | NUMBER |
+| 8 | P_CODPROD | IN | NUMBER |
+| 9 | P_CFOP | IN | NUMBER |
+| 10 | P_CST | IN | VARCHAR2 |
+| 11 | P_RETORNO | OUT | VARCHAR2 |
+| 12 | P_CODMSG | OUT | NUMBER |
+| 13 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_6`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_UFENTREGA | IN | VARCHAR2 |
+| 5 | P_DATAOPER | IN | DATE |
+| 6 | P_VLPRODUTO | IN | NUMBER |
+| 7 | P_CODTRIBUT | IN | NUMBER |
+| 8 | P_CODPROD | IN | NUMBER |
+| 9 | P_CFOP | IN | NUMBER |
+| 10 | P_BASEICMS | IN | NUMBER |
+| 11 | P_CST | IN | VARCHAR2 |
+| 12 | P_RETORNO | OUT | VARCHAR2 |
+| 13 | P_CODMSG | OUT | NUMBER |
+| 14 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_7`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODFILIAL | IN | VARCHAR2 |
+| 2 | P_CODCLI | IN | NUMBER |
+| 3 | P_UFOPERCONSUM | IN | VARCHAR2 |
+| 4 | P_UFENTREGA | IN | VARCHAR2 |
+| 5 | P_DATAOPER | IN | DATE |
+| 6 | P_VLPRODUTO | IN | NUMBER |
+| 7 | P_CODTRIBUT | IN | NUMBER |
+| 8 | P_CODPROD | IN | NUMBER |
+| 9 | P_CFOP | IN | NUMBER |
+| 10 | P_BASEICMS | IN | NUMBER |
+| 11 | P_CST | IN | VARCHAR2 |
+| 12 | P_ROTINA | IN | VARCHAR2 |
+| 13 | P_RETORNO | OUT | VARCHAR2 |
+| 14 | P_CODMSG | OUT | NUMBER |
+| 15 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_8`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_NUMTRANSACAO | IN | NUMBER |
+| 2 | P_TIPOMOV | IN | VARCHAR2 |
+| 3 | P_ATIVARLOG | IN | VARCHAR2 |
+| 4 | P_MSG | OUT | VARCHAR2 |
+
+#### `ICMSPARTILHA_CALCULAR_1_9`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_NUMTRANSACAO | IN | NUMBER |
+| 2 | P_TIPOMOV | IN | VARCHAR2 |
+| 3 | P_ATIVARLOG | IN | VARCHAR2 |
+| 4 | P_CODIGO_MSG | OUT | VARCHAR2 |
+| 5 | P_MSG | OUT | VARCHAR2 |
+
+#### `PEPS_OBTERORIGEMMERC_1_0`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | P_CODPROD | IN | NUMBER |
+| 2 | P_CODFILIAL | IN | VARCHAR2 |
+| 3 | P_QUANTIDADE | IN | NUMBER |
+| 4 | P_DATA | IN | DATE |
+| 5 | P_ENTRADASORIGMERC | OUT | TABLE |
+| 6 | P_CODMSG | OUT | NUMBER |
+| 7 | P_MSG | OUT | VARCHAR2 |
+
+#### `PKG_FWPC_FISCAL`
+
+*Sem parâmetros.*
+
+#### `PREPARAR_XML_RETORNO_2`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | OBJECT |
+| 1 | P_XML | IN | VARCHAR2 |
+
+---
+*Documentação gerada automaticamente.*

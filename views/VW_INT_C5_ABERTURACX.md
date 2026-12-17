@@ -1,0 +1,28 @@
+# 👁️ View: VW_INT_C5_ABERTURACX
+
+**Tabelas base referenciadas:** —
+
+### Colunas Expostas
+
+| Coluna | Tipo |
+| --- | --- |
+| NUMCAIXA | NUMBER(3,0) |
+| CODFUNCCXATUAL | NUMBER |
+| DTABERTURA | VARCHAR2(10) |
+| SEQTURNO | NUMBER(3,0) |
+| NROEMPRESA | NUMBER(3,0) |
+| SEQDOCTO | NUMBER |
+| ESPECIE | VARCHAR2(2) |
+| NUMNOTA | NUMBER |
+| VALOR | NUMBER |
+| CODCLI | NUMBER |
+| HORAABERTURA | VARCHAR2(2) |
+| MINUTOABERTURA | VARCHAR2(2) |
+| DTFECHAMENTO | DATE |
+| HORAFECHAMENTO | VARCHAR2(2) |
+| MINUTOFECHAMENTO | VARCHAR2(2) |
+| ROWID_TB_DOCTO | ROWID |
+| NROCHECKOUT | NUMBER(3,0) |
+
+---
+*Documentação gerada automaticamente.*

@@ -1,0 +1,24 @@
+# 👁️ View: VW_INT_C5_DESC561CLIENTE
+
+**Tabelas base referenciadas:** [PCATIVI](../PCATIVI.md), [PCCLIENT](../PCCLIENT.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDESCONTO](../PCDESCONTO.md), [PCDESCONTOLOG](../PCDESCONTOLOG.md), [PCPRACA](../PCPRACA.md), [PCREDECLIENTE](../PCREDECLIENTE.md)
+
+### Colunas Expostas
+
+| Coluna | Tipo |
+| --- | --- |
+| SEQREGRA | NUMBER |
+| NROEMPRESA | NUMBER |
+| REGRA | CHAR(20) |
+| SEQTIPOCREDITO | NUMBER |
+| ATIVO | CHAR(1) |
+| TIPOREGRA | CHAR(1) |
+| CUMULATIVO | CHAR(1) |
+| DTAHORINICIO | DATE |
+| DTAHORFIM | DATE |
+| SEQPESSOA | NUMBER(6,0) |
+| PERCDESCONTO | NUMBER(10,4) |
+| PRECO | NUMBER |
+| IDREF | VARCHAR2(45) |
+
+---
+*Documentação gerada automaticamente.*

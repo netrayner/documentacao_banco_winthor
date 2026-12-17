@@ -1,0 +1,15 @@
+# ⚙️ PROCEDURE: P_PC_VALIDAR_CFOP_ITENS
+
+**Tabelas `PC*` referenciadas:** [PCMOV](../PCMOV.md), [PCNFSAID](../PCNFSAID.md)
+
+### Assinaturas e Parâmetros
+
+#### `P_PC_VALIDAR_CFOP_ITENS`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 1 | PNNUMCAR | IN | NUMBER |
+| 2 | PVC2MENSSAGEN | OUT | VARCHAR2 |
+
+---
+*Documentação gerada automaticamente.*

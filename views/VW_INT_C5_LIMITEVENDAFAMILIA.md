@@ -1,0 +1,17 @@
+# 👁️ View: VW_INT_C5_LIMITEVENDAFAMILIA
+
+**Tabelas base referenciadas:** [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCOFERTAPROGRAMADAC](../PCOFERTAPROGRAMADAC.md), [PCOFERTAPROGRAMADAI](../PCOFERTAPROGRAMADAI.md)
+
+### Colunas Expostas
+
+| Coluna | Tipo |
+| --- | --- |
+| SEQFAMILIA | NUMBER |
+| QTMAXVENDA | NUMBER |
+| QTUNIT | NUMBER |
+| ORIGEM | CHAR(4) |
+| PRIORIDADE | NUMBER |
+| SEQLIMITEVENDA | NUMBER |
+
+---
+*Documentação gerada automaticamente.*

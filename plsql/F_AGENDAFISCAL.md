@@ -1,0 +1,16 @@
+# ⚙️ FUNCTION: F_AGENDAFISCAL
+
+**Tabelas `PC*` referenciadas:** [PCAGENDAOBRIGFISCAL](../PCAGENDAOBRIGFISCAL.md), [PCAGENDAOBRIGFISCALFUNC](../PCAGENDAOBRIGFISCALFUNC.md), [PCAGENDAOBRIGFISCALI](../PCAGENDAOBRIGFISCALI.md), [PCCIDADE](../PCCIDADE.md), [PCEMPR](../PCEMPR.md), [PCFERIADOFISCAL](../PCFERIADOFISCAL.md), [PCOBRIGACAOFISCAL](../PCOBRIGACAOFISCAL.md)
+
+### Assinaturas e Parâmetros
+
+#### `F_AGENDAFISCAL`
+
+| Pos | Parâmetro | Direção | Tipo |
+| --- | --- | --- | --- |
+| 0 | (RETORNO) | OUT | TABLE |
+| 1 | PDATAINICIO | IN | DATE |
+| 2 | PDATAFINAL | IN | DATE |
+
+---
+*Documentação gerada automaticamente.*
