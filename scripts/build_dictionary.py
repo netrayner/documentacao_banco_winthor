@@ -1,28 +1,26 @@
 #!/usr/bin/env python3
-"""Regenera os artefatos consolidados e metadados do dicionário WinThor.
+"""Regenera os artefatos consolidados, contextos modulares e metadados do dicionário WinThor.
 
 O que faz:
   1. Lê `schema_metadata.json` na raiz do repositório (e atualiza versão do
      WinThor, data de extração ou rotina quando informados por CLI).
   2. Varre todos os arquivos `PC*.md` e calcula a contagem exata de tabelas
      e colunas documentadas.
-  3. Regenera `llms-full.txt` como arquivo consolidado canônico (com cabeçalho
-     de metadados + todas as tabelas `PC*.md` em Markdown).
-  4. Regenera `_INDICE_GERAL.md` em LF com metadados e links para todas as
+  3. Regenera `llms-full.txt` como arquivo consolidado canônico.
+  4. Regenera os contextos fatiados (Nível 1) para caberem em qualquer janela
+     de contexto de IA:
+       - `llms-core.txt`
+       - `llms-vendas.txt`
+       - `llms-compras.txt`
+       - `llms-estoque-wms.txt`
+       - `llms-financeiro.txt`
+       - `llms-fiscal-reforma.txt`
+  5. Regenera `_INDICE_GERAL.md` em LF com metadados e links para todas as
      tabelas.
-  5. Atualiza `schema_metadata.json` com os números reais do build.
+  6. Atualiza `schema_metadata.json` com os números reais do build.
 
 Uso:
-    # Regenerar mantendo os metadados atuais:
     python3 scripts/build_dictionary.py
-
-    # Registrar nova extração do Oracle WinThor:
-    python3 scripts/build_dictionary.py \\
-        --winthor-version "31.0.15" \\
-        --extracted-at "2026-12-20" \\
-        --extraction-routine "Rotina SQL interna (ALL_TAB_COLUMNS/ALL_CONSTRAINTS)"
-
-    # Validar integridade sem modificar arquivos:
     python3 scripts/build_dictionary.py --check
 """
 
@@ -41,6 +39,64 @@ HEADER_ROW_RE = re.compile(r"^\|\s*Coluna\s*\|\s*Tipo\s*\|")
 LEGACY_FIXED_HDR_RE = re.compile(r"Coluna\s+Tipo/Tamanho\s+Descrição da Coluna")
 NAN_RE = re.compile(r"\bNaN\b")
 MD_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+
+TAX_REFORM_RE = re.compile(r"(IBSCBS|CREDITO\s*PRESUMIDO|CCLASSTRIB|VLCBS|ALIQCBS|ALIQIBSUF|FORMULA_BASE_CBSIBS)", re.IGNORECASE)
+
+MODULE_SLICES: dict[str, tuple[str, list[str]]] = {
+    "llms-core.txt": (
+        "Core (25 Tabelas Essenciais do WinThor)",
+        [
+            "PCPEDC", "PCPEDI", "PCNFSAID", "PCMOV", "PCMOVCOMPLE",
+            "PCCLIENT", "PCPRODUT", "PCTABPR", "PCEST", "PCFILIAL",
+            "PCUSUARI", "PCSUPERV", "PCFORNEC", "PCNFENT", "PCESTCOM",
+            "PCPEDIDO", "PCITEM", "PCPREST", "PCLANC", "PCCONTA",
+            "PCGRUPO", "PCCOB", "PCPLPAG", "PCCARREG", "PCEMPR",
+        ],
+    ),
+    "llms-vendas.txt": (
+        "Módulo: Vendas, Faturamento, Clientes & Carregamento",
+        [
+            "PCPEDC", "PCPEDI", "PCNFSAID", "PCMOV", "PCMOVCOMPLE",
+            "PCCARREG", "PCCLIENT", "PCCOB", "PCUSUARI", "PCSUPERV",
+            "PCGERENTE", "PCPLPAG", "PCREGIAO", "PCPRACA", "PCMOTCANCPED",
+            "PCORCAVENDAC", "PCORCAVENDAI", "PCDESCONTO", "PCTABPR",
+        ],
+    ),
+    "llms-compras.txt": (
+        "Módulo: Compras, Entradas & Fornecedores",
+        [
+            "PCPEDIDO", "PCITEM", "PCNFENT", "PCNFENTXML", "PCESTCOM",
+            "PCFORNEC", "PCBONUSC", "PCBONUSI", "PCCOTACOMPRA",
+            "PCPEDCOMPRAOPERLOGCAB", "PCPEDCOMPRAOPERLOGITE", "PCMOV",
+        ],
+    ),
+    "llms-estoque-wms.txt": (
+        "Módulo: Estoque & WMS",
+        [
+            "PCEST", "PCHISTEST", "PCESTEND", "PCENDERECO", "PCMOVEND",
+            "PCMOVENDPEND", "PCABSTECEWMS", "PCCONFERENCIAWMS",
+            "PCINVENT", "PCINVENTITENS", "PCWMS", "PCWMSERRO", "PCEMPR",
+        ],
+    ),
+    "llms-financeiro.txt": (
+        "Módulo: Financeiro, Contábil & DRE (Rotinas 124/125)",
+        [
+            "PCPREST", "PCLANC", "PCBANCO", "PCCONTA", "PCGRUPO",
+            "PCAUXLAN", "PCCONTABIL", "PCVERBA", "PCMOVCR", "PCCLIENT", "PCFORNEC",
+        ],
+    ),
+    "llms-fiscal-reforma.txt": (
+        "Módulo: Fiscal, Tributação & Reforma Tributária (IBS / CBS / IS)",
+        [
+            "PCTRIBUT", "PCTRIBFIGURA", "PCCSTTRIBUTACAOIBSCBS",
+            "PCAPURACAOFISCALENTRADA", "PCAPURACAOFISCALSAIDA",
+            "PCCODIGOCREDITOPRESUMIDO", "PCCONTROLETRIBUT",
+            "PCCONTROLELIVROFISCAL", "PCAPURACAOICMS", "PCNFBASE",
+            "PCNFBASEPREFAT", "PCEMBALAGEM", "PCNFSAID", "PCNFENT",
+            "PCMOV", "PCITEM", "PCPRODUT", "PCTABPR",
+        ],
+    ),
+}
 
 
 def count_table_columns(text: str) -> int:
@@ -101,6 +157,31 @@ def build_llms_full(tables: list[tuple[Path, str]], meta: dict) -> str:
     chunks = [header]
     for _path, text in tables:
         chunks.append(text.rstrip("\n"))
+        chunks.append("\n\n")
+    return "".join(chunks).rstrip("\n") + "\n"
+
+
+def build_slice_file(
+    title: str,
+    table_names: list[str],
+    table_map: dict[str, str],
+    meta: dict,
+) -> str:
+    selected = [name for name in table_names if name in table_map]
+    header = "\n".join(
+        [
+            f"# Dicionário TOTVS WinThor — {title}",
+            "",
+            f"- **Versão do WinThor:** {meta['winthor_version']} (`{meta['extracted_at']}`)",
+            f"- **Tabelas incluídas neste recorte:** {len(selected)} ({', '.join(selected)})",
+            "",
+            "---",
+            "",
+        ]
+    )
+    chunks = [header]
+    for name in selected:
+        chunks.append(table_map[name].rstrip("\n"))
         chunks.append("\n\n")
     return "".join(chunks).rstrip("\n") + "\n"
 
@@ -170,6 +251,10 @@ def run_checks(root: Path) -> int:
             errors.append("llms-full.txt contém marcador 'NaN'")
         if LEGACY_FIXED_HDR_RE.search(txt_full):
             errors.append("llms-full.txt ainda contém cabeçalho em largura fixa")
+
+    for slice_name in MODULE_SLICES:
+        if not (root / slice_name).is_file():
+            errors.append(f"Contexto modular {slice_name} não encontrado")
 
     for doc_name in ["README.md", "llms.txt", "_INDICE_GERAL.md", "ai.txt", "CONTRIBUTING.md"]:
         doc = root / doc_name
@@ -242,11 +327,13 @@ def main() -> int:
 
     table_paths = sorted(root.glob("PC*.md"))
     tables: list[tuple[Path, str]] = []
+    table_map: dict[str, str] = {}
     total_columns = 0
     for path in table_paths:
         text = path.read_text(encoding="utf-8")
         total_columns += count_table_columns(text)
         tables.append((path, text))
+        table_map[path.stem.upper()] = text
 
     meta["tables_count"] = len(tables)
     meta["columns_count"] = total_columns
@@ -258,6 +345,18 @@ def main() -> int:
     meta["llms_full_lines"] = llms_full_content.count("\n")
     meta["llms_full_bytes"] = llms_full_path.stat().st_size
 
+    # Gera contextos fatiados (Nível 1)
+    for slice_name, (title, names) in MODULE_SLICES.items():
+        # Para Reforma Tributária, inclui também qualquer tabela com IBSCBS no nome
+        extra = []
+        if slice_name == "llms-fiscal-reforma.txt":
+            extra = [t for t in sorted(table_map) if t not in names and TAX_REFORM_RE.search(t)]
+        slice_content = build_slice_file(title, names + extra, table_map, meta)
+        slice_path = root / slice_name
+        write_lf(slice_path, slice_content)
+        kb = slice_path.stat().st_size / 1024
+        print(f"  {slice_name}: {slice_content.count(chr(10))} linhas ({kb:.1f} KB)")
+
     indice_content = build_indice_geral(tables, meta)
     write_lf(root / "_INDICE_GERAL.md", indice_content)
 
@@ -267,7 +366,7 @@ def main() -> int:
     print(f"Tabelas consolidadas: {meta['tables_count']}")
     print(f"Colunas documentadas: {meta['columns_count']}")
     print(f"llms-full.txt: {meta['llms_full_lines']} linhas ({size_mb:.2f} MB)")
-    print(f"_INDICE_GERAL.md e schema_metadata.json atualizados.")
+    print("_INDICE_GERAL.md e schema_metadata.json atualizados.")
     return 0
 
 

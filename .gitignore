@@ -1,0 +1,12 @@
+# Banco de índice FTS5 local (gerado automaticamente pelo build_search_index.py / mcp_server.py)
+*.db
+*.db-wal
+*.db-shm
+
+# Exports temporários do Oracle
+scripts/*.csv
+
+# Sistema / Python
+.DS_Store
+__pycache__/
+*.pyc

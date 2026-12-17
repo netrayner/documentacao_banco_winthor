@@ -1,0 +1,1913 @@
+# Dicionário TOTVS WinThor — Módulo: Financeiro, Contábil & DRE (Rotinas 124/125)
+
+- **Versão do WinThor:** 9.0.17.000 (`2026-12-17`)
+- **Tabelas incluídas neste recorte:** 11 (PCPREST, PCLANC, PCBANCO, PCCONTA, PCGRUPO, PCAUXLAN, PCCONTABIL, PCVERBA, PCMOVCR, PCCLIENT, PCFORNEC)
+
+---
+# 📊 Tabela: PCPREST
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(9,0) | Descricao coluna CODCLI | OPERACIONAL | — |
+| PREST | VARCHAR2(2) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DUPLIC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VPAGO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| TXPERM | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTPAG | DATE | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| OPERACAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTDESC | DATE | 25/05/2011 - v.16.0.5.22 - 133287 | OPERACIONAL | — |
+| PERDESC | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Status credito do título. | OPERACIONAL | — |
+| CODUSUR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VALORDESC | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTULTALTER | DATE | Sem descrição | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTLANCCH | DATE | Sem descrição | OPERACIONAL | — |
+| DTBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| CODBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTDESD | DATE | Sem descrição | OPERACIONAL | — |
+| DTFECHA | DATE | Sem descrição | OPERACIONAL | — |
+| NOSSONUMBCO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| OBS | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| ALINEA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLDEVOL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTDEVOL | DATE | Sem descrição | OPERACIONAL | — |
+| DTLANCPRORROG | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCORIG | DATE | Sem descrição | OPERACIONAL | — |
+| CODSUPERVISOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBBANCO | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| DTCXMOT | DATE | Sem descrição | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LINHADIG | VARCHAR2(65) | Sem descrição | OPERACIONAL | — |
+| CODBARRA | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| DTBORDER | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODFUNCCXMOT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCFECHA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VALORORIG | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODCOBORIG | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| OBS2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| TXVENDORCLI | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| DTVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| TXVENDORBCO | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| DTFECHAVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| PERCOM | NUMBER(15,5) | Descricao coluna PERCOM | OPERACIONAL | — |
+| VALORLIQCOM | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLTXBOLETO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| TIPOPRORROG | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NOSSONUMBCO2 | VARCHAR2(30) | Campo que informa o nossonumbanco do banco secundário. | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCVALE | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODHISTVALE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOESTORNO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTESTORNO | DATE | Sem descrição | OPERACIONAL | — |
+| CODBANCOCUSTODIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTCUSTODIA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMCUSTODIA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTPAGCOMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| DVCOB | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTREGCARTEIRA | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTDEVCLI | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTINCLUSAO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCINC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCDESD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTULTESTORNO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCESTORNO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCDESD1 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CONTRATOVENDOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTREMVENDOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCVEND | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCONTACORRENTE | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| HORADESD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTODESD | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| HORAFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOFECHA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CGCCPFCH | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCHECKOUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| COMPENSACAOBCO | NUMBER(3,0) | Sem descrição | OPERACIONAL | — |
+| NUMLOTECUSTODIA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DVAGENCIA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DVCONTA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| DVCHEQUE | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| ROTDESD | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCOM2 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| PERCOM3 | NUMBER(8,5) | Sem descrição | OPERACIONAL | — |
+| CODBANCOVENDOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPORTADOR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODPORTADOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODOCORRBAIXA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DIGITAO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMBORDERO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTBORDERO | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCBORDERO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| OBSFINANC | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| VLTXVENDOR | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| VLTXIOF | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| NUMDIASCARENCIA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIASPRAZOPROTESTO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODBANCOCM | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| VALORLIQCOMSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLCONTRATOVENDOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTODOCVENDOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
+| CARTORIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBLOCO | NUMBER(7,0) | Sem descrição | OPERACIONAL | — |
+| CODCOBRADOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMRECIBO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CODESTABELECIMENTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| NUMCAIXAFISCAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Número da negociação de compra referente a este contas a receber. | OPERACIONAL | — |
+| VALORDESCORIG | NUMBER(10,2) | Valor de desconto original do título. | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(128) | Número de controle vinculado ao cartão (número de controle do TEF). Gravado na rotina 2075 ao emitir venda TEF DLL e em seguida exportado pela procedure do servidor. | OPERACIONAL | — |
+| DTVENCVALE | DATE | Data do vencimento do vale, quando a cobrança do título é DEBM, DEBV ou DBFU. | OPERACIONAL | — |
+| GERACAORAZAOAUXILIAR | VARCHAR2(1) | Indica que já foi importado na geração do Razão Auxiliar (rotina 1050). | OPERACIONAL | — |
+| NUMECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| AGRUPADO | VARCHAR2(1) | Indica se o título foi agrupado através da rotina 1515. | OPERACIONAL | — |
+| CODADMCARTAO | VARCHAR2(6) | Código da administradora que efetuou a transação. | OPERACIONAL | — |
+| PRESTTEF | NUMBER(2,0) | Número da parcela original. | OPERACIONAL | — |
+| PARCELAMENTOTEF | VARCHAR2(1) | Indica se os títulos foram gravados de acordo com o parcelamento da transação TEF. | OPERACIONAL | — |
+| CODUSURPGCOMISSAO | NUMBER(8,0) | Usuário gerador da comissão definitiva na rotina 1248. | OPERACIONAL | — |
+| DTEMISSAOORIG | DATE | Data de Emissão Original do Título, gravado no desdobramento do Acerto de Checkout (409). | OPERACIONAL | — |
+| ORIGEMBOLETO | VARCHAR2(2) | Campo para armazenar a origem da geração do boleto bancário. Padrão do campo será nulo. | OPERACIONAL | — |
+| TIPOOPERACAOTEF | VARCHAR2(4) | Tipo de Operação de Cartão Tef. | OPERACIONAL | — |
+| CODBANDEIRATEF | VARCHAR2(5) | Código da Bandeira do Cartão Tef. | OPERACIONAL | — |
+| BLOQDESDEMITENTEDIF | VARCHAR2(1) | Bloqueia desdobramento de emitentes diferentes. | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(30,0) | Campo para armazenar o código de autorização da venda TEF. | OPERACIONAL | — |
+| NUMCARTAO | VARCHAR2(30) | Campo para armazenar o número do cartão. | OPERACIONAL | — |
+| NUMLOTECARTAOTEF | VARCHAR2(40) | Campo para armazenar o número do lote gerado para conciliação de cartões. | OPERACIONAL | — |
+| BAIXACONCILIADA | VARCHAR2(1) | Indica se o título foi baixado com um lançamento DNI. | OPERACIONAL | — |
+| CODFUNCCONCIL | NUMBER(8,0) | Campo para armazenar o código do funcionário que realizou a conciliação dos títulos. | OPERACIONAL | — |
+| DTCONCIL | DATE | Campo para armazenar a data e hora de conciliação dos títulos. | OPERACIONAL | — |
+| DTCONCILVENC | DATE | Campo para armazenar a data de conciliação do vencimento. | OPERACIONAL | — |
+| CODFUNCCONCILVENC | NUMBER(8,0) | Campo para armazenar o código do funcionário que realizou a conciliação de vencimento. | OPERACIONAL | — |
+| SOMATXBOLETO | VARCHAR2(1) | Somar tarifa ao valor do boleto. | OPERACIONAL | — |
+| PERMITEESTORNO | VARCHAR2(1) | Indica se será permitido estornar o título. | OPERACIONAL | — |
+| VALORESTORNO | NUMBER(18,6) | Valor Estornado do Título (será menor ou igual ao valor pago). | OPERACIONAL | — |
+| CODEMITENTEPEDIDO | NUMBER(8,0) | Código do emitente do pedido. | OPERACIONAL | — |
+| DTDESCONTOTITBCO | DATE | Indica data desconto do título do banco. | OPERACIONAL | — |
+| DATAHORAMINUTOBAIXA | DATE | Data, com hora e minuto, da baixa manual de títulos (1207). | OPERACIONAL | — |
+| DTPAGCOMISSAOPROF | DATE | Indica a data pagamento comissão profissional. | OPERACIONAL | — |
+| DTCRIACAO | DATE | Indica a data de criação da parcela. | OPERACIONAL | — |
+| CHEQUETERCEIRO | VARCHAR2(1) | Indica se e cheque de terceiro ou proprio. | OPERACIONAL | — |
+| HORAESTORNO | NUMBER(2,0) | Indica a hora do estorno. | OPERACIONAL | — |
+| MINUTOESTORNO | NUMBER(2,0) | Indica o minuto do estorno. | OPERACIONAL | — |
+| DTINCLUSAOMANUAL | DATE | Indica a data e hora da baixa do crédito. | OPERACIONAL | — |
+| DTBAIXACRED | DATE | Indica a data e hora da baixa do crédito. | OPERACIONAL | — |
+| QTPARCELASPOS | NUMBER(3,0) | Quantidade de parcelas a desdobrar, referente venda POS (Auto-Serviço). Informado na 409-Acerto Checkout. | OPERACIONAL | — |
+| CODCOBPOS | VARCHAR2(4) | Cobrança das parcelas a desdobrar, referente venda POS (Auto-Serviço). Informado na 409-Acerto Checkout. | OPERACIONAL | — |
+| DTLIBERACAOFECHAMENTO | DATE | Indica data de liberação do contas a receber no caixa varejo. | OPERACIONAL | — |
+| CODBARRA2 | VARCHAR2(44) | Campo que informa o código de barras do banco secundário. | OPERACIONAL | — |
+| CODBANCOCM2 | NUMBER(4,0) | Campo que informa o código do banco da cobrança magnética. | OPERACIONAL | — |
+| LINHADIG2 | VARCHAR2(65) | Campo utilizado para informar a linha digitável do banco secundário. | OPERACIONAL | — |
+| DTVENCANTERIOR | DATE | Indica data de vencimento (original) que foi prorrogada na 1231. | OPERACIONAL | — |
+| CODAGENTECOBRANCA | NUMBER(8,0) | Indica o código agente de cobrança. | OPERACIONAL | — |
+| DTDEFAGENTE | DATE | Indica a data de transferência de agente. | OPERACIONAL | — |
+| DTPROCESSAMENTO | DATE | Indica a data de processamento do arquivo de remessa/retorno. | OPERACIONAL | — |
+| NUMREMESSA | NUMBER(7,0) | Indica o número da remessa enviada ao banco. | OPERACIONAL | — |
+| NOMEARQUIVO | VARCHAR2(2000) | Indica o nome do arquivo + extensão do arquivo de remessa/retorno. | OPERACIONAL | — |
+| CODBCOCUSTODIA | NUMBER(4,0) | Indica o código do banco de custódia. | OPERACIONAL | — |
+| OBSCUSTODIA | VARCHAR2(100) | Indica a observação custodia. | OPERACIONAL | — |
+| DTDESCONTADO | DATE | Indica a data em que o cheque foi descontado. | OPERACIONAL | — |
+| DTABERTURACONTA | DATE | Indica a data de abertura da conta. | OPERACIONAL | — |
+| CODUSURANT | NUMBER(4,0) | Indica o código do RCA anterior. | OPERACIONAL | — |
+| CODFUNCPRORROG | NUMBER(8,0) | Código do funcionário que prorrogou o título, na rotina 1231. | OPERACIONAL | — |
+| HOBPERCOMSUP | NUMBER(8,4) | Indica o percentual de comissão para supervisor. | OPERACIONAL | — |
+| HOBPERCOMMOT | NUMBER(8,4) | Indica o percentual de comissão para motorista. | OPERACIONAL | — |
+| CODUSUR4 | NUMBER(6,0) | Indica o código do terceiro profissional. | OPERACIONAL | — |
+| PERCOM4 | NUMBER(8,5) | Indica a comissão do terceiro profissional. | OPERACIONAL | — |
+| DTPAGCOMISSAO2 | DATE | Data de pagamento comisão do primeiro profissional. | OPERACIONAL | — |
+| DTPAGCOMISSAO3 | DATE | Data de pagamento comisão do segundo profissional. | OPERACIONAL | — |
+| DTPAGCOMISSAO4 | DATE | Data de pagamento comisão do segundo profissional. | OPERACIONAL | — |
+| CODBANCOBAIXA | NUMBER(6,0) | Indica o código do banco o qual caixa foi acertado. | OPERACIONAL | — |
+| NUMCARANTERIOR | NUMBER(8,0) | Indica o numero do carregamento anterior. | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Indica o código profissional. | OPERACIONAL | — |
+| NUMSEQRETORNO | NUMBER(6,0) | Indica o número da posição do título no arquivo de retorno. | OPERACIONAL | — |
+| ARQRETORNO | VARCHAR2(25) | Indica o nome do arquivo de retorno. | OPERACIONAL | — |
+| IDTITULO | NUMBER(6,0) | Recebe o identificador do título. | OPERACIONAL | — |
+| IDCOB | NUMBER(6,0) | Recebe o identificador da cobrança. | OPERACIONAL | — |
+| DTENVIOSERASA | DATE | Data de Envio para o Serasa. | OPERACIONAL | — |
+| DTLIBERACAOENTREGA | DATE | Data de liberação de entrega do pedido na expedição. | OPERACIONAL | — |
+| CODFUNCLIBERACAOENTREGA | NUMBER(8,0) | Código do funcionário que efetuou liberação de entrega do pedido na expedição. | OPERACIONAL | — |
+| DADOSECF | VARCHAR2(1) | O valor [ M ] indica que os dados ECF foram informados manualmente. | OPERACIONAL | — |
+| ROTINALANC | NUMBER(4,0) | Indica a rotina de lançamento do título: 306 ou 2075. | OPERACIONAL | — |
+| PROTESTO | VARCHAR2(1) | Título em protesto. | OPERACIONAL | — |
+| DTCXMOTHHMMSS | DATE | Data/Hora/Min/Segundos do acerto do título. | OPERACIONAL | — |
+| VLRDESPBANCARIAS | NUMBER(14,2) | Vlr. Desp.Bancárias. | OPERACIONAL | — |
+| VLRDESPCARTORAIS | NUMBER(14,2) | Vlr. Desp. Cartorais. | OPERACIONAL | — |
+| VLRIMPRENDAORGPUB | NUMBER(14,2) | Vlr. IR órgãos públicos. | OPERACIONAL | — |
+| VLRCONTSOCIALORGPUB | NUMBER(14,2) | Vlr. CS órgãos públicos. | OPERACIONAL | — |
+| VLRPISORGPUB | NUMBER(14,2) | Vlr. PIS órgãos públicos. | OPERACIONAL | — |
+| VLRCOFINSORGPUB | NUMBER(14,2) | Vlr. COFINS órgãos públicos. | OPERACIONAL | — |
+| VLRICMSRETORGPUB | NUMBER(14,2) | Vlr. ICMSRET órgãos públicos. | OPERACIONAL | — |
+| VLROUTRASDEDUCOESORGPUB | NUMBER(14,2) | Vlr. Outras deduções órgãos públicos. | OPERACIONAL | — |
+| VLTXIOFCOMPLEMENTAR | NUMBER(12,4) | Valor taxa IOF complementar. | OPERACIONAL | — |
+| VLRTOTDESPESASEJUROS | NUMBER(14,2) | Valor de outras despesas do título | OPERACIONAL | — |
+| CNPJCISP | VARCHAR2(8) | CNPJ para CISP. | OPERACIONAL | — |
+| DTRETIRADASERASA | DATE | Apresenta a data em que o lançamento foi enviado para exclusão ao serasa | OPERACIONAL | — |
+| NUMTRANSVENDAST | NUMBER(10,0) | Número de transação de venda de títulos de ST. | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Número de transação da nota fiscal de entrada. | OPERACIONAL | — |
+| VLROUTROSACRESC | NUMBER(14,2) | Valor outros acréscimos. | OPERACIONAL | — |
+| RESPONSAVELPAG | VARCHAR2(1) | Responsável pelo pagamento | OPERACIONAL | — |
+| NUMASSOCDNI | NUMBER(10,0) | Número de associação de DNI com titulos | OPERACIONAL | — |
+| DTASSOCIADNICLI | DATE | Data de associação de DNI | OPERACIONAL | — |
+| CODFUNCDNICLI | NUMBER(10,0) | Código do funcionario que realizou a associação de DNI | OPERACIONAL | — |
+| EQUIPLANC | VARCHAR2(64) | Equipamento de lançamento que alterou o registro | OPERACIONAL | — |
+| ROTINALANCULTALT | VARCHAR2(48) | Ultima rotina que alterou o registro | OPERACIONAL | — |
+| FUNCLANC | VARCHAR2(30) | Funcionário logado que alterou o registro | OPERACIONAL | — |
+| STATUSSCI | VARCHAR2(2) | Gravar Status do titulo referente a rotina 1271 | OPERACIONAL | — |
+| ENVIADOQIS | VARCHAR2(1) | Valores enviados para o sistema QIS | OPERACIONAL | — |
+| CODSTATUSCOB | NUMBER(4,0) | indica a situação da cobrança do título | OPERACIONAL | — |
+| TXPERMPREVISTO | NUMBER(14,2) | Juros previsto. | OPERACIONAL | — |
+| DTRECEBIMENTOPREVISTO | DATE | Data de recebimento previsto. | OPERACIONAL | — |
+| TXPERMPREVREAL | NUMBER(14,2) | Juros previsto que o cliente realmente deve. | OPERACIONAL | — |
+| OBSTITULO | VARCHAR2(1000) | Observação do título | OPERACIONAL | — |
+| HISTORIGDESDOBRAMENTO | VARCHAR2(1000) | Historico de origem do desdobramento do título. | OPERACIONAL | — |
+| CODCRED | NUMBER(10,0) | Código do Crédito utilizado no pagamento | OPERACIONAL | — |
+| NUMCARTAOCRM | VARCHAR2(19) | Número do cartão CRM | OPERACIONAL | — |
+| NSUHOST | VARCHAR2(15) | Número do NSUHOST transação de cartão | OPERACIONAL | — |
+| NUMFECHAMENTOMOVCX | NUMBER(10,0) | Numero do fechamento da movimentacao | OPERACIONAL | — |
+| DTMOVIMENTOCX | DATE | Data da movimentacao do caixa. | OPERACIONAL | — |
+| CODAUTORICREDTEF | VARCHAR2(15) | Código de autorização TEF | OPERACIONAL | — |
+| NUMSERIESAT | VARCHAR2(13) | Número de série equipamento SAT | OPERACIONAL | — |
+| DTTRANSACAOCC | DATE | Data de transação do cartão de crédito | OPERACIONAL | — |
+| DTIMPRESSAO | DATE | Data da impressão do boleto. | OPERACIONAL | — |
+| CODFILIALREC | VARCHAR2(2) | Código da filial de recebimento | OPERACIONAL | — |
+| CODCLICC | NUMBER(6,0) | Código cliente conta corrente. | OPERACIONAL | — |
+| TIPOVENDORDESC | VARCHAR2(1) | Tipo da negociação vendor ou desconto. Se o tipo da negociação é vendor(V) ou desconto(D) | OPERACIONAL | — |
+| CORRESPONDENTE | VARCHAR2(2) | Identifica de que forma fei realizada a transação de cartão TEF ou POS | OPERACIONAL | — |
+| ROTINAPAG | VARCHAR2(100) | Rotina que efetuou o pagamento do título | OPERACIONAL | — |
+| ROTINAFECHA | VARCHAR2(100) | Rotina que efetuou o fechamento do título | OPERACIONAL | — |
+| ROTINADESD | VARCHAR2(100) | Rotina que efetuou o desdobramento do título | OPERACIONAL | — |
+| CNPJCREDENCCARTAO | VARCHAR2(18) | CNPJ da operadora de cartão | OPERACIONAL | — |
+| NUMRESUMO | VARCHAR2(22) | Número do resumo operadora de cartão | OPERACIONAL | — |
+| PDV | VARCHAR2(9) | Número do PDV operadora de cartão | OPERACIONAL | — |
+| CODBAIXACARTAOREDE | NUMBER(10,0) | Código de importação do arquivo de credito REDE | OPERACIONAL | — |
+| ROTINAINSERT | VARCHAR2(100) | Rotina de inserção do registro | OPERACIONAL | — |
+| CODEDITAL | NUMBER(9,0) | Código Edital | OPERACIONAL | — |
+| VALORMULTA | NUMBER(10,2) | Valor de multa do título | OPERACIONAL | — |
+| NUMPROTOCOLOCHQ | VARCHAR2(50) | Numero protocolo da consulta Cheque | OPERACIONAL | — |
+| HASH | VARCHAR2(32) | Hash da validação dos campos do processo de cancelar desdobramento. | OPERACIONAL | — |
+| VERSAOHASH | NUMBER(10,0) | Versão do algoritmo do campo HASH | OPERACIONAL | — |
+| CODCOBSEFAZ | VARCHAR2(4) | Código de cobrança da SEFAZ | OPERACIONAL | — |
+| BANDEIRACARTAO | NUMBER(3,0) | Bandeira do Cartão de Credito ou Debito | OPERACIONAL | — |
+| RAZAOCREDENCCARTAO | VARCHAR2(60) | Razão Social da Credenciadora do Cartão | OPERACIONAL | — |
+| IDPAGAMENTO | NUMBER(10,0) | Código do ID do Pagamento Gerado | OPERACIONAL | — |
+| IDPAGAMENTOLOCAL | NUMBER(10,0) | Código do ID do Pagamento Gerado quando não há intenet | OPERACIONAL | — |
+| SERIALPOS | VARCHAR2(20) | Código do Serial do Equipamento POS | OPERACIONAL | — |
+| IDRESPFISCAL | NUMBER(10,0) | Código do ID da resposta fiscal gerada | OPERACIONAL | — |
+| VLTROCO | NUMBER(18,6) | Indica o valor do troco para aquela cobrança. | OPERACIONAL | — |
+| PASTAARQUIVOBOLETO | VARCHAR2(2000) | Diretório (caminho completo do arquivo) onde será gerado o arquivo PDF do Boleto | OPERACIONAL | — |
+| NUMOS | NUMBER(10,0) | Número da ordem de serviço | OPERACIONAL | — |
+| PERCOMLIQ | NUMBER(8,5) | Percentual de comissão líquido | OPERACIONAL | — |
+| CREDPAGCOMISSMED | VARCHAR2(1) | Se Crédito paga Comissão Medicamento | OPERACIONAL | — |
+| TIPOOPEREDITAL | VARCHAR2(1) | Tipo de Operação do Edital | OPERACIONAL | — |
+| DATACONSOLIDACAOPREFAT | DATE | Data consolidação Pré-Faturamento | OPERACIONAL | — |
+| TIPOCORBAN | VARCHAR2(4) | Layout correspondente bancário | OPERACIONAL | — |
+| VALORENTFUT | NUMBER(10,2) | Valor utilizado para notas fiscais de entrega futuraTV7 no processo home center quando houver Nfce. | OPERACIONAL | — |
+| PROCESSADORTRANSPAGDIGITAL | VARCHAR2(50) | ID de processamento da transação | OPERACIONAL | — |
+| NUMTRANSPAGDIGITAL | VARCHAR2(50) | Número identificador da transação | OPERACIONAL | — |
+| NSUPAGDIGITAL | VARCHAR2(50) | NSU transação | OPERACIONAL | — |
+| CARTEIRADIGITAL | VARCHAR2(1) | Carteira Digital | OPERACIONAL | — |
+| NOMECARTEIRADIGITAL | VARCHAR2(50) | Nome da Carteira Digital | OPERACIONAL | — |
+| ARQUIVOSERASA | VARCHAR2(4000) | Dados do arquivo SERASA gerado para o título. | OPERACIONAL | — |
+| HUBNUMCAIXAPADRAO | NUMBER(4,0) | Caixa padrão para Pagamento Digital | OPERACIONAL | — |
+| CODAUTTEF | VARCHAR2(15) | Código de autorização TEF | OPERACIONAL | — |
+| DTRETIRADASERASASIMPLES | DATE | Apresenta a data em que o lançamento foi enviado pra exclusão ao serasa no arquivo SIMPLES | OPERACIONAL | — |
+| DTENVIOSERASASIMPLES | DATE | Data de envio para o Serasa no arquivo SIMPLES | OPERACIONAL | — |
+| IDANTECIPA | VARCHAR2(14) | Utilizado para armazenar o ERP ID do título origem relacionado com a integração do TOTVS Antecipa. | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOPREST | VARCHAR2(1) | Campo para descrição do tipo do lançamento. (Tipo: C - Conta \| B - Caixa/Banco) | OPERACIONAL | — |
+| CANCELDESD | VARCHAR2(1) | Cancelamento desdobramento | OPERACIONAL | — |
+| CODINSTDOACAOTEF | NUMBER(6,0) | Código da Instituição de Caridade, rotina 2070, para doação de troco via TEF | OPERACIONAL | — |
+| VALORCOMTROCO | NUMBER(16,3) | VALOR DESTINADO AO TROCO RELACIONADO A VENDA | OPERACIONAL | — |
+| VLDOACAOINSTAJUDATEF | NUMBER(16,3) | Valor da doação troco TEF para a Instituição de Ajuda | OPERACIONAL | — |
+| NUMTRANSBAIXA | NUMBER(8,0) | Id para controle de baixa | OPERACIONAL | — |
+| CNPJPAG | VARCHAR2(14) | CNPJ Pagador | OPERACIONAL | — |
+| UFPAG | VARCHAR2(2) | UF Pagador | OPERACIONAL | — |
+| CNPJRECEB | VARCHAR2(14) | CNPJ Recebedor | OPERACIONAL | — |
+| IDTERMPAG | VARCHAR2(40) | ID terminal de pagamento | OPERACIONAL | — |
+| VLRDIFBAIXA | NUMBER(10,2) | Valor da diferença do valor calculado do titulo a receber e do valor pago para a API do bolepix | OPERACIONAL | — |
+| CODAUTORIZACAOTEF1 | VARCHAR2(30) | Mesmo conteúdo da CODAUTORIZACAOTEF, só que do tipo VARCHAR, para guardar retornos de cód. autorização alfanumérica | OPERACIONAL | — |
+| DESDINICIAL | NUMBER(10,0) | Desdobramento inicial(primeira desdobra) | OPERACIONAL | — |
+| DATAINSERT | DATE | Data em que o título foi inserido no banco. | OPERACIONAL | — |
+| PRESTORIG | VARCHAR2(2) | Prestação de Origem | OPERACIONAL | — |
+| NUMTRANSVENDAORIG | NUMBER(10,0) | Número da transação de venda original | OPERACIONAL | — |
+| COOTEF | NUMBER(9,0) | Campo preenchido pela integração com PDV Supermercados onde a informação do COO (Contador de Ordem de Operação) é transmitida para o SiTef ocupando o campo destinado ao número do cupom | OPERACIONAL | — |
+| IDANTECIPACAO | NUMBER(10,0) | Lote de antecipação do Antecipa a que o título pertence. Corresponde a PCANTECIPALOTE.IDANTECIPACAO | OPERACIONAL | — |
+| ANTECIPADO | VARCHAR2(1) | Indica se o título foi antecipado no Antecipa: S = sim, N ou nulo = não | OPERACIONAL | — |
+
+---
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos principais:**
+  - Cliente: `INNER JOIN PCCLIENT C ON P.CODCLI = C.CODCLI`
+  - Cobrança: `CODCOB` → `PCCOB.CODCOB`
+  - Vendedor: `CODUSUR` → `PCUSUARI.CODUSUR`
+- **Títulos em aberto vs. liquidados:** `DTPAG IS NULL` (ou `NVL(VPAGO, 0) < NVL(VALOR, 0)`) indica saldo em aberto; `DTPAG IS NOT NULL` indica baixa/pagamento registrado.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
+
+# 📊 Tabela: PCLANC
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| RECNUM | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| DTLANC | DATE | Sem descrição | OPERACIONAL | — |
+| CODCONTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(9,0) | Descricao coluna CODFORNEC | OPERACIONAL | — |
+| HISTORICO | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DUPLIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| VPAGO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| DTPAGTO | DATE | Sem descrição | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(200) | Descricao coluna LOCALIZACAO | OPERACIONAL | — |
+| NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VALORDEV | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| INDICE | VARCHAR2(1) | Indice de risco do título. | OPERACIONAL | — |
+| PRORROG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| NUMBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTBORDER | DATE | Sem descrição | OPERACIONAL | — |
+| VPAGOBORDERO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| NUMSEQBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE2 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DESCONTOFIN | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TXPERM | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TIPOLANC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| DTCHEQ | DATE | Sem descrição | OPERACIONAL | — |
+| NUMVIA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| TIPOPARCEIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NOMEFUNC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| DTASSINATURA | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOPAGTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| NUMBCODESTDOC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGDESTDOC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMCCDESTDOC | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| NUMDVDESTDOC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMCODBARRA | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFORNECPRINC | NUMBER(9,0) | Descricao coluna CODFORNECPRINC | OPERACIONAL | — |
+| HISTORICO2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| MOEDA | VARCHAR2(4) | Descricao coluna MOEDA | OPERACIONAL | — |
+| DTMOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VLIRRF | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| VLSESTSENAT | NUMBER(18,6) | Grava o valor do SEST/SENAT. | OPERACIONAL | — |
+| NUMTRANSADIANTFOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMAGDESTDOC2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMVIASFICHACP | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DVAG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCAUTOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTAUTOR | DATE | Sem descrição | OPERACIONAL | — |
+| CODROTINABAIXA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| PORTADORCHEQUE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODFUNCRECLASSIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTRECLASSIFIC | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCESTORNOBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTESTORNOBAIXA | DATE | Sem descrição | OPERACIONAL | — |
+| DTPRORROG | DATE | Sem descrição | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Comprador do produto. Na rotina de 1301 - Entrada de Mercadoria será pesquisado o código comprador do pedido de compra e gravar nesse campo. | OPERACIONAL | — |
+| MOEDAESTRANGEIRA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| COTACAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| RECNUMPRINC | NUMBER(8,0) | Armazena em cada lançamento de rateio, o número do primeiro lançamento gerado. Agrupara lançamentos gerados que foram rateados em diversas contas diferentes. | OPERACIONAL | — |
+| COTACAOBAIXA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| FROTA_QTLITROS | NUMBER(20,6) | Dados de Frota: quantidade de litros que foi abastecido (rotinas 631/749). | OPERACIONAL | — |
+| FROTA_CODPRACA | NUMBER(4,0) | Dados de Frota: praça que foi feito o abastecimento, conserto, troca de pneu, travessia de balsa, etc. (rotinas 631/749). | OPERACIONAL | — |
+| FROTA_NUMCAR | NUMBER(8,0) | Dados de Frota: carregamento (viagem) em que as despesas foram feitas (rotina 749). | OPERACIONAL | — |
+| FROTA_CODVEICULO | NUMBER(4,0) | Dados de Frota: código do veículo. Necessário para infomar despesas que não são feitas em viagem, como pintura de baú (rotina 749). | OPERACIONAL | — |
+| FROTA_COMISSAO | NUMBER(14,2) | Dados de Frota: valor da comissão paga ao motorista (rotina 1206). | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMDIIMPORTACAO | VARCHAR2(40) | Campo utilizado para armazenar o número do documento de importação | OPERACIONAL | — |
+| ADIANTAMENTO | VARCHAR2(1) | Campo para identificar se o lançamento de contas a pagar é proveniente de um adiantamento - (Rotina 745). | OPERACIONAL | — |
+| FROTA_DTABASTECE | DATE | Dados de Frota: data e horário do abastecimento. | OPERACIONAL | — |
+| FROTA_KMABASTECE | NUMBER(12,2) | Dados de Frota: quilometragem do abastecimento. | OPERACIONAL | — |
+| FROTA_PESO | NUMBER(5,0) | Dados de Frota: quantidade de peso do frete. | OPERACIONAL | — |
+| DTCOTACAO | DATE | Campo para armazenar a data da cotação do pedido de compra. | OPERACIONAL | — |
+| VALORMOEDAESTRANGEIRA | NUMBER(18,6) | Campo para armazenar o valor do lançamento em moeda estrangeira. | OPERACIONAL | — |
+| PERCDESCFINREAL | NUMBER(14,2) | Indica o percentual de desconto financeiro. | OPERACIONAL | — |
+| PREST | VARCHAR2(2) | Ligação com PCPREST.PREST. | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Numero da negociação de importação. | OPERACIONAL | — |
+| NFSERVICO | VARCHAR2(1) | Campo para indicar se o título gerado é referente a uma nota fiscal de serviço. | OPERACIONAL | — |
+| DTPAGADIANTFOR | DATE | Data que o lancto. adiant. fornecedor foi pago (conciliado) pela 746. | OPERACIONAL | — |
+| DTULTALTER | DATE | Data da última alteração do lançamento pela rotina 750. | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Código do funcionário da última alteração do lançamento pela rotina 750. | OPERACIONAL | — |
+| DTDESD | DATE | Indica a data de desdobramento dos títulos gerados. | OPERACIONAL | — |
+| PAGTONOMEDOCLIENTE | VARCHAR2(1) | Indica se o responsável pela pagamento da GNRE é o cliente. | OPERACIONAL | — |
+| DTCOMPETENCIA | DATE | Indica a data da competencia. | OPERACIONAL | — |
+| BOLETO | VARCHAR2(1) | . | OPERACIONAL | — |
+| CODPROJETO | NUMBER(6,0) | Código de Projeto. Cadastrado na 607 e informado na 749 e 631. | OPERACIONAL | — |
+| VLISS | NUMBER(18,6) | Grava o valor do ISS da NF de serviço. | OPERACIONAL | — |
+| VLINSS | NUMBER(18,6) | Grava o valor do INSS da NF de serviço. | OPERACIONAL | — |
+| VLCSRF | NUMBER(18,6) | Grava o valor do CSRF da NF de serviço. | OPERACIONAL | — |
+| FUNCBLOQ | NUMBER(10,0) | Funcionário que realizou o bloqueio. | OPERACIONAL | — |
+| DTBLOQ | DATE | Data do bloqueio. | OPERACIONAL | — |
+| OBSBLOQ | VARCHAR2(200) | Observação de bloqueio. | OPERACIONAL | — |
+| VLPIS | NUMBER(18,6) | Valor do imposto PIS. | OPERACIONAL | — |
+| VLCOFINS | NUMBER(18,6) | Valor do imposto COFINS. | OPERACIONAL | — |
+| NUMCONTRATOCAMBIO | VARCHAR2(20) | Número do contrato de câmbio. | OPERACIONAL | — |
+| VLVARIACAOCAMBIAL | NUMBER(18,6) | Valor da variação cambial. | OPERACIONAL | — |
+| VLOUTRAS | NUMBER(12,0) | Outros valores. | OPERACIONAL | — |
+| IDCONTROLEEMBARQUE | VARCHAR2(20) | Identificação do controle de embarque. | OPERACIONAL | — |
+| NUMTRANSENTNF | NUMBER(10,0) | Número de transação da NF de entrada | OPERACIONAL | — |
+| AGENDAMENTO | VARCHAR2(1) | Indica se o lançamento foi enviado para agendamento S ou N. | OPERACIONAL | — |
+| DTAGENDAMENTO | DATE | Data do agendamento. | OPERACIONAL | — |
+| CODROTINACAD | VARCHAR2(40) | Rotina de cadastro do contas a pagar | OPERACIONAL | — |
+| CODROTINAALT | VARCHAR2(40) | Rotina de alteração do contas a pagar | OPERACIONAL | — |
+| FORMAPGTO | VARCHAR2(4) | Forma de pagamento | OPERACIONAL | — |
+| VRECEITABRUTA | NUMBER(18,2) | Valor da Receita bruta utilizado no darf simples | OPERACIONAL | — |
+| PERCRECEITABRUTA | NUMBER(4,2) | Percentual da receita bruta utilizado no darf simples | OPERACIONAL | — |
+| CODRECEITA | NUMBER(4,0) | Código da Receita para Lançamentos de Tributos | OPERACIONAL | — |
+| NUMPARCELAMENTO | NUMBER(6,0) | Número chave do parcelamento | OPERACIONAL | — |
+| NUMSEQPARCELAMENTO | NUMBER(10,0) | Número sequencial de parcelamento utilizado para ordenação | OPERACIONAL | — |
+| PARCELA | VARCHAR2(6) | Número de prestação | OPERACIONAL | — |
+| DTCANCEL | DATE | Data cancelamento contas a pagar de entrada de NF. | OPERACIONAL | — |
+| DTIMPRESSAO | DATE | Data de impressão do Cheque/Boleto. | OPERACIONAL | — |
+| FORNECEDOR | VARCHAR2(60) | Parceiro do lançamento. | OPERACIONAL | — |
+| VLRPARIDADEMOEDA | NUMBER(14,2) | Valor da Paridade da Moeda. | OPERACIONAL | — |
+| MOEDAPARIDADE | NUMBER(6,0) | Moeda da Paridade. | OPERACIONAL | — |
+| NUMSEQCONTRATOEMPRESTIMO | NUMBER(10,0) | Número sequencial do contrato. | OPERACIONAL | — |
+| CODLANCAMENTORM | VARCHAR2(30) | Código de lançamento RM | OPERACIONAL | — |
+| RECNUMBAIXA | NUMBER(8,0) | RecNum do lançamento principal da baixa. | OPERACIONAL | — |
+| TIPOAUTORIZACAO | VARCHAR2(2) | Tipo de autorização do pagamento do borderô. | OPERACIONAL | — |
+| VLRUTILIZADOADIANTFORNEC | NUMBER(12,2) | Valor que já foi utilizado pelo adiantamento a Fornecedor | OPERACIONAL | — |
+| NUMBANCOCONTRATO | NUMBER(10,0) | Número do banco do contrato de cambio | OPERACIONAL | — |
+| LACREDIGCONECSOCIAL | NUMBER(11,0) | Lacre + Digito de Conectividade Social | OPERACIONAL | — |
+| OBSRETORNO | VARCHAR2(200) | Observação do processamento do arquivo retorno. | OPERACIONAL | — |
+| VLDESPFIN | NUMBER(18,6) | Valor Desp. financ. (Vendor) | OPERACIONAL | — |
+| VLINSSTOMADOR | NUMBER(18,6) | Grava o valor do INSS do tomador de serviço. | OPERACIONAL | — |
+| DTPROCESSAMENTO | DATE | Data de processamento do arquivo retorno. | OPERACIONAL | — |
+| DTREMESSA | DATE | Data de geração da remessa de pagamento. | OPERACIONAL | — |
+| CODSERVICOSPEDEFD | NUMBER(8,0) | Código do serviço da NF de serviço. | OPERACIONAL | — |
+| SERIE | VARCHAR2(5) | Serie | OPERACIONAL | — |
+| CHAPA_RM | VARCHAR2(16) | Chapa de identificação da RM | OPERACIONAL | — |
+| GNRE | VARCHAR2(1) | Informar se o titulo foi gerado pela GNRE | OPERACIONAL | — |
+| IDENTIFICADORFGTS | VARCHAR2(16) | Identificador do FGTS | OPERACIONAL | — |
+| CODROTINAVERSAOCAD | VARCHAR2(100) | Código e versão da rotina de cadastro | OPERACIONAL | — |
+| CODROTINAVERSAOALT | VARCHAR2(100) | Código e versão da rotina de alteração | OPERACIONAL | — |
+| CODROTINAVERSAOBAIXA | VARCHAR2(100) | Código e versão da rotina de baixa | OPERACIONAL | — |
+| CODROTINAVERSAODESD | VARCHAR2(100) | Código e versão da rotina de desdobramento | OPERACIONAL | — |
+| DTVENCORIGEM | DATE | Data de vencimento origem | OPERACIONAL | — |
+| TIPOSERVICO | VARCHAR2(2) | Tipo de Serviço (20 - Pag. Fornecedor, 30 - Pag. Salários, 22 - Pag. Tributos, 99 - Outros Pag.) | OPERACIONAL | — |
+| DTENVIOFLUIG | DATE | Campo indicador de envio de documento para o Fluig | OPERACIONAL | — |
+| NUMSOLICITACAOFLUIG | NUMBER(10,0) | Campo com numero de solicitacao gerado pelo Fluig para indicacao de recebimento do documento pelo mesmo. | OPERACIONAL | — |
+| QTDENVIOSFLUIG | NUMBER(4,0) | Campo com a quantidade de vezes de envio do documento ao Fluig. | OPERACIONAL | — |
+| OPCAOPAGAMENTOIPVA | NUMBER(1,0) | Campo referente a opção de pagamento de IPVA | OPERACIONAL | — |
+| CODCOBSEFAZ | VARCHAR2(4) | Código de cobrança da SEFAZ | OPERACIONAL | — |
+| BANDEIRACARTAO | NUMBER(3,0) | Bandeira do Cartão de Credito ou Debito | OPERACIONAL | — |
+| CNPJCREDENCCARTAO | VARCHAR2(18) | CNPJ da Credenciadora do Cartão | OPERACIONAL | — |
+| RAZAOCREDENCCARTAO | VARCHAR2(60) | Razão Social da Credenciadora do Cartão | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(15) | Número de autorização do Cartão | OPERACIONAL | — |
+| CODFUNCAUTSUPLORC | NUMBER(8,0) | CODIGO FUNCIONARIO AUTORIZACAO SUPLEMENTACAO ORCAMENTARIA | OPERACIONAL | — |
+| DATAAUTSUPLORC | DATE | DATA AUTORIZACAO SUPLEMENTACAO ORCAMENTARIA | OPERACIONAL | — |
+| CODMOEDABAIXA | VARCHAR2(4) | Código da moeda de baixa de movimentação bancária | OPERACIONAL | — |
+| DTREJEICAOSUPLORC | DATE | Data da rejeição da suplementação orçamentária | OPERACIONAL | — |
+| CODFUNCREJEICAOSUPLORC | NUMBER(8,0) | Funcionário que rejeitou a suplementqação orçamentária | OPERACIONAL | — |
+| HISTORICOREJEICAOSUPLORC | VARCHAR2(200) | Histórico da rejeição da suplementação orçamentária | OPERACIONAL | — |
+| DTAUTOR2 | DATE | Data da segunda autorização | OPERACIONAL | — |
+| CODFUNCAUTOR2 | NUMBER(8,0) | Código do segundo funcionário que atutorização | OPERACIONAL | — |
+| DATACONSOLIDACAOPREFAT | DATE | Data consolidação Pré-Faturamento | OPERACIONAL | — |
+| UTILIZOURATEIOCONTA | VARCHAR2(1) | Definte se o lançamento usou o rateio de conta | OPERACIONAL | — |
+| PRCRATEIOUTILIZADO | NUMBER(18,6) | Percentual do rateio que foi utilizado da conta gerencial | OPERACIONAL | — |
+| DTAUTOR1 | DATE | Data da primeira autorização | OPERACIONAL | — |
+| CODFUNCAUTOR1 | NUMBER(8,0) | Código do primeiro funcionário que atutorização | OPERACIONAL | — |
+| AUTENTICACAO | VARCHAR2(64) | Autenticação bancária Segmento Z | OPERACIONAL | — |
+| NUMPRESTACAOCONTA | NUMBER(10,0) | Número da prestação de contas da rot. 782 | OPERACIONAL | — |
+| NUMADIANTAMENTO | NUMBER(10,0) | Número do adiantamento da rot. 782 | OPERACIONAL | — |
+| DTCOTACAOBAIXA | DATE | Data de cotação na quitação do título negociado em moeda estrangeira. | OPERACIONAL | — |
+| CODSERVICOSPEDIRPF | NUMBER(10,0) | Código do serviço de rendimento de pessoa física | OPERACIONAL | — |
+| CODSERVICOSPEDIRPJ | NUMBER(10,0) | Código do serviço de rendimento de pessoa jurídica | OPERACIONAL | — |
+| REINFEVENTOR4040 | VARCHAR2(1) | Definir se o lançamento se refere ao REINF Evento 4040 | OPERACIONAL | — |
+| CODSERVICOSPEDBNI | NUMBER(10,0) | Código do serviço de rendimento de beneficiário não identificado | OPERACIONAL | — |
+| DTCOMPETENCIAIRRETIDO | DATE | Informar o mês competência do IRRF para EFD-REINF | OPERACIONAL | — |
+| CHAVEPIX | VARCHAR2(100) | Chave pix para transferência | OPERACIONAL | — |
+| TIPOCHAVEPIX | VARCHAR2(20) | Descrição do tipo da chave pix | OPERACIONAL | — |
+| CODTIPOCHAVEPIX | VARCHAR2(2) | Código do tipo da chave pix | OPERACIONAL | — |
+| QRCODEPIX | VARCHAR2(500) | Qr-code para pagamento com pix | OPERACIONAL | — |
+| VLBASEIR | NUMBER(18,6) | Valor Base IR | OPERACIONAL | — |
+| VLBASEPCC | NUMBER(18,6) | Valor Base PIS COFINS CSRF | OPERACIONAL | — |
+| RESCISAO | VARCHAR2(1) | Campo utilizado para informar se é contas a pagar de rescisão de contrato de RCA | OPERACIONAL | — |
+| CODAGRUPAMENTO | NUMBER(10,0) | Código do agrupamento - Vínculo com PCLANCAGRUPADO | OPERACIONAL | — |
+| DTAGRUPAMENTO | DATE | Data de agrupamento | OPERACIONAL | — |
+| DTCANCELAGRUPAMENTO | DATE | Data do cancelamento do agrupamento | OPERACIONAL | — |
+| CODFUNCAGRUPAMENTO | NUMBER(8,0) | Código funcionário que agrupou o título | OPERACIONAL | — |
+| CODFUNCCANCELAGRUPAMENTO | NUMBER(8,0) | Código do funcionário que cancelou o agrupamento | OPERACIONAL | — |
+| AGRUPADO | VARCHAR2(1) | Título agrupado | OPERACIONAL | — |
+| PROVPARCEMP | VARCHAR2(1) | Parcelamento proveniente de empréstimo de contrato FINIMP | OPERACIONAL | — |
+| LANCEXCLUIDO | VARCHAR2(1) | Campo utilizado pelo módulo contábil para identificar lançamentos que foram desdobrados e cancelados posteriormente | OPERACIONAL | — |
+| LOGENVIOCP | VARCHAR2(200) | LOG DE ENVIO DE CONTAS A PAGAR | OPERACIONAL | — |
+| DTENVIOCP | DATE | Data de envio do contas a pagar | OPERACIONAL | — |
+| STATUSENVIOCP | VARCHAR2(30) | Status do envio de contas a pagar | OPERACIONAL | — |
+| LOGRETORNOCP | VARCHAR2(200) | Log de retorno de contas a pagar | OPERACIONAL | — |
+| STATUSRETORNOCP | VARCHAR2(30) | Status do retorno do contas a pagar | OPERACIONAL | — |
+| DTRETORNOCP | DATE | Data de retorno do contas a pagar | OPERACIONAL | — |
+| JSONENVIOCP | CLOB | Json de envio do contas a pagar | OPERACIONAL | — |
+| JSONRETORNOCP | CLOB | Json de retorno do contas a pagar | OPERACIONAL | — |
+| MOTIVONAOEFETIVACAOCP | VARCHAR2(200) | Descrição do motivo da não efetivação de pagamento do contas a pagar | OPERACIONAL | — |
+| DTGERACAOTXTCP | DATE | Data de geração do arquivo remessa do contas a pagar | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Número de Nota de Serviço | OPERACIONAL | — |
+| BORDEROESCRITURAL | VARCHAR2(1) | Determina se o borderô é do tipo escritural | OPERACIONAL | — |
+
+---
+*Documentação gerada automaticamente.*
+
+# 📊 Tabela: PCBANCO
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODBANCO | NUMBER(4,0) | Código Banco ¿ O código da filial passa a ser obrigatório. Caso, o caixa/banco, for utilizado por todas as filiais deverá informar o código 99 | CHAVE PRIMÁRIA (PK) | — |
+| NOME | VARCHAR2(30) | Nome Banco ¿ Nome do banco | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Número Banco ¿ Informar o Número do Banco | OPERACIONAL | — |
+| AGENCIA | VARCHAR2(6) | Agência / DV | OPERACIONAL | — |
+| CONTA | VARCHAR2(15) | Descricao coluna CONTA | OPERACIONAL | — |
+| PROXNUMCH | NUMBER(6,0) | Próximo Nº cheque | OPERACIONAL | — |
+| CODCONTABIL | NUMBER(12,0) | Descricao coluna CODCONTABIL | OPERACIONAL | — |
+| PROXNUMREMESSA | NUMBER(7,0) | Próx.Núm.Remessa ¿ Ajuda para o campo | OPERACIONAL | — |
+| TIPOCXBCO | VARCHAR2(1) | Tipo Banco ¿ Informar o Tipo do Banco/Caixa | OPERACIONAL | — |
+| PROXNOSSONUMBCO | NUMBER(15,0) | Próx.Nosso Núm.BCO ¿ Ajuda para o campo | OPERACIONAL | — |
+| NUMCARTEIRA | VARCHAR2(2) | Núm.Carteira ¿ Ajuda para o campo | OPERACIONAL | — |
+| NUMCONVENIO | NUMBER(10,0) | Núm.Convênio ¿ Ajuda para o campo | OPERACIONAL | — |
+| FLUXOCX | VARCHAR2(1) | Exibir no fluxo de caixa | OPERACIONAL | — |
+| CONTAPAGMAGNETICO | VARCHAR2(10) | Conta Pagamento Mag. ¿ Ajuda para o campo | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código Filial ¿ O código da filial passa a ser obrigatório. Caso, o caixa/banco, for utilizado por todas as filiais deverá informar o código 99 | OPERACIONAL | — |
+| NUMCARTEIRA3 | VARCHAR2(3) | Núm.Carteira 3 ¿ Ajuda para o campo | OPERACIONAL | — |
+| PROXNUMCUSTODIA | NUMBER(6,0) | Próx.Núm.Custódia ¿ Ajuda para o campo | OPERACIONAL | — |
+| FAIXAINI | NUMBER(15,0) | Faixa Inicial ¿ Ajuda para o campo | OPERACIONAL | — |
+| FAIXAFIM | NUMBER(15,0) | Faixa Final ¿ Ajuda para o campo | OPERACIONAL | — |
+| TIPOCOB | VARCHAR2(2) | Tipo Cobrança ¿ Ajuda para o campo | OPERACIONAL | — |
+| VARIACAO | NUMBER(3,0) | Variação ¿ Ajuda para o campo | OPERACIONAL | — |
+| NOMERTM | VARCHAR2(4) | Nome RTM ¿ Ajuda para o campo | OPERACIONAL | — |
+| AGENCIAENTREGA | VARCHAR2(6) | Agencia Entrega ¿ Ajuda para o campo | OPERACIONAL | — |
+| NUMCONVENIOCUSTODIA | NUMBER(10,0) | Núm.Convênio Custódia ¿ Ajuda para o campo | OPERACIONAL | — |
+| PROXNUMPAGTO | NUMBER(10,0) | Próx.Núm.Pagto. ¿ Ajuda para o campo | OPERACIONAL | — |
+| NUMSEQCUSTODIA | NUMBER(5,0) | Núm.Seq.Custódia ¿ Ajuda para o campo | OPERACIONAL | — |
+| CODCLIENTENOBANCO | VARCHAR2(20) | Cód.Cliente Banco ¿ Ajuda para o campo | OPERACIONAL | — |
+| CODCONTABILDNI | NUMBER(12,0) | Descricao coluna CODCONTABILDNI | OPERACIONAL | — |
+| CODCONTABILCOBS | NUMBER(12,0) | Descricao coluna CODCONTABILCOBS | OPERACIONAL | — |
+| CODCONTABILCHDV | NUMBER(12,0) | Descricao coluna CODCONTABILCHDV | OPERACIONAL | — |
+| GERARBOLETO | VARCHAR2(1) | Gerar Boleto ¿ Ajuda para o campo | OPERACIONAL | — |
+| AGENCIACORRESPONDENTE | VARCHAR2(10) | Agencia Correspondente ¿ Ajuda para o campo | OPERACIONAL | — |
+| NUMCOLSVENDOR | NUMBER(6,0) | Nº de colunas remessa vendor | OPERACIONAL | — |
+| NUMDIASPROTESTO | VARCHAR2(2) | Núm.Dias Protesto ¿ Ajuda para o campo | OPERACIONAL | — |
+| NOSSONUMBCOPREIMPR | NUMBER(30,0) | Nosso Núm.BCO Pre-Imp ¿ Ajuda para o campo | OPERACIONAL | — |
+| ANOREMESSA | NUMBER(4,0) | Campo para controle do ano de envio de remessa, utilizado. | OPERACIONAL | — |
+| BAIXATITULONAOACERTADO | VARCHAR2(1) | Indica se baixará, via cobrança magnética, título ainda não acertado. | OPERACIONAL | — |
+| BAIXAJUROSMENORCM | VARCHAR2(1) | Indica que baixará, via cobrança magnética, título pago com juros a menor. | OPERACIONAL | — |
+| NAOBAIXAJUROSMENORCM | VARCHAR2(1) | Indica que não baixará, via cobrança magnética, título pago com juros a menor. | OPERACIONAL | — |
+| BAIXATITULOSDESCFINCM | VARCHAR2(1) | Indica que baixará, via cobrança magnética, título pago com desconto. | OPERACIONAL | — |
+| VLTARIFABANCARIA | NUMBER(8,2) | Valor da tarifa bancária individual do banco. | OPERACIONAL | — |
+| USATARIFABANCARIAPORBANCO | VARCHAR2(1) | [S] = Indica que o valor da tarifa bancária é individual para cada banco, parametrizado na rotina 524. [N] = Indica que o valor da tarifa bancário é único, parametrizado na rotina 132. | OPERACIONAL | — |
+| CODCEDENTE | VARCHAR2(20) | Código do Cedente na emissão do Boleto Bancário. \|Campo do tipo caracter, de tamanho 20. | OPERACIONAL | — |
+| NUMCODLAYOUTCUSTODIA | NUMBER(5,0) | Indica o código do layout da custódia usado pelo banco. | OPERACIONAL | — |
+| CGCREMESSA | VARCHAR2(14) | Indica o CGC do cliente usado na remessa ao banco. | OPERACIONAL | — |
+| PROXNOSSONUMBCOECF | NUMBER(10,0) | Numerador de nosso número de banco usado para as vendas ECF (PCAUX2075) na emissão de boleto bancário se usado servidor intermediário. | OPERACIONAL | — |
+| INCDUPJUROSDESD | VARCHAR2(1) | Parâmetro utilizada para o processo de não geração de títulos para o valor do juros pagos pelo cliente a menor. | OPERACIONAL | — |
+| VALORGERAJUROS | NUMBER(6,2) | Determinar o valor máximo do juros que não será cobrado do cliente, quando o parâmetro INCDUPJUROSDESD ="S". | OPERACIONAL | — |
+| NOMEPREFREMESSA | VARCHAR2(10) | Prefixo do arquivo remessa. | OPERACIONAL | — |
+| GERARCRECEBERCARTORIO | VARCHAR2(1) | Indica que gera contas a receber de custas cartório. | OPERACIONAL | — |
+| QTHORASMAXFECHACX | NUMBER(6,0) | Indica a quantidade máxima de horas para fechamento de caixa. | OPERACIONAL | — |
+| UTILIZAFECHAMENTOCAIXA | VARCHAR2(1) | Indica se utiliza fechamento de caixa. | OPERACIONAL | — |
+| PERCMULTA | NUMBER(5,2) | Indica o percentual de multa a ser cobrado para operações de boletos agrupados. | OPERACIONAL | — |
+| USABANCOSEC | VARCHAR2(1) | Campo utilizado para informar se a filial utiliza ou não banco secundário. | OPERACIONAL | — |
+| CODBANCOSEC | NUMBER(4,0) | Campo utilizado para informar o banco secundário para impressão de boletas. | OPERACIONAL | — |
+| ACEITAPGTOMENOR | VARCHAR2(1) | Indica se será aceito pagamento a menor. | OPERACIONAL | — |
+| GERARCREDCLIPAGMAIOR | VARCHAR2(1) | Indica se gera credito cliente. | OPERACIONAL | — |
+| BAIXARSEMINFORMARFILIAL | VARCHAR2(1) | Indica se para cobrança não registrada será possível baixar sem informar código da filial. | OPERACIONAL | — |
+| ACEITADEPOSITOVERBAFORNEC | VARCHAR2(1) | Indica se aceita deposito verba de fornecedor. | OPERACIONAL | — |
+| POSICAO | VARCHAR2(2) | Indica banco aberto ou fechado para o caixa. | OPERACIONAL | — |
+| VAREJO | VARCHAR2(1) | Indica se este banco é para o varejo ou não. | OPERACIONAL | — |
+| CODFUNCCAIXA | NUMBER(6,0) | Indica o código funcionário caixa aberto. | OPERACIONAL | — |
+| DTABERTURA | DATE | Indica a data abertura do caixa. | OPERACIONAL | — |
+| VALORMINENVIOPROT | NUMBER(6,2) | Indica o valor mínimo do título para envio à protesto. | OPERACIONAL | — |
+| NUMCONVENIOCEF | VARCHAR2(20) | Indica o número do convênio para os clientes que utilizam o banco CEF - 240. | OPERACIONAL | — |
+| BLOQCREDCLIBAIXA | VARCHAR2(1) | Bloquear os créditos gerados pela rotina 1502. | OPERACIONAL | — |
+| CODCONTDESPBC | NUMBER(10,0) | Código de conta para lançamento de despesa bancária. | OPERACIONAL | — |
+| CODLAYOUTCM | NUMBER(8,0) | Código layout para utilização na rotina 1521. | OPERACIONAL | — |
+| CODBACEN | VARCHAR2(20) | Código da instituição bancária. | OPERACIONAL | — |
+| GERARRECEITAPAGMAIOR | VARCHAR2(1) | Código da instituição bancária. | OPERACIONAL | — |
+| DESCTARBANC | VARCHAR2(1) | Desconsiderar a tarifa bancária para baixa de títulos pagos até o vencimento | OPERACIONAL | — |
+| BAIXATITCOMDIFVALORES | VARCHAR2(1) | Baixa títulos com diferenção de valores entre o arquivo e a PCPREST. | OPERACIONAL | — |
+| VLRMAXBAIXATITPAGAR | NUMBER(14,2) | Valor máximo para pagamento de contas a pagar. | OPERACIONAL | — |
+| GERADOISDVBANCOSAFRACORRESP | VARCHAR2(1) | Gera 2 DVs para o Banco Safra. | OPERACIONAL | — |
+| CODEVENTOINTFOLHADEB | VARCHAR2(6) | Código evento integração folha crédito | OPERACIONAL | — |
+| CODEVENTOINTFOLHACRED | VARCHAR2(6) | Código evento integração folha débito | OPERACIONAL | — |
+| TIPOVALORPAGOBANRISUL | NUMBER(1,0) | Tipo da composição do valor pago para o Banrisul. | OPERACIONAL | — |
+| GERAXMLNFE | VARCHAR2(1) | Gerar xml nfe. | OPERACIONAL | — |
+| GERARCNAB444 | VARCHAR2(1) | Gerar aquivo remessa com 444 posições | OPERACIONAL | — |
+| UTILIZABAIXACC | VARCHAR2(1) | Se utiliza baixa de cartão ou não. | OPERACIONAL | — |
+| PERCDESCONTODIA | NUMBER(6,2) | Percentual de desconto por dia de adiantamento de pagamento. | OPERACIONAL | — |
+| NUMCONVENIOPAGTO | VARCHAR2(20) | Núm.Convênio Pgto ¿ Ajuda para o campo | OPERACIONAL | — |
+| BANCORETORNO | NUMBER(4,0) | Banco de retorno | OPERACIONAL | — |
+| NAOBAIXAAPOSVENCSEMVALORMULTA | VARCHAR2(1) | Não permitir baixa de título após o vencimento sem valor de multa | OPERACIONAL | — |
+| CODLAYOUTCPREM | NUMBER | Código layout cobrança remessa | CHAVE ESTRANGEIRA (FK) | [PCLAYOUTCOB](PCLAYOUTCOB.md) |
+| CODLAYOUTCPRET | NUMBER | Código layout cobrança retorno | CHAVE ESTRANGEIRA (FK) | [PCLAYOUTCOB](PCLAYOUTCOB.md) |
+| GERARNOSSONUMEROBASA7DIGITOS | VARCHAR2(1) | Gerar nosso número Banco Basa 7 dígitos | OPERACIONAL | — |
+| NUMDIASBAIXATITULO | NUMBER(3,0) | Quantidade de dias para baixa de título (utilizado somente pelo banco 104) | OPERACIONAL | — |
+| NOSSONUMBCO17DIGCOBCEFSIGCBREG | VARCHAR2(1) | Nosso numero banco com 17 digitos para cobrança CEF SIGC registrada | OPERACIONAL | — |
+| SOMADESPVPAGO | VARCHAR2(1) | Somar despesas de cobrança ao valor pago | OPERACIONAL | — |
+| VALIDACODBANCOCM | VARCHAR2(1) | Validar o código do banco na baixa dos títulos na rotina 1502 | OPERACIONAL | — |
+| BAIXATITDESCONSIDERANDODESC | VARCHAR2(1) | Desconsiderar desconto quando o título for pago integralmente | OPERACIONAL | — |
+| VLRMAXIMODOC | NUMBER(18,6) | Valor Máximo para transação entre bancos | OPERACIONAL | — |
+| CODLAYOUTCODBARRA | NUMBER(10,0) | Código do Layout de boleto. | CHAVE ESTRANGEIRA (FK) | [PCLAYOUTBOLETO](PCLAYOUTBOLETO.md) |
+| CODLAYOUTRETORNOCR | NUMBER(10,0) | Codigo do layout de geração do Arquivo de Retorno da Rotina 1531 e 1532 | OPERACIONAL | — |
+| CONSIDERADESPCOBBANC | VARCHAR2(1) | Considerar despesa de cobrança bancária do arquivo de retorno no valor devido do título | OPERACIONAL | — |
+| CODPLANOCONTABIL | VARCHAR2(50) | Código de plano de contas contábeis | OPERACIONAL | — |
+| EXTENSAOARQREMESSA | VARCHAR2(10) | Extensão do arquivo de remessa gerado | OPERACIONAL | — |
+| CODCOBCESSAOACEITA | VARCHAR2(4) | Código da cobrança cessão de crédito a terceiros | OPERACIONAL | — |
+| TXANOCESSAO | NUMBER(20,8) | Taxa por ano cessão de crédito | OPERACIONAL | — |
+| CODLAYOUT600REM | NUMBER(4,0) | Código layout cobrança remessa CNAB 600 | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| USATARIFABANCARIABANCOBOLEPIX | VARCHAR2(1) | Define se a tarifa do boleto híbrido será específica por banco (S) ou geral (N). | OPERACIONAL | — |
+| VLTARIFABANCARIABOLEPIX | NUMBER(8,2) | Valor da tarifa para todos os bancos, se não for por banco. | OPERACIONAL | — |
+| BAIXAMULTAMENORCM | VARCHAR2(1) | Indica que baixará, via cobrança magnética, título pago com multa a menor. | OPERACIONAL | — |
+| TRUNCACASACALCJURODIA | VARCHAR2(1) | Trunca em duas casas o cálculo dos juros diário | OPERACIONAL | — |
+| NUMOPERACAO | NUMBER(7,0) | Número da operação, usado no código de barras do banco ASA. | OPERACIONAL | — |
+| CODCREDENCIAL | NUMBER(4,0) | Código da credencial de acesso a API do banco | CHAVE ESTRANGEIRA (FK) | [PCCREDENCIAL](PCCREDENCIAL.md) |
+| CAMINHOARQUIVOREMESSA | VARCHAR2(1000) | Caminho para gravação do arquivo txt de pagamentos que não são integrados por API | OPERACIONAL | — |
+| BAIXACARTORIOSEMJUROSOUMULTA | VARCHAR2(1) | Permite baixa no cartório sem juros ou multa | OPERACIONAL | — |
+
+---
+*Documentação gerada automaticamente.*
+
+# 📊 Tabela: PCCONTA
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCONTA | NUMBER(10,0) | Código da conta | CHAVE PRIMÁRIA (PK) | — |
+| CONTA | VARCHAR2(40) | Nome da conta | OPERACIONAL | — |
+| GRUPOCONTA | NUMBER(4,0) | Código do grupo | OPERACIONAL | — |
+| CODCONTAMASTER | NUMBER(10,0) | Código da conta master | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Tipo de conta | OPERACIONAL | — |
+| INVESTIMENTO | VARCHAR2(1) | Conta de investimento? | OPERACIONAL | — |
+| BONIFIC | VARCHAR2(1) | Bonificação? | OPERACIONAL | — |
+| VLORCAMES | NUMBER(14,2) | Valor do orçamento ao mês ¿ Utilize a rotina 755 para informar para o valor orçado do mês | OPERACIONAL | — |
+| FIXAVARIAVEL | VARCHAR2(1) | Tipo fixa/variável | OPERACIONAL | — |
+| GERAPROVLANCCONTAB | VARCHAR2(1) | Gerar provisão de lançamento contábil? | OPERACIONAL | — |
+| CODCONTACONTRAPARTIDA | NUMBER(10,0) | Conta de contra-partida | OPERACIONAL | — |
+| USARATEIOCENTROCUSTO | VARCHAR2(1) | Usa rateio por Centro de Custo? | OPERACIONAL | — |
+| CODCENTROCUSTOPADRAO | NUMBER(10,0) | Código do Centro de Custo Padrão | OPERACIONAL | — |
+| VERBA | VARCHAR2(1) | Conta contábil de verba. | OPERACIONAL | — |
+| CONTACONTABIL | VARCHAR2(12) | Conta contábil | OPERACIONAL | — |
+| CODEVENTOINTFOLHA | VARCHAR2(1000) | Cód. Evento folha - RM | OPERACIONAL | — |
+| CODSECAOINTFOLHA | VARCHAR2(50) | Código da seção integração folha | OPERACIONAL | — |
+| RESTRINGIRNOBALANCETE | VARCHAR2(1) | Campo que define a restricao de apresentacao da conta no balancete (rotina 124) | OPERACIONAL | — |
+| UTILIZACENTROCUSTORESTRITO | VARCHAR2(2) | Indica se a conta utiliza restrição de centro de custo | OPERACIONAL | — |
+| PRESTACAODECONTAS | VARCHAR2(1) | É conta de prestação de contas? | OPERACIONAL | — |
+
+---
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamento com grupo de contas:** `LEFT JOIN PCGRUPO G ON G.CODGRUPO = C.GRUPOCONTA`.
+- **Contas de investimento (Rotina 125):** identificadas estritamente por `PCCONTA.INVESTIMENTO = 'S'` (contas com `'N'` compõem despesas operacionais no totalizador `990`).
+- **Dimensão gerencial:** quando `PCCENTROCUSTO` não estiver estruturada, `PCCONTA` (`CODCONTA`, `CONTA`) atua como plano de contas gerencial para DRE.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
+
+# 📊 Tabela: PCGRUPO
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODGRUPO | NUMBER(4,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| GRUPO | VARCHAR2(40) | Nome do grupo | OPERACIONAL | — |
+| RESTRINGIRNOBALANCETE | VARCHAR2(1) | Campo que define a restricao de apresentacao do grupo de conta no balancete (rotina 124) | OPERACIONAL | — |
+| USACONTACONTABIL | VARCHAR2(1) | Campo que define se será obrigatório informar conta contábil na criação da conta. | OPERACIONAL | — |
+
+---
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Ligação com contas:** `PCGRUPO.CODGRUPO = PCCONTA.GRUPOCONTA`.
+- **Regras de DRE / Balancete (Rotinas 124 e 125):**
+  - Grupos `100` e `>= 990` representam linhas sintéticas/totalizadoras (ex.: `990` Total de Despesas).
+  - Grupo `250` concentra verbas/receitas comerciais que abatem o saldo na conciliação da Rotina 125 quando preservado o sinal algébrico.
+  - Grupo `800` requer atenção na DRE para evitar dupla contagem com totalizadores da `PCAUXLAN`.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
+
+# 📊 Tabela: PCAUXLAN
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| ANO | NUMBER(4,0) | ANO | CHAVE PRIMÁRIA (PK) | — |
+| CODCONTA | NUMBER(10,0) | ANO | CHAVE PRIMÁRIA (PK) | — |
+| VLMES1 | NUMBER(16,2) | VLMES1 | OPERACIONAL | — |
+| VLMES2 | NUMBER(16,2) | VLMES2 | OPERACIONAL | — |
+| VLMES3 | NUMBER(16,2) | VLMES3 | OPERACIONAL | — |
+| VLMES4 | NUMBER(16,2) | VLMES4 | OPERACIONAL | — |
+| VLMES5 | NUMBER(16,2) | VLMES5 | OPERACIONAL | — |
+| VLMES6 | NUMBER(16,2) | VLMES6 | OPERACIONAL | — |
+| VLMES7 | NUMBER(16,2) | VLMES7 | OPERACIONAL | — |
+| VLMES8 | NUMBER(16,2) | VLMES8 | OPERACIONAL | — |
+| VLMES9 | NUMBER(16,2) | VLMES9 | OPERACIONAL | — |
+| VLMES10 | NUMBER(16,2) | VLMES10 | OPERACIONAL | — |
+| VLMES11 | NUMBER(16,2) | VLMES11 | OPERACIONAL | — |
+| VLMES12 | NUMBER(16,2) | VLMES12 | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Cód.Filial | CHAVE PRIMÁRIA (PK) | — |
+| TIPOREGIME | VARCHAR2(10) | Define se o registro se refere ao regime de caixa ou de competência. | CHAVE PRIMÁRIA (PK) | — |
+| TV10MES01 | NUMBER(16,4) | Transações do tipo TV10 no Mês 01 | OPERACIONAL | — |
+| TV10MES02 | NUMBER(16,4) | Transações do tipo TV10 no Mês 02 | OPERACIONAL | — |
+| TV10MES03 | NUMBER(16,4) | Transações do tipo TV10 no Mês 03 | OPERACIONAL | — |
+| TV10MES04 | NUMBER(16,4) | Transações do tipo TV10 no Mês 04 | OPERACIONAL | — |
+| TV10MES05 | NUMBER(16,4) | Transações do tipo TV10 no Mês 05 | OPERACIONAL | — |
+| TV10MES06 | NUMBER(16,4) | Transações do tipo TV10 no Mês 06 | OPERACIONAL | — |
+| TV10MES07 | NUMBER(16,4) | Transações do tipo TV10 no Mês 07 | OPERACIONAL | — |
+| TV10MES08 | NUMBER(16,4) | Transações do tipo TV10 no Mês 08 | OPERACIONAL | — |
+| TV10MES09 | NUMBER(16,4) | Transações do tipo TV10 no Mês 09 | OPERACIONAL | — |
+| TV10MES10 | NUMBER(16,4) | Transações do tipo TV10 no Mês 10 | OPERACIONAL | — |
+| TV10MES11 | NUMBER(16,4) | Transações do tipo TV10 no Mês 11 | OPERACIONAL | — |
+| TV10MES12 | NUMBER(16,4) | Transações do tipo TV10 no Mês 12 | OPERACIONAL | — |
+
+---
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Balancete 12 Meses (Rotina 125):**
+  - Contas sintéticas de topo usadas para conciliação de períodos fechados: `101` (Venda Faturada), `102` (CMV Venda), `105` (Devolução), `106` (CMV Devolução) e `990` (Total de Despesas).
+  - Preserve o sinal algébrico dos valores (sem `ABS`) para que recuperações de despesas e descontos obtidos abatam o saldo conforme a Rotina 125.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
+
+# 📊 Tabela: PCCONTABIL
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMLANC | NUMBER(10,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODLOTE | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIALORIG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODCONTADEB | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODCONTACRED | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODHIST | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| COMPLEMENTO | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| DOCUMENTO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| REFERENCIA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+
+---
+*Documentação gerada automaticamente.*
+
+# 📊 Tabela: PCVERBA
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMVERBA | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| FORMAPGTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| REFERENCIA | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| REFERENCIA1 | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
+| TIPOQUITACAO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| DTQUITACAO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DINHEIRO | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| OUTROS | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| CODCONTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| ORIGEM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| SUPERVFORNEC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| REPFORNEC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| RGREPFORNEC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CPFREPFORNEC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| DATAEDICAO | DATE | Sem descrição | OPERACIONAL | — |
+| VPAGO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| CODFUNCQUITACAO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| PROGRAMAQUITACAO | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
+| DTULTPAGTO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTDEVFORNEC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTAPURACAO | DATE | Indica a data de apuração da verba rebaixa CMV. | OPERACIONAL | — |
+| DTCANCEL | DATE | Indica a data de de cancelamento da verba. | OPERACIONAL | — |
+| CODTIPOVERBA | NUMBER(10,0) | Indica o código do tipo da verba. | OPERACIONAL | — |
+| ROTINALANC | NUMBER(6,0) | Indica o número da rotina que alterou o registro. | OPERACIONAL | — |
+| CODFUNCCANCEL | NUMBER(8,0) | Indica a matrícula do funcionário que realizou o cancelamento de verba. | OPERACIONAL | — |
+| DTCADASTRO | DATE | Indica a data de casdastro. | OPERACIONAL | — |
+| NUMVIAS | NUMBER(2,0) | Número de vezes que foi emitida a autorização aplicação de verba. | OPERACIONAL | — |
+| CODGRUPOAVARIA | NUMBER(8,0) | Codigo do grupo de avaria a qual a verba esta vinculada | OPERACIONAL | — |
+| ORIGEMVERBA | NUMBER(22,0) | Campo utilizado para identificar a verba de origem quando ocorrer a transferencia entre filiais | OPERACIONAL | — |
+| HISTORICOTRANSFERENCIA | VARCHAR2(4000) | Campo utilizado para registrar os históricos das transferências de verbas entre filiais | OPERACIONAL | — |
+| MOTIVOTRANSFERENCIA | VARCHAR2(4000) | Campo utilizado para registrar o motivo da transferência da verba entre filiais | OPERACIONAL | — |
+| DATATRANSFERENCIA | DATE | Campo utilizado para registrar a data da transferência da verba entre filiais | OPERACIONAL | — |
+| UTILIZAVERBAMULTIFILIAL | VARCHAR2(1) | Indica se a verba utiliza multifilial | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Campo para gravar o codigo do comprador | OPERACIONAL | — |
+| CODCONTAFUNDOMULTIFILIAL | NUMBER(10,0) | Campo para gravar o codigo da conta do fundo multifilial | OPERACIONAL | — |
+| ALIMENTAFUNDOMULTIFILIAL | VARCHAR2(1) | Campo para gravar o histórico do parâmetro da rotina 202. | OPERACIONAL | — |
+| VERBAREBCMVAPURAR | VARCHAR2(1) | Campo para gravar se a verba é para rebaixa de cmv a apurar. | OPERACIONAL | — |
+| APLICVERBAREBCUSTO | VARCHAR2(1) | Campo para gravar o histórico do parâmetro da rotina 202. | OPERACIONAL | — |
+| ASSINATURACONTRATO | VARCHAR2(1) | Campo aonde grava se o contrato de verba esta assinado ou não | OPERACIONAL | — |
+| CODUSURASSINATURA | NUMBER(8,0) | Matricula do usuário que assinou a verba | OPERACIONAL | — |
+| DTATUASSINATURA | DATE | Data da assinatura da verba | OPERACIONAL | — |
+| CODUSURDESASSINATURA | NUMBER(8,0) | Matricula do usuário que desassinou a verba | OPERACIONAL | — |
+| CONTRATO | BLOB | Sem descrição | OPERACIONAL | — |
+| CODFUNCCRIACAO | NUMBER(8,0) | Código do funcionário que criou a verba. | OPERACIONAL | — |
+| IDDOCUMENTOTAE | NUMBER(8,0) | Identificador do documento enviado no TAE | OPERACIONAL | — |
+| NOMEDOCUMENTOTAE | VARCHAR2(50) | Nome do documento no repositório do TAE | OPERACIONAL | — |
+| SITUACAODOCUMENTOTAE | VARCHAR2(30) | Situação do documento no repositório do TAE | OPERACIONAL | — |
+| DTSINCRONIZACAOTAE | DATE | Data da última sincronização realizado no TAE para atualizar a situação do documento | OPERACIONAL | — |
+| CODSITUACAODOCUMENTOTAE | NUMBER(2,0) | Código da situação do documento no repositório do TAE | OPERACIONAL | — |
+| CODMARCA | NUMBER(8,0) | Código da marca dos produtos associados a verba. | OPERACIONAL | — |
+
+---
+*Documentação gerada automaticamente.*
+
+# 📊 Tabela: PCMOVCR
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| NUMTRANS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DATA | DATE | Sem descrição | OPERACIONAL | — |
+| CODBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| VALOR | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| HISTORICO | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| NUMCARR | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| VLSALDO | NUMBER(16,2) | Sem descrição | OPERACIONAL | — |
+| HORA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTCONCIL | DATE | Sem descrição | OPERACIONAL | — |
+| CONCILIACAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODCONTADEB | NUMBER(12,0) | Descricao coluna CODCONTADEB | OPERACIONAL | — |
+| CODCONTACRED | NUMBER(12,0) | Descricao coluna CODCONTACRED | OPERACIONAL | — |
+| INDICE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTESTORNO | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSEST | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| VLSALDOCONCIL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTVENCTICKT | DATE | Sem descrição | OPERACIONAL | — |
+| HISTORICO2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| SALDOTMP | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| OPERACAO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| NUMCHEQUE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| CODROTINALANC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ESTORNO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCONCIL | NUMBER(8,0) | Matrícula do funcionario que registrou a conciliacao do numerário. | OPERACIONAL | — |
+| CODFUNCESTORNOCONCIL | NUMBER(8,0) | Matricula do funcionário que estornou a conciliação. | OPERACIONAL | — |
+| NUMLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| NUMCARREG | NUMBER(8,0) | Número do Carregamento, conforme informado na [631 - Lançamento de Depesas/Receitas]. | OPERACIONAL | — |
+| DTEXPORTACAOSERVINT | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| NUMVALEECF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMCX | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DUPLICBAIXA | NUMBER(10,0) | Número da duplicata utilizada na baixa do lançamento. | OPERACIONAL | — |
+| PRESTBAIXA | VARCHAR2(2) | Número da prestação da duplicata utilizada na baixa do lançamento. | OPERACIONAL | — |
+| DTCOMPENSACAO | DATE | Data de compensação do lançamento, informada pelo usuário. Gravado na rotina 604. | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Indica o código da filial. | OPERACIONAL | — |
+| CODCRECLI | NUMBER(6,0) | Indica o crédito de cliente. | OPERACIONAL | — |
+| VALORCAIXA | NUMBER(18,6) | Valor movimentação financeira títulos acertados rotina 403 onde a cobrança não seja baixa automática. | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Código do cliente associado ao DNI. | OPERACIONAL | — |
+| CODFUNCDNICLI | NUMBER(8,0) | Código do funcionário responsável por associar o cliente ao deposito DNI. | OPERACIONAL | — |
+| DTASSOCIADNICLI | DATE | Data em que foi realizada a associação entre o DNI e Cliente. | OPERACIONAL | — |
+| NUMDOC | VARCHAR2(20) | Número de identificação DNI | OPERACIONAL | — |
+| NUMSEQ | NUMBER(10,0) | Número sequencial de inserção na tabela PCMOVCR. | OPERACIONAL | — |
+| DATACOMPLETA | DATE | Grava a data completa da movimentação. | OPERACIONAL | — |
+| DTESTORNOLANC | DATE | Data de exclusão de movimentação de DNI | OPERACIONAL | — |
+| NUMASSOCDNI | NUMBER(10,0) | Número de associação de DNI com titulos | OPERACIONAL | — |
+| ROTINALANCAMENTO | VARCHAR2(100) | Rotina de lançamento do registro (alimentada por trigger) | OPERACIONAL | — |
+| ROTINACONCILIACAO | VARCHAR2(100) | Rotina que fez a conciliação do registro (alimentada por trigger) | OPERACIONAL | — |
+| ROTINACOMPENSACAO | VARCHAR2(100) | Rotina que fez a compensação do registro (alimentada por trigger) | OPERACIONAL | — |
+| DTCOMPENSACAOANT | DATE | Data de compensação anterior do lançamento. | OPERACIONAL | — |
+| COMPENSACAO | VARCHAR2(2) | Indicador do numerario quanto a estar ou não compensado. | OPERACIONAL | — |
+| VLSALDOCOMP | NUMBER(14,2) | Valor do saldo compensado. | OPERACIONAL | — |
+| CODFUNCCOMP | NUMBER(8,0) | Matrícula do funcionario que registrou a compensação do numerário. | OPERACIONAL | — |
+| CODFUNCALTCOMP | NUMBER(8,0) | Matricula do funcionário que alterou a data de compensacao. | OPERACIONAL | — |
+| CODPLANOCONTABIL | VARCHAR2(50) | Código do plano contábil: Código utilizado na rotina 632 para registrar a mesma informação na rotina 524. | OPERACIONAL | — |
+| IDEXTRATOBANCARIO | NUMBER(20,0) | Relação com a Extrato Bancário(IDLANCAMENTO) | OPERACIONAL | — |
+| CODFUNCCHECKOUT | NUMBER(8,0) | Código do funcionário do Caixa | OPERACIONAL | — |
+| NUMCHECKOUT | NUMBER(8,0) | Número do Caixa | OPERACIONAL | — |
+| DTEMISSAO | DATE | Data Emissao do Caixa | OPERACIONAL | — |
+
+---
+*Documentação gerada automaticamente.*
+
+# 📊 Tabela: PCCLIENT
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODCLI | NUMBER(6,0) | Código ¿ Código do Cliente. | CHAVE PRIMÁRIA (PK) | — |
+| CLIENTE | VARCHAR2(60) | Cliente ¿ Nome do Cliente Pessoa Física ou Razão Social para Pessoa Jurídica. | OPERACIONAL | — |
+| ENDERCOB | VARCHAR2(40) | Endereço Cobrança | OPERACIONAL | — |
+| BAIRROCOB | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| TELCOB | VARCHAR2(13) | Telefone Cobrança | OPERACIONAL | — |
+| MUNICCOB | VARCHAR2(15) | Município | OPERACIONAL | — |
+| ESTCOB | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| CEPCOB | VARCHAR2(9) | CEP | OPERACIONAL | — |
+| ENDERENT | VARCHAR2(40) | Endereço Comercial | OPERACIONAL | — |
+| BAIRROENT | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| TELENT | VARCHAR2(13) | Telefone Comercial | OPERACIONAL | — |
+| MUNICENT | VARCHAR2(15) | Município | OPERACIONAL | — |
+| ESTENT | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| CEPENT | VARCHAR2(9) | CEP | OPERACIONAL | — |
+| CGCENT | VARCHAR2(18) | CNPJ/CPF ¿ Digitar o CNPJ para pessoa jurídica e CPF para pessoa Física. | OPERACIONAL | — |
+| IEENT | VARCHAR2(15) | Insc. Est. / Produtor ¿ Informar Inscrição Estadual. Caso não tenha, informar ISENTO. | OPERACIONAL | — |
+| DTULTCOMP | DATE | Data da Última Compra | OPERACIONAL | — |
+| CODATV1 | NUMBER(6,0) | Atividade | OPERACIONAL | — |
+| BLOQUEIO | VARCHAR2(1) | Bloqueio | OPERACIONAL | — |
+| CODUSUR1 | NUMBER(4,0) | RCA 1 ¿ Código do RCA | OPERACIONAL | — |
+| CODUSUR2 | NUMBER(4,0) | RCA 2 ¿ Código do RCA | OPERACIONAL | — |
+| FAXCLI | VARCHAR2(15) | Fax | OPERACIONAL | — |
+| LIMCRED | NUMBER(12,2) | Limite de crédito | OPERACIONAL | — |
+| OBS | VARCHAR2(40) | Observações ¿ Observações gerais | OPERACIONAL | — |
+| DTPRIMCOMPRA | DATE | Data primeira compra | OPERACIONAL | — |
+| CODCLIPRINC | NUMBER(6,0) | Cliente Principal | OPERACIONAL | — |
+| CODCOB | VARCHAR2(4) | Código cobrança | OPERACIONAL | — |
+| DTREGLIM | DATE | Sem descrição | OPERACIONAL | — |
+| DTVENCLIMCRED | DATE | Sem descrição | OPERACIONAL | — |
+| DTBLOQ | DATE | Data de Bloqueio ¿ Exibição de data que cliente foi bloqueado | OPERACIONAL | — |
+| DTCADASTRO | DATE | Data e Hora de Cadastro | OPERACIONAL | — |
+| CODPRACA | NUMBER(6,0) | Praça | OPERACIONAL | — |
+| FANTASIA | VARCHAR2(40) | Fantasia ¿ Nome fantasia da empresa (Pessoa Jurídica). | OPERACIONAL | — |
+| EMITEDUP | VARCHAR2(1) | Emite Duplicata Mercantil | OPERACIONAL | — |
+| OBS2 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VIP | VARCHAR2(1) | Classificação ¿ Classificação ABC de Cliente Automática. A informação deste é preenchida na atualização da opção 5 da rotina 506. O calculo é regra fixa da rotina, documento: http://tdn.totvs.com/pages/releaseview.action?pageId=80970966 | OPERACIONAL | — |
+| PONTOREFER | VARCHAR2(40) | Ponto de Referência | OPERACIONAL | — |
+| HORARIORECEB | VARCHAR2(5) | Sem descrição | OPERACIONAL | — |
+| PREDIOPROPRIO | VARCHAR2(1) | Prédio Próprio | OPERACIONAL | — |
+| INICIOATIV | DATE | Data de Início das Atividades | OPERACIONAL | — |
+| DTULTALTER | DATE | Data da última Alteração | OPERACIONAL | — |
+| TIPOULTALTER | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| OBSCREDITO | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| TIPOFJ | VARCHAR2(1) | Tipo de Pessoa ¿ Indica se o cliente é pessoa física ou jurídica. | OPERACIONAL | — |
+| ISENTAJUROS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TELENT1 | VARCHAR2(13) | Sem descrição | OPERACIONAL | — |
+| EMAIL | VARCHAR2(100) | E-mail | OPERACIONAL | — |
+| SENHA_WEB | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Data de Exclusão | OPERACIONAL | — |
+| FREQVISITA | NUMBER(1,0) | Frequência de Visitas | OPERACIONAL | — |
+| CODPLPAG | NUMBER(4,0) | Plano de Pagamento | OPERACIONAL | — |
+| PRAZOADICIONAL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OBS3 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| OBS4 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| PERDESC | NUMBER(6,2) | % Desconto | OPERACIONAL | — |
+| NUMSEQ | NUMBER(10,0) | Número de Sequencia de Entrega ¿ Sequência que será utilizada durante as entregas | OPERACIONAL | — |
+| PLPAGNEG | VARCHAR2(1) | Acessar Plano de Pagamentos Negociados | OPERACIONAL | — |
+| PAISENT | VARCHAR2(18) | Pais | OPERACIONAL | — |
+| CAIXAPOSTAL | NUMBER(5,0) | Caixa Postal | OPERACIONAL | — |
+| CEPCXPOSTAL | NUMBER(8,0) | CEP Caixa Postal | OPERACIONAL | — |
+| REGJUNTACOMERCIAL | VARCHAR2(15) | Registro na Junta Comercial | OPERACIONAL | — |
+| MICROEMPRESA | VARCHAR2(2) | Micro Empresa | OPERACIONAL | — |
+| DDDINTERNACIONAL | NUMBER(3,0) | DDD Internacional | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Classe Venda ¿ Classificação manual de clientes, podendo ser preenchido de A a Z para controles internos em relatórios criados pela rotina 800. | OPERACIONAL | — |
+| CLASSEMC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ENDERCOM | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| BAIRROCOM | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| MUNICCOM | VARCHAR2(15) | Município | OPERACIONAL | — |
+| ESTCOM | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| CEPCOM | VARCHAR2(9) | CEP | OPERACIONAL | — |
+| TELCOM | VARCHAR2(13) | Telefone | OPERACIONAL | — |
+| FAXCOM | VARCHAR2(15) | Fax | OPERACIONAL | — |
+| SULFRAMA | VARCHAR2(15) | Suframa ¿ Número Suframa do Cliente | OPERACIONAL | — |
+| CODBARRA | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| ICMSANTECIP | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CACEX | VARCHAR2(15) | CACEX | OPERACIONAL | — |
+| OBSENTREGA1 | VARCHAR2(75) | Observações | OPERACIONAL | — |
+| OBSENTREGA2 | VARCHAR2(75) | Observações | OPERACIONAL | — |
+| OBSENTREGA3 | VARCHAR2(75) | Observações | OPERACIONAL | — |
+| PERDESC2 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC3 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC4 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESC5 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(4,2) | % Desconto Financeiro | OPERACIONAL | — |
+| ISENTOICMS | VARCHAR2(1) | Isento de ICMS | OPERACIONAL | — |
+| PERDESCISENTOICMS | NUMBER(4,2) | % Desconto ICMS | OPERACIONAL | — |
+| CODNILSEN | VARCHAR2(4) | Sem descrição | OPERACIONAL | — |
+| IMENT | VARCHAR2(15) | Insc. Municipal | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Filial de Faturamento ¿ Filial para emissão de NFs do cliente. | OPERACIONAL | — |
+| ISENTOTXBOLETO | VARCHAR2(1) | Isento de Taxa de Boleto | OPERACIONAL | — |
+| NUMTRANSVENDADESC | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA1 | VARCHAR2(1) | Tipo de venda 1 | OPERACIONAL | — |
+| CONDVENDA2 | VARCHAR2(1) | Tipo de venda 2 | OPERACIONAL | — |
+| CONDVENDA3 | VARCHAR2(1) | Tipo de venda 3 | OPERACIONAL | — |
+| CONDVENDA4 | VARCHAR2(1) | Tipo de venda 4 | OPERACIONAL | — |
+| CONDVENDA5 | VARCHAR2(1) | Tipo de venda 5 | OPERACIONAL | — |
+| CONDVENDA6 | VARCHAR2(1) | Tipo de venda 6 | OPERACIONAL | — |
+| DTCAPITALSOCIAL | DATE | Data do Capital Social | OPERACIONAL | — |
+| CAPITALSOCIAL | NUMBER(14,2) | Valor do Capital Social | OPERACIONAL | — |
+| NUMBANCO1 | NUMBER(3,0) | Banco nº | OPERACIONAL | — |
+| NUMAGENCIA1 | NUMBER(6,0) | Agência nº | OPERACIONAL | — |
+| NUMCCORRENTE1 | VARCHAR2(15) | Conta Corrente | OPERACIONAL | — |
+| NUMBANCO2 | NUMBER(3,0) | Banco nº | OPERACIONAL | — |
+| NUMAGENCIA2 | NUMBER(6,0) | Agência nº | OPERACIONAL | — |
+| NUMCCORRENTE2 | VARCHAR2(15) | Conta Corrente | OPERACIONAL | — |
+| DTULTVISITA | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCCADASTRO | NUMBER(8,0) | Funcionário que efetou o cadastro | OPERACIONAL | — |
+| EMPFIXA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| LIMITEAUTORI | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| PERCOMCLI | NUMBER(5,2) | % Comissão | OPERACIONAL | — |
+| NUMSEQROTARCA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DIASEMANA | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
+| PERBASEVEND | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| RG | VARCHAR2(20) | RG ¿ Digitar o RG para cadastro de pessoa física. | OPERACIONAL | — |
+| ORGAORG | VARCHAR2(10) | Orgão Emissor | OPERACIONAL | — |
+| DESCPRODUTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCCAD | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Último Funcinário a alterar o cadastro | OPERACIONAL | — |
+| VLESTOQUE | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLMEDIACOMPRAMESFORNEC | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| OBS5 | VARCHAR2(60) | Sem descrição | OPERACIONAL | — |
+| DTULTCONSULTASERASA | DATE | Data da Última Consulta ao Serasa | OPERACIONAL | — |
+| DTULTCONSULTASCI | DATE | Data da Última Consulta ao SCI | OPERACIONAL | — |
+| CONSUMIDORFINAL | VARCHAR2(1) | Consumidor Final | OPERACIONAL | — |
+| CODCANAL | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| CLASSECOMERCIAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| EMITENTECH | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| EMITENTECH2 | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| VALORALUGUEL | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| EMPRESA | VARCHAR2(40) | Empresa que Trabalha | OPERACIONAL | — |
+| ENDEREMPR | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| MUNICEMPR | VARCHAR2(15) | Município | OPERACIONAL | — |
+| ESTEMPR | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| TELEMPR | VARCHAR2(13) | Telefone | OPERACIONAL | — |
+| CARGO | VARCHAR2(30) | Cargo | OPERACIONAL | — |
+| DTADMISSAO | DATE | Data de Admissão | OPERACIONAL | — |
+| RENDAMENSAL | NUMBER(14,2) | Valor da Renda Mensal | OPERACIONAL | — |
+| NOMECONJUGE | VARCHAR2(40) | Nome do Cônjuge | OPERACIONAL | — |
+| CPFCONJUGE | VARCHAR2(15) | CPF | OPERACIONAL | — |
+| EMPRESACONJUGE | VARCHAR2(40) | Empresa que Trabalha | OPERACIONAL | — |
+| ENDERCONJUGE | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| MUNICCONJUGE | VARCHAR2(15) | Município | OPERACIONAL | — |
+| ESTCONJUGE | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| TELCONJUGE | VARCHAR2(13) | Telefone | OPERACIONAL | — |
+| CARGOCONJUGE | VARCHAR2(30) | Cargo | OPERACIONAL | — |
+| DTADMISSAOCONJUGE | DATE | Data de Admissão | OPERACIONAL | — |
+| RENDAMENSALCONJUGE | NUMBER(14,2) | Valor da Renda Mensal | OPERACIONAL | — |
+| VLOUTRASRENDAS | NUMBER(14,2) | Valor de Outras Rendas | OPERACIONAL | — |
+| CLIENTEELETRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| GERENCIAMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CALCULAST | VARCHAR2(1) | Calcular ST | OPERACIONAL | — |
+| DTULTCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTCONTATOCOB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| DTPROXCONTATOCOB | DATE | Sem descrição | OPERACIONAL | — |
+| ACEITACHTERCEIROS | VARCHAR2(1) | Aceita Cheque de Terceiros? | OPERACIONAL | — |
+| CLIENTEFONTEST | VARCHAR2(1) | Calcular ST Fonte ¿ Este campo indica quando o cliente é tributado com st fonte (PCCLIENT.CLIENTEFONTEST). | OPERACIONAL | — |
+| RATINGSCI | VARCHAR2(2) | Indica o rating atual.\|Campo do tipo caracter, de tamanho 2. | OPERACIONAL | — |
+| OBSTESOURARIA | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| OBSCALLCENTER | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| OBSRECEPCAO | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
+| LISTAPLPAG | VARCHAR2(20) | Lista de Plano de Pagamento (Polibrás) | OPERACIONAL | — |
+| TELCELENT | VARCHAR2(13) | Celular | OPERACIONAL | — |
+| NUMCONCESSAO | VARCHAR2(12) | Sem descrição | OPERACIONAL | — |
+| ULTCODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| NUMREGIAOCLI | NUMBER(4,0) | Região do Cliente. ¿ Número da Região do cliente. | OPERACIONAL | — |
+| EANENTREGA | NUMBER(14,0) | Código EAN para entrega | OPERACIONAL | — |
+| EANCOBRANCA | NUMBER(14,0) | Código EAN para cobrança | OPERACIONAL | — |
+| QTCHECKOUT | NUMBER(8,0) | Qt. CheckOut | OPERACIONAL | — |
+| FREQDIAVISITA | NUMBER(4,0) | Freq. Dia Próx. Visita | OPERACIONAL | — |
+| SITE | VARCHAR2(80) | Site | OPERACIONAL | — |
+| CONDVENDA7 | VARCHAR2(1) | Tipo de venda 7 | OPERACIONAL | — |
+| CONDVENDA8 | VARCHAR2(1) | Tipo de venda 8 | OPERACIONAL | — |
+| CONDVENDA9 | VARCHAR2(1) | Tipo de venda 9 | OPERACIONAL | — |
+| CONDVENDA10 | VARCHAR2(1) | Tipo de venda 10 | OPERACIONAL | — |
+| CONDVENDA11 | VARCHAR2(1) | Tipo de venda 11 | OPERACIONAL | — |
+| CONDVENDA12 | VARCHAR2(1) | Tipo de venda 12 | OPERACIONAL | — |
+| CONDVENDA13 | VARCHAR2(1) | Tipo de venda 13 | OPERACIONAL | — |
+| CONDVENDA14 | VARCHAR2(1) | Tipo de venda 14 | OPERACIONAL | — |
+| PERCBONIFIC | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODSUFRAMA | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CODPLPAG2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| TIPOCUSTOTRANSF | VARCHAR2(1) | Tipo de Custo de Transferência de Venda (Rotina 316) | OPERACIONAL | — |
+| PERACRESTRANSF | NUMBER(4,2) | % Acréscimo no Custo de Transferência | OPERACIONAL | — |
+| ANALISECRED | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PLPAGNEG2 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODFUNCULTALTERCLIESP | NUMBER(8,0) | Funcionário da Última Alteração no Cliente Especial | OPERACIONAL | — |
+| DTULTALTERCLIESP | DATE | Data da Última Alteração no Cliente Especial | OPERACIONAL | — |
+| DESTACAFRETE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERCBASEVENDQT | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| CODFILIALESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| TIPOCONVERSAOTV4 | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| APLICADESCNF | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CODBARRACOB | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| CODBARRAENT | NUMBER(14,0) | Sem descrição | OPERACIONAL | — |
+| USAVLMINVENDABK | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| UTILIZAIESIMPLIFICADA | VARCHAR2(1) | Utiliza IE Simplificada | OPERACIONAL | — |
+| PRAZOADICIONAL2 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL3 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL4 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL5 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL6 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PRAZOADICIONAL7 | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| DTABERTCC1 | DATE | Data de Abertura | OPERACIONAL | — |
+| DTABERTCC2 | DATE | Data de Abertura | OPERACIONAL | — |
+| CONDVENDA20 | VARCHAR2(1) | Tipo de venda 20 | OPERACIONAL | — |
+| CLIENTEMONITORADO | VARCHAR2(1) | Cliente Monitorado | OPERACIONAL | — |
+| NUMALVARA | VARCHAR2(30) | Alvará Psicotrópicos / Número Alvará | OPERACIONAL | — |
+| DTVENCALVARA | DATE | Alvará Psicotrópicos / Data de Vencimento do Alvará | OPERACIONAL | — |
+| TIPOEMPRESA | VARCHAR2(4) | Tipo de Empresa ¿ Indica o tipo da empresa. Se for do tipo MEI porém optante SN(Simples Nacional), deverá ser informado SN para cálculo de tributações e informar "SIM" no campo "Empresa MEI optante pelo no SN", para que seja gravado no XML como MEI. | OPERACIONAL | — |
+| CGCENTREGA | VARCHAR2(18) | CNPJ/CPF ¿ CNPJ da empresa ou CPF da pessoa responsável por receber a entrega. | OPERACIONAL | — |
+| CODUSUR3 | NUMBER(4,0) | RCA 3 ¿ Código do RCA | OPERACIONAL | — |
+| PARAIBASIM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTENQUADRAMENTOMICROEMPRESA | DATE | Sem descrição | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| DTVENCSUFRAMA | DATE | Data de Vencimento Suframa | OPERACIONAL | — |
+| CONTRIBUINTE | VARCHAR2(1) | Contribuinte | OPERACIONAL | — |
+| ORIGEMPRECO | VARCHAR2(1) | Origem de Preço de Mercadorias Monitoradas e Monitoradas de Alto Custo | OPERACIONAL | — |
+| ACEITAVENDAFRACAO | VARCHAR2(1) | Aceita Venda Fracionada ¿ Esta opção permite restringir a um cliente a venda fracionada definida no cadastro do produto. | OPERACIONAL | — |
+| CODPLPAGPADRAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EMITEDAE | VARCHAR2(1) | Emite DAE | OPERACIONAL | — |
+| CONDVENDA98 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CONDVENDA99 | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| ISENTOIPI | VARCHAR2(1) | Isento de IPI | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(2000) | Observações Adicionais ¿ Observações Financeiras que serão utilizadas na rotina "PCSIS1203 - Extrato de Cliente" | OPERACIONAL | — |
+| DTNASC | DATE | Data de Nascimento | OPERACIONAL | — |
+| FILIACAOPAI | VARCHAR2(40) | Filiação Pai | OPERACIONAL | — |
+| FILIACAOMAE | VARCHAR2(40) | Filiação Mãe | OPERACIONAL | — |
+| SEXO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| DTNASCCONJ | DATE | Data de Nascimento | OPERACIONAL | — |
+| FILIACAOPAICONJ | VARCHAR2(40) | Filiação (Pai) | OPERACIONAL | — |
+| FILIACAOMAECONJ | VARCHAR2(40) | Filiação (Mãe) | OPERACIONAL | — |
+| RGCONJ | VARCHAR2(20) | RG | OPERACIONAL | — |
+| ORGAORGCONJ | VARCHAR2(4) | Órgão Emissor | OPERACIONAL | — |
+| CODMUNICIPIO | NUMBER(10,0) | Código da Cidade IBGE ¿ Código oficial da Cidade IBGE Informada na aba "Dados Cadastrais" | OPERACIONAL | — |
+| INCLUINOARQSCI | VARCHAR2(1) | Arquivo DCI ¿ Arquivo SCI | OPERACIONAL | — |
+| OBSGERENCIAL1 | VARCHAR2(80) | Observações Gerenciais | OPERACIONAL | — |
+| OBSGERENCIAL2 | VARCHAR2(80) | Observações Gerenciais | OPERACIONAL | — |
+| OBSGERENCIAL3 | VARCHAR2(80) | Observações Gerenciais | OPERACIONAL | — |
+| TIPOCLIMED | VARCHAR2(2) | Indicar tipo cliente, se é hospital, farmácia, etc. | OPERACIONAL | — |
+| HORAPROXCONTATO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| MINUTOPROXCONTATO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| EXPORTARDADOSIMS | VARCHAR2(1) | Exportar Dados IMS | OPERACIONAL | — |
+| COMPLEMENTOENT | VARCHAR2(80) | Complemento | OPERACIONAL | — |
+| RESSARCIMENTOST | VARCHAR2(1) | Ressarcimento ST ¿ Esta opção permite imprimir dados para ressarcimento de substituição tributária na emissão de nota fiscal. (PCCLIENT.RESSARCIMENTOST) | OPERACIONAL | — |
+| REPASSE | VARCHAR2(1) | Utiliza Repasse | OPERACIONAL | — |
+| DTULTCONSULTASINTEGRA | DATE | Sem descrição | OPERACIONAL | — |
+| MEDDTLIBTRIBUT | DATE | Sem descrição | OPERACIONAL | — |
+| MEDCODFUNCLIBTRIBUT | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| RATINGSCI1 | VARCHAR2(2) | Indica o rating anterior.\|Campo do tipo caracter, de tamanho 2. | OPERACIONAL | — |
+| RATINGSCI2 | VARCHAR2(2) | Indica o rating registro mês anterior.\|Campo do tipo caracter, de tamanho 2. | OPERACIONAL | — |
+| PRAZOVALIDADE | NUMBER(4,0) | Prazo de Validade | OPERACIONAL | — |
+| DTULTCOMPNESTLE | DATE | Sem descrição | OPERACIONAL | — |
+| DIRETORIOCLIENTE | VARCHAR2(100) | Diretório para Foto do Cliente: | OPERACIONAL | — |
+| CODCLIPALM | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMALVARAFUNC | VARCHAR2(30) | Alvará Funcionamento / Número Alvará | OPERACIONAL | — |
+| DTVENCALVARAFUNC | DATE | Alvará Funcionamento / Data de Vencimento do Alvará | OPERACIONAL | — |
+| DTVENCPRAZOADICIONAL | DATE | Sem descrição | OPERACIONAL | — |
+| CLIENTEDAN | VARCHAR2(1) | Cliente DAN | OPERACIONAL | — |
+| IEST | VARCHAR2(15) | Insc. Est. Sub. Tributário | OPERACIONAL | — |
+| NUMTARE | VARCHAR2(20) | Número TARE | OPERACIONAL | — |
+| CODSTATUSCOB | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| USACROSS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| VALIDAMAXVENDAPF | VARCHAR2(1) | Valida Máxima Venda de Pessoa Física ¿ Valida máximo venda para Pessoa Física, Isento e Consumidor Final. | OPERACIONAL | — |
+| DIGAGENCIA2 | VARCHAR2(1) | Digito ¿ Digito da Agência | OPERACIONAL | — |
+| CODCONDICAOVENDA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| ROTEIROMASTERFOODS | VARCHAR2(20) | Roteiro MasterFoods | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | Cidade IBGE ¿ Código da cidade IBGE, onde ao ser preenchido, no momento da gravação do cadastro, será atualizado os campos: Cidade, Cód.Município IBGE, UF e País conforme cadastro de cidade rotina 577. | OPERACIONAL | — |
+| ORGAOPUB | VARCHAR2(1) | Tipo de Órgão Público / Estadual | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
+| UFRG | VARCHAR2(2) | UF ¿ Estado de emissão | OPERACIONAL | — |
+| PRAZOMAXVALIDADE | NUMBER(6,0) | Prazo de Validade minímo do lote / (em dias) | OPERACIONAL | — |
+| VALIDARMULTIPLOVENDA | VARCHAR2(1) | Validar Multiplo de Venda | OPERACIONAL | — |
+| CLIENTPROTESTO | VARCHAR2(1) | Cliente Passível de Protesto de Títulos ¿ Valida máximo venda para Pessoa Física, Isento e Consumidor Final. | OPERACIONAL | — |
+| RFC | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| IEPS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
+| EDOENT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| EDOCOB | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| EDOCOM | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
+| SIGLADEC | VARCHAR2(5) | SIGLSDEC | OPERACIONAL | — |
+| CODFUNCLANCPOTENCIALLIMCRED | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
+| VLPOTENCIALLIMCRED | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| DTLANCPOTENCIALLIMCRED | DATE | Sem descrição | OPERACIONAL | — |
+| VALIDARCAMPANHABRINDE | VARCHAR2(1) | Validar Campanha de Brinde | OPERACIONAL | — |
+| MOTIVOEXCLUSAO | VARCHAR2(40) | Motivo Exclusão ¿ Motivo de exclusão do cliente | OPERACIONAL | — |
+| USABKCNPJCODCLIPRINC | VARCHAR2(1) | Indica se em Boleta Laser (1504) ou Remessas (1501) deverá ser impresso/enviado o CNPJ do cliente principal ou do cliente da venda. | OPERACIONAL | — |
+| DTDESBLOQUEIO | DATE | Indica a data em que o cliente foi desbloqueado manualmente, através da rotina 1203 - Extrato do Cliente. | OPERACIONAL | — |
+| ACEITATROCANEGATIVA | VARCHAR2(1) | Indica se aceita pedido de troca com valor negativo. | OPERACIONAL | — |
+| CLIENTE2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICENT2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICCOB2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| MUNICCOM2 | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
+| QTESTRELA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
+| GRUPORAMOATIVI | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTCLASSIFICAESTRELA | DATE | Sem descrição | OPERACIONAL | — |
+| DTCLASSIFICAGRUPO | DATE | Sem descrição | OPERACIONAL | — |
+| INSCESTADUAL | VARCHAR2(20) | Código da Inscrição Estadual. | OPERACIONAL | — |
+| TIPODESCISENCAO | VARCHAR2(1) | Indica o tipo de isenção de ICMS, que pode ser: N (Não Usar)  C (Por Cliente) ou T (Por Tributação). \|Campo do tipo caracter, de tamanho 1. | OPERACIONAL | — |
+| SUPRIMIDO | VARCHAR2(1) | Suprimido | OPERACIONAL | — |
+| CGEENTAUX | VARCHAR2(18) | Sem descrição | OPERACIONAL | — |
+| ENVIADADOSSERASA | VARCHAR2(1) | Indica se são enviados os dados do cliente para o Serasa, através da rotina 1279 - Geração de Arquivo SERASA. | OPERACIONAL | — |
+| BLOQUEIOSEFAZ | VARCHAR2(1) | Campo de status de bloqueio na SEFAZ. | OPERACIONAL | — |
+| DTVALIDASEFAZ | DATE | Campo de informação da data e hora de bloqueio ou desbloqueio na SEFAZ. | OPERACIONAL | — |
+| USAIVAFONTEDIFERENCIADO | VARCHAR2(1) | Indica se o calculo do st fonte para clientes fonte st sera realizado com IVA diferenciado informado por cliente. | OPERACIONAL | — |
+| IVAFONTE | NUMBER(8,4) | Iva diferenciado para calculo de st fonte. | OPERACIONAL | — |
+| CODPRACACOB | NUMBER(6,0) | Código da praça de cobrança. | OPERACIONAL | — |
+| CODFORNECFRETE | NUMBER(6,0) | Indica o código da transportadora padrão. | OPERACIONAL | — |
+| GEOTIPOPRECOST | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| GEOTIPOEMBALAGEM | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| ORGAOPUBFEDERAL | VARCHAR2(1) | Indica se o cliente é orgão public federal. | OPERACIONAL | — |
+| CODHIST | NUMBER(6,0) | Código do histórico de bloqueio. | OPERACIONAL | — |
+| CODCOBTV1 | VARCHAR2(4) | Código de cobrança boleto para venda normal. | OPERACIONAL | — |
+| CODCOBTV3 | VARCHAR2(4) | Código de cobrança boleto para venda a faturar. | OPERACIONAL | — |
+| TIPODOCUMENTO | VARCHAR2(1) | indica se para o cliente emite Nota fiscal (N), Cupom fiscal (C) ou Ambos (A). | OPERACIONAL | — |
+| DTIMPORTINTEGRACAO | DATE | Data da última importação do registro na filial de destino da informação. | OPERACIONAL | — |
+| ISENTODIFALIQUOTAS | VARCHAR2(1) | Isento de difereça de alíquotas. | OPERACIONAL | — |
+| FRETEDESPACHO | VARCHAR2(1) | Frete do cliente CIF ou FOB. | OPERACIONAL | — |
+| OBSSUFRAMA | VARCHAR2(80) | Observação cliente suframa. | OPERACIONAL | — |
+| CODCNAE | VARCHAR2(60) | Indica o código nacional de atividade econômica. | CHAVE ESTRANGEIRA (FK) | [PCCNAE](PCCNAE.md) |
+| VLFRETE | NUMBER(16,3) | Indica o valor de frete por cliente. | OPERACIONAL | — |
+| VLMAXCOBFRETE | NUMBER(12,2) | Indica o valor máximo de pedido para cobrança de frete. | OPERACIONAL | — |
+| CODREDE | NUMBER(4,0) | Indica o código da rede do cliente. | OPERACIONAL | — |
+| TIPOCUSTOTRANSF_FILIAIS | VARCHAR2(1) | Indica o tipo de custo de transferência entre Filias. | OPERACIONAL | — |
+| ATUALIZASALDOCCDESCFIN | VARCHAR2(1) | Indicar se o RCA vai receber débito\crédito no desconto financeiro. | OPERACIONAL | — |
+| OBS_ADIC | CLOB | Indica a observação adicional. | OPERACIONAL | — |
+| LIMCREDCPF | NUMBER(14,2) | Indica se utiliza limite de crédito por CNPJ/CPF. | OPERACIONAL | — |
+| BLOQUEIODEFINITIVO | VARCHAR2(1) | Indica o bloqueio definitivo do cliente. | OPERACIONAL | — |
+| NUMREGISTROIMUNE | VARCHAR2(20) | Número do registro do cliente. | OPERACIONAL | — |
+| INVESTIMENTO | VARCHAR2(1) | Indica se cliente é de investimento. | OPERACIONAL | — |
+| FOCO | VARCHAR2(1) | Indica se cliente é foco. | OPERACIONAL | — |
+| FOTOGRAFIASUCESSO | VARCHAR2(1) | Indica se cliente é fotografia de sucesso. | OPERACIONAL | — |
+| PDVINVESTIMENTO | VARCHAR2(1) | Indica se cliente tem PDV com investimento. | OPERACIONAL | — |
+| CONTAGEMESTOQUE | VARCHAR2(1) | Indica se cliente deve ter estoque contado. | OPERACIONAL | — |
+| PARTICIPAFUNCEP | VARCHAR2(1) | Indica se o cliente participa do FUNCEP. | OPERACIONAL | — |
+| CODPROFISSIONAL | NUMBER(6,0) | Indica o código do profissional. | OPERACIONAL | — |
+| ATENDEDOMINGO | VARCHAR2(1) | Indica se o cliente e atendido no Domingo. | OPERACIONAL | — |
+| ATENDESEGUNDA | VARCHAR2(1) | Indica se o cliente e atendido na Segunda. | OPERACIONAL | — |
+| ATENDETERCA | VARCHAR2(1) | Indica se o cliente e atendido na Terça. | OPERACIONAL | — |
+| ATENDEQUARTA | VARCHAR2(1) | Indica se o cliente e atendido na Quarta. | OPERACIONAL | — |
+| ATENDEQUINTA | VARCHAR2(1) | Indica se o cliente e atendido na Quinta. | OPERACIONAL | — |
+| ATENDESEXTA | VARCHAR2(1) | Indica se o cliente e atendido na Sexta. | OPERACIONAL | — |
+| ATENDESABADO | VARCHAR2(1) | Indica se o cliente e atendido no Sábado. | OPERACIONAL | — |
+| EMITEPVENDANFSEMDESC | VARCHAR2(1) | Indica se preço na nota fiscal sem desconto. | OPERACIONAL | — |
+| CODCLIWEB | NUMBER(15,0) | Indica o código do cliente WEB. | OPERACIONAL | — |
+| DTULTALTERSRVPRC | DATE | Indica a data da ultima alteração. | OPERACIONAL | — |
+| USACRECLIFAT | VARCHAR2(1) | Indica se utiliza o crédito de cliente. | OPERACIONAL | — |
+| PERCOMFILIALBROKER | NUMBER(8,4) | Indica o percentual de comissão a ser paga pela indústria para uma filial que seja Broker. | OPERACIONAL | — |
+| PERFRETEBROKER | NUMBER(8,4) | Indica o percentual de frete pago pela indústria para uma filial que seja Broker. | OPERACIONAL | — |
+| BLOQVENDAPF | VARCHAR2(1) | Indica se as vendas para pessoa física deverão ou não ser permitidas. | OPERACIONAL | — |
+| AREALOJAM2 | NUMBER(8,0) | Indica a area loja M2. | OPERACIONAL | — |
+| PERMITEALTERCOBRANCACR | VARCHAR2(1) | Indica se é permitido alterar a cobrança de títulos deste cliente (via rotina 1211). | OPERACIONAL | — |
+| DTVALIDADECONV | DATE | Indica a data de validade para uso da cobrança CONV nas vendas. | OPERACIONAL | — |
+| BLOQUEIODATACHEQ | VARCHAR2(1) | Indica se o cliete foi bloqueado pleo Datacheq. | OPERACIONAL | — |
+| COMPLEMENTOCOM | VARCHAR2(80) | Indica o complemento comercial. | OPERACIONAL | — |
+| NUMEROCOM | VARCHAR2(6) | Indica o número do endereço para comercial. | OPERACIONAL | — |
+| COMPLEMENTOCOB | VARCHAR2(80) | Indica o complemento da cobrança. | OPERACIONAL | — |
+| NUMEROENT | VARCHAR2(6) | Indica o número do endereço para entrega. | OPERACIONAL | — |
+| NUMEROCOB | VARCHAR2(6) | Indica o número do endereço para cobrança. | OPERACIONAL | — |
+| STATUSCONSULTASINTEGRA | VARCHAR2(1) | Indica o status da consulta sintegra. | OPERACIONAL | — |
+| DATACONSULTASINTEGRA | DATE | Indica a data da consulta sintegra. | OPERACIONAL | — |
+| PERMINVALIDADE | NUMBER(7,4) | Percentual mínimo de validade compra. | OPERACIONAL | — |
+| DATACOLETA | DATE | Data da última coleta de dados GPS realizada. | OPERACIONAL | — |
+| LONGITUDE | VARCHAR2(20) | Localização geografica. | OPERACIONAL | — |
+| LATITUDE | VARCHAR2(20) | Localização geografica. | OPERACIONAL | — |
+| SACADOELETRONICO | VARCHAR2(1) | Sacado eletrônico. | OPERACIONAL | — |
+| PERCTOLVALIDADEPRODWMS | NUMBER(10,4) | Campo para armazenar percentual de tolerância para validade de produto, os valores possíveis são: de 0% a 100%. Campo utilizado apenas quando a filial utiliza WMS. | OPERACIONAL | — |
+| ANVISA | VARCHAR2(1) | Medicamento controlado pela anvisa. | OPERACIONAL | — |
+| SUS | VARCHAR2(1) | Sistema único de saude. | OPERACIONAL | — |
+| TIPOCUSTOTRANSF_FILIALVIRTUAL | VARCHAR2(1) | Tipo do custo para transferência filial virtual. | OPERACIONAL | — |
+| GERARCREDITODEVCLI | VARCHAR2(1) | Gerar Credito de Devolução. | OPERACIONAL | — |
+| RETENCAOISS | VARCHAR2(1) | Cliente isento de ISS. | OPERACIONAL | — |
+| HORACADASTRO | DATE | Hora do Cadastro. | OPERACIONAL | — |
+| CODCLIINT | NUMBER(10,0) | Receber identificador do cliente. | OPERACIONAL | — |
+| PRAZOMEDIOPLPAG | NUMBER(4,0) | Prazo médio máximo de pagamento. | OPERACIONAL | — |
+| UTILIZAPRAZOMEDIOPLPAG | VARCHAR2(1) | Utiliza prazo médio máximo de pagamento. | OPERACIONAL | — |
+| NUMALVARASUS | VARCHAR2(30) | Número alvará sus. | OPERACIONAL | — |
+| DTVENCALVARASUS | DATE | Data vencimento alvará sus. | OPERACIONAL | — |
+| OBSENTREGA4 | VARCHAR2(75) | Código de bairro de Cobrança. | OPERACIONAL | — |
+| IMPORTADOCRM | VARCHAR2(1) | Cliente que foi importado do CRM.. | OPERACIONAL | — |
+| SIMPLESNACIONAL | VARCHAR2(1) | Informar se o cliente é optante do simples. | OPERACIONAL | — |
+| BLOQUEIOSEFAZPED | VARCHAR2(1) | Campo para Indentificar Clientes com Pedidos Bloqueados. | OPERACIONAL | — |
+| ZONA | NUMBER(4,0) | Número da zona de visita do cliente | OPERACIONAL | — |
+| CODBAIRROENT | NUMBER(6,0) | Código do bairro Comercial. | OPERACIONAL | — |
+| CODBAIRROCOM | NUMBER(6,0) | Código de bairro de Entrega. | OPERACIONAL | — |
+| CODBAIRROCOB | NUMBER(6,0) | Código de bairro de Cobrança. | OPERACIONAL | — |
+| NUMCARTAOFIDELIDADE | VARCHAR2(20) | Número cartão fidelidade. | OPERACIONAL | — |
+| CNPJCISP | VARCHAR2(8) | CNPJ para CISP. | OPERACIONAL | — |
+| PISCOFINSCUMULATIVO | VARCHAR2(1) | PIS/COFINS Cumulativo | OPERACIONAL | — |
+| ENVIONFEEMAILCOM | VARCHAR2(1) | Envio e-mail comercial | OPERACIONAL | — |
+| VLMINIMOST | NUMBER(18,6) | Valor Mínimo para gerar contas a receber da ST | OPERACIONAL | — |
+| TIPOTRATAMENTODESCFIN | VARCHAR2(2) | Tratamento desconto financeiro | OPERACIONAL | — |
+| QTDDIASAPLICDESCFIN | NUMBER(4,0) | Qtde de dias | OPERACIONAL | — |
+| ACEITASIMILAR | VARCHAR2(1) | Aceita o envio de produtos similares | OPERACIONAL | — |
+| DTVENCALVARAANVISA | DATE | Dt. venc. Alvará anvisa | OPERACIONAL | — |
+| DTVENCCRF | DATE | Dt. Venc CRF | OPERACIONAL | — |
+| NUMALVARAANVISA | VARCHAR2(20) | Num. Alvará anvisa | OPERACIONAL | — |
+| NUMCRF | VARCHAR2(20) | Num. CRF | OPERACIONAL | — |
+| GERATITULOST | VARCHAR2(1) | Gerar contas à receber sep. para ST | OPERACIONAL | — |
+| PRAZOVENCST | NUMBER(3,0) | Prazo venc. de contas à receber de ST | OPERACIONAL | — |
+| AGREGARVALORSTDESCFIN | VARCHAR2(1) | Desconto financeiro sem st | OPERACIONAL | — |
+| ENVIOPDFNFE | VARCHAR2(1) | Não enviar DANFE em PDF . | OPERACIONAL | — |
+| CODPAIS | NUMBER(6,0) | Código Pais | OPERACIONAL | — |
+| USADESCFINSEPARADODESCCOM | VARCHAR2(1) | Usa deconto financeiro separado do desconto comercial | OPERACIONAL | — |
+| UTILIZAPEDCLINFE | VARCHAR2(1) | Utiliza Pedido de Cliente NFE | OPERACIONAL | — |
+| CODCONTAB | VARCHAR2(12) | Indica o código da conta contábil para o cliente. | OPERACIONAL | — |
+| DIRETORIOCONTRATO | VARCHAR2(100) | Caminho do diretório do contrato | OPERACIONAL | — |
+| DTINIVISTORIA | DATE | Data de inicio das vistorias de comodato | OPERACIONAL | — |
+| PERIODVISTORIA | NUMBER(9,0) | Periodicidade das vistorias de comodato | OPERACIONAL | — |
+| DTPROXVISTORIA | DATE | Data da próxima vistoria de comodato | OPERACIONAL | — |
+| CODPLPAGETICO | NUMBER(4,0) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido | OPERACIONAL | — |
+| CODPLPAGGENERICO | NUMBER(4,0) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos genericos do pedido | OPERACIONAL | — |
+| UTILIZAPLPAGMEDICAMENTO | VARCHAR2(1) | Flag que indica se vai ou não utilizar plano de pagamento para medicamento | OPERACIONAL | — |
+| PRECOUTILIZADONFE | VARCHAR2(2) | Preço Utilizado na NF-e | OPERACIONAL | — |
+| NUMCRM | VARCHAR2(10) | Número do Conselho Regional de Medicina | OPERACIONAL | — |
+| NUMALVARARETINOICO | VARCHAR2(30) | Alvará Retinóico / Numero alvará | OPERACIONAL | — |
+| DTVENCALVARARETINOICO | DATE | Alvará Retinóico / Data de Vencimento | OPERACIONAL | — |
+| USAVENDAEXPORTACAO | VARCHAR2(1) | Habilita venda para exportação | OPERACIONAL | — |
+| BLOQREMCOB | VARCHAR2(1) | Bloquear geração de arquivo remessa para o cliente. ¿ Bloquear geração do arquivo de remessa para o cliente. Nas rotinas 1501, 1505 e 1510. Caso selecionado o sistema não envia o boleto para o banco. | OPERACIONAL | — |
+| CLIATACADO | VARCHAR2(1) | Cliente Atacado ¿ Utilizado como gatilho do preço de atacado pela rotina PCAUX2075. Quando cliente marcado como "SIM", os produtos registrados na venda utilizarão diretamento o preço de atacado, independente da quantidade vendida ou minima cadastrada para o produto. | OPERACIONAL | — |
+| SENHACONVECF | NVARCHAR2(50) | Senha para clientes convênio do varejo | OPERACIONAL | — |
+| ISENCAOSUFRAMA | VARCHAR2(1) | Isenção Suframa | OPERACIONAL | — |
+| REGISTROIBAMA | VARCHAR2(30) | Nr Registro IBAMA | OPERACIONAL | — |
+| DTVALIDADEIBAMA | DATE | Data validade IBAMA | OPERACIONAL | — |
+| USADESCONTOICMS | VARCHAR2(1) | Desconto ICMS | OPERACIONAL | — |
+| CODGLN | NUMBER(13,0) | Código GLN | OPERACIONAL | — |
+| TIPOATIVCLI | VARCHAR2(1) | Este campo é referente ao ramo de atividade do CNAE | OPERACIONAL | — |
+| CODPLPAGAGRUPAUTOMATIC | NUMBER(4,0) | Código Plano Pagamento Padrão para Agrupamento Agendado | OPERACIONAL | — |
+| PERIODICIDADEAGRUP | NUMBER(4,0) | Periodicidade do Agrupamento Agendado | OPERACIONAL | — |
+| DTULTAGRUPAMENTO | DATE | Data do Último Agrupamento Agendado | OPERACIONAL | — |
+| TIPOVENDA | VARCHAR2(1) | Define o tipo de venda "Varejo" "Atacado" | OPERACIONAL | — |
+| TAXABOLETONF | VARCHAR2(1) | Cobrar taxa de boleto pelo método de agrup.títulos no financ. | OPERACIONAL | — |
+| TURNOENTREGA | VARCHAR2(5) | Define o turno de entrega do pedido do cliente | OPERACIONAL | — |
+| NOMEFARMACEUTICO | VARCHAR2(40) | Campo que define o nome do farmacêutico | OPERACIONAL | — |
+| NUMALVARAESPEC | VARCHAR2(30) | Campo que define o número do Alvará Especial | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
+| PERDESMAXPONDERADO | NUMBER(18,6) | Percentual de desconto ponderado do cliente. | OPERACIONAL | — |
+| EMPRESACONVENIADA | VARCHAR2(1) | Empresa Conveniada. | OPERACIONAL | — |
+| DIAFECHACONVENIO | NUMBER(2,0) | Dia de fechamento do convênio. | OPERACIONAL | — |
+| QTDIASCARENCIACONV | NUMBER(2,0) | Carência do convênio. | OPERACIONAL | — |
+| DTPROXDESDAGENDADO | DATE | Data do Proximo Desdobramento Agendado. | OPERACIONAL | — |
+| APLICREDBASEICMSTRANSP | VARCHAR2(1) | Aplica Redução na Base ICMS de Transporte | OPERACIONAL | — |
+| UTILIZACALCULOSTMT | VARCHAR2(1) | Usa novo cálculo de ST para MT | OPERACIONAL | — |
+| TPCOMUNICADOSERASA | VARCHAR2(1) | Indicativo do Tipo de Comunicado ao Devedor. | OPERACIONAL | — |
+| SERASAGERENCIE | VARCHAR2(1) | Definir se o cliente esta incluso no sistema Gerencie SERASA. | OPERACIONAL | — |
+| DTSERASAGERENCIE | DATE | Definir a data de inclusão do cliente no sistema gerencie Serasa. | OPERACIONAL | — |
+| PRAZOSERASAGERENCIE | NUMBER(3,0) | O prazo de monitoramento feito pelo sistema gerencie Serasa. | OPERACIONAL | — |
+| DESCONSVALIDASEFAZ | VARCHAR2(1) | Desconsiderar Validações do cliente junto a sefaz. | OPERACIONAL | — |
+| USADEBCREDRCA | VARCHAR2(1) | Usa débito e crédito de RCA no momento da venda. | OPERACIONAL | — |
+| ORGAOPUBMUNICIPAL | VARCHAR2(1) | Define se o cliente é orgão público múnicipal em atendimento a  Lei Federal nº 9.718. | OPERACIONAL | — |
+| CODBAIRRODELIV | NUMBER(6,0) | Rota de entrega para cliente. | OPERACIONAL | — |
+| CODCIDADECOM | NUMBER(6,0) | Cidade IBGE | OPERACIONAL | — |
+| CODPROMOCAOMED | NUMBER(9,0) | Cód. Promoção Med. Padrão | OPERACIONAL | — |
+| DTULTALTER1203 | DATE | Data da ultima alteração da 1203 | OPERACIONAL | — |
+| CODFUNCULTALTER1203 | NUMBER(8,0) | Código do funcionario que realizou a ultima alteração na 1203 | OPERACIONAL | — |
+| CLICRM | VARCHAR2(1) | Cliente no processo de CRM ¿ Define que o cliente esta no processo de CRM | OPERACIONAL | — |
+| RECEBERBOLETOPOREMAIL | VARCHAR2(1) | BOLETO, EMAIL | OPERACIONAL | — |
+| DIAFATURAR | NUMBER(2,0) | Dia do mês para iniciar faturamento. | OPERACIONAL | — |
+| NILPLPAGSOBREPOEPLPAGDISTRIB | VARCHAR2(1) | Plano de pagamento do cliente sobrepõe Plano pagamento da distribuição | OPERACIONAL | — |
+| PARTICIPAFARMACIAPOPULAR | VARCHAR2(1) | Participa Farmácia Popular | OPERACIONAL | — |
+| TV10USACUSTOPRODUTO | VARCHAR2(1) | Utilizar custo p/ TV10 do cadastro do produto | OPERACIONAL | — |
+| USASEGURO | VARCHAR2(1) | Define se o cliente usa seguro ou não | OPERACIONAL | — |
+| TIPOSEGURO | VARCHAR2(1) | Define o tipo de seguro Valor(V) ou Percentual(P) | OPERACIONAL | — |
+| USAREGIMEESPISENSTFONTE | VARCHAR2(1) | Possui Regime Especial Isenção ST Fonte | OPERACIONAL | — |
+| EMAILCOB | VARCHAR2(100) | E-mail utilizado para cobranças | OPERACIONAL | — |
+| NOTIFICACAOTGI | VARCHAR2(2) | Tipo notificação do cliente com a integração TGI | OPERACIONAL | — |
+| VALPESOVARMAPAWMS | CHAR(1) | Validar peso variável mapa WMS ¿ Ao emitir o mapa de separação do WMS (1752) será alterado o pedido caso o peso do estoque seja diferente do pedido. | OPERACIONAL | — |
+| PERMITEAGRUPAMENTO | VARCHAR2(1) | Permitir agrupamento de pedidos ¿ Define se este cliente permite que seus pedidos sejam agrupados. | OPERACIONAL | — |
+| BLOQUEIOINATIVIDADE | VARCHAR2(1) | Bloquear Cliente por Inatividade ¿ Bloquear Cliente por Inatividade. Considerando a data da última compra com relação ao parâmetro na 132 (1402 - Bloquear automaticamente clientes inativos a mais de X dias). | OPERACIONAL | — |
+| UTILIZATXDIFENTREGA | VARCHAR2(1) | Utiliza Taxa de Dificuldade de Entrega ¿ Indica se para o cliente, será aplicado a taxa de dificuldade de entrega | OPERACIONAL | — |
+| ISENTOTXENTREGA | VARCHAR2(1) | Isento da Taxa de Entrega ¿ Indica se o cliente é isento da taxa de entrega | OPERACIONAL | — |
+| CODFUNCANALISECRED | NUMBER(8,0) | Matricula do funcionário que solicitou a análise do crédito | OPERACIONAL | — |
+| RIOLOG | VARCHAR2(1) | Cliente Participa do RIOLOG ¿ Define se o cliente é participante do Rio Log. | OPERACIONAL | — |
+| VENDALOCESTRANG | VARCHAR2(1) | Venda Local para Estrangeiro ¿ Campo para definir se haverá vendas locais para cliente estrangeiro | OPERACIONAL | — |
+| IDENTIFICESTRANG | VARCHAR2(20) | Campo para cadastro da Documentação de cliente, caso o mesmo seja Estrangeiro | OPERACIONAL | — |
+| ACIONAMENTOCLIENTE | NVARCHAR2(4) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido | OPERACIONAL | — |
+| DTALTDADOSBANCARIOS | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTALTERCLASSE | DATE | Sem descrição | OPERACIONAL | — |
+| MELDTABERTCC1 | DATE | Sem descrição | OPERACIONAL | — |
+| MELDTABERTCC2 | DATE | Sem descrição | OPERACIONAL | — |
+| MELDTABERTCC3 | DATE | Sem descrição | OPERACIONAL | — |
+| VALIDARLIMBONIFIC | VARCHAR2(1) | Validar Limite de Bonificação ¿ Define se o cliente irá validar o percentual de limite de bonificação manual (TV5) amarrado a um TV1. | OPERACIONAL | — |
+| TIPOCUSTOMANIF | VARCHAR2(2) | Define o tipo de preço que será utilizado para os iens na venda manifesto | OPERACIONAL | — |
+| DIALIMITFATU | NUMBER(2,0) | Dia Limite para Faturar | OPERACIONAL | — |
+| FORCECLIPF | VARCHAR2(1) | Forçar Pessoa Física ¿ Forçar cadastro do cliente como pessoa física. Independente de ser contribuinte ou não. | OPERACIONAL | — |
+| FORCACLIPJ | VARCHAR2(1) | Forçar Pessoa Jurídica ¿ Forçar cadastro do cliente como pessoa jurídica. Independente de ser contribuinte ou não. | OPERACIONAL | — |
+| EMAILNFE | VARCHAR2(3500) | E-mail para nota fiscal eletronica. | OPERACIONAL | — |
+| EMAILNFE_AUX | VARCHAR2(3500) | Sem descrição | OPERACIONAL | — |
+| SALDOLIMCREDBROKER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLLIMCREDBROKER | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERMITIRAGRUPARTITULO | VARCHAR2(1) | Permitir agurpar titulos do cliente. | OPERACIONAL | — |
+| CODCNES | VARCHAR2(10) | Cadastro Nacional de Estabelicimentos de Saúde ¿ Indica o código do CNES(Cadastro Nacional de Estabelecimentos de Saúde) | OPERACIONAL | — |
+| NUMDIASPROTESTO | NUMBER(2,0) | Campo utilizado para informar a quantidade de dias de protesto na geração da remessa. | OPERACIONAL | — |
+| TIPODIAUTILROTA | VARCHAR2(1) | Tipo dia útil para geração da rota | OPERACIONAL | — |
+| LIMITECREDSUPPLI | NUMBER(12,2) | Limite de credito suppliercard | OPERACIONAL | — |
+| USACMVDIFERENCIADO | VARCHAR2(1) | Utiliza CMV Diferenciado ¿ Caso esteja como Sim(S), no momento da venda, será utilizado o % de CMV Diferenciado da rotina 514 | OPERACIONAL | — |
+| SITUACAOECOMMERCEUNILEVER | VARCHAR2(3) | Situação no e-commerce Unilever ¿ Informa se o cliente esta apto ou não a comprar no e-commerce da Unilever | OPERACIONAL | — |
+| PAGCHEQUEMORADIA | VARCHAR2(1) | Define se o cliente faz pagamento usando cheque moradia | OPERACIONAL | — |
+| USATDE | VARCHAR2(1) | Usa TDE no cálculo do Frete | OPERACIONAL | — |
+| CODROTAINSERVIVEL | NUMBER(6,0) | Rota de entrega inservível | OPERACIONAL | — |
+| PRAZOENTREGACARCACA | NUMBER(3,0) | Prazo para devolução de Carcaça (dias) | OPERACIONAL | — |
+| CODUSURECOMMERCE | NUMBER(4,0) | RCA e-commerce Unilever | OPERACIONAL | — |
+| CRF | VARCHAR2(30) | CRF suppliercard - Parametrização de faturamento. | OPERACIONAL | — |
+| QTDIASVENCLIMCRED | NUMBER(4,0) | Qtd dias vencto limite crédito | OPERACIONAL | — |
+| COZINHAINDUSTRIAL | VARCHAR2(1) | Define se o cliente é cozinha industrial | OPERACIONAL | — |
+| CRF_AUX | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| AUX_QTDIASVENCLIMCRED | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| PROXNUMSEQEND | NUMBER(8,0) | Próximo código sequencial de identificação de endereço | OPERACIONAL | — |
+| DTSYNCPATHFIND | DATE | Indica a Data de Sincronização com o Path Find | OPERACIONAL | — |
+| ACEITAPEDMONTPATHFIND | VARCHAR2(1) | Indica se o cliente aceita enviar pedido montado para a integração para o Path Find | OPERACIONAL | — |
+| ACEITAINSERIRPRODUTOAUT | VARCHAR2(1) | Permite Inserir Item no Pedido de Forma Automática | OPERACIONAL | — |
+| TV1OBRIGATORIOTV5 | VARCHAR2(1) | Define se é obrigatório informar um TV para pedidos TV5 | OPERACIONAL | — |
+| DIGAGENCIA1 | VARCHAR2(2) | Dígito ¿ Dígito da Agência | OPERACIONAL | — |
+| DIGAGENCIA1_AUX | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| TIPODOCUMENTOENTREGAFUTURA | VARCHAR2(1) | Tipo de documento para entrega futura | OPERACIONAL | — |
+| INCIDENCIACPRB | VARCHAR2(1) | Incidencia de CPRB | OPERACIONAL | — |
+| PERCREDICMS | NUMBER(18,6) | Indica o percentual de redução da base de ICMS | OPERACIONAL | — |
+| MOTIVOBLOQ | CLOB | Motivo detalhado do bloqueio do cliente. | OPERACIONAL | — |
+| PERCFRETEAUTON | NUMBER(6,2) | Frete Autônomo | OPERACIONAL | — |
+| CODCLASSE_DMS | VARCHAR2(30) | Código da classe de viabilidade DMS - Unilever | OPERACIONAL | — |
+| CLIEXCLUSIVO_DMS | VARCHAR2(5) | liente Exclusivo DMS - Unilever | OPERACIONAL | — |
+| CODGRUPO_DMS | VARCHAR2(40) | Código do grupo economico DMS - Unilever | OPERACIONAL | — |
+| CODCANAL_DMS | VARCHAR2(50) | Código do canal DMS - Unilever | OPERACIONAL | — |
+| CODSEGMENTACAO_DMS | VARCHAR2(50) | Código de segmentação DMS - Unilever | OPERACIONAL | — |
+| CODTIPONEGOCIO_DMS | VARCHAR2(50) | Código do tipo de negocio DMS - Unilever | OPERACIONAL | — |
+| ENVIARCADINTEGRA_DMS | VARCHAR2(1) | Enviar cadastro para integração DMS - Unilever | OPERACIONAL | — |
+| CODHOLDIN_DMS | VARCHAR2(20) | Código de holdin DMS - Unilever | OPERACIONAL | — |
+| CODBANDEIRA_DMS | VARCHAR2(20) | Código de bandeira DMS - Unilever | OPERACIONAL | — |
+| FREQVISITA_DMS | VARCHAR2(10) | Frequencia de visita DMS - Unilever | OPERACIONAL | — |
+| CODTIPOVENDA_DMS | VARCHAR2(20) | Código Do tipo de venda DMS - Unilever | OPERACIONAL | — |
+| CLIMEIOPTANTESN | VARCHAR2(1) | Indica se o cliente MEI é optante do simples nacional. | OPERACIONAL | — |
+| POSSUIBENFFISCAL | VARCHAR2(1) | Possui BenefÍcio Fiscal | OPERACIONAL | — |
+| USAREGIMEESPISENREDICMS | VARCHAR2(1) | Possui Regime Especial Isenção Redução ICMS | OPERACIONAL | — |
+| CHECKINAPP | DATE | Data do check in no APP | OPERACIONAL | — |
+| IDSOFITVIEW | VARCHAR2(10) | Indica o código do cliente na SofitView | OPERACIONAL | — |
+| DTULTALTERSOFITVIEW | DATE | Indica a data que o cliente foi integrado com a SofitView | OPERACIONAL | — |
+| DTEXCLUSAOSOFITVIEW | DATE | Indica a data que o cliente foi inativado na SofitView | OPERACIONAL | — |
+| RAZAORECEBEDORENDENT | VARCHAR2(60) | Razão Social | OPERACIONAL | — |
+| CEPRECEBEDORENDENT | NUMBER(8,0) | CEP Recebedor | OPERACIONAL | — |
+| IERECEBEDORENDENT | NUMBER(14,0) | IE Recebedor | OPERACIONAL | — |
+| FONERECEBEDORENDENT | NUMBER(14,0) | Telefone Recebedor | OPERACIONAL | — |
+| CODPAISRECEBEDORENDENT | NUMBER(6,0) | Codigo Pais | OPERACIONAL | — |
+| EMAILRECEBEDORENDENT | VARCHAR2(60) | E-mail | OPERACIONAL | — |
+| QTDIASAVENCERPRODUTO | NUMBER(4,0) | Dias vencimento do produto | OPERACIONAL | — |
+| CODCONDCOMERCIAL | VARCHAR2(20) | Código da Condição Comercial (Indústria) | OPERACIONAL | — |
+| CODGRUPOCOMERCIALMED | NUMBER(4,0) | Codigo do grupo comercial | OPERACIONAL | — |
+| CODCAMINHOENTREGAMED | NUMBER(4,0) | Codigo do caminho de entrega | OPERACIONAL | — |
+| CODMOTIVO_DMS | VARCHAR2(3) | Código de Motivo de encerramento - DMS Unilever | OPERACIONAL | — |
+| CODROTINAALT | VARCHAR2(40) | Código da rotina que alterou o registro | OPERACIONAL | — |
+| AGREGARIPIBASEICMS | VARCHAR2(1) | Agregar Valor de IPI na Base de ICMS | OPERACIONAL | — |
+| CLIENTEMAISNEGOCIOS | VARCHAR2(1) | Cliente Mais Negócios | OPERACIONAL | — |
+| DATAHORACONSULTAMAISNEGOCIOS | DATE | Data consulta no Mais Negócio | OPERACIONAL | — |
+| PERMITEFATURARAPRAZOMAISNEG | VARCHAR2(1) | Permite Venda a Prazo Mais Negócios | OPERACIONAL | — |
+| LIMITELIBERADOMAISNEG | NUMBER(22,6) | Limite Liberado Venda Mais Negócios | OPERACIONAL | — |
+| STATUSMAISNEG | VARCHAR2(1) | Status Mais Negócios | OPERACIONAL | — |
+| RETECAOIRORGPUB | VARCHAR2(1) | Retenção Imp. Renda ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOCSORGPUB | VARCHAR2(1) | Retenção Cont. Social ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOPISORGPUB | VARCHAR2(1) | Retenção PIS ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOCOFINSORGPUB | VARCHAR2(1) | Retenção COFINS ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOICMSSTORGPUB | VARCHAR2(1) | Retenção ICMS Retido(ST) ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| RETECAOOUTDEDORGPUB | VARCHAR2(1) | Retenção Outras Deduções ref. desc. fin. Bx.Cr. para Órg.Público | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| FAIXASORTIMENTO | VARCHAR2(50) | Sem descrição | OPERACIONAL | — |
+| GERAGRPRETTRIB | VARCHAR2(1) | Gerar Grupo Retenções de Tributos  no XML | OPERACIONAL | — |
+| CODGRUPOCLICOMISSMED | NUMBER(6,0) | Código Grupo Cliente Comissão | OPERACIONAL | — |
+| TIPOCUSTOTRANSFTV9 | VARCHAR2(2) | Tipo de Custo de Transferência para Vendas TV9 | OPERACIONAL | — |
+| DTALTERC5 | TIMESTAMP(6) | Data Alteracao | OPERACIONAL | — |
+| CODTIPOCHAVEPIX | VARCHAR2(2) | Armazenar o código do tipo da chave PIX | OPERACIONAL | — |
+| CHAVEPIX | VARCHAR2(100) | Armazenar chave PIX | OPERACIONAL | — |
+| CAIXARETORNAVELWMS | VARCHAR2(1) | Informar se o cliente utilizará caixas retornáveis no wms. | OPERACIONAL | — |
+| TIPOORGAOPUB | VARCHAR2(2) | Define o tipo de órgão público ao qual o cliente pertence. | OPERACIONAL | — |
+| PERCREDORGAOPUB | NUMBER(12,4) | Redução de órgão público para IBS, CBS e IS | OPERACIONAL | — |
+| RATEARSTPARCELAS | VARCHAR2(1) | Habilita rateio de ST e impostos em parcelas específicas (S/N) | OPERACIONAL | — |
+| QTDEPARCIMPOSTOS | NUMBER(2,0) | Quantidade de parcelas para rateio de impostos | OPERACIONAL | — |
+| PRAZOVENDA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| OCULTAREMAILXMLNFE | VARCHAR2(1) | Ocultar email do destinatário, no xml da NFe | OPERACIONAL | — |
+| IERECEBEDORENDENT_BKP | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+
+---
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos comuns:**
+  - Cidade/Município: `LEFT JOIN PCCIDADE I ON C.CODCIDADE = I.CODCIDADE`
+  - Vendedores vinculados: `CODUSUR1` (principal) e `CODUSUR2` referenciam `PCUSUARI.CODUSUR`.
+- **CNPJ/CPF (`CGCENT`):** pode conter pontuação; para normalizar em 14 dígitos use `LPAD(TRIM(REGEXP_REPLACE(C.CGCENT, '[^0-9]', '')), 14, '0')`.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
+
+# 📊 Tabela: PCFORNEC
+
+### Estrutura de Colunas e Restrições
+
+| Coluna | Tipo | Descrição | Restrição | FK |
+| --- | --- | --- | --- | --- |
+| CODFORNEC | NUMBER(6,0) | Código | CHAVE PRIMÁRIA (PK) | — |
+| FORNECEDOR | VARCHAR2(60) | Fornecedor | OPERACIONAL | — |
+| REPRES | VARCHAR2(40) | Representante | OPERACIONAL | — |
+| CONTATO | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| ENDER | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| CIDADE | VARCHAR2(15) | Cidade | OPERACIONAL | — |
+| ESTADO | VARCHAR2(2) | UF | OPERACIONAL | — |
+| CEP | VARCHAR2(11) | CEP | OPERACIONAL | — |
+| TELREP | VARCHAR2(20) | Telefone | OPERACIONAL | — |
+| TELFAB | VARCHAR2(20) | Fone | OPERACIONAL | — |
+| TELEXREP | VARCHAR2(20) | Celular | OPERACIONAL | — |
+| TELEXFAB | VARCHAR2(20) | Telefax | OPERACIONAL | — |
+| IE | VARCHAR2(15) | Inscrição Estadual | OPERACIONAL | — |
+| CGC | VARCHAR2(18) | CNPJ/CPF | OPERACIONAL | — |
+| FAXREP | VARCHAR2(20) | Fax | OPERACIONAL | — |
+| FAXFAB | VARCHAR2(20) | Fax | OPERACIONAL | — |
+| BAIRRO | VARCHAR2(20) | Bairro | OPERACIONAL | — |
+| PRAZOENTREGA | NUMBER(4,0) | Prazo entrega - Lead Time (dias) | OPERACIONAL | — |
+| BLOQUEIO | VARCHAR2(1) | Bloqueado | OPERACIONAL | — |
+| DTBLOQUEIO | DATE | Data | OPERACIONAL | — |
+| OBS | VARCHAR2(20) | Observação | OPERACIONAL | — |
+| REVENDA | VARCHAR2(1) | Revenda | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Cód.Cliente | OPERACIONAL | — |
+| CODCOMPRADOR | NUMBER(8,0) | Comprador | OPERACIONAL | — |
+| REP_CONTATO | VARCHAR2(10) | Contato | OPERACIONAL | — |
+| REP_ENDERECO | VARCHAR2(23) | Endereço | OPERACIONAL | — |
+| REP_BAIRRO | VARCHAR2(13) | Bairro | OPERACIONAL | — |
+| REP_CIDADE | VARCHAR2(15) | Cidade | OPERACIONAL | — |
+| REP_UF | VARCHAR2(2) | UF | OPERACIONAL | — |
+| REP_CEP | NUMBER(8,0) | CEP | OPERACIONAL | — |
+| EXCLUIDO | VARCHAR2(1) | Excluido | OPERACIONAL | — |
+| LEDTIME | NUMBER(4,0) | Ledtime | OPERACIONAL | — |
+| COBERTURA | NUMBER(4,0) | Cobertura | OPERACIONAL | — |
+| REGIONAL | VARCHAR2(1) | Regional | OPERACIONAL | — |
+| CENTRALIZACAO | VARCHAR2(1) | Centralização | OPERACIONAL | — |
+| DTCADASTRO | DATE | Data Cadastro | OPERACIONAL | — |
+| DTEXCLUSAO | DATE | Data Exclusão | OPERACIONAL | — |
+| OBS2 | VARCHAR2(35) | Observação | OPERACIONAL | — |
+| PRAZOMIN | NUMBER(4,0) | Prazo mín. pagto(dias) | OPERACIONAL | — |
+| DESCPAGTODUP | VARCHAR2(1) | Aceita negociar desconto para pagamento antecipado (Permitido apenas após recebimento da mercadoria) | OPERACIONAL | — |
+| ENDERCOB | VARCHAR2(40) | Endereço de cobrança | OPERACIONAL | — |
+| BAIRROCOB | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| MUNICOB | VARCHAR2(40) | Município | OPERACIONAL | — |
+| ESTCOB | VARCHAR2(2) | Estado | OPERACIONAL | — |
+| CEPCOB | VARCHAR2(11) | CEP | OPERACIONAL | — |
+| TELCOB | VARCHAR2(13) | Telefone | OPERACIONAL | — |
+| ESTRATEGICO | VARCHAR2(1) | Estratégico (Para Filtrar Rel. Gerenciais) | OPERACIONAL | — |
+| OBSERVACAO | VARCHAR2(2000) | Observações | OPERACIONAL | — |
+| CODDEPTO | NUMBER(6,0) | Departamento | OPERACIONAL | — |
+| CODFORNECPRINC | NUMBER(6,0) | Cod.Fornec.Princ | OPERACIONAL | — |
+| CONTATOCOM | VARCHAR2(40) | Supervisor/Gerente | OPERACIONAL | — |
+| TELEFONECOM | VARCHAR2(20) | Telefone | OPERACIONAL | — |
+| CONTATOADM | VARCHAR2(40) | Contato Administrativo | OPERACIONAL | — |
+| TELEFONEADM | VARCHAR2(20) | Telefone | OPERACIONAL | — |
+| DIASEMANAATEND | NUMBER(2,0) | Dia semana atend | OPERACIONAL | — |
+| PERIOCIDADEATEND | NUMBER(4,0) | Periocidadeatend | OPERACIONAL | — |
+| DTPROXATEND | DATE | Dt prox atend | OPERACIONAL | — |
+| CLASSEVENDA | VARCHAR2(1) | Classe venda | OPERACIONAL | — |
+| CLASSEMC | VARCHAR2(1) | Classe MC | OPERACIONAL | — |
+| CLASSEESTOQUE | VARCHAR2(1) | Classe Estoque | OPERACIONAL | — |
+| CLASSECOMPRA | VARCHAR2(1) | Classe Compra | OPERACIONAL | — |
+| EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| PRAZO1 | NUMBER(4,0) | Condições Pagto. 1 | OPERACIONAL | — |
+| PRAZO2 | NUMBER(4,0) | Condições Pagto. 2 | OPERACIONAL | — |
+| PRAZO3 | NUMBER(4,0) | Condições Pagto. 3 | OPERACIONAL | — |
+| PRAZO4 | NUMBER(4,0) | Condições Pagto. 4 | OPERACIONAL | — |
+| PRAZO5 | NUMBER(4,0) | Condições Pagto. 5 | OPERACIONAL | — |
+| PRAZO6 | NUMBER(4,0) | Condições Pagto. 6 | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(12,4) | % Desp. financ. (Vendor) | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(12,4) | % Desc. financ. duplic. | OPERACIONAL | — |
+| NUMBANCODOC | NUMBER(4,0) | Nº Banco | OPERACIONAL | — |
+| NUMAGENCIADOC | NUMBER(6,0) | Agência | OPERACIONAL | — |
+| NUMCCORRENTEDOC | VARCHAR2(15) | Conta Corrente | OPERACIONAL | — |
+| FANTASIA | VARCHAR2(60) | Fantasia | OPERACIONAL | — |
+| NUMDEPIRRF | NUMBER(4,0) | Nº Dependentes IRRF: | OPERACIONAL | — |
+| VALORDEDUCAOIRRF | NUMBER(14,2) | Vl Dedução para IRRF: | OPERACIONAL | — |
+| RG | VARCHAR2(20) | RG | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Distribuidora | OPERACIONAL | — |
+| VLFRETEKG | NUMBER(12,4) | Valor do frete/KG | OPERACIONAL | — |
+| PERCOUTROSCUSTOSFRETE | NUMBER(5,2) | Percoutroscustosfrete | OPERACIONAL | — |
+| DISTRIB | VARCHAR2(1) | Distrib.Exclusivo | OPERACIONAL | — |
+| INSCESTRANGEIRA | NUMBER(15,0) | Insc. entrangeira | OPERACIONAL | — |
+| INDUSTRIALOCAL | VARCHAR2(1) | Indústria local | OPERACIONAL | — |
+| GRUPOCAMPANHA | NUMBER(6,0) | Grupo Campanha | OPERACIONAL | — |
+| PERCMAXBONIFIC | NUMBER(5,2) | Percmaxbonific | OPERACIONAL | — |
+| PERCPISRED | NUMBER(5,2) | Percpisred | OPERACIONAL | — |
+| SUFRAMA | VARCHAR2(1) | Fornecedor Suframa | OPERACIONAL | — |
+| CODPRODUTORRURAL | VARCHAR2(20) | Inscrição do Prod. Rural | OPERACIONAL | — |
+| DVAG | VARCHAR2(2) | DvAg | OPERACIONAL | — |
+| DVCC | VARCHAR2(2) | DvCC | OPERACIONAL | — |
+| TIPOEMBALAGEMPEDIDO | VARCHAR2(1) | Emitir pedido na unidade master | OPERACIONAL | — |
+| SUPERVISORVERBA | VARCHAR2(40) | Supervisor | OPERACIONAL | — |
+| CONTATOVERBA | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| CPFCONTATOVERBA | VARCHAR2(18) | CPF | OPERACIONAL | — |
+| RGCONTATOVERBA | VARCHAR2(20) | RG | OPERACIONAL | — |
+| REP_DTANIVERSARIO | DATE | Data Aniversário | OPERACIONAL | — |
+| ADM_CONTATO | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| ADM_DTANIVERSARIO | DATE | Data Aniversário | OPERACIONAL | — |
+| ADM_ENDERECO | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| ADM_BAIRRO | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| ADM_CIDADE | VARCHAR2(40) | Cidade | OPERACIONAL | — |
+| ADM_UF | VARCHAR2(2) | UF | OPERACIONAL | — |
+| ADM_CEP | NUMBER(8,0) | CEP | OPERACIONAL | — |
+| COM_CONTATO | VARCHAR2(40) | Contato | OPERACIONAL | — |
+| COM_DTANIVERSARIO | DATE | Data Aniversário | OPERACIONAL | — |
+| COM_ENDERECO | VARCHAR2(40) | Endereço | OPERACIONAL | — |
+| COM_BAIRRO | VARCHAR2(40) | Bairro | OPERACIONAL | — |
+| COM_CIDADE | VARCHAR2(40) | Cidade | OPERACIONAL | — |
+| COM_UF | VARCHAR2(2) | UF | OPERACIONAL | — |
+| COM_CEP | NUMBER(8,0) | CEP | OPERACIONAL | — |
+| TRANSPORTEPROPRIO | VARCHAR2(1) | Transporte próprio | OPERACIONAL | — |
+| VLPEDAGIO | NUMBER(12,2) | Valor do pedágio | OPERACIONAL | — |
+| PERGRIS | NUMBER(8,4) | % GRIS | OPERACIONAL | — |
+| ICMSSOBRETXMINIMA | VARCHAR2(1) | ICMS sobre taxa minima | OPERACIONAL | — |
+| GATILHO | NUMBER(12,4) | Peso limite (gatilho) | OPERACIONAL | — |
+| TIPOCALCFRETE | NUMBER(2,0) | Tipo de cálculo de frete | OPERACIONAL | — |
+| TAXA0 | NUMBER(8,4) | Taxa à vista | OPERACIONAL | — |
+| TAXA7 | NUMBER(8,4) | Taxa 7 dias | OPERACIONAL | — |
+| TAXA14 | NUMBER(8,4) | Taxa 14 dias | OPERACIONAL | — |
+| TAXA21 | NUMBER(8,4) | Taxa 21 dias | OPERACIONAL | — |
+| TAXA28 | NUMBER(8,4) | Taxa 28 dias | OPERACIONAL | — |
+| TAXA35 | NUMBER(8,4) | Taxa 35 dias | OPERACIONAL | — |
+| TAXA42 | NUMBER(8,4) | Taxa 42 dias | OPERACIONAL | — |
+| DTULTCONTATOCOB | DATE | Dt ult contato cob | OPERACIONAL | — |
+| CODFUNCULTCONTATOCOB | NUMBER(8,0) | Cod func ult contato cob | OPERACIONAL | — |
+| DTPROXCONTATOCOB | DATE | Dt prox contato cob | OPERACIONAL | — |
+| CODMUNICIPIO | NUMBER(10,0) | Cód. Municipio/IBGE: | OPERACIONAL | — |
+| COM_EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| REP_EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| SUP_EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
+| DTVALIDADE | DATE | Data de validade | OPERACIONAL | — |
+| TIPOFORNEC | VARCHAR2(1) | Tipo fornecedor | OPERACIONAL | — |
+| UTILIZADESCCALCIPI | VARCHAR2(1) | Utiliza descontos para cálculo do IPI | OPERACIONAL | — |
+| UTILIZAFRETECALCIPI | VARCHAR2(1) | Utiliza frete calc IPI | OPERACIONAL | — |
+| VLMINPEDCOMPRA | NUMBER(10,2) | Vl. mín. pedido compra | OPERACIONAL | — |
+| SUP_CELULAR | VARCHAR2(20) | Celular | OPERACIONAL | — |
+| COM_CELULAR | VARCHAR2(20) | Celular | OPERACIONAL | — |
+| DEDUZIRSUFRAMACALCCREDICM | VARCHAR2(1) | Deduzir Suframa Crédito ICMS | OPERACIONAL | — |
+| DEDUZIRSUFRAMACALCCREDPIS | VARCHAR2(1) | Deduzir Suframa Crédito PIS/COFINS | OPERACIONAL | — |
+| UTILIZAOUTRASDESPCALCICMS | VARCHAR2(1) | Considera Outras Desp.(Selo) p/Calc. ICMS | OPERACIONAL | — |
+| CALCSUFRAMASOBREPLIQUIDO | VARCHAR2(1) | Deduzir Descontos p/Calc. Suframa | OPERACIONAL | — |
+| DEDUZIRSUFRAMABCSTALIQ1 | VARCHAR2(1) | Deduzir Suframa Base ST Aliquota Interna | OPERACIONAL | — |
+| CALCIPICOMDESC | VARCHAR2(1) | Utiliza Descontos para Cálculo do IPI | OPERACIONAL | — |
+| CALCIPICOMFRETENF | VARCHAR2(1) | Utiliza Frete CIF para Cálculo do IPI | OPERACIONAL | — |
+| SOMAFRETEFOBNOSTFORANF | VARCHAR2(1) | Soma frete FOB no ST Guia | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(20) | Tipo de pagamento | OPERACIONAL | — |
+| CALCULAPISCOFINSCOMIPI | VARCHAR2(1) | Considera IPI para cálculo PIS/COFINS | OPERACIONAL | — |
+| ACEITAENTREGAANCECIP | VARCHAR2(1) | Aceita Entrega Antecipada | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | Cidade IBGE ¿ Código da cidade IBGE, onde ao ser preenchido, no momento da gravação do cadastro, será atualizado os campos: Cidade, Cód.Município IBGE, UF e País conforme cadastro de cidade rotina 577. | OPERACIONAL | — |
+| UTILIZAFRETECALCICMS | VARCHAR2(1) | Considera FRETE para cálculo ICMS | OPERACIONAL | — |
+| TIPOFRETECIFFOB | VARCHAR2(1) | Tipo frete | OPERACIONAL | — |
+| DESTACASELONF | VARCHAR2(1) | Destaca Selo na Nota Fiscal | OPERACIONAL | — |
+| UTILIZAPERCBON | VARCHAR2(1) | Utilizar percentual de bonitifcação por fornecedor | OPERACIONAL | — |
+| PERCBONDIN | NUMBER(12,2) | Dinheiro | OPERACIONAL | — |
+| PERCBONMERC | NUMBER(12,2) | Mercadoria | OPERACIONAL | — |
+| PERCCOMISSAO | NUMBER(12,2) | Percentual de comissão | OPERACIONAL | — |
+| UTILIZAOUTRASDESPCALCIPI | VARCHAR2(1) | Utilizado na rotina 209 e 1301, caso o valor seja igual a "S" será utilizado o valor de outras despesas para cálculo de IPI. | OPERACIONAL | — |
+| VLLIMITEFRETEMIN | NUMBER(18,6) | Valor limite NF | OPERACIONAL | — |
+| PERCFLUVIAL | NUMBER(6,4) | % acréscimo fluvial | OPERACIONAL | — |
+| CODCONTALANCFRETE | NUMBER(6,0) | Conta lançamento do frete | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(12,2) | Outras verbas | OPERACIONAL | — |
+| UTILIZADESCCALCST | VARCHAR2(1) | Esse campo será utilizada pelas rotinas de pedido de compra, fornecedor e entrada de mercadoria quando esse campo possuir o valor igual a [S] os descontos comerciais serão utilizados Substituição Tributária (ST). | OPERACIONAL | — |
+| UTILIZADESCCALCICMS | VARCHAR2(1) | Esse campo será utilizada pelas rotinas de pedido de compra, fornecedor e entrada de mercadoria quando esse campo possuir o valor igual a [S] os descontos comerciais serão utilizados ICMS. | OPERACIONAL | — |
+| CONSIPICALCBASEST | VARCHAR2(1) | Considera IPI Calc. Base ST | OPERACIONAL | — |
+| CONSIPICALCBASECREPRES | VARCHAR2(1) | Considera IPI Calc. Base Créd Presumido | OPERACIONAL | — |
+| CLASSE | VARCHAR2(1) | Classe do Fornecedor. | OPERACIONAL | — |
+| EREABASTECIMENTO | VARCHAR2(1) | Indica se é de reabastecimento. | OPERACIONAL | — |
+| EREDESPACHO | VARCHAR2(1) | Indica que transportadora é redespacho. | OPERACIONAL | — |
+| CODPARCELA | NUMBER(6,0) | Código da Parcela. | OPERACIONAL | — |
+| REP_OBS | VARCHAR2(2000) | Campo de observação do representante. | OPERACIONAL | — |
+| CALCIPICOMFRETEFOB | VARCHAR2(1) | . | OPERACIONAL | — |
+| DTIMPORTINTEGRACAO | DATE | Data da última importação do registro na filial de destino da informação. | OPERACIONAL | — |
+| DTULTALTER | DATE | Data da última alteração do registro no banco de dados. | OPERACIONAL | — |
+| USAPERCALTERCUSTOENT | VARCHAR2(1) | Utiliza o percentual de custo na entrada. | OPERACIONAL | — |
+| TIPOPESSOA | VARCHAR2(1) | Campo para armazenar o tipo de pessoa (F-Física ou J-Jurídica). | OPERACIONAL | — |
+| PERCIRRF | NUMBER(4,2) | Campo para armazenar alíquota do IRRF. | OPERACIONAL | — |
+| CODCONTAIRRF | NUMBER(10,0) | Campo para armazenar código da conta de despesa para o IRRF. | OPERACIONAL | — |
+| PERCISS | NUMBER(4,2) | Campo para armazenar alíquota do ISS. | OPERACIONAL | — |
+| CODCONTAISS | NUMBER(10,0) | Campo para armazenar código da conta de despesa para o ISS. | OPERACIONAL | — |
+| CODCONTACSRF | NUMBER(10,0) | Campo para armazenar código da conta de despesa para o CSRF. | OPERACIONAL | — |
+| CODCONTAINSS | NUMBER(10,0) | Campo para armazenar código da conta de despesa para o INSS. | OPERACIONAL | — |
+| EXIGEREDESPACHO | VARCHAR2(1) | Transportadora exige redespacho. | OPERACIONAL | — |
+| PERFRETEVALOR | NUMBER(12,4) | Indica o valor percentual frete. | OPERACIONAL | — |
+| CONSOLIDARDIFPRECOVERBA | VARCHAR2(1) | Consolidar verba de diferença de preço. | OPERACIONAL | — |
+| PERCIMPPRODUTORURAL | NUMBER(12,4) | Indica o percentual do imposto do produtor rural. | OPERACIONAL | — |
+| INSCMUNICIP | VARCHAR2(15) | Número da inscrição municipal. | OPERACIONAL | — |
+| USAPERCICMSNAALIQEXTST | VARCHAR2(1) | Considera frete FOB para o calculo do ICMS antecipado. | OPERACIONAL | — |
+| CONSFRETEFOBCALCICMSANTECIP | VARCHAR2(1) | Considera frete FOB para o calculo do ICMS antecipado. | OPERACIONAL | — |
+| IEST | VARCHAR2(15) | Indica a inscrição estadual para fornecedor substituto tribuário. | OPERACIONAL | — |
+| CODFORNECSTGUIA | NUMBER(6,0) | Indica o código fornecedor ST guia. | OPERACIONAL | — |
+| USANUMNEGOCIACAO | VARCHAR2(1) | Indica se utiliza o número de negociação. | OPERACIONAL | — |
+| ISENTOST | VARCHAR2(1) | Indica o fornecedor isento de ST. | OPERACIONAL | — |
+| CODUSUARIOWINTHOR | NUMBER(8,0) | Indica o código do usuário do sistema Winthor vinculado ao fornecedor. | OPERACIONAL | — |
+| DTULTALTERSRVPRC | DATE | Indica a data da ultima alteração nesta tabela. | OPERACIONAL | — |
+| CALCSTGUIAALIQEXT | VARCHAR2(1) | Indica se calcula ST guia alíquota externa. | OPERACIONAL | — |
+| CODFORNECFRETE | NUMBER(8,0) | Indica o código da transportadora do frete. | OPERACIONAL | — |
+| CALCULARIPIPESOLIQ | VARCHAR2(1) | Calcula IPI com base no peso líquido. | OPERACIONAL | — |
+| SIMPLESNACIONAL | VARCHAR2(1) | Indica optante pelo simples nacional. | OPERACIONAL | — |
+| COMPLEMENTOEND | VARCHAR2(80) | Indica o complemento do endereço. | OPERACIONAL | — |
+| NUMEROEND | VARCHAR2(6) | Indica o numero do endereço. | OPERACIONAL | — |
+| CODPARCELASTGUIA | NUMBER(6,0) | Indica o código parcela ST guia. | OPERACIONAL | — |
+| CAE | VARCHAR2(30) | Indica o código nacional atividade economica. | OPERACIONAL | — |
+| GERACREDDIFPRECO | VARCHAR2(1) | Gera crédito diferença de preço. | OPERACIONAL | — |
+| UTILIZAOUTDESPCALCSUFRAMA | VARCHAR2(1) | Utiliza outras despesa para calculo do desconto SUFRAMA. | OPERACIONAL | — |
+| CONSSTNFPISCOFINS | VARCHAR2(1) | Considerar o ST NF na base de cálculo do PIS/COFINS. | OPERACIONAL | — |
+| CODPAIS | NUMBER(6,0) | Código do país do fornecedor. | OPERACIONAL | — |
+| CLASSIFICTIPOFORNEC | VARCHAR2(1) | Classifica o tipo do fornecedor comercial. | OPERACIONAL | — |
+| TRANSPAUTONOMO | VARCHAR2(1) | Informa se a transportadora é autônoma ou não. | OPERACIONAL | — |
+| REP_NEXTELID | VARCHAR2(18) | ID Nextel do Representante do Fornecedor. | OPERACIONAL | — |
+| PERCPISNFSERVICO | NUMBER(6,2) | Percentual de PIS NF serviço. | OPERACIONAL | — |
+| PERCCOFINSNFSERVICO | NUMBER(6,2) | Percentual de COFINS NF serviço. | OPERACIONAL | — |
+| CODCONTAPIS | NUMBER(10,0) | Código conta PIS. | OPERACIONAL | — |
+| CODCONTACOFINS | NUMBER(10,0) | Código conta COFINS. | OPERACIONAL | — |
+| FORNECIMPORTACAO | NUMBER(3,0) | Código do tipo de fornecedor de importação. | OPERACIONAL | — |
+| PESOMINTRANSP | NUMBER(12,4) | Peso mínimo que o frete transporta. | OPERACIONAL | — |
+| TAXAEMISSAOCT | NUMBER(12,4) | Taxa de emissão de conhecimento de transporte. | OPERACIONAL | — |
+| INSS | NUMBER(12,0) | Número do INSS do fornecedor. | OPERACIONAL | — |
+| CGCAUX | VARCHAR2(20) | Campo auxiliar para armazenar o CGC sem formatação. | OPERACIONAL | — |
+| CODCONTACONTABADIANTFOR | NUMBER(10,0) | Para atender a alteração ocorrida no contábil, para contabilização dos adiantamentos. | OPERACIONAL | — |
+| CALCDESPFINPRAZOPGTO | VARCHAR2(1) | Calcular vendor por prazo de pagamento | OPERACIONAL | — |
+| USAOUTRASDESPSEGUROPISCOFINS | VARCHAR2(1) | Somar outras despesas e seguros na base PIS/COFINS | OPERACIONAL | — |
+| NUMALVARAANVISA | VARCHAR2(30) | Num Alvará ANVISA | OPERACIONAL | — |
+| DTVENCALVARAANVISA | DATE | Data Validade Alvará ANVISA | OPERACIONAL | — |
+| NUMALVARAFUNC | VARCHAR2(30) | Num Alvará Funcionamento | OPERACIONAL | — |
+| DTVENCALVARAFUNC | DATE | Data Validade Alvará Funcionamento | OPERACIONAL | — |
+| NUMALVARAPSICO | VARCHAR2(30) | Num Alvará Psicotrópico | OPERACIONAL | — |
+| DTVENCALVARAPSICO | DATE | Data Validade Alvará Psicotrópico | OPERACIONAL | — |
+| CRF | VARCHAR2(30) | Num CRF | OPERACIONAL | — |
+| DTVENCCRF | DATE | Data Validade CRF | OPERACIONAL | — |
+| PERPIS | NUMBER(6,2) | Percentual PIS | OPERACIONAL | — |
+| PERCOFINS | NUMBER(6,2) | Percentual CONFINS | OPERACIONAL | — |
+| CODSITTRIBPISCOFINSCONHEC | NUMBER(3,0) | Código Situação Tributaria PIS/COFINS conhecimento transporte | OPERACIONAL | — |
+| USACREDPISCOFINSENTBONIFIC | VARCHAR2(1) | Fornecedor utiliza crédito PIS/COFINS entrada bonificada | OPERACIONAL | — |
+| CONTRIBUINTEICMS | VARCHAR2(1) | Fornecedor é contribuinte ICMS | OPERACIONAL | — |
+| RECALCTRIBENT | VARCHAR2(1) | Recalcula tributação do pedido de compra no momento da entrada NF | OPERACIONAL | — |
+| CONSMAIORICMSVLPAUTA | VARCHAR2(1) | Calcula ICMS sobre Vl.Pauta maior valor(Importação). | OPERACIONAL | — |
+| BLOQUEIOSEFAZFORNEC | VARCHAR2(1) | BLOQUEADO SEFAZ. | OPERACIONAL | — |
+| DTBLOQUEIOSEFAZFORNEC | DATE | DATA BLOQUEIO SEFAZ. | OPERACIONAL | — |
+| PERCINSS | NUMBER(5,2) | PERCENTUAL INSS. | OPERACIONAL | — |
+| PERCCSRF | NUMBER(5,2) | PERCENTUAL CSRF. | OPERACIONAL | — |
+| DEDFRETECIFCREDPRESICMS | VARCHAR2(1) | FRETE CIF CREDITO PRESUMIDO ICMS. | OPERACIONAL | — |
+| EMITENFE | VARCHAR2(1) | IDENTIFICA SE O FORNECEDOR E EMITENTE DE NFE. | OPERACIONAL | — |
+| ATUALIZASTULTENT | VARCHAR2(1) | Atualizar valores de ST da última entrada. | OPERACIONAL | — |
+| CODCONTAB | VARCHAR2(12) | Cód. contábil | OPERACIONAL | — |
+| NUMCASASDECREDUCAOICMS | NUMBER(2,0) | Campo usado para gravar a quantidade de casas decimais originarios do fornecedor | OPERACIONAL | — |
+| UTILIZAIPICALCICMS | VARCHAR2(1) | Utiliza IPI no calculo de ICMS | OPERACIONAL | — |
+| AVALIACAOVENDA | VARCHAR2(2) | Período utilizado no calculo da sugestão de compra. | OPERACIONAL | — |
+| DTPROXCOMPRA | DATE | Data próxima compra | OPERACIONAL | — |
+| DTULTCOMPRA | DATE | Data próxima compra | OPERACIONAL | — |
+| PERIODICIDADECOMPRA | NUMBER(4,0) | Periodicidade de compras | OPERACIONAL | — |
+| DIASAVALIACAOVENDA | NUMBER(4,0) | Avaliação venda | OPERACIONAL | — |
+| CODGLN | NUMBER(13,0) | Código GLN - Número global de localização | OPERACIONAL | — |
+| CODSITTRIBPISCOFINSSERVICO | NUMBER(3,0) | Código da situação tributária de Pis/Cofins para nota fiscal de serviço. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
+| CONSSTGUIAPISCOFINS | VARCHAR2(1) | Considera ST Guia Base do PISCOFINS. | OPERACIONAL | — |
+| CONCEDCREDPRES | VARCHAR2(1) | Concedente Crédito Presumido ¿ Informa se o fornecedor é concedente de crédito presumido | OPERACIONAL | — |
+| USAFRETEFOBPORFORNEC | VARCHAR2(1) | Define se o Frete FOB é por Fornecedor, onde os valores serão definidos no cadastro do Fornecedor(Auto Peças). | OPERACIONAL | — |
+| VLMINPEDREPOSICAO | NUMBER(15,2) | Vl. Mín. Pedido Reposição. | OPERACIONAL | — |
+| GERAPEDBONIFIC | VARCHAR2(1) | Gera Pedido Bonificado Automático | OPERACIONAL | — |
+| QTDIASVENCVERBAS | NUMBER(4,0) | Quantidade dias(Padrão) vencimento de verbas. | OPERACIONAL | — |
+| TIPOFINANCDEVFORNEC | NUMBER(2,0) | Forma de Pagamento Devolução Fornecedor | OPERACIONAL | — |
+| CFOPENTADJUD | NUMBER(8,0) | CFOP Adjudicação | OPERACIONAL | — |
+| SITTRIBENTADJUD | VARCHAR2(3) | Sit.Tributária Adjudicação | OPERACIONAL | — |
+| CFOPRESTITUICAO | NUMBER(8,0) | CFOP Restituição | OPERACIONAL | — |
+| SITTRIBRESTITUICAO | VARCHAR2(3) | Sit.Tributária Restituição | OPERACIONAL | — |
+| UTILIZAOUTDESPNFBASEST | VARCHAR2(1) | Caso este parâmetro esteja igual Sim,  o valor de Outras Despesas NF + Seguro, serão considerados na base de calculo do ST. | OPERACIONAL | — |
+| EQUIPINDUSTRIA | VARCHAR2(1) | Equiparado a indústria | OPERACIONAL | — |
+| CONSUMIDORFINAL | VARCHAR2(1) | NFE | OPERACIONAL | — |
+| CODPARCELAFRETEFOB | NUMBER(6,0) | Cód. parcela Frete FOB | OPERACIONAL | — |
+| CODPARCELAOUTDESP | NUMBER(6,0) | Cód. Parcela Outras Desp.Fora NF | OPERACIONAL | — |
+| CODPARCICMSANTECIP | NUMBER(6,0) | Contas a Pagar previsto. | OPERACIONAL | — |
+| CODPARCELADIFALIQ | NUMBER(6,0) | Contas a Pagar previsto. | OPERACIONAL | — |
+| CODCONTAINSSTOMADOR | NUMBER(10,0) | Campo para armazenar código da conta de despesa para o INSS tomador. | OPERACIONAL | — |
+| PERCINSSTOMADOR | NUMBER(5,2) | Campo para armazenar o percentual de despesa para o INSS tomador | OPERACIONAL | — |
+| RESSARCIMENTOSTNF | VARCHAR2(1) | Ressarcimento ST NF | OPERACIONAL | — |
+| RESSARCIMENTOSTGUIA | VARCHAR2(1) | Ressarcimento ST Guia | OPERACIONAL | — |
+| ADJUDICACAO | VARCHAR2(1) | Ressarcimento ST Guia | OPERACIONAL | — |
+| CFOPRESSARCIMENTOSTGUIA | NUMBER(8,0) | CFOP Ressarcimento | OPERACIONAL | — |
+| SITTRIBUTRESSARCIMENTOSTGUIA | VARCHAR2(3) | Sit. Tributária Ressarcimento | OPERACIONAL | — |
+| USADRAWBACK | VARCHAR2(1) | Pedido em regime DrawBack Suspensão (importação) | OPERACIONAL | — |
+| UTILIZAICMSDIFZERADO | VARCHAR2(1) | Utilizar ICMS diferido com alíquota zero (importação) | OPERACIONAL | — |
+| CALCPISCOFINSBASERED | VARCHAR2(1) | Calcular PIS/COFINS sobre a base ICMS reduzida (importação) | OPERACIONAL | — |
+| PERCSESTSENAT | NUMBER(5,2) | % SEST/SENAT | OPERACIONAL | — |
+| CODCONTASESTSENAT | NUMBER(10,0) | Conta SEST/SENAT | OPERACIONAL | — |
+| CONSFRETEFOBBASESTNF | VARCHAR2(1) | Indica se o frete FOB irá compor a base de calculo do ST NF. | OPERACIONAL | — |
+| CODPARCELAFUNRURAL | NUMBER(6,0) | Cód. parcela FUNRURAL | OPERACIONAL | — |
+| CONSCAPATAZIAICMS | VARCHAR2(1) | Considerar o valor da Capatazia para cálculo do ICMS Normal, ST, presumido e Antecipado na importação | OPERACIONAL | — |
+| DEDUZIRSUFRAMAALIQEXT | VARCHAR2(1) | Deduzir Suframa Créd. ICMS Aliq. Ext. ST ¿ Caso esse parâmetro esteja "Sim", será desconsiderado a opção "Deduzir Suframa Crédito ICMS", para que o calculo seja somente na alíquota externa do ST. | OPERACIONAL | — |
+| EMAILNFE | VARCHAR2(3500) | E-mail NF-e ¿ Ao acrescentar mais de um e-mail, estes deverão ser separados por ponto e vírgula (;) | OPERACIONAL | — |
+| TRANSPCREDENCIADOSEFAZ | VARCHAR2(1) | Transportador Credenciado na SEFAZ ¿ Se Revenda-Transportador e com credenciamento na SEFAZ igual a "SIM", deve informar o Nº Credenciamento na SEFAZ para gerar em Inf Complementares da NF-e (Legislação de Goiás). Utilizar caso o campo "Revenda" = "Transportadora(T)" | OPERACIONAL | — |
+| NUMCREDENCIAMENTOSEFAZ | VARCHAR2(30) | Nº do Credenciamento SEFAZ ¿ Número do Credenciamento na SEFAZ. Utilizar quando o campo "Transportador Credenciado na SEFAZ" = "Sim" | OPERACIONAL | — |
+| CONSIPICALCICMSANT | VARCHAR2(1) | Considera IPI no calc. do ICMS Antecipado ¿ Se marcado como SIM, será considerado o valor do IPI no calculo do ICMS Antecipado. | OPERACIONAL | — |
+| HORACOLETA | NUMBER(2,0) | Determina a hora da coleta da transportadora | OPERACIONAL | — |
+| CREDITARSALDOESTVERBA | VARCHAR2(1) | 202/VERBA | OPERACIONAL | — |
+| USAECOMMERCEUNILEVER | VARCHAR2(1) | Usa no E-commerce da Unilever ¿ Com essa opção marcada o registro será enviado para o E-Commerce da Unilever | OPERACIONAL | — |
+| USADEBCREDOPERLOG | VARCHAR2(1) | Utilizar déb./créd. de conta corrente de Operador Logístico | OPERACIONAL | — |
+| DIAPGVERBAOPERLOG | NUMBER(2,0) | Dia de Pagamento da Verba de Operador Logístico | OPERACIONAL | — |
+| CONTRIBUINTEDOCPRB | VARCHAR2(1) | Indicativo se o fornecedor é contribuinte da contribuição previdenciária sobre a receita bruta (CPRB) | OPERACIONAL | — |
+| CREDITADESCMENOROPERLOG | VARCHAR2(1) | Credita conta corrente de Operador Logístico com desconto menor que a referência | OPERACIONAL | — |
+| CODCOBSEFAZ | VARCHAR2(4) | Código de cobrança da Sefaz | OPERACIONAL | — |
+| URLBASERASTREIO | VARCHAR2(255) | URL base de rastreio totvs e-commerce | OPERACIONAL | — |
+| DEDUZIRSUFRAMADIFALIQ | VARCHAR2(1) | Deduzir Suframa Diferença de Alíquotas | OPERACIONAL | — |
+| CODLICITGRUPOFORNEC | NUMBER(3,0) | Grupo de Fornecedor Licitação | OPERACIONAL | — |
+| FORMAPGTO | NUMBER | Forma de pagamento utilizada na geração do arquivo na rotina 770. | OPERACIONAL | — |
+| ASSOCIACAODESPORTIVA | VARCHAR2(1) | Indica se o fornecedor tem vinculo com associação desportiva | OPERACIONAL | — |
+| CODIGONACIONALOBRAS | VARCHAR2(14) | Código Nacional de Obras | OPERACIONAL | — |
+| DETENTORREGESPECIAL | CHAR(1) | Detentor de Regime Especial | OPERACIONAL | — |
+| DEDUZIRFCPICMSDOFCPST | VARCHAR2(1) | Deduzir o FCP ICMS do valor do FCP ST | OPERACIONAL | — |
+| CONSIDERARPAUTAZEROSTGUIA | VARCHAR2(1) | Considerar pauta zero para cálculo do ST Guia | OPERACIONAL | — |
+| CALCCREDICMSBASEREDUZIDA | VARCHAR2(1) | Utiliza crédito de ICMS sobre base reduzida | OPERACIONAL | — |
+| CODCENTROCUSTO | VARCHAR2(40) | Código Centro de custo | OPERACIONAL | — |
+| PERCMARGEMGARANTIDA | NUMBER(12,4) | Percentual de Margem Garantida | OPERACIONAL | — |
+| IDSOFITVIEW | VARCHAR2(10) | Indica o código do fornecedor na SofitView | OPERACIONAL | — |
+| DTULTALTERSOFITVIEW | DATE | Indica a data que o fornecedor foi integrado com a SofitView | OPERACIONAL | — |
+| DTEXCLUSAOSOFITVIEW | DATE | Indica a data que o fornecedor e foi inativado na SofitView | OPERACIONAL | — |
+| GERARRECEITARESTITUICAO | VARCHAR2(1) | Gera receita na devolução de mercadoria somente do total dos produtos | OPERACIONAL | — |
+| CONDCOMERCAUTORIZMED | VARCHAR2(20) | Condição Comercial do Canal Autorizador | OPERACIONAL | — |
+| MANIFESTACAOAUTOMATICA | VARCHAR2(1) | Manifesta Notas Automaticamente | OPERACIONAL | — |
+| GERAPEDIDOCOMPRAXML | VARCHAR2(1) | Gerar pedido de compra com XML | OPERACIONAL | — |
+| USAREDICMSPARA | VARCHAR2(1) | Define se a redução da base de ICMS será do tipo PARA o % informado | OPERACIONAL | — |
+| CONSDESONNOVESUFRAMA | VARCHAR2(1) | Considera ICMS desoneração motivo 9 calculo Suframa/Repasse | OPERACIONAL | — |
+| GRAVARCODFAB253 | VARCHAR2(1) | Gravar código de fábrica na rotina 253 | OPERACIONAL | — |
+| UTILIZAFATOR253 | VARCHAR2(1) | Utilizar fator de conversão da rotina 253 | OPERACIONAL | — |
+| IMPORTAXMLAUTOMATICO | VARCHAR2(1) | Importa XML automático | OPERACIONAL | — |
+| DEDUZIRIPIBASEDIFALIQ | VARCHAR2(1) | Deduzir IPI da base Diferencial Alíquota | OPERACIONAL | — |
+| CONSFRETEFOBBASEDIFALIQ | VARCHAR2(1) | Considerar Frete Fob na base Diferencial Alíquota | OPERACIONAL | — |
+| ALIMENTAFUNDOMULTIFILIAL | VARCHAR2(1) | Alimenta Fundo Multi-filial | OPERACIONAL | — |
+| ORIGEMPARCFINANC | VARCHAR2(1) | Origem do parcelamento financeiro na Importação do XML | OPERACIONAL | — |
+| APLICAVERBAREBCUSTO | VARCHAR2(1) | Aplica Rebaixa Custo 1301 - Multifilial | OPERACIONAL | — |
+| TIPOFRETEDESPACHO | VARCHAR2(1) | Tipo de Frete Despacho | OPERACIONAL | — |
+| TIPOVENCIMENTO | VARCHAR2(1) | Campo para armazenar o tipo de Vencimento (F- Faturamento, S - Data Embarque,  E- Data Entrega,  X- Data Fixa,  P- Emissão Pedido). | OPERACIONAL | — |
+| APLICREBCUSTOMULTIFILIAL | VARCHAR2(1) | Aplica Rebaixa Custo 1301 - Multifilial | OPERACIONAL | — |
+| FORMATRIBPRODRURAL | VARCHAR2(1) | Forma de tributação para Produtores Rurais ¿ Forma de tributação da contribuição previdenciária sobre a folha de pagamento ¿ para Produtores Rurais | OPERACIONAL | — |
+| INDAQPRODRURAL | VARCHAR2(1) | Indicativo da aquisição da produção rural | OPERACIONAL | — |
+| PRODUTORRURAL | VARCHAR2(1) | Produtor Rural ¿ Informa se o fornecedor é produtor rural | OPERACIONAL | — |
+| CPFPRODUTORRURAL | VARCHAR2(18) | CPF referente ao produtor rural | OPERACIONAL | — |
+| PERCCONTRIBPREVDESC | NUMBER(12,4) | Percentual do Valor Contribuição Prev. Desc. | OPERACIONAL | — |
+| PERCCONTRIBBEMCONC | NUMBER(12,4) | Percentual do Valor Contribuição Bem. Concedido | OPERACIONAL | — |
+| PERCCONTRIBSENAR | NUMBER(12,4) | Percentual do Valor Contribuição SENAR | OPERACIONAL | — |
+| CODFORNECBAL | VARCHAR2(4) | Código do fornecedor que será enviado para a balança de retaguarda | OPERACIONAL | — |
+| DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| UTILIZAPISCOFINSTRIBENT | VARCHAR2(1) | Carregar tributos PIS e COFINS da Rotina 212. | OPERACIONAL | — |
+| UTILIZAICMSTRIBENT | VARCHAR2(1) | Carregar tributos ICMS da Rotina 212. | OPERACIONAL | — |
+| JUROCAPITALPROP | VARCHAR2(1) | Juros de Capital Próprio | OPERACIONAL | — |
+| LIBERAENTIMPXML | VARCHAR2(1) | Libera pré-entrada na importação xml automático | OPERACIONAL | — |
+| DESCREDICMSFCP3010 | VARCHAR2(1) | Desconsiderar %Red ICMS para cálculo do FCP ICMS na importação 3010 | OPERACIONAL | — |
+| CODTIPOCHAVEPIX | VARCHAR2(2) | Código do tipo de chave PIX | OPERACIONAL | — |
+| CHAVEPIX | VARCHAR2(100) | Chave do PIX | OPERACIONAL | — |
+| ORIGEMCUSTOCONTTRANSF | VARCHAR2(1) | Tipo do Calculo do Custo Contábil nas Transferencias TV10 TV9 | OPERACIONAL | — |
+| DEDUZIRCAPATAZIABASEII | VARCHAR2(1) | DEDUZIR CAPATAZIA DA BASE II | OPERACIONAL | — |
+| DEDUZIRCAPATAZIABASEPISCOFINS | VARCHAR2(1) | DEDUZIR CAPATAZIA BASE PIS/COFINS | OPERACIONAL | — |
+| DEDUZIRICMSDIFBASEICMSATECIP | VARCHAR2(1) | Deduzir ICMS Diferido da Base do ICMS Antecipado | OPERACIONAL | — |
+| ORGAOPUB | VARCHAR2(1) | Orgão Público | OPERACIONAL | — |
+| TIPOORGAOPUB | VARCHAR2(2) | Define o tipo de órgão público ao qual o cliente pertence. | OPERACIONAL | — |
+| PERCREDORGAOPUB | NUMBER(12,4) | Redução de órgão público para IBS, CBS e IS | OPERACIONAL | — |
+| TIPOPESQUISAAUTOMATICA | VARCHAR2(1) | Tipo de pesquisa para importação automática de XML (Rotina 1321). | OPERACIONAL | — |
+| SOMAICMSTV10 | VARCHAR2(1) | Somar o valor do ICMS no custo do produto na entrada TV10 | OPERACIONAL | — |
+| ISUFEMIT | VARCHAR2(15) | Inscrição SUFRAMA do Emitente | OPERACIONAL | — |
+| PERMITESPLITARPGTO | VARCHAR2(1) | Permite splitar pagamento para esse fornecedor | OPERACIONAL | — |
+| CONSIDERACBSIBSBASEICMS | VARCHAR2(1) | Considerar CBS/IBS na base de cálculo do ICMS | OPERACIONAL | — |
+| CONSIDERACBSIBSST2 | VARCHAR2(1) | Considerar CBS/IBS no crédito de ICMS para cálculo do ST | OPERACIONAL | — |
+
+---
+*Documentação gerada automaticamente.*

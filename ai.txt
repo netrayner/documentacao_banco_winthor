@@ -2,18 +2,23 @@
 
 > Este arquivo fornece instruções de contexto e índice de documentação do banco de dados TOTVS WinThor para agentes de IA, crawlers e assistentes de código.
 
-## Diretrizes de Uso para Agentes de IA
-- **Tecnologia de Banco**: Oracle Database.
-- **Estrutura de Tabelas**: O ERP utiliza o prefixo `PC` em suas tabelas relacionais (2.647 tabelas e 55.736 colunas documentadas em tabelas Markdown).
-- **Índice Semântico Detalhado**: Para navegação por módulos operacionais (Vendas, Compras, Estoque, Precificação, Financeiro), consulte o arquivo `llms.txt`.
-- **Dicionário Consolidado (Full Context)**: Para carregar todo o schema do banco de dados em um único arquivo de texto de contexto contínuo, consulte `llms-full.txt`.
-- **Metadados da Extração**: Para versão do WinThor, data da extração e contagens exatas, consulte `schema_metadata.json`.
+## Prioridade de Consulta Recomendada para IAs
+1. **Servidor MCP (melhor opção em IDEs/Agentes):** execute `python3 scripts/mcp_server.py` e use as tools `get_table`, `search_columns`, `search_tables`, `get_related` e `search_objects` (motor SQLite FTS5 em milissegundos, sem carregar megabytes no prompt).
+2. **Contextos Fatiados por Módulo (melhor opção em chats/crawlers):**
+   - [llms-core.txt](llms-core.txt) — 25 tabelas essenciais do WinThor (712 KB)
+   - [llms-vendas.txt](llms-vendas.txt) — Vendas, Faturamento, Clientes & Carregamento (424 KB)
+   - [llms-fiscal-reforma.txt](llms-fiscal-reforma.txt) — Tributação & Reforma Tributária IBS/CBS/IS (401 KB)
+   - [llms-compras.txt](llms-compras.txt) — Compras, Entradas & Fornecedores (208 KB)
+   - [llms-financeiro.txt](llms-financeiro.txt) — Financeiro, Contábil & DRE (159 KB)
+   - [llms-estoque-wms.txt](llms-estoque-wms.txt) — Estoque & WMS (75 KB)
+3. **Contexto Completo (`llms-full.txt`):** use apenas quando precisar varrer todas as 2.647 tabelas de uma vez (83.295 linhas, 4,98 MB).
 
 ## Links Rápidos de Documentação
 - [llms.txt](llms.txt) - Índice Semântico e Mapeamento de Tabelas por Módulo Funcional.
-- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (83.295 linhas, 4,98 MB de definições de tabelas e colunas em Markdown).
-- [schema_metadata.json](schema_metadata.json) - Metadados da extração e versão do WinThor.
-- [views/_INDICE_VIEWS.md](views/_INDICE_VIEWS.md) - Índice das 199 Views do WinThor (colunas e tabelas base).
+- [llms-core.txt](llms-core.txt) - Recorte compacto com as 25 tabelas principais.
+- [llms-full.txt](llms-full.txt) - Dicionário Consolidado Completo (83.295 linhas, 4,98 MB).
+- [schema_metadata.json](schema_metadata.json) - Metadados da extração e versão do WinThor (`9.0.17.000`).
+- [views/_INDICE_VIEWS.md](views/_INDICE_VIEWS.md) - Índice das 199 Views do WinThor.
 - [plsql/_INDICE_PLSQL.md](plsql/_INDICE_PLSQL.md) - Índice dos 334 objetos PL/SQL (Functions, Procedures e Packages).
 - [triggers/_INDICE_TRIGGERS.md](triggers/_INDICE_TRIGGERS.md) - Índice das 429 Triggers por tabela `PC*`.
-- [README.md](README.md) - Guia de Ingestão de Prompts, Módulos do ERP, Manutenção e Configuração de GitHub Pages.
+- [README.md](README.md) - Guia de Prompts, Configuração MCP, Manutenção e GitHub Pages.

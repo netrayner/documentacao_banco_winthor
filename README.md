@@ -20,6 +20,7 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 | Colunas documentadas | **55.736** |
 | Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.647 tabelas |
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
+| Contextos fatiados (IA) | [`llms-core.txt`](llms-core.txt) + [`llms-vendas.txt`](llms-vendas.txt), [`llms-fiscal-reforma.txt`](llms-fiscal-reforma.txt), [`llms-compras.txt`](llms-compras.txt), [`llms-financeiro.txt`](llms-financeiro.txt), [`llms-estoque-wms.txt`](llms-estoque-wms.txt) |
 | Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 83.295 linhas, 4,98 MB |
 | Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
 | Views do banco | [`views/_INDICE_VIEWS.md`](views/_INDICE_VIEWS.md) — **199** views com colunas e tabelas base |
@@ -63,7 +64,25 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ### No ChatGPT / Claude / Gemini (web)
 
 - Cole o conteúdo de `llms.txt` para contextualizar a IA sobre as regras do WinThor.
-- Ou anexe `llms-full.txt` (4,98 MB) para análises sobre o schema inteiro.
+- Anexe um recorte modular conforme a tarefa (`llms-core.txt`, `llms-vendas.txt`, `llms-fiscal-reforma.txt`, `llms-compras.txt`, `llms-financeiro.txt` ou `llms-estoque-wms.txt`) — muito mais rápido e econômico que o arquivo completo.
+- Ou anexe `llms-full.txt` (4,98 MB) apenas para análises sobre o schema inteiro.
+
+### Via Servidor MCP Local (Cursor / Claude Desktop / Antigravity)
+
+O repositório inclui um servidor MCP em Python puro (zero dependências externas) com busca instantânea em **SQLite FTS5** (`scripts/mcp_server.py`):
+
+```json
+{
+  "mcpServers": {
+    "winthor-docs": {
+      "command": "python3",
+      "args": ["/caminho/para/documentacao_banco_winthor/scripts/mcp_server.py"]
+    }
+  }
+}
+```
+
+Tools expostas: `get_table`, `search_columns`, `search_tables`, `get_related` e `search_objects`.
 
 ---
 
@@ -96,11 +115,15 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ├── llms-full.txt                      # Dicionário consolidado canônico (Markdown)
 ├── scripts/
 │   ├── normalize_dictionary.py        # Normaliza NaN/LF e converte para Markdown
-│   ├── build_dictionary.py            # Regenera llms-full.txt, _INDICE_GERAL.md e valida integridade
+│   ├── build_dictionary.py            # Regenera llms-full.txt, llms-*.txt, _INDICE_GERAL.md e valida
+│   ├── build_search_index.py          # Gera índice SQLite FTS5 local (winthor_index.db, gitignored)
+│   ├── mcp_server.py                  # Servidor MCP stdio (zero dependências externas)
 │   ├── extract_schema_oracle.sql      # Extração completa de tabelas/colunas do Oracle
 │   ├── sync_schema.py                 # Diff e sincronização automática do schema Oracle
 │   ├── extract_objects_oracle.sql     # Extração de Views, PL/SQL e Triggers (USER_*)
-│   └── build_objects_docs.py          # Gera docs em views/, plsql/ e triggers/
+│   ├── build_objects_docs.py          # Gera docs em views/, plsql/ e triggers/
+│   ├── extract_comments_oracle.sql    # Extração de comentários de tabelas/views e PL/SQL
+│   └── import_comments.py             # Importa comentários para PC*.md, views/ e plsql/
 ├── views/                             # 199 views do WinThor + _INDICE_VIEWS.md
 ├── plsql/                             # 334 functions/procedures/packages + _INDICE_PLSQL.md
 ├── triggers/                          # _INDICE_TRIGGERS.md (429 triggers)

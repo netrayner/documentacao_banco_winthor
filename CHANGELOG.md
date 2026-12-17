@@ -11,6 +11,10 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 ### Adicionado
 
+- **Otimização de consulta para IAs (3 níveis integrados):**
+  - **Nível 1 (Contextos fatiados):** `scripts/build_dictionary.py` agora gera `llms-core.txt` (712 KB), `llms-vendas.txt` (424 KB), `llms-fiscal-reforma.txt` (401 KB), `llms-compras.txt` (208 KB), `llms-financeiro.txt` (159 KB) e `llms-estoque-wms.txt` (75 KB).
+  - **Nível 2 (Índice FTS5):** adicionado `scripts/build_search_index.py` gerando `winthor_index.db` (no `.gitignore`) com tabelas, colunas, views, PL/SQL e triggers.
+  - **Nível 3 (Servidor MCP):** adicionado `scripts/mcp_server.py` (Python puro, stdio JSON-RPC) expondo `get_table`, `search_columns`, `search_tables`, `get_related` e `search_objects`.
 - **Comentários do Oracle (`USER_TAB_COMMENTS` e `USER_SOURCE`):**
   - Adicionados `scripts/extract_comments_oracle.sql` e `scripts/import_comments.py`.
   - Importados **449** comentários de tabelas/views e **155** blocos de comentários de cabeçalho PL/SQL (objetos não-*wrapped*).
