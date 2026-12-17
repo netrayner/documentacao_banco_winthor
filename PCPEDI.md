@@ -476,6 +476,10 @@
 | CPFRESPTECNICOAGRIGOLA | VARCHAR2(11) | CPF Responsável Técnico Agrícola | OPERACIONAL | — |
 | NUMRECEITUARIOAGRICOLA | VARCHAR2(30) | Número Receituário Agrícola | OPERACIONAL | — |
 | CPFRESPTECNICOAGRICOLA | VARCHAR2(11) | CPF Responsável Técnico Agrícola | OPERACIONAL | — |
+| RETORNO_SERVICO_CBS | CLOB | Retorno CBS | OPERACIONAL | — |
+| RETORNO_SERVICO_IBS | CLOB | Retorno IBS | OPERACIONAL | — |
+| RETORNO_SERVICO_IS | CLOB | Retorno IS | OPERACIONAL | — |
+| VLBASEIPI | NUMBER(18,6) | Valor base de IPI | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

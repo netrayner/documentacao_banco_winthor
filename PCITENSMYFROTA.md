@@ -5,7 +5,7 @@
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
 | CODGRUPO | VARCHAR2(3) | Grupo do Lançamento. | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Chave da integração. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Chave da integração. | OPERACIONAL | — |
 | VIAGEM | VARCHAR2(80) | Viagem do Lançamento. | OPERACIONAL | — |
 | CODVEICULO | NUMBER(4,0) | Veículo do Lançamento. | OPERACIONAL | — |
 | ITEM | VARCHAR2(80) | Item do Lançamento. | OPERACIONAL | — |

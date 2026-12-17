@@ -18,7 +18,7 @@
 | CNPJCREDENCCARTAO | VARCHAR2(18) | CNPJ da operadora de cartão | OPERACIONAL | — |
 | CODADMCARTAO | VARCHAR2(6) | Código da administradora que efetuou a transação. | OPERACIONAL | — |
 | CODAGENTECOBRANCA | NUMBER(8,0) | Indica o código agente de cobrança. | OPERACIONAL | — |
-| CODAUTORIZACAOTEF | NUMBER(20,0) | Código de autorização TEF | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(30,0) | Código de autorização TEF | OPERACIONAL | — |
 | CODBAIXA | NUMBER(8,0) | Campo para armazenar o código de autorização da venda TEF. | OPERACIONAL | — |
 | CODBAIXACARTAOREDE | NUMBER(10,0) | Código de importação do arquivo de credito REDE | OPERACIONAL | — |
 | CODBANCO | NUMBER(4,0) | Código do banco | OPERACIONAL | — |

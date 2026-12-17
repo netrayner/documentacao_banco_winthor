@@ -15,7 +15,7 @@
 | DTVENC | DATE | Sem descrição | OPERACIONAL | — |
 | VPAGO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
 | DTPAGTO | DATE | Sem descrição | OPERACIONAL | — |
-| LOCALIZACAO | VARCHAR2(20) | Descricao coluna LOCALIZACAO | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(200) | Descricao coluna LOCALIZACAO | OPERACIONAL | — |
 | NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | VALORDEV | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
 | CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
@@ -48,7 +48,7 @@
 | NUMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | CODFORNECPRINC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | HISTORICO2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
-| MOEDA | VARCHAR2(1) | Descricao coluna MOEDA | OPERACIONAL | — |
+| MOEDA | VARCHAR2(4) | Descricao coluna MOEDA | OPERACIONAL | — |
 | DTMOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | VLIRRF | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
 | VLSESTSENAT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
@@ -181,6 +181,32 @@
 | QRCODEPIX | VARCHAR2(500) | Qr-code para pagamento com pix | OPERACIONAL | — |
 | VLBASEIR | NUMBER(18,6) | Valor Base IR | OPERACIONAL | — |
 | VLBASEPCC | NUMBER(18,6) | Valor Base PIS COFINS CSRF | OPERACIONAL | — |
+| AGRUPADO | VARCHAR2(1) | Flag que identifica se o título pertence a um agrupamento de títulos (S/N) | OPERACIONAL | — |
+| PROVPARCEMP | VARCHAR2(1) | Parcelamento proveniente de empréstimo de contrato FINIMP | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Número da Nota de Serviço | OPERACIONAL | — |
+| DTAUTOR2 | DATE | Data da segunda autorização | OPERACIONAL | — |
+| CODFUNCAUTOR2 | NUMBER(8,0) | Código do segundo funcionário que atutorização | OPERACIONAL | — |
+| NUMPRESTACAOCONTA | NUMBER(10,0) | Número da prestação de contas da rot. 782 | OPERACIONAL | — |
+| NUMADIANTAMENTO | NUMBER(10,0) | Número do adiantamento da rot. 782 | OPERACIONAL | — |
+| DTCOTACAOBAIXA | DATE | Data de cotação na quitação do título negociado em moeda estrangeira. | OPERACIONAL | — |
+| RESCISAO | VARCHAR2(1) | Campo utilizado para informar se é contas a pagar de rescisão de contrato de RCA | OPERACIONAL | — |
+| CODAGRUPAMENTO | NUMBER(10,0) | Código do agrupamento - Vínculo com PCLANCAGRUPADO | OPERACIONAL | — |
+| DTAGRUPAMENTO | DATE | Data de agrupamento | OPERACIONAL | — |
+| DTCANCELAGRUPAMENTO | DATE | Data do cancelamento do agrupamento | OPERACIONAL | — |
+| CODFUNCAGRUPAMENTO | NUMBER(8,0) | Código funcionário que agrupou o título | OPERACIONAL | — |
+| CODFUNCCANCELAGRUPAMENTO | NUMBER(8,0) | Código do funcionário que cancelou o agrupamento | OPERACIONAL | — |
+| LANCEXCLUIDO | VARCHAR2(1) | Campo utilizado pelo módulo contábil para identificar lançamentos que foram desdobrados e cancelados posteriormente | OPERACIONAL | — |
+| LOGENVIOCP | VARCHAR2(200) | LOG DE ENVIO DE CONTAS A PAGAR | OPERACIONAL | — |
+| DTENVIOCP | DATE | Data de envio do contas a pagar | OPERACIONAL | — |
+| STATUSENVIOCP | VARCHAR2(30) | Status do envio de contas a pagar | OPERACIONAL | — |
+| LOGRETORNOCP | VARCHAR2(200) | Log de retorno de contas a pagar | OPERACIONAL | — |
+| STATUSRETORNOCP | VARCHAR2(30) | Status do retorno do contas a pagar | OPERACIONAL | — |
+| DTRETORNOCP | DATE | Data de retorno do contas a pagar | OPERACIONAL | — |
+| JSONENVIOCP | CLOB | Json de envio do contas a pagar | OPERACIONAL | — |
+| JSONRETORNOCP | CLOB | Json de retorno do contas a pagar | OPERACIONAL | — |
+| MOTIVONAOEFETIVACAOCP | VARCHAR2(200) | Descrição do motivo da não efetivação de pagamento do contas a pagar | OPERACIONAL | — |
+| DTGERACAOTXTCP | DATE | Data de geração do arquivo remessa do contas a pagar | OPERACIONAL | — |
+| BORDEROESCRITURAL | VARCHAR2(1) | Determina se o borderô é do tipo escritural | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

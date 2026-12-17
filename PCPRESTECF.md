@@ -43,7 +43,7 @@
 | CODADMCARTAO | VARCHAR2(6) | Código da administradora que efetuou a transação. | OPERACIONAL | — |
 | PRESTTEF | NUMBER(2,0) | Número da parcela original. | OPERACIONAL | — |
 | PARCELAMENTOTEF | VARCHAR2(1) | Indica se os títulos foram gravados de acordo com o parcelamento da transação TEF. | OPERACIONAL | — |
-| CODAUTORIZACAOTEF | NUMBER(20,0) | Campo para armazenar o código de autorização da venda TEF. | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(30,0) | Campo para armazenar o código de autorização da venda TEF. | OPERACIONAL | — |
 | TIPOOPERACAOTEF | VARCHAR2(4) | Tipo de Operação de Cartão Tef. | OPERACIONAL | — |
 | CODBANDEIRATEF | VARCHAR2(5) | Código da Bandeira do Cartão Tef. | OPERACIONAL | — |
 | DTBAIXA | DATE | Indica a data da baixa do titulo. | OPERACIONAL | — |
@@ -94,7 +94,7 @@
 | UFPAG | VARCHAR2(2) | UF Pagador\t | OPERACIONAL | — |
 | CNPJRECEB | VARCHAR2(14) | CNPJ Recebedor | OPERACIONAL | — |
 | IDTERMPAG | VARCHAR2(40) | ID terminal de pagamento | OPERACIONAL | — |
-| CODAUTORIZACAOTEF1 | VARCHAR2(20) | Mesmo conteúdo da CODAUTORIZACAOTEF, só que do tipo VARCHAR, para guardar retornos de cód. autorização alfanumérica | OPERACIONAL | — |
+| CODAUTORIZACAOTEF1 | VARCHAR2(30) | Mesmo conteúdo da CODAUTORIZACAOTEF, só que do tipo VARCHAR, para guardar retornos de cód. autorização alfanumérica | OPERACIONAL | — |
 | DTPAG | DATE | Data de pagamento do titulo | OPERACIONAL | — |
 | VPAGO | NUMBER(10,2) | Valor de pagamento do titulo | OPERACIONAL | — |
 | DTEMISSAOORIG | DATE | Sem descrição | OPERACIONAL | — |

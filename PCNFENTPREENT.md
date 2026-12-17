@@ -422,6 +422,13 @@
 | TPOPERGOV | NUMBER(1,0) | Tipo de operação com o ente governamental | OPERACIONAL | — |
 | TRANSFTV10 | VARCHAR2(1) | DEFINE SE A ENTRADA É UMA TRANSFERÊNCIA TV10 | OPERACIONAL | — |
 | SOMAICMSTV10 | VARCHAR2(1) | Somar o valor do ICMS no custo do produto na entrada TV10 | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Nº Nota Fiscal de Serviço | OPERACIONAL | — |
+| CHAVENFSE | VARCHAR2(60) | Chave Nota Fiscal de Serviço | OPERACIONAL | — |
+| CONSACRCUSTOCONTIMP | VARCHAR2(1) | Considerar Acréscimo Custo no custo médio contábil na importação | OPERACIONAL | — |
+| TIPONOTACREDDEB | VARCHAR2(2) | Destaque para tipo de Nota Débito e Crédito | OPERACIONAL | — |
+| NFCREDITO | VARCHAR2(1) | Nota de crédito | OPERACIONAL | — |
+| TIPONFCREDITO | VARCHAR2(2) | Tipo NF Crédito | OPERACIONAL | — |
+| ESTORNODECREDITO | VARCHAR2(1) | Tipo NF Crédito | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

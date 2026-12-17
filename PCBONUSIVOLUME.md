@@ -5,7 +5,7 @@
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
 | CODIGOUMA | NUMBER(14,0) | Informa a UMA que pertence o volume. | OPERACIONAL | — |
-| NUMBONUS | NUMBER(8,0) | Informa o numero da conferência de entrada. | OPERACIONAL | — |
+| NUMBONUS | NUMBER(10,0) | Informa o numero da conferência de entrada. | OPERACIONAL | — |
 | CODPROD | NUMBER(8,0) | Código do produto ref a PCPRODUT. | OPERACIONAL | — |
 | NUMLOTE | VARCHAR2(15) | Numero de lote informado pelo conferente. | OPERACIONAL | — |
 | DTVALIDADE | DATE | Informe a data de vencimento do produto. | OPERACIONAL | — |

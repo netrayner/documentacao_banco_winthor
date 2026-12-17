@@ -11,7 +11,7 @@
 | CODOPER | VARCHAR2(2) | Código da operação | OPERACIONAL | — |
 | QTREQORIGEM | NUMBER(20,6) | Sempre ficará a quantidade que foi requisitada pela primeira vez. | OPERACIONAL | — |
 | NUMTRANSVENDA | NUMBER(10,0) | Número de transação. | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Sem descrição | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Sem descrição | OPERACIONAL | — |
 | IDSOFITVIEW | VARCHAR2(10) | Indica o código da requisição de material na SofitView | OPERACIONAL | — |
 | CODDEPOSITO | NUMBER(10,0) | Código do depósito onde o estoque esta armazenado na filial | OPERACIONAL | — |
 

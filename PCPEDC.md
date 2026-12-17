@@ -525,6 +525,8 @@
 | PERMITEFATURARCOMWMSPEND | VARCHAR2(1) | Coluna que defini se permite ou não faturar o pedido com WMS Pendente | OPERACIONAL | — |
 | CODOBSVENDA | NUMBER(6,0) | Codigo de observacao da venda - PCOBSVENDA | OPERACIONAL | — |
 | FATURAMENTOCONFIRMADOWMS | VARCHAR2(1) | Indica se o WMS Saas já recebeu o numero da nota fiscal do pedido faturado. | OPERACIONAL | — |
+| NUMTRANSVENDANFDEBITO | NUMBER(10,0) | Número da transação de venda de nota fiscal de débito. | OPERACIONAL | — |
+| FULFILLMENT | VARCHAR2(1) | Campo que indica se o pedido foi importado no fluxo de Fulfillment | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

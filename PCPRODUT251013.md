@@ -609,7 +609,7 @@
 | UNIDADETRIB | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
 | STATUSSUCATA | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
 | RETINOICO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Sem descrição | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Sem descrição | OPERACIONAL | — |
 | DTULTATUPCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
 | ANP | NUMBER(9,0) | Sem descrição | OPERACIONAL | — |
 | CONSIISUSPENSOBASEICMS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |

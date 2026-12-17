@@ -18,6 +18,9 @@
 | AMBIENTETESTE | VARCHAR2(1) | Caso esteja igual a S a busca pela URL do token será realizada no ambiente Sandbox, caso contrário irá validar o campo UTILIZAAPICP. | OPERACIONAL | — |
 | CLIENTIDPIX | VARCHAR2(200) | CLIENT ID ESPECÍFICO PARA PIX NO BRADESCO | OPERACIONAL | — |
 | CLIENTSECRETPIX | VARCHAR2(200) | CLIENT SECRET ESPECÍFICO PARA PIX NO BRADESCO | OPERACIONAL | — |
+| UTILIZAAPIPIX | VARCHAR2(1) | Utiliza integração por API PIX (H- Homologação, P- Produção, N - Não) | OPERACIONAL | — |
+| CLIENTIDEB | VARCHAR2(256) | CLIENT ID Específico para extrato bancário | OPERACIONAL | — |
+| CLIENTSECRETEB | VARCHAR2(256) | CLIENT SECRET Específico para extrato bancario | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

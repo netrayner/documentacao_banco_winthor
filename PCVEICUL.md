@@ -56,7 +56,7 @@
 | IEPROPRIETARIO | VARCHAR2(14) | Inscrição Estadual do proprietario | OPERACIONAL | — |
 | UFPROPRIETARIO | VARCHAR2(2) | UF do proprietario | OPERACIONAL | — |
 | TIPOPROPRIETARIO | NUMBER(1,0) | Tipo do proprietario | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | CODTIPOVEICULO | NUMBER(3,0) | Código do tipo de veiculo para Custo de Transporte | OPERACIONAL | — |
 | COMBUSTIVEL | VARCHAR2(10) | Qual o combustivel do veículo: Gasolina, Diesel ou Álcool | OPERACIONAL | — |
 | COMBUSTIVELATIVO | VARCHAR2(1) | Informa se o combústivel é Ativo ("S") ou Inativo ("N") | OPERACIONAL | — |

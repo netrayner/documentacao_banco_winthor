@@ -257,7 +257,7 @@
 | DIASAVALIACAOVENDA | NUMBER(4,0) | Avaliação venda | OPERACIONAL | — |
 | CODGLN | NUMBER(13,0) | Código GLN - Número global de localização | OPERACIONAL | — |
 | CODSITTRIBPISCOFINSSERVICO | NUMBER(3,0) | Código da situação tributária de Pis/Cofins para nota fiscal de serviço. | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | CONSSTGUIAPISCOFINS | VARCHAR2(1) | Considera ST Guia Base do PISCOFINS. | OPERACIONAL | — |
 | CONCEDCREDPRES | VARCHAR2(1) | Concedente Crédito Presumido ¿ Informa se o fornecedor é concedente de crédito presumido | OPERACIONAL | — |
 | USAFRETEFOBPORFORNEC | VARCHAR2(1) | Define se o Frete FOB é por Fornecedor, onde os valores serão definidos no cadastro do Fornecedor(Auto Peças). | OPERACIONAL | — |
@@ -362,6 +362,9 @@
 | TIPOPESQUISAAUTOMATICA | VARCHAR2(1) | Tipo de pesquisa para importação automática de XML (Rotina 1321). | OPERACIONAL | — |
 | SOMAICMSTV10 | VARCHAR2(1) | Somar o valor do ICMS no custo do produto na entrada TV10 | OPERACIONAL | — |
 | ISUFEMIT | VARCHAR2(15) | Inscrição SUFRAMA do Emitente | OPERACIONAL | — |
+| PERMITESPLITARPGTO | VARCHAR2(1) | Permite splitar pagamento para esse fornecedor | OPERACIONAL | — |
+| CONSIDERACBSIBSBASEICMS | VARCHAR2(1) | Considerar CBS/IBS na base de cálculo do ICMS | OPERACIONAL | — |
+| CONSIDERACBSIBSST2 | VARCHAR2(1) | Considerar CBS/IBS no crédito de ICMS para cálculo do ST | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

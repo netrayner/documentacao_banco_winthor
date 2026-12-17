@@ -27,7 +27,7 @@
 | QTENDFALTA | NUMBER(20,8) | Quantidade de falta. | OPERACIONAL | — |
 | QTAVARIA | NUMBER(20,6) | Quantidade de avaria para cada produto na atualização do inventario. | OPERACIONAL | — |
 | QTENDSTAGE | NUMBER(20,8) | Quantida do produto que estava em endereço de stage no momento da atualização gerencial. | OPERACIONAL | — |
-| VERSAOATUALIZACAO | NVARCHAR2 | VERSÃO DA ATUALIZAÇÃO | OPERACIONAL | — |
+| VERSAOATUALIZACAO | NVARCHAR2(28) | VERSÃO DA ATUALIZAÇÃO | OPERACIONAL | — |
 | ROTINAATUALIZACAO | NUMBER(6,0) | ROTINA DA ATUALIZAÇÃO | OPERACIONAL | — |
 | FILIALGESTAOWMS | VARCHAR2(2) | Filial de Gestão do WMS | OPERACIONAL | — |
 

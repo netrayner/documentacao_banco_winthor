@@ -4,7 +4,7 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| ID | RAW | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
+| ID | RAW(16) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
 | NOME | VARCHAR2(150) | Sem descrição | OPERACIONAL | — |
 | EQUIPAMENTO | VARCHAR2(100) | Sem descrição | OPERACIONAL | — |
 | VERSAO | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |

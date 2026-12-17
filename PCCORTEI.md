@@ -15,7 +15,7 @@
 | CODFUNCCONF | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | CODFUNCSEP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| QTORIG | NUMBER(20,6) | Descricao coluna QTORIG | OPERACIONAL | — |
+| QTORIG | NUMBER(20,6) | Descricao coluna QTORIG | CHAVE PRIMÁRIA (PK) | — |
 | QTFALTA | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
 | MOTIVO | VARCHAR2(80) | Indica o motivo do corte. | OPERACIONAL | — |
 | DTFINALCHECKOUT | DATE | Sem descrição | OPERACIONAL | — |

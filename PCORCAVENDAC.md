@@ -275,6 +275,8 @@
 | CODEMPRESAPDV | NUMBER(3,0) | Código da empresa do PDV Supermercados | OPERACIONAL | — |
 | CODCHECKOUTPDV | NUMBER(3,0) | Código do checkout do PDV Supermercados | OPERACIONAL | — |
 | MESASERVIR | NUMBER(18,6) | Serviço da Mesa | OPERACIONAL | — |
+| UFVEICULO | VARCHAR2(2) | UF Veículo | OPERACIONAL | — |
+| MOTORISTAVEICULO | VARCHAR2(40) | Motorista do veículo | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

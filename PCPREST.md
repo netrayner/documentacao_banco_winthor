@@ -153,7 +153,7 @@
 | TIPOOPERACAOTEF | VARCHAR2(4) | Tipo de Operação de Cartão Tef. | OPERACIONAL | — |
 | CODBANDEIRATEF | VARCHAR2(5) | Código da Bandeira do Cartão Tef. | OPERACIONAL | — |
 | BLOQDESDEMITENTEDIF | VARCHAR2(1) | Bloqueia desdobramento de emitentes diferentes. | OPERACIONAL | — |
-| CODAUTORIZACAOTEF | NUMBER(20,0) | Campo para armazenar o código de autorização da venda TEF. | OPERACIONAL | — |
+| CODAUTORIZACAOTEF | NUMBER(30,0) | Campo para armazenar o código de autorização da venda TEF. | OPERACIONAL | — |
 | NUMCARTAO | VARCHAR2(30) | Campo para armazenar o número do cartão. | OPERACIONAL | — |
 | NUMLOTECARTAOTEF | VARCHAR2(40) | Campo para armazenar o número do lote gerado para conciliação de cartões. | OPERACIONAL | — |
 | BAIXACONCILIADA | VARCHAR2(1) | Indica se o título foi baixado com um lançamento DNI. | OPERACIONAL | — |
@@ -308,8 +308,14 @@
 | CNPJRECEB | VARCHAR2(14) | CNPJ Recebedor | OPERACIONAL | — |
 | IDTERMPAG | VARCHAR2(40) | ID terminal de pagamento | OPERACIONAL | — |
 | VLRDIFBAIXA | NUMBER(10,2) | Valor da diferença do valor calculado do titulo a receber e do valor pago para a API do bolepix | OPERACIONAL | — |
-| CODAUTORIZACAOTEF1 | VARCHAR2(20) | Mesmo conteúdo da CODAUTORIZACAOTEF, só que do tipo VARCHAR, para guardar retornos de cód. autorização alfanumérica | OPERACIONAL | — |
+| CODAUTORIZACAOTEF1 | VARCHAR2(30) | Mesmo conteúdo da CODAUTORIZACAOTEF, só que do tipo VARCHAR, para guardar retornos de cód. autorização alfanumérica | OPERACIONAL | — |
 | DESDINICIAL | NUMBER(10,0) | Desdobramento inicial(primeira desdobra) | OPERACIONAL | — |
+| DATAINSERT | DATE | Data em que o título foi inserido no banco. | OPERACIONAL | — |
+| PRESTORIG | VARCHAR2(2) | Prestação de Origem | OPERACIONAL | — |
+| NUMTRANSVENDAORIG | NUMBER(10,0) | Número da transação de venda original | OPERACIONAL | — |
+| COOTEF | NUMBER(9,0) | Campo preenchido pela integração com PDV Supermercados onde a informação do COO (Contador de Ordem de Operação) é transmitida para o SiTef ocupando o campo destinado ao número do cupom | OPERACIONAL | — |
+| IDANTECIPACAO | NUMBER(10,0) | Lote de antecipação do Antecipa a que o título pertence. Corresponde a PCANTECIPALOTE.IDANTECIPACAO | OPERACIONAL | — |
+| ANTECIPADO | VARCHAR2(1) | Indica se o título foi antecipado no Antecipa: S = sim, N ou nulo = não | OPERACIONAL | — |
 
 ---
 

@@ -377,7 +377,7 @@
 | TAXAENTREGA | NUMBER(14,2) | Valor cobrado para realizar a entrega da compra. | OPERACIONAL | — |
 | UFPLACAVEI | VARCHAR2(2) | Uf da Placa do Veiculo | OPERACIONAL | — |
 | NORMAREGESPECIAL | VARCHAR2(250) | Norma Especifica (Regime Especial) | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | NUMTRANSVENDATV13 | NUMBER(10,0) | Número de transação da nota fiscal tipo 13. | OPERACIONAL | — |
 | SITUACAONFEORIG | NUMBER(10,0) | Situação NFe Original. | OPERACIONAL | — |
 | CODMEDICOPRESCRIT | NUMBER(6,0) | Código do Médico Prescritor. | OPERACIONAL | — |
@@ -673,6 +673,11 @@
 | CHAVENFSE | VARCHAR2(60) | Chave Nota Fiscal de Serviço | OPERACIONAL | — |
 | ISUFEMIT | VARCHAR2(15) | Inscrição SUFRAMA do Emitente | OPERACIONAL | — |
 | IMPXML | VARCHAR2(1) | Indica se NFe foi gerada a partir de importação direta de um arquivo XML. | OPERACIONAL | — |
+| NUMTRANSVENDANFDEBITO | NUMBER(10,0) | Transação de venda da nota de débito | OPERACIONAL | — |
+| OPERCOMPGOV | VARCHAR2(1) | Operação compra governamental | OPERACIONAL | — |
+| VERSAODOCFISCAL | VARCHAR2(30) | Versão do DocFiscal | OPERACIONAL | — |
+| DTINICIOPROCNFE | DATE | Data e hora de início do processamento da NF-e. | OPERACIONAL | — |
+| DTFIMPROCNFE | DATE | Data e hora de fim do processamento da NF-e. | OPERACIONAL | — |
 
 ---
 

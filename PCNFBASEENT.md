@@ -114,6 +114,8 @@
 | VBASEIS | NUMBER(15,2) | Base de cálculo do IS | OPERACIONAL | — |
 | VLIS | NUMBER(15,2) | Valor do IS | OPERACIONAL | — |
 | VLTOTALIBS | NUMBER(15,2) | Valor total de IBS | OPERACIONAL | — |
+| VICMSMONORET | NUMBER(18,6) | Valor do icms monofásico retido | OPERACIONAL | — |
+| CUSTOULTENTCONT | NUMBER(18,2) | Custo última entrada contábil | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

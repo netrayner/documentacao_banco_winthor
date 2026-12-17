@@ -345,7 +345,7 @@
 | NOME_PAF | VARCHAR2(40) | NOME COMERCIAL DA ROTINA 2030 | OPERACIONAL | — |
 | ROTINALANC | VARCHAR2(48) | ROTINA QUE GRAVOU A INFORMACAO | OPERACIONAL | — |
 | CODMD5_PAF | VARCHAR2(40) | CODIGO MD5 DA ROTINA 2030 | OPERACIONAL | — |
-| PROXNUMNFS | NUMBER(10,0) | Próximo numero para nota fiscal de serviço. | OPERACIONAL | — |
+| PROXNUMNFS | NUMBER(15,0) | Próximo numero para nota fiscal de serviço. | OPERACIONAL | — |
 | SERIENFS | VARCHAR2(3) | Série para uso da nota fiscal de serviço. | OPERACIONAL | — |
 | SERIENFEREMMANISFESTOSCAN | VARCHAR2(3) | Número de Série de nota fiscal eletrônica para remessa de venda manifesto Scan | OPERACIONAL | — |
 | PROXNUMNFEREMMANISFESTOSCAN | NUMBER(9,0) | Contador de numero de nota fiscal eletrônica para remessa de venda manifesto Scan | OPERACIONAL | — |
@@ -475,6 +475,9 @@
 | MAXNSUSEFAZCTE | NUMBER(15,0) | Máximo nsu na Sefaz para CTe | OPERACIONAL | — |
 | DTULTCONSULTACTESDESTINADOS | DATE | Data da última consulta de CTes destinados | OPERACIONAL | — |
 | QTMINMODULO | NUMBER(4,2) | Quantidade mínima de itens por módulo para ordem de separação (referente ao processo da rotina 940) | OPERACIONAL | — |
+| CONTROLENFECHMORADIA | VARCHAR2(1) | Indica se controla numerador de NFe para venda com pagamento em cheque moradia | OPERACIONAL | — |
+| PROXNUMNFECHMORADIA | NUMBER(10,0) | Sequencia de nota para pagamento com cheque moradia | OPERACIONAL | — |
+| SERIENFECHMORADIA | VARCHAR2(3) | Serie de nota para pagamento com cheque moradia | OPERACIONAL | — |
 
 ---
 

@@ -10,8 +10,8 @@
 | DTBAIXA | DATE | Sem descrição | OPERACIONAL | — |
 | DTFECHA | DATE | Sem descrição | OPERACIONAL | — |
 | DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
-| NSUTEF | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| NSUHOST | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
+| NSUTEF | VARCHAR2(128) | Sem descrição | OPERACIONAL | — |
+| NSUHOST | VARCHAR2(128) | Sem descrição | OPERACIONAL | — |
 | VALOR | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
 | CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 | DUPLIC | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |

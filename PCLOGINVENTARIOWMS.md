@@ -14,7 +14,7 @@
 | DTVALINVENT | DATE | Data de validade inventariada. | OPERACIONAL | — |
 | CODPROD | NUMBER(10,0) | Indica o código do produto do inventário. | OPERACIONAL | — |
 | NUMLOTE | VARCHAR2(15) | Indica o número do lote de inventário. | OPERACIONAL | — |
-| VERSAO | NVARCHAR2 | IVERSAO DA ROTINA | OPERACIONAL | — |
+| VERSAO | NVARCHAR2(28) | IVERSAO DA ROTINA | OPERACIONAL | — |
 | CODROTINA | NUMBER(6,0) | CODIGO DA ROTINA | OPERACIONAL | — |
 
 ---

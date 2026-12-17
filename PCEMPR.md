@@ -133,7 +133,7 @@
 | CONCEDERABATIMENTO | VARCHAR2(1) | Armazena se o funcionário tem permissão para conceder ou não abatimento nas vendas | OPERACIONAL | — |
 | USUARIOLOGADORF | VARCHAR2(1) | Informa se esta logado no RF | OPERACIONAL | — |
 | CODPERFIL | NUMBER(6,0) | Código do Perfil | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | CODCIDADE | NUMBER(6,0) | Código da cidade. | OPERACIONAL | — |
 | VLLIMMAXPEDCOMPRA | NUMBER(14,2) | Limite Máximo Liberação Pedido Compra | OPERACIONAL | — |
 | DTDEMISSAO | DATE | Data de demissão. | OPERACIONAL | — |
@@ -196,6 +196,15 @@
 | CODPERFILACESSO | NUMBER(6,0) | Código do Perfil de acesso | OPERACIONAL | — |
 | CODTIPOCHAVEPIX | VARCHAR2(2) | Código do tipo da chave PIX | OPERACIONAL | — |
 | CHAVEPIX | VARCHAR2(100) | Chave do PIX | OPERACIONAL | — |
+| ANOTACOES | VARCHAR2(4000) | Anotações relacionadas ao funcionário | OPERACIONAL | — |
+| SOBRENOME | VARCHAR2(40) | Sobrenome do usuário, necessário devido à utilização do Totvs Identity | OPERACIONAL | — |
+| HABILITARLOGINIDENTITY | VARCHAR2(1) | Habilita para o usuário o login via Totvs Identity | OPERACIONAL | — |
+| CLIENT_ID | VARCHAR2(64) | Código de credencial do usuário | OPERACIONAL | — |
+| CLIENT_ID_DATA_CRIADO | DATE | Data de criação da credencial | OPERACIONAL | — |
+| CLIENT_ID_USUARIO_CRIACAO | NUMBER(8,0) | Usuário de criação da credencial | OPERACIONAL | — |
+| AGENTID | VARCHAR2(36) | Identificador do Agente | OPERACIONAL | — |
+| USUARIOAGENTELYNN | VARCHAR2(1) | Identifica o usuário do agente Lynn | OPERACIONAL | — |
+| TENANTID | VARCHAR2(36) | Identificador do tenant | OPERACIONAL | — |
 
 ---
 

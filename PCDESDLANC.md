@@ -26,6 +26,7 @@
 | DTVENC | DATE | Grava data de vencimento do ultimo titulos desdobrado pela 737. | OPERACIONAL | — |
 | DTVENCORIG | DATE | Grava data de vencimento do primeiro titulo desdobrado pela 737. | OPERACIONAL | — |
 | ROTINAINSERT | VARCHAR2(30) | Informaç.ão da rotna que realizou o insert | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Número de Nota de Serviço | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

@@ -607,7 +607,7 @@
 | UNIDADETRIB | VARCHAR2(6) | Unidade Tributável | OPERACIONAL | — |
 | STATUSSUCATA | NUMBER(1,0) | Define se o produto deve: devolver, não devolver ou calcular a sucata. | OPERACIONAL | — |
 | RETINOICO | VARCHAR2(1) | Campo que define se o produto será do tipo retinoico sim ou não. | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | DTULTATUPCOMPRA | DATE | Data da última atualização do preço de compra | OPERACIONAL | — |
 | ANP | NUMBER(9,0) | Código ANP utilizado em combustiveis. | OPERACIONAL | — |
 | CONSIISUSPENSOBASEICMS | VARCHAR2(1) | Considera II Suspenso base ICMS. | OPERACIONAL | — |
@@ -801,6 +801,13 @@
 | VLIPILITRAGEM | NUMBER(22,10) | Valor de IPI por litragem | OPERACIONAL | — |
 | CONSIDERAPRECOFIXOSEMIMPOSTO | VARCHAR2(1) | Considera o preço fixo sem imposto. | OPERACIONAL | — |
 | CODPRODAUX | VARCHAR2(20) | CODIGO DE PRODUTO AUXILIAR INTERNO, USADO EM FLUXO DE IMPORTAÇÃO FULFILLMENT | OPERACIONAL | — |
+| TIPOALCZFMCBS | VARCHAR2(2) | Tipo de Operação ALCZFM CBS | OPERACIONAL | — |
+| NPROCSUFRAMA | VARCHAR2(20) | Número do Processo Suframa | OPERACIONAL | — |
+| NPROCESSOSUFRAMA | VARCHAR2(12) | Número do Processo Suframa | OPERACIONAL | — |
+| FATOR_CONV_IS | NUMBER(6,0) | Fator de Conversão Tributável do IS | OPERACIONAL | — |
+| TEOR_ALCOOLICO | NUMBER(18,6) | Teor Alcoólico do IS | OPERACIONAL | — |
+| CAPACIDADE_VOLUMETRICA | NUMBER(18,6) | Capacidade Volumétrica Bebidas | OPERACIONAL | — |
+| UNID_TRIB_IS | VARCHAR2(6) | Unidade Tributavel do IS | OPERACIONAL | — |
 
 ---
 

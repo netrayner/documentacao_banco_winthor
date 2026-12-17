@@ -45,6 +45,12 @@
 | TRIBMONORETEN | VARCHAR2(3) | Tributação Monofásica sujeita a retenção | OPERACIONAL | — |
 | TRIBMONORETANT | VARCHAR2(3) | Tributação Monofásica retida anteriormente | OPERACIONAL | — |
 | TRIBMONODIF | VARCHAR2(3) | Tributação Monofásica de Combustível com diferimento | OPERACIONAL | — |
+| EXIGETRIBUTACAO | VARCHAR2(3) | Sim Exige Tributação | OPERACIONAL | — |
+| DIR | VARCHAR2(3) | Documento DIR | OPERACIONAL | — |
+| DUIMP | VARCHAR2(3) | Documento DUIMP | OPERACIONAL | — |
+| TIPORECEITABRUTASIMPLESNACIONA | VARCHAR2(300) | Tipo de Receita Bruta do Simples Nacional | OPERACIONAL | — |
+| REGIMECONTRIBUICAOSOCIALBENSSE | VARCHAR2(2000) | Regime de Contribuição Social sobre Bens e Serviços | OPERACIONAL | — |
+| IMPOSTOSOBREBENSSERVICOS | VARCHAR2(2000) | Imposto sobre Bens e Serviços | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

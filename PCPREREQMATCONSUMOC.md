@@ -11,7 +11,7 @@
 | MOTIVO | VARCHAR2(60) | Motivo da pré-requisição | OPERACIONAL | — |
 | SITUACAO | VARCHAR2(1) | Situação da pré-requisição | OPERACIONAL | — |
 | NUMTRANSVENDA | NUMBER(10,0) | Número da transação de venda. | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | PRERECORIGEM | VARCHAR2(10) | Prerequisito original. | OPERACIONAL | — |
 | IDSOFITVIEW | VARCHAR2(10) | Indica o código da requisição de material na SofitView | OPERACIONAL | — |
 | STATUSAPROVACAO | VARCHAR2(2) | Status da Pré-Requisição | OPERACIONAL | — |

@@ -11,6 +11,11 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 ### Adicionado
 
+- **Sincronização completa do schema Oracle (WinThor `9.0.17.000`, extração `2026-12-17`):**
+  - Adicionados `scripts/extract_schema_oracle.sql` e `scripts/sync_schema.py` para diff e atualização estrutural automática.
+  - **142 tabelas novas** adicionadas (total agora em **2.647 tabelas** e **55.736 colunas**), **336 colunas novas** em tabelas existentes (`PCITEM`, `PCNFBASE`, `PCEMBALAGEM`, `PCMOV`, `PCNFENT`, `PCNFSAID`, `PCPRODUT`, `PCTABPR`, `PCPEDI`, etc.), **61 alterações de tipo/tamanho** e **225 novos itens da Reforma Tributária (IBS / CBS / IS / Crédito Presumido)**.
+  - Adicionadas referências das novas tabelas fiscais (IBS/CBS) em `llms.txt` e atualizado `llms-full.txt` (82.397 linhas / 4,95 MB).
+
 - **Extração e importação do Oracle (WinThor `9.0.17.000`, extração `2026-12-14`):**
   - Adicionados `scripts/extract_winthor_oracle.sql` e `scripts/import_descriptions.py`.
   - Importados 55.727 registros do Oracle: **1.744 descrições** e **4 FKs** preenchidas em **76 tabelas**, além do registro oficial da versão (`9.0.17.000`) e data (`2026-12-14`) em `schema_metadata.json`.

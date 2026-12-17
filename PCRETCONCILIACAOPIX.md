@@ -18,7 +18,7 @@
 | TRANSACAOPAGID | VARCHAR2(50) | Identificador da Transação do pagamento | OPERACIONAL | — |
 | PROCESSADORAID | VARCHAR2(50) | Identificador da Operadora | OPERACIONAL | — |
 | TRANSACAOEXID | VARCHAR2(50) | Identificador da Transação Externa | OPERACIONAL | — |
-| MOTIVO | VARCHAR2(100) | Descrição do motivo da Conciliação | OPERACIONAL | — |
+| MOTIVO | VARCHAR2(200) | Descrição do motivo da Conciliação | OPERACIONAL | — |
 | STATUS | VARCHAR2(1) | Informa se o titulo da conciliação consta baixado ou não (S ou N) | OPERACIONAL | — |
 | ARQUIVORETORNO | CLOB | Arquivo JSON retorno | OPERACIONAL | — |
 | TENTATIVASPROCESSAMENTO | NUMBER(2,0) | Quantidade de tentativas para processar a conciliação do titulo | OPERACIONAL | — |

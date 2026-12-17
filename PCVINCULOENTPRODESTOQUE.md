@@ -39,6 +39,14 @@
 | ORIGMERCTRIB | VARCHAR2(1) | Origem da Mercadoria | OPERACIONAL | — |
 | CST_H020 | VARCHAR2(3) | Cst informado na tela 1074 | OPERACIONAL | — |
 | VLICMSRESTITUIR | NUMBER(18,6) | Valor ICMS a restituir (Base ST pela Alíquota interna do cadastro de produto por filial) | OPERACIONAL | — |
+| CODCEST | VARCHAR2(7) | Código do CEST | OPERACIONAL | — |
+| ALIQINTERNA | NUMBER(18,6) | Alíquota interna do produto | OPERACIONAL | — |
+| CHAVENFE | VARCHAR2(44) | Número da chave nfe | OPERACIONAL | — |
+| NUMSEQENT | NUMBER(5,0) | Número de sequencia do item na entrada | OPERACIONAL | — |
+| PERCREDBC | NUMBER(18,6) | Percentual de redução da base de ST | OPERACIONAL | — |
+| PERCMVA | NUMBER(12,4) | Percentual de MVA do produto | OPERACIONAL | — |
+| UNIDADECOMERCIAL | VARCHAR2(6) | Unidade comercial do produto | OPERACIONAL | — |
+| QTUNITCX | NUMBER(8,2) | Quantidade unitária do produto referente a unidade comercial. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

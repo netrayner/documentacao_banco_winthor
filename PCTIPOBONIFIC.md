@@ -11,6 +11,8 @@
 | CALCULAIPI | VARCHAR2(1) | Calcula IPI ¿ Se irá calcular IPI para o tipo de bonificação. | OPERACIONAL | — |
 | CODCONTA | NUMBER(10,0) | Conta gerencial que deve ser lançado a bonificação ao faturar o pedido bonificado | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
+| ISENTOCBSIBS | VARCHAR2(1) | Define se vai ser isento ou não de ibs e cbs | OPERACIONAL | — |
+| CALCULAST | VARCHAR2(1) | Define se o tipo de bonificação irá calcular ST | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

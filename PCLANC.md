@@ -206,6 +206,7 @@
 | MOTIVONAOEFETIVACAOCP | VARCHAR2(200) | Descrição do motivo da não efetivação de pagamento do contas a pagar | OPERACIONAL | — |
 | DTGERACAOTXTCP | DATE | Data de geração do arquivo remessa do contas a pagar | OPERACIONAL | — |
 | NUMNOTASERVICO | VARCHAR2(60) | Número de Nota de Serviço | OPERACIONAL | — |
+| BORDEROESCRITURAL | VARCHAR2(1) | Determina se o borderô é do tipo escritural | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

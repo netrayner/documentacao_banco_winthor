@@ -531,6 +531,12 @@
 | FORMULAFECPTRANSFVIRT | VARCHAR2(200) | Indica a fórmula do FECP do produto para transferência virtual | OPERACIONAL | — |
 | SITTRIBUTDEVCONSIG | VARCHAR2(3) | CST utilizado para devolução simbólica consignada | OPERACIONAL | — |
 | TRANSFCREDCONVICMS1092024 | VARCHAR2(1) | Indica se a tributação permite transferência de créditos de   ICMS conforme Convênio ICMS 109/2024 (S - Sim, N - Não). | OPERACIONAL | — |
+| FORMULAICMS | VARCHAR2(200) | Campo que irá armazenar o nome da formula que irá retornar seu conteúdo para calculo de ICMS | OPERACIONAL | — |
+| USASTFONTEPORTARIASUTRIMED | VARCHAR2(1) | Indica se o ST ser calculado com base na Portaria Sutri, para os clientes Medicamentos | OPERACIONAL | — |
+| APLICAREPASSEST2 | VARCHAR2(1) | Indica se vai aplicar repasse da ST2 | OPERACIONAL | — |
+| USACALCONERADESONERACAO | VARCHAR2(1) | Utiliza Cálculo da Desoneração por Valor Onerado (Anexo II - RICMS-PA) | OPERACIONAL | — |
+| SOMACBSIBSISICMS | VARCHAR2(1) | Define se irá seguir com a base de ICMS somando os impostos CBS/IBS/IS | OPERACIONAL | — |
+| SOMACBSIBSISST | VARCHAR2(1) | Define se irá somar o CBS/IBS/IS na base de cálculo do ST/FECP | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

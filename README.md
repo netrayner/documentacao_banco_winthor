@@ -16,14 +16,14 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 
 | Item | Quantidade / tamanho |
 | :--- | :--- |
-| Tabelas documentadas | **2.505** arquivos `PC*.md` em tabelas Markdown |
-| Colunas documentadas | **52.188** |
-| Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.505 tabelas |
+| Tabelas documentadas | **2.647** arquivos `PC*.md` em tabelas Markdown |
+| Colunas documentadas | **55.736** |
+| Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.647 tabelas |
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
-| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 77.289 linhas, 4,62 MB |
+| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 82.397 linhas, 4,95 MB |
 | Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
 
-Última atualização do repositório: **17/12/2026** (WinThor **`9.0.17.000`**, referência Oracle **`2026-12-14`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
+Última atualização do repositório: **17/12/2026** (WinThor **`9.0.17.000`**, extração Oracle **`2026-12-17`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
 
 ---
 
@@ -60,7 +60,7 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ### No ChatGPT / Claude / Gemini (web)
 
 - Cole o conteúdo de `llms.txt` para contextualizar a IA sobre as regras do WinThor.
-- Ou anexe `llms-full.txt` (4,62 MB) para análises sobre o schema inteiro.
+- Ou anexe `llms-full.txt` (4,95 MB) para análises sobre o schema inteiro.
 
 ---
 
@@ -87,7 +87,7 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 ├── CONTRIBUTING.md                    # Como contribuir
 ├── CHANGELOG.md                       # Histórico de mudanças
 ├── schema_metadata.json               # Metadados (versão WinThor, datas e contagens)
-├── _INDICE_GERAL.md                   # Índice navegável das 2.505 tabelas
+├── _INDICE_GERAL.md                   # Índice navegável das 2.647 tabelas
 ├── llms.txt                           # Índice semântico por módulo (para IAs)
 ├── ai.txt                             # Instruções de contexto para agentes de IA
 ├── llms-full.txt                      # Dicionário consolidado canônico (Markdown)
@@ -96,7 +96,7 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 │   └── build_dictionary.py            # Regenera llms-full.txt, _INDICE_GERAL.md e valida integridade
 ├── PCPEDC.md                          # Exemplo: uma tabela por arquivo
 ├── PCPRODUT.md
-└── ... (2.505 arquivos PC*.md)
+└── ... (2.647 arquivos PC*.md)
 ```
 
 ---

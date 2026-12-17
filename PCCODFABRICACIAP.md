@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | CODPROD | NUMBER(6,0) | Código Produto CIAP | CHAVE PRIMÁRIA (PK) | — |
 | CODFORNEC | NUMBER(6,0) | Código Fornecedor | CHAVE PRIMÁRIA (PK) | — |
-| CODFAB | VARCHAR2(30) | Código Fábrico Produto CIAP | CHAVE PRIMÁRIA (PK) | — |
+| CODFAB | VARCHAR2(60) | Código Fábrico Produto CIAP | CHAVE PRIMÁRIA (PK) | — |
 
 ---
 *Documentação gerada automaticamente.*

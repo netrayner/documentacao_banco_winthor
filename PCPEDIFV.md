@@ -70,6 +70,11 @@
 | RESPQUESTFRETE | VARCHAR2(1) | Resposta do Questionamento do rateio frete. | OPERACIONAL | — |
 | USACASHBACK | VARCHAR2(1) | Indica que o % informado PERDESCBOLETO é relacionado a CASHBACK. | OPERACIONAL | — |
 | IDFV | VARCHAR2(60) | Campo que identifica o pedido do força de vendas\t | OPERACIONAL | — |
+| CODRESTRICAOAGENDADOR | NUMBER(10,0) | Código da restrição processado pelo agendador | OPERACIONAL | — |
+| DTINIPROCESSAMENTOAGENDADOR | DATE | Data de inicio do processamento no agendador | OPERACIONAL | — |
+| DTFIMPROCESSAMENTOAGENDADOR | DATE | Data fim do processamento no agendador | OPERACIONAL | — |
+| CPFRESPTECNICOAGRICOLA | VARCHAR2(11) | CPF Responsável Técnico Agrícola | OPERACIONAL | — |
+| NUMRECEITUARIOAGRICOLA | VARCHAR2(40) | Número Receituário Agrícola | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

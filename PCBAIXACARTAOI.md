@@ -10,8 +10,8 @@
 | NUMCARTAO | VARCHAR2(30) | Número do cartão do cliente | OPERACIONAL | — |
 | VALORPARCELA | NUMBER(12,6) | Valor da Parcela Bruta | OPERACIONAL | — |
 | VALORPARCELALIQUIDO | NUMBER(18,6) | Valor da Parcela Líquida | OPERACIONAL | — |
-| NSU | VARCHAR2(15) | Nsu da Transação | OPERACIONAL | — |
-| NSUHOST | VARCHAR2(15) | Nsu Host da Transação | OPERACIONAL | — |
+| NSU | VARCHAR2(128) | Nsu da Transação | OPERACIONAL | — |
+| NSUHOST | VARCHAR2(128) | Nsu Host da Transação | OPERACIONAL | — |
 | DATA | DATE | Data da importação | OPERACIONAL | — |
 | CODOPERADORA | VARCHAR2(10) | Código da operadora | OPERACIONAL | — |
 | NUMLOTE | VARCHAR2(20) | Número do lote quando tem antecipação | OPERACIONAL | — |
@@ -37,7 +37,7 @@
 | DTVENC | DATE | Data do vencimento da prestação | OPERACIONAL | — |
 | CODBANCOPREST | VARCHAR2(4) | Banco que foi realizado a baixa | OPERACIONAL | — |
 | MARGEM | NUMBER(4,2) | Campo indica o valor aceito na diferença durante a baixa automatica | OPERACIONAL | — |
-| NUMCUPOM | NUMBER(10,0) | Indica o número do cupom fiscal | OPERACIONAL | — |
+| NUMCUPOM | NUMBER(15,0) | Indica o número do cupom fiscal | OPERACIONAL | — |
 | IDTRANSACAO | VARCHAR2(30) | Id Transação | OPERACIONAL | — |
 | CODESTABELECIMENTO | VARCHAR2(15) | Cod.Estabelecimento | OPERACIONAL | — |
 | CODAGENCIA | VARCHAR2(6) | Cod.Agencia | OPERACIONAL | — |
@@ -101,6 +101,7 @@
 | IDENTIFICADORPP | VARCHAR2(1) | Identificador PP | OPERACIONAL | — |
 | PREST | VARCHAR2(4) | Prestação do título | OPERACIONAL | — |
 | LINHA | VARCHAR2(1000) | Linha do Arquivo de Importação | OPERACIONAL | — |
+| NUMCOO | NUMBER(9,0) | Número do Contador de Ordem de Operação (COO) | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

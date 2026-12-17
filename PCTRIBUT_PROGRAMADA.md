@@ -566,6 +566,11 @@
 | FORMULAIPITRANSFVIRT | VARCHAR2(200) | Indica a fórmula do IPI do produto para transferência virtual | OPERACIONAL | — |
 | FORMULAFECPTRANSFVIRT | VARCHAR2(200) | Indica a fórmula do FECP do produto para transferência virtual\t | OPERACIONAL | — |
 | SITTRIBUTDEVCONSIG | VARCHAR2(3) | CST utilizado para devolução simbólica consignada | OPERACIONAL | — |
+| TRANSFCREDCONVICMS1092024 | VARCHAR2(1) | Indica se a tributação permite transferência de créditos de ICMS conforme Convênio ICMS 109/2024 (S - Sim, N - Não). | OPERACIONAL | — |
+| SOMACBSIBSISICMS | VARCHAR2(1) | Define se irá seguir com a base de ICMS somando os impostos CBS/IBS/IS | OPERACIONAL | — |
+| USACALCONERADESONERACAO | VARCHAR2(1) | Utiliza Cálculo da Desoneração por Valor Onerado (Anexo II - RICMS-PA) | OPERACIONAL | — |
+| SOMACBSIBSISST | VARCHAR2(1) | Define se irá somar o CBS/IBS/IS na base de cálculo do ST/FECP | OPERACIONAL | — |
+| FORMULAICMS | VARCHAR2(200) | Fórmula de ICMS | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

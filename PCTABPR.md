@@ -182,6 +182,22 @@
 | CODIGO_IS | NUMBER(10,0) | Codigo de cadastro da tributação do tipo IS | OPERACIONAL | — |
 | PRECOCOMIVATAB | VARCHAR2(1) | Valor alterado no cadastro e pendente de processamento para alimentar o campo PRECOCOMIVA | OPERACIONAL | — |
 | PRECOCOMIVA | VARCHAR2(1) | Se o valor precificado contém os valores do IVA imbutidos | OPERACIONAL | — |
+| RETORNO_SERVICO_CBS | CLOB | Memória de cálculo do CBS | OPERACIONAL | — |
+| RETORNO_SERVICO_IBS | CLOB | Memória de cálculo do IBS | OPERACIONAL | — |
+| RETORNO_SERVICO_IS | CLOB | Memória de cálculo do IS | OPERACIONAL | — |
+| RETORNO_SERVICO_CBS_TAB | CLOB | Memória de cálculo do CBS TAB | OPERACIONAL | — |
+| RETORNO_SERVICO_IBS_TAB | CLOB | Memória de cálculo do IBS TAB | OPERACIONAL | — |
+| RETORNO_SERVICO_IS_TAB | CLOB | Memória de cálculo do IS TAB | OPERACIONAL | — |
+| FORMULA_BASE_CBSIBS | CLOB | Formula da Base de Cálculo do CBS e IBS | OPERACIONAL | — |
+| FORMULA_BASE_IS | CLOB | Formula da Base de Cálculo do IS | OPERACIONAL | — |
+| FORMULA_BASE_CBSIBS_TAB | CLOB | Formula da Base de Cálculo do CBS e IBS | OPERACIONAL | — |
+| FORMULA_BASE_IS_TAB | CLOB | Formula da Base de Cálculo do IS | OPERACIONAL | — |
+| ALIQCBS | NUMBER(18,6) | Alíquota do CBS | OPERACIONAL | — |
+| ALIQIBS | NUMBER(18,6) | Alíquota do IBS | OPERACIONAL | — |
+| ALIQIS | NUMBER(18,6) | Alíquota do IS | OPERACIONAL | — |
+| ALIQCBSTAB | NUMBER(18,6) | Alíquota do CBS | OPERACIONAL | — |
+| ALIQIBSTAB | NUMBER(18,6) | Alíquota do IBS | OPERACIONAL | — |
+| ALIQISTAB | NUMBER(18,6) | Alíquota do IS | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

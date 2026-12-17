@@ -274,6 +274,8 @@
 | CSTTRIBREG | VARCHAR2(3) | Código de Situação Tributária do IBS e CBS | OPERACIONAL | — |
 | CCLASSTRIBREG | VARCHAR2(6) | Código de Classificação Tributária do IBS e CBS | OPERACIONAL | — |
 | SOMAVLOUTDESP_PUNITCONT | VARCHAR2(1) | Soma Vl.Outras Despesas ao PUNITCONT | OPERACIONAL | — |
+| SOMATOTALNF_CBSIBS | VARCHAR2(1) | CBS e IBS compoem subtotal do item total da NF e contas a pagar | OPERACIONAL | — |
+| CONSIDERARIBSCBSBCICMS | VARCHAR2(1) | Considerar IBS/CBS na base do ICMS | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

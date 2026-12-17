@@ -14,7 +14,7 @@
 | DTVALINVENT | DATE | Sem descrição | OPERACIONAL | — |
 | CODPROD | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| VERSAO | NVARCHAR2 | Sem descrição | OPERACIONAL | — |
+| VERSAO | NVARCHAR2(28) | Sem descrição | OPERACIONAL | — |
 | CODROTINA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 
 ---

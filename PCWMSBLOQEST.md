@@ -9,7 +9,7 @@
 | TIPO | VARCHAR2(2) | Tipo do bloqueio, 'BC' , bloqueio comercial e BL , bloqueio logistico | OPERACIONAL | — |
 | QT | NUMBER(20,6) | Quantidade bloqueada | OPERACIONAL | — |
 | DTVAL | DATE | Data de validade do produto bloqueado no endereço | OPERACIONAL | — |
-| NUMBONUS | NUMBER(6,0) | Numero do bônus. | OPERACIONAL | — |
+| NUMBONUS | NUMBER(10,0) | Numero do bônus. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

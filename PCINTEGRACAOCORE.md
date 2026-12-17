@@ -30,6 +30,8 @@
 | IDFLUXO | NUMBER(10,0) | Coluna para referenciar o fluxo | OPERACIONAL | — |
 | CODEMPRESAFILIAL | VARCHAR2(255) | Código da empresa filial do registro. | OPERACIONAL | — |
 | IDCARGAINICIAL | NUMBER(10,0) | Id da carga inicial | OPERACIONAL | — |
+| HASHDADOS | VARCHAR2(50) | Hash em md5 dos dadosTransformados | OPERACIONAL | — |
+| ATIVOITEM | VARCHAR2(1) | Status do item da integração | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

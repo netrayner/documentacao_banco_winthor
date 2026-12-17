@@ -31,6 +31,7 @@
 | CODOBSERVACAOC5 | NUMBER(6,0) | Vinculo entre a tributação e as tabelas de integraçao da Consinco | OPERACIONAL | — |
 | TIPOTRIBUTACAO | VARCHAR2(2) | Tipo da tributação - U : por UF; R : por Região | OPERACIONAL | — |
 | SITTRIBUTSN | VARCHAR2(3) | CST de Simples Nacional, recebe o campo SITTRIBUTSIMPLESNAC | OPERACIONAL | — |
+| DTINCLUSAO | TIMESTAMP(6) | Data de inclusão do registro na tabela | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

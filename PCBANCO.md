@@ -113,6 +113,7 @@
 | NUMOPERACAO | NUMBER(7,0) | Número da operação, usado no código de barras do banco ASA. | OPERACIONAL | — |
 | CODCREDENCIAL | NUMBER(4,0) | Código da credencial de acesso a API do banco | CHAVE ESTRANGEIRA (FK) | [PCCREDENCIAL](PCCREDENCIAL.md) |
 | CAMINHOARQUIVOREMESSA | VARCHAR2(1000) | Caminho para gravação do arquivo txt de pagamentos que não são integrados por API | OPERACIONAL | — |
+| BAIXACARTORIOSEMJUROSOUMULTA | VARCHAR2(1) | Permite baixa no cartório sem juros ou multa | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

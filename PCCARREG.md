@@ -121,7 +121,7 @@
 | QTDTOTALPRODCARGA | VARCHAR2(60) | Quantidade Total por produto | OPERACIONAL | — |
 | PONTOFUGORCARGA | VARCHAR2(6) | Ponto de Fugor | OPERACIONAL | — |
 | SEGUNDOSFECHA | NUMBER(2,0) | Segundos do encerramento do carregamento | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | CODTIPOVEICULO | NUMBER(3,0) | Código do tipo do veículo | CHAVE ESTRANGEIRA (FK) | [PCTIPOVEICULO](PCTIPOVEICULO.md) |
 | CODPERFILVEICULO | NUMBER(3,0) | Código do perfil do veículo | CHAVE ESTRANGEIRA (FK) | [PCPERFILVEICULO](PCPERFILVEICULO.md) |
 | TIPOCALCULOCOMISSAOFRETISTA | VARCHAR2(1) | Tipo Calc. Comissão Fret. | OPERACIONAL | — |

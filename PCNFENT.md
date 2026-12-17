@@ -535,6 +535,16 @@
 | NUMREGEXP | NUMBER(12,0) | Número do Registro de Exportação | OPERACIONAL | — |
 | ISUFEMIT | VARCHAR2(15) | Inscrição SUFRAMA do Emitente | OPERACIONAL | — |
 | IMPXML | VARCHAR2(1) | Indica se NFe foi gerada a partir de importação direta de um arquivo XML. | OPERACIONAL | — |
+| VERSAODOCFISCAL | VARCHAR2(30) | Versão do DocFiscal | OPERACIONAL | — |
+| DTINICIOPROCNFE | DATE | Data e hora de início do processamento da NF-e. | OPERACIONAL | — |
+| DTFIMPROCNFE | DATE | Data e hora de fim do processamento da NF-e. | OPERACIONAL | — |
+| DEDUZIRSTBCRTV10 | VARCHAR2(1) | Deduzir ICMS e ST BCR (Retido Anteriormente) na entrada TV10 - Gravação no momento do lançamento da nota. | OPERACIONAL | — |
+| CONSCREDREDUTORCUSTOBNF | VARCHAR2(1) | Considera crédito de impostos como redutor de custo em entradas bonificadas | OPERACIONAL | — |
+| ENTBRINDEBNFSEMVERBA | VARCHAR2(1) | Ntrada bonificada de brinde sem verba vinculada (S/N) - Preenchido do pedido no momento da entrada | OPERACIONAL | — |
+| ENTBRINDEBNFSEMVERBA_202 | VARCHAR2(1) | Configuração do fornecedor (Rot. 202) no momento da geração da entrada - brinde em BNF sem verba vinculada | OPERACIONAL | — |
+| ENTBRINDEBNFSEMVERBA_220 | VARCHAR2(1) | Configuração do pedido (Rot. 220) no momento da geração da entrada - brinde em BNF sem verba vinculada | OPERACIONAL | — |
+| CON_REBAIXACUSTOCONT_ENTNORMAL | VARCHAR2(1) | Define se a bonificação em dinheiro deve reduzir o custo contábil/fiscal na entrada normal. O valor é copiado do pedido para preservar a configuração vigente na sua criação. | OPERACIONAL | — |
+| CONTROLASALDONFCOMP | VARCHAR2(1) | Coluna de log para gravar o valor do parametro CONTROLASALDONFCOMP na hora de gravar a PCNFENT | OPERACIONAL | — |
 
 ---
 

@@ -359,6 +359,7 @@
 | FATORAUTOMATICO | VARCHAR2(1) | Fator é automático (rotina 253) | OPERACIONAL | — |
 | SITTRIBUTORIG | VARCHAR2(3) | Armazena o CST (Código de Situação Tributária) informado no XML do fornecedor, exatamente como recebido. | OPERACIONAL | — |
 | UTILIZAPMPFSTMG | VARCHAR2(1) | Usa PMPF ST MG | OPERACIONAL | — |
+| NITEMXML | NUMBER(38,0) | Descricao coluna NITEMXML | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

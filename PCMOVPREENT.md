@@ -534,6 +534,8 @@
 | INDTOT | NUMBER(1,0) | Gravar valor da tag indTot do xml | OPERACIONAL | — |
 | DFEREF_CHAVEACESSO | VARCHAR2(44) | Chave da nota referenciada | OPERACIONAL | — |
 | DFEREF_NITEM | NUMBER(3,0) | Item da nota referenciada | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Campo para número de nota de serviço de 60 caracteres. | OPERACIONAL | — |
+| SOMATOTALNF_CBSIBS | VARCHAR2(1) | Define se o valor do CBSIBS irá somar no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

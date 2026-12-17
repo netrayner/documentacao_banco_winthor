@@ -226,7 +226,7 @@
 | ICMSRETIDO | NUMBER(14,2) | ICMS retido | OPERACIONAL | — |
 | ICMSRETIDOGNRE | NUMBER(14,2) | ICMS retido GNRE | OPERACIONAL | — |
 | IDENTIFICARCLIENTENFCE | VARCHAR2(1) | Indentificar cliente NFC-e | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | IDLOCALDESTMERC | VARCHAR2(1) | Identificação do local de destino da mercadoria | OPERACIONAL | — |
 | IDPARCEIRO | VARCHAR2(15) | Id do parceiro da assinatura do registro | OPERACIONAL | — |
 | IDTIPOPRESENCA | VARCHAR2(2) | Indica o tipo de presença do comprador no estabelecimento no momento da operação | OPERACIONAL | — |
@@ -625,6 +625,14 @@
 | INDICADORACRESCIMO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | ESTORNODECREDITO | VARCHAR2(1) | Estorna Créditos IBS/CBS | OPERACIONAL | — |
 | CODOBSVENDA | NUMBER(6,0) | Codigo da observacao da venda - PCOBSVENDA | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Nº Nota Fiscal de Serviço | OPERACIONAL | — |
+| CHAVENFSE | VARCHAR2(60) | Chave Nota Fiscal de Serviço | OPERACIONAL | — |
+| ISUFEMIT | VARCHAR2(15) | Inscrição SUFRAMA do Emitente | OPERACIONAL | — |
+| NUMTRANSVENDANFDEBITO | NUMBER(10,0) | Transação de venda da nota de débito | OPERACIONAL | — |
+| OPERCOMPGOV | VARCHAR2(1) | Operação compra governamental | OPERACIONAL | — |
+| VERSAODOCFISCAL | VARCHAR2(30) | Versão do DocFiscal | OPERACIONAL | — |
+| DTINICIOPROCNFE | DATE | Data e hora de início do processamento da NF-e. | OPERACIONAL | — |
+| DTFIMPROCNFE | DATE | Data e hora de fim do processamento da NF-e. | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

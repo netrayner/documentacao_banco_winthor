@@ -44,6 +44,7 @@
 | TRIBUTACAO_ISSQN | NUMBER(3,0) | Tipo de Tributação do ISSQN | OPERACIONAL | — |
 | CODMUNIBGE | NUMBER(10,0) | Código municipal do IBGE | OPERACIONAL | — |
 | V_BC_IBS_CBS | NUMBER(15,2) | Valor da base de cálculo do IBS/CBS | OPERACIONAL | — |
+| CCLASSTRIB | VARCHAR2(6) | Código de Classificação Tributária | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

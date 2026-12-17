@@ -10,7 +10,7 @@
 | CODFUNC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | CODENDERECO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | DTATUALIZACAO | DATE | Sem descrição | OPERACIONAL | — |
-| VERSAO | NVARCHAR2 | Sem descrição | OPERACIONAL | — |
+| VERSAO | NVARCHAR2(28) | Sem descrição | OPERACIONAL | — |
 | INVENTOS | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | BLOQUEIO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | TIPO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |

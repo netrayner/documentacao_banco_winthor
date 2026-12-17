@@ -458,7 +458,7 @@
 | SOMATOTALNF_CBS | VARCHAR2(1) | Define se o valor do CBS irá somar no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
 | SOMATOTALNF_IBS | VARCHAR2(1) | Define se irá somar o valor do IBS no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
 | SOMATOTALNF_IS | VARCHAR2(1) | Define se irá somar o valor do IS no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
-| DFEREF_CHAVEACESSO | VARCHAR2(44) | Chave de acesso do DF-e referenciado | OPERACIONAL | — |
+| DFEREF_CHAVEACESSO | VARCHAR2(45) | Chave de acesso do DF-e referenciado | OPERACIONAL | — |
 | DFEREF_NITEM | NUMBER(3,0) | Número do item do documento referenciado | OPERACIONAL | — |
 | CODIGOTRIBUTACAOCBSIBS | NUMBER(10,0) | Código da figura tributária na Rotina 4000 | OPERACIONAL | — |
 | CSTIBSCBS | VARCHAR2(3) | CST de IBS e CBS | OPERACIONAL | — |
@@ -515,6 +515,24 @@
 | VIBSCREDPRES | NUMBER(23,10) | Valor do Crédito Presumido referente ao IBS | OPERACIONAL | — |
 | PERCBSCREDPRES | NUMBER(7,4) | Percentual do Crédito Presumido | OPERACIONAL | — |
 | VCBSCREDPRES | NUMBER(23,10) | Valor do Crédito Presumido referente ao CBS | OPERACIONAL | — |
+| CCREDPRESIBS | NUMBER(2,0) | Código de classificação do crédito presumido IBS | OPERACIONAL | — |
+| CCREDPRESCBS | NUMBER(2,0) | Código de classificação do crédito presumido CBS | OPERACIONAL | — |
+| VIBSCREDPRESCONDSUS | NUMBER(23,10) | Valor do crédito presumido em condição suspensiva IBS | OPERACIONAL | — |
+| VCBSCREDPRESCONDSUS | NUMBER(23,10) | Valor do crédito presumido em condição suspensiva CBS | OPERACIONAL | — |
+| CCREDPRES | NUMBER(2,0) | Código de classificação do crédito presumido IBS/CBS | OPERACIONAL | — |
+| VBCCREDPRES | NUMBER(23,10) | Base de calculo do crédito presumido IBS/CBS | OPERACIONAL | — |
+| NUMNOTASERVICO | VARCHAR2(60) | Campo de 60 caracteres para nota de serviço | OPERACIONAL | — |
+| PALIQEFETREGCBSZFM | NUMBER(7,4) | Alíquota Efetiva de Referência da CBS | OPERACIONAL | — |
+| VTRIBREGCBSZFM | NUMBER(23,10) | Valor do Tributo Regular da CBS | OPERACIONAL | — |
+| NUMSEQDEVOLUCAO | NUMBER(20,0) | Numero de sequencia da devolução | OPERACIONAL | — |
+| RETORNO_SERVICO_CBS | CLOB | Retorno completo do serviço Fiscal referente à CBS, armazenado em formato JSON (CLOB) | OPERACIONAL | — |
+| RETORNO_SERVICO_IBS | CLOB | Retorno completo do serviço Fiscal referente à IBS, armazenado em formato JSON (CLOB) | OPERACIONAL | — |
+| RETORNO_SERVICO_IS | CLOB | Retorno completo do serviço Fiscal referente ao IS, armazenado em formato JSON (CLOB) | OPERACIONAL | — |
+| CATIVSN | VARCHAR2(2) | Código de atividade do Simples Nacional para apuração do IBS/CBS (NT 2026.005) | OPERACIONAL | — |
+| PIBSSN | NUMBER(7,4) | Alíquota efetiva do IBS para os Optantes do Simples Nacional (NT 2026.005) | OPERACIONAL | — |
+| VIBSSN | NUMBER(13,2) | Valor do IBS para os Optantes do Simples Nacional (NT 2026.005) | OPERACIONAL | — |
+| PCBSSN | NUMBER(7,4) | Alíquota efetiva da CBS para os Optantes do Simples Nacional (NT 2026.005) | OPERACIONAL | — |
+| VCBSSN | NUMBER(13,2) | Valor da CBS para os Optantes do Simples Nacional (NT 2026.005) | OPERACIONAL | — |
 
 ---
 

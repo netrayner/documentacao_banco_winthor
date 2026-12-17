@@ -423,7 +423,7 @@
 | USAVENDAEXPORTACAO | VARCHAR2(1) | Habilita venda para exportação | OPERACIONAL | — |
 | BLOQREMCOB | VARCHAR2(1) | Bloquear geração de arquivo remessa para o cliente. ¿ Bloquear geração do arquivo de remessa para o cliente. Nas rotinas 1501, 1505 e 1510. Caso selecionado o sistema não envia o boleto para o banco. | OPERACIONAL | — |
 | CLIATACADO | VARCHAR2(1) | Cliente Atacado ¿ Utilizado como gatilho do preço de atacado pela rotina PCAUX2075. Quando cliente marcado como "SIM", os produtos registrados na venda utilizarão diretamento o preço de atacado, independente da quantidade vendida ou minima cadastrada para o produto. | OPERACIONAL | — |
-| SENHACONVECF | NVARCHAR2 | Senha para clientes convênio do varejo | OPERACIONAL | — |
+| SENHACONVECF | NVARCHAR2(50) | Senha para clientes convênio do varejo | OPERACIONAL | — |
 | ISENCAOSUFRAMA | VARCHAR2(1) | Isenção Suframa | OPERACIONAL | — |
 | REGISTROIBAMA | VARCHAR2(30) | Nr Registro IBAMA | OPERACIONAL | — |
 | DTVALIDADEIBAMA | DATE | Data validade IBAMA | OPERACIONAL | — |
@@ -438,7 +438,7 @@
 | TURNOENTREGA | VARCHAR2(5) | Define o turno de entrega do pedido do cliente | OPERACIONAL | — |
 | NOMEFARMACEUTICO | VARCHAR2(40) | Campo que define o nome do farmacêutico | OPERACIONAL | — |
 | NUMALVARAESPEC | VARCHAR2(30) | Campo que define o número do Alvará Especial | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | Identifica a integração com My Frota. | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | PERDESMAXPONDERADO | NUMBER(18,6) | Percentual de desconto ponderado do cliente. | OPERACIONAL | — |
 | EMPRESACONVENIADA | VARCHAR2(1) | Empresa Conveniada. | OPERACIONAL | — |
 | DIAFECHACONVENIO | NUMBER(2,0) | Dia de fechamento do convênio. | OPERACIONAL | — |
@@ -478,7 +478,7 @@
 | RIOLOG | VARCHAR2(1) | Cliente Participa do RIOLOG ¿ Define se o cliente é participante do Rio Log. | OPERACIONAL | — |
 | VENDALOCESTRANG | VARCHAR2(1) | Venda Local para Estrangeiro ¿ Campo para definir se haverá vendas locais para cliente estrangeiro | OPERACIONAL | — |
 | IDENTIFICESTRANG | VARCHAR2(20) | Campo para cadastro da Documentação de cliente, caso o mesmo seja Estrangeiro | OPERACIONAL | — |
-| ACIONAMENTOCLIENTE | NVARCHAR2 | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido | OPERACIONAL | — |
+| ACIONAMENTOCLIENTE | NVARCHAR2(4) | Este campo determina o plano de pagamento a ser utilizado para itens tipo medicamentos eticos do pedido | OPERACIONAL | — |
 | DTALTDADOSBANCARIOS | DATE | Sem descrição | OPERACIONAL | — |
 | DTULTALTERCLASSE | DATE | Sem descrição | OPERACIONAL | — |
 | MELDTABERTCC1 | DATE | Sem descrição | OPERACIONAL | — |
@@ -579,6 +579,7 @@
 | QTDEPARCIMPOSTOS | NUMBER(2,0) | Quantidade de parcelas para rateio de impostos | OPERACIONAL | — |
 | PRAZOVENDA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
 | OCULTAREMAILXMLNFE | VARCHAR2(1) | Ocultar email do destinatário, no xml da NFe | OPERACIONAL | — |
+| IERECEBEDORENDENT_BKP | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
 
 ---
 

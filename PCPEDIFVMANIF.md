@@ -46,6 +46,18 @@
 | PERACRESCIMOFUNCEP | NUMBER(12,4) | Percentual Acrescimo FUNCEP | OPERACIONAL | — |
 | ALIQICMSFECP | NUMBER(12,4) | Alíquota de ICMS Fecp. | OPERACIONAL | — |
 | BONIFIC | VARCHAR2(1) | Indica se o item é bonificado ou não | OPERACIONAL | — |
+| BASECBS | NUMBER(18,6) | Valor base para calculo do valor CBS | OPERACIONAL | — |
+| BASEIBS | NUMBER(18,6) | Valor base para calculo do valor IBS | OPERACIONAL | — |
+| BASEIS | NUMBER(18,6) | Valor base para calculo do valor IS | OPERACIONAL | — |
+| ALIQCBS | NUMBER(18,6) | Alíquota CBS | OPERACIONAL | — |
+| ALIQIBS | NUMBER(23,10) | Aliquota para calculo do valor IBS | OPERACIONAL | — |
+| ALIQIS | NUMBER(18,6) | Alíquota do Imposto Seletivo | OPERACIONAL | — |
+| VLCBS | NUMBER(23,10) | Valor da CBS | OPERACIONAL | — |
+| VLIBS | NUMBER(18,6) | Valor do imposto IBS | OPERACIONAL | — |
+| VLIS | NUMBER(18,6) | Valor do Imposto Seletivo | OPERACIONAL | — |
+| RETORNO_SERVICO_CBS | CLOB | Retorno CBS | OPERACIONAL | — |
+| RETORNO_SERVICO_IBS | CLOB | Retorno IBS | OPERACIONAL | — |
+| RETORNO_SERVICO_IS | CLOB | Retorno IS | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

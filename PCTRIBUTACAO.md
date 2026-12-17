@@ -49,6 +49,10 @@
 | CODTIPOCREDPRES | NUMBER(2,0) | Define qual a regra de crédito presumido será utilizada | OPERACIONAL | — |
 | PERCCREDPRESIBS | NUMBER(7,4) | Percentual IBS. Aplicado sobre a base de cálculo. | OPERACIONAL | — |
 | PERCCREDPRESCBS | NUMBER(7,4) | Percentual CBS. Aplicado sobre a base de cálculo. | OPERACIONAL | — |
+| BONIFICACAOTRIBUTADA | VARCHAR2(1) | Define se a tributação selecionada, que geralmente é isenta irá tributar a operação de bonificação | OPERACIONAL | — |
+| CODIGOTRIBUTACAO_BONIFICADA | NUMBER(10,0) | Define o código da tributação que é do tipo bonificação, mas tributada | OPERACIONAL | — |
+| TIPOCALC_IS | NUMBER(2,0) | Tipo do Cálculo do IS | OPERACIONAL | — |
+| ADREM_IS | NUMBER(18,6) | Alíquota específica por unidade de medida apropriada | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

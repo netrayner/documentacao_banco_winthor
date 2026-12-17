@@ -36,7 +36,7 @@
 | QTMETROSCUBICOS | NUMBER(12,6) | Quantidade de metros cubicos | OPERACIONAL | — |
 | GERARVIAGEM | VARCHAR2(1) | gerar viagem myfrota | OPERACIONAL | — |
 | IDMYFROTAVIAGEM | NUMBER | Numero identificador da viagem no myfrota | OPERACIONAL | — |
-| IDINTEGRACAOMYFROTA | RAW | numero da integração com myfrota | OPERACIONAL | — |
+| IDINTEGRACAOMYFROTA | RAW(16) | numero da integração com myfrota | OPERACIONAL | — |
 | CNPJEMIT | VARCHAR2(18) | Indica o CNPJ do emitente da NF | OPERACIONAL | — |
 | UFORIG | VARCHAR2(3) | Indica a UF de origem da NF que está sendo inclusa no Cte | OPERACIONAL | — |
 | UFDEST | VARCHAR2(3) | Indica a UF de destino da NF que está sendo inclusa no Cte | OPERACIONAL | — |

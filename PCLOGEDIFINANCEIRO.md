@@ -11,6 +11,7 @@
 | TIPOCHAMADA | VARCHAR2(3) | TIPO DE CHAMADA (REQ - REQUISIÇÃO, RES - RESPONSE) | OPERACIONAL | — |
 | JSON | CLOB | JSON DA REQUISIÇÃO OU RESPONSE | OPERACIONAL | — |
 | OBS | VARCHAR2(200) | Observação | OPERACIONAL | — |
+| ROTINA | VARCHAR2(40) | Rotina e versão | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

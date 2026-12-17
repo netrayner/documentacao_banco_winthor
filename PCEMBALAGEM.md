@@ -152,6 +152,27 @@
 | DTALTERC5 | TIMESTAMP(6) | Data de alteração | OPERACIONAL | — |
 | DTCADASTRO | TIMESTAMP(6) | Data de cadastro | OPERACIONAL | — |
 | DTULALTERINTEGRA | TIMESTAMP(6) | Data alteração | OPERACIONAL | — |
+| CHECAPESOETIQUETA | VARCHAR2(1) | Indica se a embalagem deve realizar checagem de peso e etiqueta durante os processos operacionais | OPERACIONAL | — |
+| FORMULA_BASE_CBSIBS | CLOB | Formula da Base de Cálculo do CBS e IBS | OPERACIONAL | — |
+| FORMULA_BASE_IS | CLOB | Formula da Base de Cálculo do IS | OPERACIONAL | — |
+| VLCBS | NUMBER(23,10) | Valor do imposto CBS | OPERACIONAL | — |
+| VLIBS | NUMBER(23,10) | Valor do imposto IBS | OPERACIONAL | — |
+| VLIS | NUMBER(23,10) | Valor do imposto IS | OPERACIONAL | — |
+| FORMULA_BASE_CBSIBS_TAB | CLOB | Formula da Base de Cálculo do CBS e IBS pela Tabela | OPERACIONAL | — |
+| FORMULA_BASE_IS_TAB | CLOB | Formula da Base de Cálculo do IS pela Tabela | OPERACIONAL | — |
+| ALIQCBSTAB | NUMBER(18,6) | Alíquota do CBS | OPERACIONAL | — |
+| ALIQIBSTAB | NUMBER(18,6) | Alíquota do IBS | OPERACIONAL | — |
+| ALIQISTAB | NUMBER(18,6) | Alíquota do IS | OPERACIONAL | — |
+| PVENDAATAC1 | NUMBER(12,3) | Descricao coluna PVENDAATAC1 | OPERACIONAL | — |
+| PVENDA1 | NUMBER(12,3) | Descricao coluna PVENDA1 | OPERACIONAL | — |
+| ALIQCBS | NUMBER(18,6) | Alíquota do CBS | OPERACIONAL | — |
+| ALIQIBS | NUMBER(18,6) | Alíquota do IBS | OPERACIONAL | — |
+| ALIQIS | NUMBER(18,6) | Alíquota do IS | OPERACIONAL | — |
+| VLCBSTAB | NUMBER(23,10) | Valor de tabela do imposto CBS | OPERACIONAL | — |
+| VLIBSTAB | NUMBER(23,10) | Valor de tabela do imposto IBS | OPERACIONAL | — |
+| VLISTAB | NUMBER(23,10) | Valor de tabela do imposto IS | OPERACIONAL | — |
+| PTABELA1 | NUMBER(12,3) | PTabela mais impostos | OPERACIONAL | — |
+| PTABELAATAC1 | NUMBER(12,3) | PTabelaAtac mais impostos | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

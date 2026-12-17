@@ -84,6 +84,23 @@
 | VIBSESTCRED | NUMBER(15,2) | Valor IBS Estorno de Crédito | OPERACIONAL | — |
 | VCBSESTCRED | NUMBER(15,2) | Valor CBS Estorno de Crédito | OPERACIONAL | — |
 | CTSUBSTITDEICMS | VARCHAR2(1) | Conhecimento Transporte com Substituição de ICMS | OPERACIONAL | — |
+| VLIBSAJUSTECOMPET | NUMBER(18,2) | Valor IBS para ajuste de competência | OPERACIONAL | — |
+| VLCBSAJUSTECOMPET | NUMBER(18,2) | Valor CBS para ajuste de competência | OPERACIONAL | — |
+| COMPETAPURAJUSTE | VARCHAR2(7) | Ano e mês referência do período de apuração para ajuste de competência | OPERACIONAL | — |
+| PALIQEFETREGCBSZFM | NUMBER(7,4) | Alíquota Efetiva de Referência da CBS | OPERACIONAL | — |
+| VTRIBREGCBSZFM | NUMBER(23,10) | Valor do Tributo Regular da CBS | OPERACIONAL | — |
+| VBC_IBS_CBS_JUROS_MULTA | NUMBER(23,10) | Valor base IBS CBS Juros e Multa | OPERACIONAL | — |
+| VIBSUF_JUROS_MULTA | NUMBER(23,10) | Valor IBS UF Juros e Multa | OPERACIONAL | — |
+| VIBSMUN_JUROS_MULTA | NUMBER(23,10) | Valor IBS Município Juros e Multa | OPERACIONAL | — |
+| VLTOTALIBS_JUROS_MULTA | NUMBER(23,10) | Valor Total IBS Juros e Multa | OPERACIONAL | — |
+| VCBS_JUROS_MULTA | NUMBER(23,10) | Valor CBS Juros e Multa | OPERACIONAL | — |
+| PCBSCOMPRAGOV | NUMBER(7,4) | Perc. CBS Compra Gov. | OPERACIONAL | — |
+| VCBSCOMPRAGOV | NUMBER(15,2) | Vl. CBS Compra Gov. | OPERACIONAL | — |
+| PIBSUFCOMPRAGOV | NUMBER(7,4) | Perc. IBS UF Compra Gov. | OPERACIONAL | — |
+| VIBSUFCOMPRAGOV | NUMBER(15,2) | Vl. IBS UF Compra Gov. | OPERACIONAL | — |
+| PIBSMUNCOMPRAGOV | NUMBER(7,4) | Perc. IBS Mun. Compra Gov. | OPERACIONAL | — |
+| VIBSMUNCOMPRAGOV | NUMBER(15,2) | Vl. IBS Mun. Compra Gov. | OPERACIONAL | — |
+| ALIQEFETREGIBSMUN | NUMBER(7,4) | Alíquota efetiva do IBS de competência dos municípios | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*

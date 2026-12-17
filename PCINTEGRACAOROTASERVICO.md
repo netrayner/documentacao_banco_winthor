@@ -21,6 +21,12 @@
 | GRAVARDADOSRECEBIDOS | VARCHAR2(1) | Indica se será gravado os dados recebidos | OPERACIONAL | — |
 | PAGINAINICIAL | NUMBER(5,0) | Define a página inicial da busca quando o tipoprocesso for igual a BUSCAR. O padrão é 1; | OPERACIONAL | — |
 | MANTERCAMPOSNULOS | VARCHAR2(1) | Define se manterá os campos null do json após a transformação Jolt | OPERACIONAL | — |
+| TIPOARQUIVO | VARCHAR2(20) | Sim Tipo de arquivo da integração. Opções: JSON, CSV, TXT, NENHUM | OPERACIONAL | — |
+| ZIPREQUIRED | VARCHAR2(1) | Sim Indica se o arquivo requer compactação (ZIP). Opções: S - Sim, N - Não | OPERACIONAL | — |
+| QUANTCARGAINICIAL | VARCHAR2(1) | Sim Indica se a rota realiza a request da quantidade da carga inicial | OPERACIONAL | — |
+| DISPONIVELURLROTAWTA | VARCHAR2(1) | Indica se a rota vai estar disponivel no endpoint de /resolverUrlsRotasWta | OPERACIONAL | — |
+| VALIDARHASHDADOS | VARCHAR2(1) | Habilitado ira validar o hash (md5) dos dadosTransformados para não enviar repetidos | OPERACIONAL | — |
+| CAMPOSIGNORARHASHDADOS | VARCHAR2(4000) | Campos do json para ignorar na validação do hash(md5) | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*
