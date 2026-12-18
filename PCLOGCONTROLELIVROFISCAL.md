@@ -11,7 +11,7 @@
 | ANO | NUMBER(4,0) | Ano de encerramento. | OPERACIONAL | — |
 | CODFUNC | NUMBER(8,0) | Cód.Funcionario que gerou o Log. | OPERACIONAL | — |
 | TERMINAL | VARCHAR2(200) | Terminal de execução. | OPERACIONAL | — |
-| STATUSCONTROLE | VARCHAR2(1) | Status do Controle (E ¿ Encerrado/A ¿ Abertura). | OPERACIONAL | — |
+| STATUSCONTROLE | VARCHAR2(1) | Status do Controle (E — Encerrado/A — Abertura). | OPERACIONAL | — |
 | DIAS | VARCHAR2(15) | Gravar dias encerrados. | OPERACIONAL | — |
 
 ---

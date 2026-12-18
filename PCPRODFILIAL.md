@@ -48,7 +48,7 @@
 | RESTRICAOBLOCADO | NUMBER(3,0) | Restricaoblocado | OPERACIONAL | — |
 | TIPOCARGA | NUMBER(4,0) | Tipocarga | OPERACIONAL | — |
 | TIPOPALPUL | NUMBER(2,0) | Tipopalpul | OPERACIONAL | — |
-| TIPOPROD | NUMBER(2,0) | Tipo do Produto ¿ Determina o tipo de produto e que pode ser usado na ordenação da separação, mapa impresso ou rádio frequência. | OPERACIONAL | — |
+| TIPOPROD | NUMBER(2,0) | Tipo do Produto — Determina o tipo de produto e que pode ser usado na ordenação da separação, mapa impresso ou rádio frequência. | OPERACIONAL | — |
 | USAPULMAOREGULADOR | VARCHAR2(1) | Usapulmaoregulador | OPERACIONAL | — |
 | QTTOTPAL | NUMBER(8,2) | Qttotpal | OPERACIONAL | — |
 | ALTURAPAL | NUMBER(10,4) | Alturapal | OPERACIONAL | — |
@@ -82,13 +82,13 @@
 | DIGITARQTMASTER | VARCHAR2(1) | Conversor para Unidade de Venda CX para UN | OPERACIONAL | — |
 | PERCMAXVARPVENDA | NUMBER(8,4) | Percentual máximo de variação do preço de compra | OPERACIONAL | — |
 | TIPOARREDUNIDMASTER | VARCHAR2(1) | Arredondamento, Unidade Master | OPERACIONAL | — |
-| ESTOQUEMIN | NUMBER(16,3) | Quantidade Estoque Mínimo ¿ Quantidade mínima de estoque para fazer reposição de estoque nas lojas | OPERACIONAL | — |
-| TIPOESTOQUEMINIMO | VARCHAR2(1) | Tipo Estoque Mínimo ¿ Tipo de calculo do estoque mínimo para fazer reposição de estoque nas lojas | OPERACIONAL | — |
-| TIPOESTOQUEMAXIMO | VARCHAR2(1) | Tipo Estoque Máximo ¿ Tipo de calculo do estoque mínimo para fazer reposição de estoque nas lojas | OPERACIONAL | — |
-| SUBCLASSE | VARCHAR2(2) | Sub-Classe ¿ Sub-Classe do Produto. Será calculada pela rotina 506 de acordo com os parâmetros informados no cadastro da filial. | OPERACIONAL | — |
-| PERCARREDONDA | NUMBER(5,2) | % Arredondamento Reposição ¿ Percentual que define cálculo de arredondamento para reposição do estoque de lojas. | OPERACIONAL | — |
-| TIPOSUGESTAO | VARCHAR2(1) | Tipo Sugestão ¿ Tipo que define como será o cálculo da sugestão de reposição para o produto | OPERACIONAL | — |
-| ESTOQUEMAX | NUMBER(16,3) | Quantidade Estoque Máxima ¿ Quantidade máxima de estoque para fazer reposição de estoque nas lojas | OPERACIONAL | — |
+| ESTOQUEMIN | NUMBER(16,3) | Quantidade Estoque Mínimo — Quantidade mínima de estoque para fazer reposição de estoque nas lojas | OPERACIONAL | — |
+| TIPOESTOQUEMINIMO | VARCHAR2(1) | Tipo Estoque Mínimo — Tipo de calculo do estoque mínimo para fazer reposição de estoque nas lojas | OPERACIONAL | — |
+| TIPOESTOQUEMAXIMO | VARCHAR2(1) | Tipo Estoque Máximo — Tipo de calculo do estoque mínimo para fazer reposição de estoque nas lojas | OPERACIONAL | — |
+| SUBCLASSE | VARCHAR2(2) | Sub-Classe — Sub-Classe do Produto. Será calculada pela rotina 506 de acordo com os parâmetros informados no cadastro da filial. | OPERACIONAL | — |
+| PERCARREDONDA | NUMBER(5,2) | % Arredondamento Reposição — Percentual que define cálculo de arredondamento para reposição do estoque de lojas. | OPERACIONAL | — |
+| TIPOSUGESTAO | VARCHAR2(1) | Tipo Sugestão — Tipo que define como será o cálculo da sugestão de reposição para o produto | OPERACIONAL | — |
+| ESTOQUEMAX | NUMBER(16,3) | Quantidade Estoque Máxima — Quantidade máxima de estoque para fazer reposição de estoque nas lojas | OPERACIONAL | — |
 | USARQTOSUN | VARCHAR2(2) | Usar Qtd. da Os em Unidade | OPERACIONAL | — |
 | CODAUXILIARFAV | VARCHAR2(250) | Código Auxiliar Favorito | OPERACIONAL | — |
 | EMITIRETQENT | CHAR(1) | Emitir Etiqueta na Entrada | OPERACIONAL | — |
@@ -109,7 +109,7 @@
 | PERCREDPMC | NUMBER(12,4) | Percentual de redução do PMC | OPERACIONAL | — |
 | CODUSUULTALTCOM | NUMBER(8,0) | Usuário altera | OPERACIONAL | — |
 | ENVIARFORCAVENDAS | VARCHAR2(1) | Enviar para Força de Vendas | OPERACIONAL | — |
-| QTMINSUGCOMPRA | NUMBER(22,8) | Quantidade mínima de compra embalagem do fornecedor. ¿ Qtde Mínima para compra | OPERACIONAL | — |
+| QTMINSUGCOMPRA | NUMBER(22,8) | Quantidade mínima de compra embalagem do fornecedor. — Qtde Mínima para compra | OPERACIONAL | — |
 | USAPMCBASEST | VARCHAR2(1) | Indica se usa PMC na base do ST | OPERACIONAL | — |
 | GERABASEPISCOFINSSEMALIQ | VARCHAR2(1) | Defina se deve gerar base de PIS/CONFINS mesmo quando não for informado aliquotas de PIS/CONFINS | OPERACIONAL | — |
 | PERCDESC1TAB | NUMBER(12,4) | Percentual de desconto comercial 1 futuro | OPERACIONAL | — |
@@ -173,7 +173,7 @@
 | PERCARGAEFETIVA | NUMBER(18,6) | Percentual de Carga Efetiva | OPERACIONAL | — |
 | PERCMARGEMMIN | NUMBER(18,2) | Margem de lucratividade mínima | OPERACIONAL | — |
 | SEPARARPORET | CHAR(1) | Produto separa por Equipamento Transitável | OPERACIONAL | — |
-| DESCONSIDERARCEST | VARCHAR2(1) | Desconsiderar CEST ¿ Opção para não enviar o CEST nos casos em que o produto não se enquadrar nas situações descritas na legislação Estadual | OPERACIONAL | — |
+| DESCONSIDERARCEST | VARCHAR2(1) | Desconsiderar CEST — Opção para não enviar o CEST nos casos em que o produto não se enquadrar nas situações descritas na legislação Estadual | OPERACIONAL | — |
 | CODLOCALARMAZENAGEM | NUMBER(10,0) | Codigo do Local de armazenagem | OPERACIONAL | — |
 | GERARPCHISTEST | VARCHAR2(1) | Verificar se o produto irá gerar PCHISTEST | OPERACIONAL | — |
 | CONFPEDPDV | VARCHAR2(1) | CONFERIR PRODUTO NA IMPORTAÇÃO PEDIDO PDV | OPERACIONAL | — |
@@ -224,7 +224,7 @@
 | REGIMEESPECIALPBMED | VARCHAR2(1) | Regime Especial PB Med | OPERACIONAL | — |
 | USAPMPFBASESTMG | VARCHAR2(1) | USA PMPF BASE ST MG | OPERACIONAL | — |
 | CODFIGURAFEEF | NUMBER(8,0) | Cód. Figura Feef | OPERACIONAL | — |
-| MVAADRCST | NUMBER(12,4) | MVA usada no cálculo do ICMS ST a recuperar/ressarcir em saídas internas p/ contribuintes do Simples (Manual ADRCST ¿ Rotina 4011) | OPERACIONAL | — |
+| MVAADRCST | NUMBER(12,4) | MVA usada no cálculo do ICMS ST a recuperar/ressarcir em saídas internas p/ contribuintes do Simples (Manual ADRCST — Rotina 4011) | OPERACIONAL | — |
 | PERCICMBKPDIFPR | NUMBER(22,4) | Aliquota de ICMS para destaque no XML Diferimento Paraná | OPERACIONAL | — |
 | UTILIZAPMPFSTMG | VARCHAR2(1) | Usa PMPF ST MG | OPERACIONAL | — |
 | CODROTA | NUMBER(10,0) | Código da rota de abastecimento de compra PCROTACOMPRAC.CODROTA | CHAVE ESTRANGEIRA (FK) | [PCROTACOMPRAC](PCROTACOMPRAC.md) |

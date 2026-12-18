@@ -4,41 +4,41 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODBANCO | NUMBER(4,0) | Código Banco ¿ O código da filial passa a ser obrigatório. Caso, o caixa/banco, for utilizado por todas as filiais deverá informar o código 99 | CHAVE PRIMÁRIA (PK) | — |
-| NOME | VARCHAR2(30) | Nome Banco ¿ Nome do banco | OPERACIONAL | — |
-| NUMBANCO | NUMBER(4,0) | Número Banco ¿ Informar o Número do Banco | OPERACIONAL | — |
+| CODBANCO | NUMBER(4,0) | Código Banco — O código da filial passa a ser obrigatório. Caso, o caixa/banco, for utilizado por todas as filiais deverá informar o código 99 | CHAVE PRIMÁRIA (PK) | — |
+| NOME | VARCHAR2(30) | Nome Banco — Nome do banco | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Número Banco — Informar o Número do Banco | OPERACIONAL | — |
 | AGENCIA | VARCHAR2(6) | Agência / DV | OPERACIONAL | — |
 | CONTA | VARCHAR2(15) | Descricao coluna CONTA | OPERACIONAL | — |
 | PROXNUMCH | NUMBER(6,0) | Próximo Nº cheque | OPERACIONAL | — |
 | CODCONTABIL | NUMBER(12,0) | Descricao coluna CODCONTABIL | OPERACIONAL | — |
-| PROXNUMREMESSA | NUMBER(7,0) | Próx.Núm.Remessa ¿ Ajuda para o campo | OPERACIONAL | — |
-| TIPOCXBCO | VARCHAR2(1) | Tipo Banco ¿ Informar o Tipo do Banco/Caixa | OPERACIONAL | — |
-| PROXNOSSONUMBCO | NUMBER(15,0) | Próx.Nosso Núm.BCO ¿ Ajuda para o campo | OPERACIONAL | — |
-| NUMCARTEIRA | VARCHAR2(2) | Núm.Carteira ¿ Ajuda para o campo | OPERACIONAL | — |
-| NUMCONVENIO | NUMBER(10,0) | Núm.Convênio ¿ Ajuda para o campo | OPERACIONAL | — |
+| PROXNUMREMESSA | NUMBER(7,0) | Próx.Núm.Remessa — Ajuda para o campo | OPERACIONAL | — |
+| TIPOCXBCO | VARCHAR2(1) | Tipo Banco — Informar o Tipo do Banco/Caixa | OPERACIONAL | — |
+| PROXNOSSONUMBCO | NUMBER(15,0) | Próx.Nosso Núm.BCO — Ajuda para o campo | OPERACIONAL | — |
+| NUMCARTEIRA | VARCHAR2(2) | Núm.Carteira — Ajuda para o campo | OPERACIONAL | — |
+| NUMCONVENIO | NUMBER(10,0) | Núm.Convênio — Ajuda para o campo | OPERACIONAL | — |
 | FLUXOCX | VARCHAR2(1) | Exibir no fluxo de caixa | OPERACIONAL | — |
-| CONTAPAGMAGNETICO | VARCHAR2(10) | Conta Pagamento Mag. ¿ Ajuda para o campo | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Código Filial ¿ O código da filial passa a ser obrigatório. Caso, o caixa/banco, for utilizado por todas as filiais deverá informar o código 99 | OPERACIONAL | — |
-| NUMCARTEIRA3 | VARCHAR2(3) | Núm.Carteira 3 ¿ Ajuda para o campo | OPERACIONAL | — |
-| PROXNUMCUSTODIA | NUMBER(6,0) | Próx.Núm.Custódia ¿ Ajuda para o campo | OPERACIONAL | — |
-| FAIXAINI | NUMBER(15,0) | Faixa Inicial ¿ Ajuda para o campo | OPERACIONAL | — |
-| FAIXAFIM | NUMBER(15,0) | Faixa Final ¿ Ajuda para o campo | OPERACIONAL | — |
-| TIPOCOB | VARCHAR2(2) | Tipo Cobrança ¿ Ajuda para o campo | OPERACIONAL | — |
-| VARIACAO | NUMBER(3,0) | Variação ¿ Ajuda para o campo | OPERACIONAL | — |
-| NOMERTM | VARCHAR2(4) | Nome RTM ¿ Ajuda para o campo | OPERACIONAL | — |
-| AGENCIAENTREGA | VARCHAR2(6) | Agencia Entrega ¿ Ajuda para o campo | OPERACIONAL | — |
-| NUMCONVENIOCUSTODIA | NUMBER(10,0) | Núm.Convênio Custódia ¿ Ajuda para o campo | OPERACIONAL | — |
-| PROXNUMPAGTO | NUMBER(10,0) | Próx.Núm.Pagto. ¿ Ajuda para o campo | OPERACIONAL | — |
-| NUMSEQCUSTODIA | NUMBER(5,0) | Núm.Seq.Custódia ¿ Ajuda para o campo | OPERACIONAL | — |
-| CODCLIENTENOBANCO | VARCHAR2(20) | Cód.Cliente Banco ¿ Ajuda para o campo | OPERACIONAL | — |
+| CONTAPAGMAGNETICO | VARCHAR2(10) | Conta Pagamento Mag. — Ajuda para o campo | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código Filial — O código da filial passa a ser obrigatório. Caso, o caixa/banco, for utilizado por todas as filiais deverá informar o código 99 | OPERACIONAL | — |
+| NUMCARTEIRA3 | VARCHAR2(3) | Núm.Carteira 3 — Ajuda para o campo | OPERACIONAL | — |
+| PROXNUMCUSTODIA | NUMBER(6,0) | Próx.Núm.Custódia — Ajuda para o campo | OPERACIONAL | — |
+| FAIXAINI | NUMBER(15,0) | Faixa Inicial — Ajuda para o campo | OPERACIONAL | — |
+| FAIXAFIM | NUMBER(15,0) | Faixa Final — Ajuda para o campo | OPERACIONAL | — |
+| TIPOCOB | VARCHAR2(2) | Tipo Cobrança — Ajuda para o campo | OPERACIONAL | — |
+| VARIACAO | NUMBER(3,0) | Variação — Ajuda para o campo | OPERACIONAL | — |
+| NOMERTM | VARCHAR2(4) | Nome RTM — Ajuda para o campo | OPERACIONAL | — |
+| AGENCIAENTREGA | VARCHAR2(6) | Agencia Entrega — Ajuda para o campo | OPERACIONAL | — |
+| NUMCONVENIOCUSTODIA | NUMBER(10,0) | Núm.Convênio Custódia — Ajuda para o campo | OPERACIONAL | — |
+| PROXNUMPAGTO | NUMBER(10,0) | Próx.Núm.Pagto. — Ajuda para o campo | OPERACIONAL | — |
+| NUMSEQCUSTODIA | NUMBER(5,0) | Núm.Seq.Custódia — Ajuda para o campo | OPERACIONAL | — |
+| CODCLIENTENOBANCO | VARCHAR2(20) | Cód.Cliente Banco — Ajuda para o campo | OPERACIONAL | — |
 | CODCONTABILDNI | NUMBER(12,0) | Descricao coluna CODCONTABILDNI | OPERACIONAL | — |
 | CODCONTABILCOBS | NUMBER(12,0) | Descricao coluna CODCONTABILCOBS | OPERACIONAL | — |
 | CODCONTABILCHDV | NUMBER(12,0) | Descricao coluna CODCONTABILCHDV | OPERACIONAL | — |
-| GERARBOLETO | VARCHAR2(1) | Gerar Boleto ¿ Ajuda para o campo | OPERACIONAL | — |
-| AGENCIACORRESPONDENTE | VARCHAR2(10) | Agencia Correspondente ¿ Ajuda para o campo | OPERACIONAL | — |
+| GERARBOLETO | VARCHAR2(1) | Gerar Boleto — Ajuda para o campo | OPERACIONAL | — |
+| AGENCIACORRESPONDENTE | VARCHAR2(10) | Agencia Correspondente — Ajuda para o campo | OPERACIONAL | — |
 | NUMCOLSVENDOR | NUMBER(6,0) | Nº de colunas remessa vendor | OPERACIONAL | — |
-| NUMDIASPROTESTO | VARCHAR2(2) | Núm.Dias Protesto ¿ Ajuda para o campo | OPERACIONAL | — |
-| NOSSONUMBCOPREIMPR | NUMBER(30,0) | Nosso Núm.BCO Pre-Imp ¿ Ajuda para o campo | OPERACIONAL | — |
+| NUMDIASPROTESTO | VARCHAR2(2) | Núm.Dias Protesto — Ajuda para o campo | OPERACIONAL | — |
+| NOSSONUMBCOPREIMPR | NUMBER(30,0) | Nosso Núm.BCO Pre-Imp — Ajuda para o campo | OPERACIONAL | — |
 | ANOREMESSA | NUMBER(4,0) | Campo para controle do ano de envio de remessa, utilizado. | OPERACIONAL | — |
 | BAIXATITULONAOACERTADO | VARCHAR2(1) | Indica se baixará, via cobrança magnética, título ainda não acertado. | OPERACIONAL | — |
 | BAIXAJUROSMENORCM | VARCHAR2(1) | Indica que baixará, via cobrança magnética, título pago com juros a menor. | OPERACIONAL | — |
@@ -85,7 +85,7 @@
 | GERARCNAB444 | VARCHAR2(1) | Gerar aquivo remessa com 444 posições | OPERACIONAL | — |
 | UTILIZABAIXACC | VARCHAR2(1) | Se utiliza baixa de cartão ou não. | OPERACIONAL | — |
 | PERCDESCONTODIA | NUMBER(6,2) | Percentual de desconto por dia de adiantamento de pagamento. | OPERACIONAL | — |
-| NUMCONVENIOPAGTO | VARCHAR2(20) | Núm.Convênio Pgto ¿ Ajuda para o campo | OPERACIONAL | — |
+| NUMCONVENIOPAGTO | VARCHAR2(20) | Núm.Convênio Pgto — Ajuda para o campo | OPERACIONAL | — |
 | BANCORETORNO | NUMBER(4,0) | Banco de retorno | OPERACIONAL | — |
 | NAOBAIXAAPOSVENCSEMVALORMULTA | VARCHAR2(1) | Não permitir baixa de título após o vencimento sem valor de multa | OPERACIONAL | — |
 | CODLAYOUTCPREM | NUMBER | Código layout cobrança remessa | CHAVE ESTRANGEIRA (FK) | [PCLAYOUTCOB](PCLAYOUTCOB.md) |

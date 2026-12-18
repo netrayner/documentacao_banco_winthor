@@ -11,7 +11,7 @@
 | TIPO | VARCHAR2(1) | Tipo de conta | OPERACIONAL | — |
 | INVESTIMENTO | VARCHAR2(1) | Conta de investimento? | OPERACIONAL | — |
 | BONIFIC | VARCHAR2(1) | Bonificação? | OPERACIONAL | — |
-| VLORCAMES | NUMBER(14,2) | Valor do orçamento ao mês ¿ Utilize a rotina 755 para informar para o valor orçado do mês | OPERACIONAL | — |
+| VLORCAMES | NUMBER(14,2) | Valor do orçamento ao mês — Utilize a rotina 755 para informar para o valor orçado do mês | OPERACIONAL | — |
 | FIXAVARIAVEL | VARCHAR2(1) | Tipo fixa/variável | OPERACIONAL | — |
 | GERAPROVLANCCONTAB | VARCHAR2(1) | Gerar provisão de lançamento contábil? | OPERACIONAL | — |
 | CODCONTACONTRAPARTIDA | NUMBER(10,0) | Conta de contra-partida | OPERACIONAL | — |

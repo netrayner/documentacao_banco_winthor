@@ -1,6 +1,6 @@
 # 📊 Tabela: PCDSLREMVARIAVELC
 
-> **Descrição (Oracle):** Tabela auxiliar apuração remuneração variável ¿ Cabeçalho
+> **Descrição (Oracle):** Tabela auxiliar apuração remuneração variável — Cabeçalho
 
 ### Estrutura de Colunas e Restrições
 

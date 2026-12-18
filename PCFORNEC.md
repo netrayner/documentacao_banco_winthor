@@ -152,7 +152,7 @@
 | LOCALIZACAO | VARCHAR2(20) | Tipo de pagamento | OPERACIONAL | — |
 | CALCULAPISCOFINSCOMIPI | VARCHAR2(1) | Considera IPI para cálculo PIS/COFINS | OPERACIONAL | — |
 | ACEITAENTREGAANCECIP | VARCHAR2(1) | Aceita Entrega Antecipada | OPERACIONAL | — |
-| CODCIDADE | NUMBER(6,0) | Cidade IBGE ¿ Código da cidade IBGE, onde ao ser preenchido, no momento da gravação do cadastro, será atualizado os campos: Cidade, Cód.Município IBGE, UF e País conforme cadastro de cidade rotina 577. | OPERACIONAL | — |
+| CODCIDADE | NUMBER(6,0) | Cidade IBGE — Código da cidade IBGE, onde ao ser preenchido, no momento da gravação do cadastro, será atualizado os campos: Cidade, Cód.Município IBGE, UF e País conforme cadastro de cidade rotina 577. | OPERACIONAL | — |
 | UTILIZAFRETECALCICMS | VARCHAR2(1) | Considera FRETE para cálculo ICMS | OPERACIONAL | — |
 | TIPOFRETECIFFOB | VARCHAR2(1) | Tipo frete | OPERACIONAL | — |
 | DESTACASELONF | VARCHAR2(1) | Destaca Selo na Nota Fiscal | OPERACIONAL | — |
@@ -259,7 +259,7 @@
 | CODSITTRIBPISCOFINSSERVICO | NUMBER(3,0) | Código da situação tributária de Pis/Cofins para nota fiscal de serviço. | OPERACIONAL | — |
 | IDINTEGRACAOMYFROTA | RAW(16) | Identifica a integração com My Frota. | OPERACIONAL | — |
 | CONSSTGUIAPISCOFINS | VARCHAR2(1) | Considera ST Guia Base do PISCOFINS. | OPERACIONAL | — |
-| CONCEDCREDPRES | VARCHAR2(1) | Concedente Crédito Presumido ¿ Informa se o fornecedor é concedente de crédito presumido | OPERACIONAL | — |
+| CONCEDCREDPRES | VARCHAR2(1) | Concedente Crédito Presumido — Informa se o fornecedor é concedente de crédito presumido | OPERACIONAL | — |
 | USAFRETEFOBPORFORNEC | VARCHAR2(1) | Define se o Frete FOB é por Fornecedor, onde os valores serão definidos no cadastro do Fornecedor(Auto Peças). | OPERACIONAL | — |
 | VLMINPEDREPOSICAO | NUMBER(15,2) | Vl. Mín. Pedido Reposição. | OPERACIONAL | — |
 | GERAPEDBONIFIC | VARCHAR2(1) | Gera Pedido Bonificado Automático | OPERACIONAL | — |
@@ -291,14 +291,14 @@
 | CONSFRETEFOBBASESTNF | VARCHAR2(1) | Indica se o frete FOB irá compor a base de calculo do ST NF. | OPERACIONAL | — |
 | CODPARCELAFUNRURAL | NUMBER(6,0) | Cód. parcela FUNRURAL | OPERACIONAL | — |
 | CONSCAPATAZIAICMS | VARCHAR2(1) | Considerar o valor da Capatazia para cálculo do ICMS Normal, ST, presumido e Antecipado na importação | OPERACIONAL | — |
-| DEDUZIRSUFRAMAALIQEXT | VARCHAR2(1) | Deduzir Suframa Créd. ICMS Aliq. Ext. ST ¿ Caso esse parâmetro esteja "Sim", será desconsiderado a opção "Deduzir Suframa Crédito ICMS", para que o calculo seja somente na alíquota externa do ST. | OPERACIONAL | — |
-| EMAILNFE | VARCHAR2(3500) | E-mail NF-e ¿ Ao acrescentar mais de um e-mail, estes deverão ser separados por ponto e vírgula (;) | OPERACIONAL | — |
-| TRANSPCREDENCIADOSEFAZ | VARCHAR2(1) | Transportador Credenciado na SEFAZ ¿ Se Revenda-Transportador e com credenciamento na SEFAZ igual a "SIM", deve informar o Nº Credenciamento na SEFAZ para gerar em Inf Complementares da NF-e (Legislação de Goiás). Utilizar caso o campo "Revenda" = "Transportadora(T)" | OPERACIONAL | — |
-| NUMCREDENCIAMENTOSEFAZ | VARCHAR2(30) | Nº do Credenciamento SEFAZ ¿ Número do Credenciamento na SEFAZ. Utilizar quando o campo "Transportador Credenciado na SEFAZ" = "Sim" | OPERACIONAL | — |
-| CONSIPICALCICMSANT | VARCHAR2(1) | Considera IPI no calc. do ICMS Antecipado ¿ Se marcado como SIM, será considerado o valor do IPI no calculo do ICMS Antecipado. | OPERACIONAL | — |
+| DEDUZIRSUFRAMAALIQEXT | VARCHAR2(1) | Deduzir Suframa Créd. ICMS Aliq. Ext. ST — Caso esse parâmetro esteja "Sim", será desconsiderado a opção "Deduzir Suframa Crédito ICMS", para que o calculo seja somente na alíquota externa do ST. | OPERACIONAL | — |
+| EMAILNFE | VARCHAR2(3500) | E-mail NF-e — Ao acrescentar mais de um e-mail, estes deverão ser separados por ponto e vírgula (;) | OPERACIONAL | — |
+| TRANSPCREDENCIADOSEFAZ | VARCHAR2(1) | Transportador Credenciado na SEFAZ — Se Revenda-Transportador e com credenciamento na SEFAZ igual a "SIM", deve informar o Nº Credenciamento na SEFAZ para gerar em Inf Complementares da NF-e (Legislação de Goiás). Utilizar caso o campo "Revenda" = "Transportadora(T)" | OPERACIONAL | — |
+| NUMCREDENCIAMENTOSEFAZ | VARCHAR2(30) | Nº do Credenciamento SEFAZ — Número do Credenciamento na SEFAZ. Utilizar quando o campo "Transportador Credenciado na SEFAZ" = "Sim" | OPERACIONAL | — |
+| CONSIPICALCICMSANT | VARCHAR2(1) | Considera IPI no calc. do ICMS Antecipado — Se marcado como SIM, será considerado o valor do IPI no calculo do ICMS Antecipado. | OPERACIONAL | — |
 | HORACOLETA | NUMBER(2,0) | Determina a hora da coleta da transportadora | OPERACIONAL | — |
 | CREDITARSALDOESTVERBA | VARCHAR2(1) | 202/VERBA | OPERACIONAL | — |
-| USAECOMMERCEUNILEVER | VARCHAR2(1) | Usa no E-commerce da Unilever ¿ Com essa opção marcada o registro será enviado para o E-Commerce da Unilever | OPERACIONAL | — |
+| USAECOMMERCEUNILEVER | VARCHAR2(1) | Usa no E-commerce da Unilever — Com essa opção marcada o registro será enviado para o E-Commerce da Unilever | OPERACIONAL | — |
 | USADEBCREDOPERLOG | VARCHAR2(1) | Utilizar déb./créd. de conta corrente de Operador Logístico | OPERACIONAL | — |
 | DIAPGVERBAOPERLOG | NUMBER(2,0) | Dia de Pagamento da Verba de Operador Logístico | OPERACIONAL | — |
 | CONTRIBUINTEDOCPRB | VARCHAR2(1) | Indicativo se o fornecedor é contribuinte da contribuição previdenciária sobre a receita bruta (CPRB) | OPERACIONAL | — |
@@ -336,9 +336,9 @@
 | TIPOFRETEDESPACHO | VARCHAR2(1) | Tipo de Frete Despacho | OPERACIONAL | — |
 | TIPOVENCIMENTO | VARCHAR2(1) | Campo para armazenar o tipo de Vencimento (F- Faturamento, S - Data Embarque,  E- Data Entrega,  X- Data Fixa,  P- Emissão Pedido). | OPERACIONAL | — |
 | APLICREBCUSTOMULTIFILIAL | VARCHAR2(1) | Aplica Rebaixa Custo 1301 - Multifilial | OPERACIONAL | — |
-| FORMATRIBPRODRURAL | VARCHAR2(1) | Forma de tributação para Produtores Rurais ¿ Forma de tributação da contribuição previdenciária sobre a folha de pagamento ¿ para Produtores Rurais | OPERACIONAL | — |
+| FORMATRIBPRODRURAL | VARCHAR2(1) | Forma de tributação para Produtores Rurais — Forma de tributação da contribuição previdenciária sobre a folha de pagamento — para Produtores Rurais | OPERACIONAL | — |
 | INDAQPRODRURAL | VARCHAR2(1) | Indicativo da aquisição da produção rural | OPERACIONAL | — |
-| PRODUTORRURAL | VARCHAR2(1) | Produtor Rural ¿ Informa se o fornecedor é produtor rural | OPERACIONAL | — |
+| PRODUTORRURAL | VARCHAR2(1) | Produtor Rural — Informa se o fornecedor é produtor rural | OPERACIONAL | — |
 | CPFPRODUTORRURAL | VARCHAR2(18) | CPF referente ao produtor rural | OPERACIONAL | — |
 | PERCCONTRIBPREVDESC | NUMBER(12,4) | Percentual do Valor Contribuição Prev. Desc. | OPERACIONAL | — |
 | PERCCONTRIBBEMCONC | NUMBER(12,4) | Percentual do Valor Contribuição Bem. Concedido | OPERACIONAL | — |

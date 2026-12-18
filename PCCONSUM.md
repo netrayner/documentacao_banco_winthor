@@ -745,7 +745,7 @@
 | CONSEDERACESSOPROPRIO530 | VARCHAR2(1) | Conceder acesso proprio na 530. | OPERACIONAL | — |
 | TIPOINTEGRACAO | VARCHAR2(1) | Indica o tipo da integração. | OPERACIONAL | — |
 | CODCONTADESPOS | NUMBER(10,0) | Indica o código conta despesa ordem de serviço. | OPERACIONAL | — |
-| SITUACAOINICIALBLOQUEIO | VARCHAR2(1) | Indica se a situação inicial do cliente será (N)¿Desbloqueado ou (S)¿Bloqueado. | OPERACIONAL | — |
+| SITUACAOINICIALBLOQUEIO | VARCHAR2(1) | Indica se a situação inicial do cliente será (N)"Desbloqueado ou (S)"Bloqueado. | OPERACIONAL | — |
 | CODCONTDESPORDEMSERVICO | NUMBER(10,0) | Indica o código da conta de despesa ordem de serviço. | OPERACIONAL | — |
 | CODPLPAGAUTOMATIC | VARCHAR2(1) | Indica o código plano pagamento automático. | OPERACIONAL | — |
 | PROXCODPLPAG | NUMBER(4,0) | Indica o código do proximo plano de pagamento. | OPERACIONAL | — |

@@ -39,7 +39,7 @@
 | PERTXFIMPALM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
 | CODEQUIPE | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
 | TIPORESTRICAO | VARCHAR2(2) | Tipo de restrição | OPERACIONAL | — |
-| CODRESTRICAO | NUMBER(8,0) | Código restrição ¿ Origem Pedido 1 - Telemarketing 2 - Balcão 3 - Balcão Reserva 4 - Força de Vendas | OPERACIONAL | — |
+| CODRESTRICAO | NUMBER(8,0) | Código restrição — Origem Pedido 1 - Telemarketing 2 - Balcão 3 - Balcão Reserva 4 - Força de Vendas | OPERACIONAL | — |
 | CODPLPAGKRAFT | VARCHAR2(3) | Condição pagamento (Kraft) | OPERACIONAL | — |
 | ENVIAPLANOFV | VARCHAR2(1) | Envia para força de vendas | OPERACIONAL | — |
 | PRAZOPONDERADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |

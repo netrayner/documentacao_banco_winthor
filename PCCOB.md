@@ -25,7 +25,7 @@
 | CUSTODIA | VARCHAR2(1) | Cobrança de custódia | OPERACIONAL | — |
 | PERMITEALTCOBDESD | VARCHAR2(1) | Altera no desdobramento | OPERACIONAL | — |
 | PERCOM | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| VLTARIFA | NUMBER(14,2) | Valor tarifa bancária varejo ¿ Utilizado em faturamento varejo. | OPERACIONAL | — |
+| VLTARIFA | NUMBER(14,2) | Valor tarifa bancária varejo — Utilizado em faturamento varejo. | OPERACIONAL | — |
 | CODECF | VARCHAR2(6) | Forma de pagamento ECF | OPERACIONAL | — |
 | CARTAO | VARCHAR2(1) | Cartão de crédito | OPERACIONAL | — |
 | OBSNF | VARCHAR2(100) | Observação para nota fiscal | OPERACIONAL | — |
@@ -42,7 +42,7 @@
 | CODPARAPROTESTO | VARCHAR2(2) | Código do protesto | OPERACIONAL | — |
 | ENVIOPARAPROTESTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | NUMDIASPROTESTO | VARCHAR2(2) | Prazo protesto | OPERACIONAL | — |
-| NUMBANCO | NUMBER(4,0) | Nº do Banco C.M. ¿ Utilizado na cobrança magnética, rotina 1504. | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Nº do Banco C.M. — Utilizado na cobrança magnética, rotina 1504. | OPERACIONAL | — |
 | PERMITEDESCDEVCLI | VARCHAR2(1) | Exibe devolução de cliente | OPERACIONAL | — |
 | PERCOMMOT | NUMBER(5,2) | Percentual de Comissão da Cobrança para Motorista. Serão verificadas as cobranças existentes nos carregamento do Motorista, e aplicado este percentual sobre o valor dos títulos da cobrança | OPERACIONAL | — |
 | COBRANCABROKER | VARCHAR2(1) | Cobrança broker | OPERACIONAL | — |

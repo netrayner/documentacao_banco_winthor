@@ -6,13 +6,13 @@
 
 ```text
 Tipo Chamada
-Tipo ConfiguraÃ§Ã£o
-ParÃ¢metro
-Controle da Ã¿ltima AtualizaÃ§Ã£o
-DeclaraÃ§Ã£o de Tipos de VariÃ¡veis
-DeclaraÃ§Ã£o de VariÃ¡veis
+Tipo Configuração
+Parâmetro
+Controle da ÿltima Atualização
+Declaração de Tipos de Variáveis
+Declaração de Variáveis
 Controle de Meses
-VariÃ¡veis da tabela
+Variáveis da tabela
 Data Inicial e Final
 ```
 

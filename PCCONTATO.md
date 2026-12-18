@@ -7,7 +7,7 @@
 | CODCLI | NUMBER(6,0) | Código Cliente | OPERACIONAL | — |
 | NOMECONTATO | VARCHAR2(40) | Nome Contato | OPERACIONAL | — |
 | TIPOCONTATO | VARCHAR2(1) | Tipo Contato | OPERACIONAL | — |
-| CGCCPF | VARCHAR2(18) | CGC_CPF ¿ Indica CNPJ/CPF sem mascara. | OPERACIONAL | — |
+| CGCCPF | VARCHAR2(18) | CGC_CPF — Indica CNPJ/CPF sem mascara. | OPERACIONAL | — |
 | DTNASCIMENTO | DATE | Data Nascimento | OPERACIONAL | — |
 | HOBBIE | VARCHAR2(50) | Hobbie | OPERACIONAL | — |
 | TIME | VARCHAR2(30) | Time | OPERACIONAL | — |
@@ -21,7 +21,7 @@
 | TELEFONE | VARCHAR2(18) | Telefone | OPERACIONAL | — |
 | CELULAR | VARCHAR2(18) | Celular | OPERACIONAL | — |
 | EMAIL | VARCHAR2(50) | Email | OPERACIONAL | — |
-| AUTORCH | VARCHAR2(1) | Auto. CH ¿ Autorizado Assinar Cheque | OPERACIONAL | — |
+| AUTORCH | VARCHAR2(1) | Auto. CH — Autorizado Assinar Cheque | OPERACIONAL | — |
 | ESTADO | VARCHAR2(2) | Estado | OPERACIONAL | — |
 | DOC | VARCHAR2(20) | Documento | OPERACIONAL | — |
 | CODCONTATO | NUMBER(6,0) | Código Contato | CHAVE PRIMÁRIA (PK) | — |

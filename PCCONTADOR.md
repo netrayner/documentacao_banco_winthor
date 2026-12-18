@@ -20,7 +20,7 @@
 | CNPJ_CPF_CEI | VARCHAR2(15) | Indica o numero da inscrição do contador. | OPERACIONAL | — |
 | TIPOCONTADOR | VARCHAR2(1) | Indica se e Contador ou Téc. Contabilidade. | OPERACIONAL | — |
 | DTVALIDADECRC | DATE | Data de validade do CRC. | OPERACIONAL | — |
-| QUALIFICACAOASSINANTE | NUMBER(5,0) | Qualificação do Assinante essa opção deverá apresentar a tabela de ¿Qualificação do Assinante¿ do sped | OPERACIONAL | — |
+| QUALIFICACAOASSINANTE | NUMBER(5,0) | Qualificação do Assinante essa opção deverá apresentar a tabela de "Qualificação do Assinante" do sped | OPERACIONAL | — |
 | REPRESENTANTE | CHAR(1) | Representante Legal da Empresa | OPERACIONAL | — |
 | SEQUENCIACRC | VARCHAR2(20) | Sequencia do CRC | OPERACIONAL | — |
 | DTVALIDADEDHPC | DATE | Dt. Validade DHPC | OPERACIONAL | — |

@@ -311,7 +311,7 @@
 | DTINICIOVIGENCIA | DATE | Data do inicio de vigência da figura tributária | OPERACIONAL | — |
 | DTFIMVIGENCIA | DATE | Data  final de vigência da figura tributária | OPERACIONAL | — |
 | PERCACRESICMSPF_PI | NUMBER(8,4) | Valor do ICMS substituição do Piauí | OPERACIONAL | — |
-| ALTERAFATORAJUSTEIVASN | VARCHAR2(1) | Faz o cálculo do SN conforme Decreto RICMS-SC/2001 ¿ SÍNTESE Alt. 3.287 - Vigência 14/03/2014 SC. | OPERACIONAL | — |
+| ALTERAFATORAJUSTEIVASN | VARCHAR2(1) | Faz o cálculo do SN conforme Decreto RICMS-SC/2001 — SÍNTESE Alt. 3.287 - Vigência 14/03/2014 SC. | OPERACIONAL | — |
 | SITTRIBSTFONTEPF | VARCHAR2(3) | Situação Tributária p/ PF(ST Fonte) | OPERACIONAL | — |
 | SITTRIBSTFONTEPJ | VARCHAR2(3) | Situação Tributária p/ PJ(ST Fonte) | OPERACIONAL | — |
 | CODFISCALSTFONTEEST | NUMBER(8,0) | Código fiscal para venda estadual (ST Fonte) | OPERACIONAL | — |

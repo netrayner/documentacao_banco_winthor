@@ -12,7 +12,7 @@
 | INSCRESTADUAL | VARCHAR2(40) | IEl - É obrigatório somente se a pessoa for J | OPERACIONAL | — |
 | CPF | VARCHAR2(30) | CPF - É obrigatório somente se a pessoa for F | OPERACIONAL | — |
 | RG | VARCHAR2(20) | RG - É obrigatório somente se a pessoa for F | OPERACIONAL | — |
-| TIPOENTIDADE | VARCHAR2(1) | Tipo da Entidade, Fornecedor ¿ F e Cliente - C | OPERACIONAL | — |
+| TIPOENTIDADE | VARCHAR2(1) | Tipo da Entidade, Fornecedor — F e Cliente - C | OPERACIONAL | — |
 | INSCRICAOSUFRAMA | VARCHAR2(9) | Inscrição suframa da entidade | OPERACIONAL | — |
 | CNPJDEPOSITANTE | VARCHAR2(20) | Cnpj do depositante que a entidade pertence | OPERACIONAL | — |
 | CEP | VARCHAR2(18) | Cep do endereço | OPERACIONAL | — |

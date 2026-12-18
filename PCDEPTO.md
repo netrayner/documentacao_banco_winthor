@@ -4,7 +4,7 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODEPTO | NUMBER(6,0) | Código ¿ Identificação do departamento | CHAVE PRIMÁRIA (PK) | — |
+| CODEPTO | NUMBER(6,0) | Código — Identificação do departamento | CHAVE PRIMÁRIA (PK) | — |
 | DESCRICAO | VARCHAR2(25) | Descrição | OPERACIONAL | — |
 | PERCPARTVENDAPREV | NUMBER(8,4) | Percpartvendaprev | OPERACIONAL | — |
 | PERCMARGEMPREV | NUMBER(8,4) | Percmargemprev | OPERACIONAL | — |

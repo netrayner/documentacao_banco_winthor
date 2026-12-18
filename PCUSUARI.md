@@ -44,7 +44,7 @@
 | EMAIL | VARCHAR2(100) | E-Mail | OPERACIONAL | — |
 | DTINFORMATIZA | DATE | Data de Informat. | OPERACIONAL | — |
 | NUMSERIEEQUIP | NUMBER(10,0) | Num.Série Equip. | OPERACIONAL | — |
-| PROXNUMPED | NUMBER(14,2) | Próximo Num. Pedido ¿ Numeração de pedidos usada pelo sistema. Não pode se repetir. Dois RCA´s não podem ter mesmo número de pedido. A numeração do pedido é iniciada pelo código do RCA. Formato: RRRRNNNNNN - RRRR é o código do RCA, NNNNNN - é a numeração do pedido. | OPERACIONAL | — |
+| PROXNUMPED | NUMBER(14,2) | Próximo Num. Pedido — Numeração de pedidos usada pelo sistema. Não pode se repetir. Dois RCA´s não podem ter mesmo número de pedido. A numeração do pedido é iniciada pelo código do RCA. Formato: RRRRNNNNNN - RRRR é o código do RCA, NNNNNN - é a numeração do pedido. | OPERACIONAL | — |
 | ULTNUMPED | NUMBER(10,0) | Ultnumped | OPERACIONAL | — |
 | NUMBANCO | NUMBER(3,0) | Banco | OPERACIONAL | — |
 | NUMAGENCIA | NUMBER(4,0) | Agência | OPERACIONAL | — |
@@ -59,7 +59,7 @@
 | CODFILIAL | VARCHAR2(2) | Filial | OPERACIONAL | — |
 | OBS1 | VARCHAR2(80) | Observação 1 | OPERACIONAL | — |
 | OBS2 | VARCHAR2(80) | Observação 2 | OPERACIONAL | — |
-| PROXNUMPEDFORCA | NUMBER(10,0) | Prox.Num.Ped.Forca Venda ¿ Esta numeração marca a seqüência de pedidos do próprio RCA. Geralmente esta numeração controla a numeração de pedidos no palm do RCA. Esta numeração indica se certo pedido do Palm já foi incluído no WinThor. | OPERACIONAL | — |
+| PROXNUMPEDFORCA | NUMBER(10,0) | Prox.Num.Ped.Forca Venda — Esta numeração marca a seqüência de pedidos do próprio RCA. Geralmente esta numeração controla a numeração de pedidos no palm do RCA. Esta numeração indica se certo pedido do Palm já foi incluído no WinThor. | OPERACIONAL | — |
 | BLOQCOMIS | VARCHAR2(1) | Bloqueia Comissão? | OPERACIONAL | — |
 | OBSBLOQ | VARCHAR2(30) | Obsbloq | OPERACIONAL | — |
 | VLCORRENTE | NUMBER(10,2) | Valor corrente | OPERACIONAL | — |
@@ -95,7 +95,7 @@
 | MINUTOINICONEXAOPALM | NUMBER(2,0) | Minutoiniconexaopalm | OPERACIONAL | — |
 | HORAFIMCONEXAOPALM | NUMBER(2,0) | Horafimconexaopalm | OPERACIONAL | — |
 | MINUTOFIMCONEXAOPALM | NUMBER(2,0) | Minutofimconexaopalm | OPERACIONAL | — |
-| PROXCODCLIPALM | NUMBER(6,0) | Próx. Cód. Cli. Palm ¿ Numeração de clientes cadastrados pelo Palm do RCA. Em alguns forças de vendas este número poderá se repetir em outros RCA´s. Formato: RRRNNN - RRR é o código do RCA, NNN é a numeração do cliente no palm do RCA | OPERACIONAL | — |
+| PROXCODCLIPALM | NUMBER(6,0) | Próx. Cód. Cli. Palm — Numeração de clientes cadastrados pelo Palm do RCA. Em alguns forças de vendas este número poderá se repetir em outros RCA´s. Formato: RRRNNN - RRR é o código do RCA, NNN é a numeração do cliente no palm do RCA | OPERACIONAL | — |
 | QTITENSPEDPREV | NUMBER(14,2) | Qtitenspedprev | OPERACIONAL | — |
 | QTPEDPREV | NUMBER(14,2) | Qtpedprev | OPERACIONAL | — |
 | TELPROVEDOR | VARCHAR2(15) | Telefone Provedor | OPERACIONAL | — |
@@ -107,7 +107,7 @@
 | SENHADIALUP | VARCHAR2(12) | Senha Dialup | OPERACIONAL | — |
 | PERCACRESFV | NUMBER(8,2) | % Acréscimo Venda | OPERACIONAL | — |
 | ROTAMASTERFOODS | VARCHAR2(20) | Rotamasterfoods | OPERACIONAL | — |
-| NUMPEDECF | NUMBER(10,0) | Próximo Num. Ped. ECF ¿ Numeração de pedidos usada pelo sistema. Não pode se repetir. Dois RCA´s não podem ter mesmo número de pedido. A numeração do pedido é iniciada pelo código do RCA. Formato: RRRRNNNNNN - RRRR - é o código do RCA, NNNNNN - é a numeração do pedido. | OPERACIONAL | — |
+| NUMPEDECF | NUMBER(10,0) | Próximo Num. Ped. ECF — Numeração de pedidos usada pelo sistema. Não pode se repetir. Dois RCA´s não podem ter mesmo número de pedido. A numeração do pedido é iniciada pelo código do RCA. Formato: RRRRNNNNNN - RRRR - é o código do RCA, NNNNNN - é a numeração do pedido. | OPERACIONAL | — |
 | USURLOGIN | VARCHAR2(40) | Usuário Login | OPERACIONAL | — |
 | SENHALOGIN | VARCHAR2(10) | Senha Login | OPERACIONAL | — |
 | USURDIRFV | VARCHAR2(50) | Diretório do Vendedor | OPERACIONAL | — |
@@ -117,7 +117,7 @@
 | USURFTP | VARCHAR2(40) | Usuário | OPERACIONAL | — |
 | SENHAFTP | VARCHAR2(10) | Senha | OPERACIONAL | — |
 | PERMETAMETRO | NUMBER(10,2) | Permetametro | OPERACIONAL | — |
-| PROXNUMPEDWEB | NUMBER(10,0) | Prox. Num. Ped. Web ¿ Esta numeração marca a seqüência de pedidos do próprio RCA.Geralmente esta numeração controla a numeração de pedidos no palm do RCA.No WinThor, esta numeração serve para indicar se certopedido do palm já foi incluído no WinThor. | OPERACIONAL | — |
+| PROXNUMPEDWEB | NUMBER(10,0) | Prox. Num. Ped. Web — Esta numeração marca a seqüência de pedidos do próprio RCA.Geralmente esta numeração controla a numeração de pedidos no palm do RCA.No WinThor, esta numeração serve para indicar se certopedido do palm já foi incluído no WinThor. | OPERACIONAL | — |
 | CODOPERACAO | VARCHAR2(3) | Codoperacao | OPERACIONAL | — |
 | TIPOPESSOA | VARCHAR2(1) | Indica o tipo do RCA: Pessoa Física ou Pessoa Jurídica. | OPERACIONAL | — |
 | PERMITEADIANTCOMISSAO | VARCHAR2(1) | Indica se o RCA poderá receber adiantamento de comissão, através da rotina 1266. | OPERACIONAL | — |

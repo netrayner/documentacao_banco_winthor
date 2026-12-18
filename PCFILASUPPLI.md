@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | NUMTRANSVENDA | NUMBER(10,0) | Indica qual o número da chave da informação (numtransvenda, numtransent) | OPERACIONAL | — |
 | NUMTRANSENT | NUMBER(10,0) | Número de transação de entrada | OPERACIONAL | — |
-| TIPOINF | VARCHAR2(25) | Indica qual o tipo da informação: Possiveis tipos: 01 - Compra 02 - Prorrogação de Vencimento 03 ¿ Cancelamento Total de Compra 04 ¿ Retorno de Cadastro de Cliente e Alteração de Limite 06 ¿ Alteração de Dados Cadastrais 10 ¿ Cancelamento Parcial de Compra 11 ¿ Bonificação 24-Pagamento de boleto de transação rejeitada | OPERACIONAL | — |
+| TIPOINF | VARCHAR2(25) | Indica qual o tipo da informação: Possiveis tipos: 01 - Compra 02 - Prorrogação de Vencimento 03 — Cancelamento Total de Compra 04 — Retorno de Cadastro de Cliente e Alteração de Limite 06 — Alteração de Dados Cadastrais 10 — Cancelamento Parcial de Compra 11 — Bonificação 24-Pagamento de boleto de transação rejeitada | OPERACIONAL | — |
 | ENVIADOSUPPLI | VARCHAR2(1) | Sim ou não | OPERACIONAL | — |
 | APROVADOSUPPLI | VARCHAR2(1) | Aprovado no sistema suppliercard? | OPERACIONAL | — |
 | CONDFINANC | VARCHAR2(9) | Condição de financiamento | OPERACIONAL | — |

@@ -10,7 +10,7 @@
 | DESCRICAO | VARCHAR2(60) | Descrição do tipo de bonificação. | OPERACIONAL | — |
 | MOVIMENTACCRCA | VARCHAR2(1) | MOVIMENTA CONTA CORRENTE DO RCA | OPERACIONAL | — |
 | BONIFPADRAO | VARCHAR2(1) | VERIFICA SE A BONIFICAÇÃO CORRENTE É A PADRÃO DENTRE AS DEMAIS. | OPERACIONAL | — |
-| CALCULAIPI | VARCHAR2(1) | Calcula IPI ¿ Se irá calcular IPI para o tipo de bonificação. | OPERACIONAL | — |
+| CALCULAIPI | VARCHAR2(1) | Calcula IPI — Se irá calcular IPI para o tipo de bonificação. | OPERACIONAL | — |
 | CODCONTA | NUMBER(10,0) | Conta gerencial que deve ser lançado a bonificação ao faturar o pedido bonificado | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
 | ISENTOCBSIBS | VARCHAR2(1) | Define se vai ser isento ou não de ibs e cbs | OPERACIONAL | — |

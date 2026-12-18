@@ -9,7 +9,7 @@
 | DATAFIM | DATE | Data Final do Período Selecionado. | CHAVE PRIMÁRIA (PK) | — |
 | INDST | NUMBER(1,0) | Indicador de Situação Tributária. | OPERACIONAL | — |
 | PERRECBRUTRIBMI | NUMBER(15,6) | Percentual do Rateio da Receita Bruta Não-Cumulativa - Tributada no Mercado Interno. | OPERACIONAL | — |
-| PERRECBRUNTMI | NUMBER(15,6) | Percentual do Rateio da Receita Bruta Não-Cumulativa ¿ Não Tributada no Mercado Interno. | OPERACIONAL | — |
+| PERRECBRUNTMI | NUMBER(15,6) | Percentual do Rateio da Receita Bruta Não-Cumulativa — Não Tributada no Mercado Interno. | OPERACIONAL | — |
 | PERRECBRUEXP | NUMBER(15,6) | Percentual do Rateio da Receita Bruta Não Cumulativa - Exportação. | OPERACIONAL | — |
 | PERRECBRUCUM | NUMBER(15,6) | Percentual do Rateio da Receita Bruta Cumulativa. | OPERACIONAL | — |
 

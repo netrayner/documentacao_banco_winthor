@@ -71,7 +71,7 @@
 | IDMOVIMENTO | NUMBER(12,0) | Número da OR nas Entradas/ Saídas IDRomaneio | OPERACIONAL | — |
 | IDNOTAFISCAL | NUMBER(12,0) | Identificado da Notafiscal - Corporativo | OPERACIONAL | — |
 | GERAFINCEIRO | VARCHAR2(1) | Vai para o Acerto de Carga ou Não | OPERACIONAL | — |
-| TIPODOCUMENTO | VARCHAR2(5) | Tipo do Documento Cobrança ¿ Dinheiro = D / Cheque = C / Boleto = B / X = Bonificação / Outros = T | OPERACIONAL | — |
+| TIPODOCUMENTO | VARCHAR2(5) | Tipo do Documento Cobrança — Dinheiro = D / Cheque = C / Boleto = B / X = Bonificação / Outros = T | OPERACIONAL | — |
 | TIPOCARGA | VARCHAR2(10) | Tipo da Carga - Produtos Refrigerados, Secos, Especiais | OPERACIONAL | — |
 | LIMITECORTE | NUMBER(12,0) | Valor Mínimo para cancelar o pedido. | OPERACIONAL | — |
 | PAGINAGEOMAPA | NUMBER(12,0) | PAGINA GEO MAPA OU SETOR | OPERACIONAL | — |

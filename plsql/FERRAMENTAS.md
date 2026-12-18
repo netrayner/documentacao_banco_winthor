@@ -5,7 +5,7 @@
 ### Comentários do Código (Oracle)
 
 ```text
-VersÃ£o 21 Pacote
+Versão 21 Pacote
 ```
 
 ### Assinaturas e Parâmetros

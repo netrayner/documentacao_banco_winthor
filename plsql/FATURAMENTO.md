@@ -6,7 +6,7 @@
 
 ```text
 Faturamento versão 38.01.5117 pacote
-Guarda valores originais, antes de alguma alteraÃ§Ã£o no preÃ§o, para retulizar em aguma validaÃ§Ã£o dentro do processo
+Guarda valores originais, antes de alguma alteração no preço, para retulizar em aguma validação dentro do processo
 ```
 
 ### Assinaturas e Parâmetros

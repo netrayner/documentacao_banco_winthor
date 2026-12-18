@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | ID | NUMBER(8,0) | Identificador único do registro (PK) | CHAVE PRIMÁRIA (PK) | — |
 | CODIGO | NUMBER | Cód. da regra | OPERACIONAL | — |
-| DESCRICAO | VARCHAR2(400) | Descrição da conta, como "22C ¿ Licença Maternidade" | OPERACIONAL | — |
+| DESCRICAO | VARCHAR2(400) | Descrição da conta, como "22C — Licença Maternidade" | OPERACIONAL | — |
 | DTINI | DATE | Data de início do uso da regra | OPERACIONAL | — |
 | DTFIM | DATE | Data de encerramento do uso da regra | OPERACIONAL | — |
 | CAMPO_REF | VARCHAR2(50) | Campo de referência usado pelo PAV da Receita Federal | OPERACIONAL | — |

@@ -53,6 +53,11 @@ def detect_encoding_and_delimiter(csv_path: Path) -> tuple[str, str]:
 
 def clean_description(text: str) -> str:
     text = re.sub(r"\s+", " ", text or "").strip()
+    # O export CSV do Oracle (charset do cliente) corrompe o travessão " — "
+    # do separador titulo/ajuda para " ¿ " e aspas para pares "¿...¿".
+    # Normaliza de volta para o texto original.
+    text = text.replace(" ¿ ", " — ")
+    text = re.sub(r"¿([^¿|]{1,120})¿", r'"\1"', text)
     return text.replace("|", r"\|")
 
 

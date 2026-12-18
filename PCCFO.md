@@ -10,7 +10,7 @@
 | DESCSINTEGRA | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
 | CODFISCALMASTER | NUMBER(8,0) | Código fiscal master | OPERACIONAL | — |
 | OBSCFO | VARCHAR2(100) | Observação da NF | OPERACIONAL | — |
-| CFOPINVERSO | NUMBER(8,0) | CFOP Inverso ¿ Esse campo serve para devolução referente a venda. | OPERACIONAL | — |
+| CFOPINVERSO | NUMBER(8,0) | CFOP Inverso — Esse campo serve para devolução referente a venda. | OPERACIONAL | — |
 | ESTOQUEEMTRANSITO | VARCHAR2(1) | Participa do processo de estoque em trÃ¢nsito. | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
 | DTALTERC5 | TIMESTAMP(6) | DATA ALTERACAO | OPERACIONAL | — |

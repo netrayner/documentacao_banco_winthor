@@ -12,8 +12,8 @@
 | CEP | VARCHAR2(11) | CEP | OPERACIONAL | — |
 | TELEFONE | VARCHAR2(18) | Telefone | OPERACIONAL | — |
 | CGC | VARCHAR2(14) | CNPJ | OPERACIONAL | — |
-| CODCLI | NUMBER(6,0) | Código como cliente ¿ Código da filial como cliente | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Código como fornecedor ¿ Código da filial como fornecedor | OPERACIONAL | — |
+| CODCLI | NUMBER(6,0) | Código como cliente — Código da filial como cliente | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Código como fornecedor — Código da filial como fornecedor | OPERACIONAL | — |
 | PROXNUMNOTA | NUMBER(10,0) | Próximo Nº de nota fiscal | OPERACIONAL | — |
 | NUMPROXVEND | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | RAZAOTRANSP | VARCHAR2(40) | Razão social | OPERACIONAL | — |
@@ -43,7 +43,7 @@
 | NUMIDF | VARCHAR2(30) | AIDF | OPERACIONAL | — |
 | NUMIDFDEVCLI | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
 | PROXNUMNOTATRANSF | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| PROXNUMNOTAD | NUMBER(10,0) | Próximo Nº nota devolução ¿ Campo exclusivo para varejo | OPERACIONAL | — |
+| PROXNUMNOTAD | NUMBER(10,0) | Próximo Nº nota devolução — Campo exclusivo para varejo | OPERACIONAL | — |
 | CODFILIALPREFESTBALCAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 | CODFILIALPREFESTTLMK | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 | MONTANDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
@@ -65,24 +65,24 @@
 | LIMPARBASECALCENTRADA | VARCHAR2(1) | Limpar base de calculos de entradas | OPERACIONAL | — |
 | USAWMS | VARCHAR2(1) | Usa WMS | OPERACIONAL | — |
 | OPISENTOSICMSALTOCUSTO | VARCHAR2(1) | Órgãos públicos tem isenção de ICMS para produtos de alto custo | OPERACIONAL | — |
-| ALIQICMOUTRASDESP | NUMBER(4,2) | Alíquota estadual ¿ Alíquota estadual p/ despesas acessórias(PCFILIAL.ALIQICMOUTRASDESP),esta definição só pode ser feita na filial quando o parâmetro Utilizar alíquota e CFOP de despesas acessórias definido em (PCCONSUM.TIPOALIQOUTRASDESP),estiver como "F - Filial". | OPERACIONAL | — |
-| ALIQICMINTEROUTRASDESP | NUMBER(4,2) | Alíquota interestadual ¿ Alíquota interestadual p/desp.acessórias(PCFILIAL.ALIQICMINTEROUTRASDESP). Só pode ser feita na filial quando o parâm. "Utilizar Alíquota e CFOP de desp. acessórias definido em:"(PCCONSUM.TIPOALIQOUTRASDESP)", estiver como "F-Filial" | OPERACIONAL | — |
-| CODFISCALOUTRASDESP | NUMBER(4,0) | CFOP estadual ¿ Código fiscal estadual p/ despesas acessórias (PCFILIAL.CODFISCALOUTRASDESP). Só pode ser feita na filial quando o parâmetro "Utiliza alíquota e CFOP de despesas acessórias definido em" (PCCONSUM.TIPOALIQOUTRASDESP), estiver como "F - Filial" | OPERACIONAL | — |
-| CODFISCALINTEROUTRASDESP | NUMBER(4,0) | CFOP interestadual ¿ Cód Fiscal Estadual p/ Desp. Acessórias (PCFILIAL.CODFISCALINTEROUTRASDESP). Só pode ser feita na filial quando o parâmetro "Utilizar Alíquota e CFOP de Despesas acessórias definido em "(PCCONSUM.TIPOALIQOUTRASDESP), estiver como "F -Filial" | OPERACIONAL | — |
+| ALIQICMOUTRASDESP | NUMBER(4,2) | Alíquota estadual — Alíquota estadual p/ despesas acessórias(PCFILIAL.ALIQICMOUTRASDESP),esta definição só pode ser feita na filial quando o parâmetro Utilizar alíquota e CFOP de despesas acessórias definido em (PCCONSUM.TIPOALIQOUTRASDESP),estiver como "F - Filial". | OPERACIONAL | — |
+| ALIQICMINTEROUTRASDESP | NUMBER(4,2) | Alíquota interestadual — Alíquota interestadual p/desp.acessórias(PCFILIAL.ALIQICMINTEROUTRASDESP). Só pode ser feita na filial quando o parâm. "Utilizar Alíquota e CFOP de desp. acessórias definido em:"(PCCONSUM.TIPOALIQOUTRASDESP)", estiver como "F-Filial" | OPERACIONAL | — |
+| CODFISCALOUTRASDESP | NUMBER(4,0) | CFOP estadual — Código fiscal estadual p/ despesas acessórias (PCFILIAL.CODFISCALOUTRASDESP). Só pode ser feita na filial quando o parâmetro "Utiliza alíquota e CFOP de despesas acessórias definido em" (PCCONSUM.TIPOALIQOUTRASDESP), estiver como "F - Filial" | OPERACIONAL | — |
+| CODFISCALINTEROUTRASDESP | NUMBER(4,0) | CFOP interestadual — Cód Fiscal Estadual p/ Desp. Acessórias (PCFILIAL.CODFISCALINTEROUTRASDESP). Só pode ser feita na filial quando o parâmetro "Utilizar Alíquota e CFOP de Despesas acessórias definido em "(PCCONSUM.TIPOALIQOUTRASDESP), estiver como "F -Filial" | OPERACIONAL | — |
 | ACEITAVENDASEMEST | VARCHAR2(1) | Aceita vendas sem estoque | OPERACIONAL | — |
 | CALCCREDICMS | VARCHAR2(1) | Calcular custo com crédito ICMS | OPERACIONAL | — |
 | CALCCREDPISCOFINS | VARCHAR2(1) | Calcular custo com crédito de PIS/COFINS | OPERACIONAL | — |
 | NUMREGIAOPADRAO | NUMBER(4,0) | Nº região | OPERACIONAL | — |
 | PERVENDAPF | NUMBER(8,4) | % Venda PF | OPERACIONAL | — |
 | AREAVENDA | NUMBER(10,4) | Area de venda (m²) | OPERACIONAL | — |
-| CODFISCALDEVOUTRASDESP | NUMBER(10,0) | Dev outras desp ¿ Alíquota interestadual p/ despesas acessórias (PCFILIAL.ALIQICMINTEROUTRASDESP), só pode ser feita na filial quando o parâmetro "Utilizar alíquota e CFOP de despesas acessórias definido em "(PCCONSUM.TIPOALIQOUTRASDESP),estiver como "F-Filial" | OPERACIONAL | — |
-| CODFISCALINTERDEVOUTRASDESP | NUMBER(10,0) | Inter. dev. outras desp ¿ Código fiscal estadual p/despesas acessórias (PCFILIAL.CODFISCALINTEROUTRASDESP).Só pode ser feita na filial quando o parâm."Utilizar alíquota e CFOP de desp. acessórias definido em:"(PCCONSUM.TIPOALIQOUTRASDESP),estiver como "F-Filial" | OPERACIONAL | — |
+| CODFISCALDEVOUTRASDESP | NUMBER(10,0) | Dev outras desp — Alíquota interestadual p/ despesas acessórias (PCFILIAL.ALIQICMINTEROUTRASDESP), só pode ser feita na filial quando o parâmetro "Utilizar alíquota e CFOP de despesas acessórias definido em "(PCCONSUM.TIPOALIQOUTRASDESP),estiver como "F-Filial" | OPERACIONAL | — |
+| CODFISCALINTERDEVOUTRASDESP | NUMBER(10,0) | Inter. dev. outras desp — Código fiscal estadual p/despesas acessórias (PCFILIAL.CODFISCALINTEROUTRASDESP).Só pode ser feita na filial quando o parâm."Utilizar alíquota e CFOP de desp. acessórias definido em:"(PCCONSUM.TIPOALIQOUTRASDESP),estiver como "F-Filial" | OPERACIONAL | — |
 | NUMDIASVENCFRETE | NUMBER(4,0) | Nº de dias para o vencimento de contas a pagar e receber do frete | OPERACIONAL | — |
 | CALCCREDIPI | VARCHAR2(1) | Calcular custo com crédito IPI (compra) | OPERACIONAL | — |
 | NUMCONTRATOCORREIO | NUMBER(8,0) | Nº contrato correio | OPERACIONAL | — |
 | CODMUN | NUMBER(10,0) | Cidade IBGE | OPERACIONAL | — |
 | CODESTADO | NUMBER(10,0) | UF IBGE | OPERACIONAL | — |
-| CODPAIS | NUMBER(4,0) | Pais (DDI) ¿ Código do pais, seguindo o código internacional de DDI Por exemplo: Brasil: 55; México: 52; Alemanha: 49; etc... | OPERACIONAL | — |
+| CODPAIS | NUMBER(4,0) | Pais (DDI) — Código do pais, seguindo o código internacional de DDI Por exemplo: Brasil: 55; México: 52; Alemanha: 49; etc... | OPERACIONAL | — |
 | NOMEPAIS | VARCHAR2(40) | Pais | OPERACIONAL | — |
 | FAX | VARCHAR2(18) | Fax | OPERACIONAL | — |
 | EMAIL | VARCHAR2(100) | Email | OPERACIONAL | — |
@@ -96,13 +96,13 @@
 | GERARNUMLOTEAUTOMATICPA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | PROXNUMETAPA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | ATACADISTA | VARCHAR2(1) | Atacadista | OPERACIONAL | — |
-| PERMITECREDICMCOMST | VARCHAR2(1) | Permite % ICMS e % de ST na mesma entrada ¿ Este parâmetro é utilizado nas rotinas ( 209 e 1301) | OPERACIONAL | — |
+| PERMITECREDICMCOMST | VARCHAR2(1) | Permite % ICMS e % de ST na mesma entrada — Este parâmetro é utilizado nas rotinas ( 209 e 1301) | OPERACIONAL | — |
 | CALCCREDICMCUSTOCONT | CHAR(1) | Calcular custo contábil com crédito ICMS | OPERACIONAL | — |
 | CALCCREDPISCUSTOCONT | CHAR(1) | Calcular custo contábil com crédito PIS/COFINS | OPERACIONAL | — |
 | USAENDERECOFILIAL | VARCHAR2(1) | Usa endereço filial para o consumidor final do auto-serviço | OPERACIONAL | — |
 | CODCLICONSUMIDOR | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | FANTASIA | VARCHAR2(25) | Nome de fantasia | OPERACIONAL | — |
-| PERCDESPADM | NUMBER(10,4) | Despesas ADM ¿ Alíquota interestadual p/ despesas acessórias(PCFILIAL.ALIQICMINTEROUTRASDESP), só pode ser feita na filial quando o parâmetro Utilizar alíquota e CFOP de despesas acessórias definido em (PCCONSUM.TIPOALIQOUTRASDESP), estiver como "F - Filial" | OPERACIONAL | — |
+| PERCDESPADM | NUMBER(10,4) | Despesas ADM — Alíquota interestadual p/ despesas acessórias(PCFILIAL.ALIQICMINTEROUTRASDESP), só pode ser feita na filial quando o parâmetro Utilizar alíquota e CFOP de despesas acessórias definido em (PCCONSUM.TIPOALIQOUTRASDESP), estiver como "F - Filial" | OPERACIONAL | — |
 | TIPONUMNFENTRADA | VARCHAR2(1) | Indica se irá utilizar para a sequencia de número de nota fiscal tipo descarga 4, a partir da NF Venda ou da NF Devolução de Cliente | OPERACIONAL | — |
 | PERMITIRVENDAINTERESTADUALPF | VARCHAR2(1) | Indica se é permitida a venda interestadual para Pessoa Física. | OPERACIONAL | — |
 | PERMITIRVENDAESTADUALPFCOMIE | VARCHAR2(1) | Indica se é permitida a venda estadual para Pessoa Física, com Inscrição Estadual. | OPERACIONAL | — |
@@ -117,7 +117,7 @@
 | CALCREDPISFRETECONT | VARCHAR2(1) | Indica se o % de Pis irá abater o valor do frete, afetando o custo contábil. | OPERACIONAL | — |
 | TIPONUMMAPA | VARCHAR2(1) | Indica tipo de sequencia do NUMMAPA na rotina 1064, que pode ser Dia [D] ou Mês [M]. | OPERACIONAL | — |
 | IESUBSTTRIB | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| UTILIZAPERCBASEREDOUTRASDESPPF | VARCHAR2(1) | Utiliza % redução de base de ICMS de despesas acessórias ¿ Este parâmetro é utilizado pelo faturamento de vendas e indica se a base de cálculo de ICMS para despesas acessórias será reduzida ou não para clientes pessoas físicas e isentos,caso o sistema esteja parametrizado para considerar isentos como PF. | OPERACIONAL | — |
+| UTILIZAPERCBASEREDOUTRASDESPPF | VARCHAR2(1) | Utiliza % redução de base de ICMS de despesas acessórias — Este parâmetro é utilizado pelo faturamento de vendas e indica se a base de cálculo de ICMS para despesas acessórias será reduzida ou não para clientes pessoas físicas e isentos,caso o sistema esteja parametrizado para considerar isentos como PF. | OPERACIONAL | — |
 | EXIGIREMISSAOMAPABALCAO | VARCHAR2(1) | Indica a obrigação da emissão de mapa de separação na venda balcão. | OPERACIONAL | — |
 | CODDOCSS | NUMBER(8,0) | Indicação do layout de nota fiscal de serviçõ a ser usado na rotina 1446. | OPERACIONAL | — |
 | PROXNUMORCAFILIAL | NUMBER(10,0) | Indica o próximo número de orçamento. | OPERACIONAL | — |
@@ -127,7 +127,7 @@
 | USACONTROLELOCALIZACAOVEICULO | VARCHAR2(1) | Indica se será utilizado controle de localização por veículo. | OPERACIONAL | — |
 | PROXNUMPREVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | OPERADORLOGISTICO | VARCHAR2(1) | Indica se a filial é do tipo Operador Logístico. | OPERACIONAL | — |
-| CONSIDERARICMSANTECIPCUSTO | VARCHAR2(1) | Considerar ICMS antecipado para o cálculo do custo do produto ¿ Este parâmetro caso esteja marcado, irá afetar a rotina 1301 quando for fazer calculo de custo, caso esteja marcado a rotina 1301 irá considerar o % de Pis/Cofins sobre o valor de frete com isso irá afetar somente o valor do custo contábil | OPERACIONAL | — |
+| CONSIDERARICMSANTECIPCUSTO | VARCHAR2(1) | Considerar ICMS antecipado para o cálculo do custo do produto — Este parâmetro caso esteja marcado, irá afetar a rotina 1301 quando for fazer calculo de custo, caso esteja marcado a rotina 1301 irá considerar o % de Pis/Cofins sobre o valor de frete com isso irá afetar somente o valor do custo contábil | OPERACIONAL | — |
 | CODGRUPOFILIAL | NUMBER(6,0) | Código do Grupo da Filial | OPERACIONAL | — |
 | CODCONTADOR | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
 | CODSOCIO | NUMBER(5,0) | Sem descrição | OPERACIONAL | — |
@@ -330,7 +330,7 @@
 | VLREMONTEDESCARGA | NUMBER(12,6) | Valor remonte descarga. | OPERACIONAL | — |
 | VLPALETEDESCARG | NUMBER(10,2) | Valor palete descarga. | OPERACIONAL | — |
 | GRAVARVALORDESCFIN | VARCHAR2(1) | Gravar valor desconto financeiro | OPERACIONAL | — |
-| TIPOCNPJ | VARCHAR2(1) | Tipo de CNPJ da empresa se é M ¿ Matriz ou F ¿ Filial. | OPERACIONAL | — |
+| TIPOCNPJ | VARCHAR2(1) | Tipo de CNPJ da empresa se é M — Matriz ou F — Filial. | OPERACIONAL | — |
 | DTUTILIZACTE | DATE | Indica a data que a CT-e começou a ser utilizada na filial. | OPERACIONAL | — |
 | UTILIZACTE | VARCHAR2(1) | Indica se a filial utiliza o processo de Conhecimento de Transporte Eletrônico. | OPERACIONAL | — |
 | CONTROLENFEPORSERIE | VARCHAR2(2) | Controle número NF-e por Série. | OPERACIONAL | — |

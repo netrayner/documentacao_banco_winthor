@@ -54,6 +54,10 @@ def write_lf(path: Path, content: str) -> None:
 
 def upsert_tab_comment(path: Path, comment: str) -> bool:
     clean = re.sub(r"\s+", " ", comment).strip()
+    # Mesmo artefato de charset do export Oracle: " — " vira " ¿ " e aspas
+    # viram pares "¿...¿". Normaliza de volta (ver import_descriptions.py).
+    clean = clean.replace(" ¿ ", " — ")
+    clean = re.sub(r"¿([^¿|]{1,120})¿", r'"\1"', clean)
     if not clean:
         return False
     lines = path.read_text(encoding="utf-8").splitlines()

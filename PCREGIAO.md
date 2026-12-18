@@ -5,15 +5,15 @@
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
 | NUMREGIAO | NUMBER(4,0) | Nº da região | CHAVE PRIMÁRIA (PK) | — |
-| REGIAO | VARCHAR2(40) | Descrição ¿ Região | OPERACIONAL | — |
+| REGIAO | VARCHAR2(40) | Descrição — Região | OPERACIONAL | — |
 | PERFRETE | NUMBER(8,4) | % de frete | OPERACIONAL | — |
 | UF | VARCHAR2(2) | UF | OPERACIONAL | — |
-| VLFRETEKG | NUMBER(10,4) | Valor do frete/Kg ¿ %Frete Kg = Frete cadastrado em valor na rotina 519.A rotina 201 faz o seguinte cálculo:((Vl. FreteKg x Peso Bruto do produto)/Custo Real) x 100.Esse % será agregado ao PtabelaF, ao precificar pela Margem Futura ou utilizado a Sug. o Preço de Venda(SPV) | OPERACIONAL | — |
+| VLFRETEKG | NUMBER(10,4) | Valor do frete/Kg — %Frete Kg = Frete cadastrado em valor na rotina 519.A rotina 201 faz o seguinte cálculo:((Vl. FreteKg x Peso Bruto do produto)/Custo Real) x 100.Esse % será agregado ao PtabelaF, ao precificar pela Margem Futura ou utilizado a Sug. o Preço de Venda(SPV) | OPERACIONAL | — |
 | CODFILIAL | VARCHAR2(2) | Filial | OPERACIONAL | — |
 | SEGMENTO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | PERFRETETERCEIROS | NUMBER(8,4) | % de frete de terceiros | OPERACIONAL | — |
 | PERFRETEESPECIAL | NUMBER(8,4) | % de frete especial | OPERACIONAL | — |
-| STATUS | VARCHAR2(1) | Situação ¿ Indica se a região está ativa ou inativa | OPERACIONAL | — |
+| STATUS | VARCHAR2(1) | Situação — Indica se a região está ativa ou inativa | OPERACIONAL | — |
 | TAREPF | VARCHAR2(1) | TARE para pessoa física | OPERACIONAL | — |
 | REGIAOZFM | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | PERFRETECONHEC | NUMBER(8,4) | % frete conhecimento | OPERACIONAL | — |
@@ -22,7 +22,7 @@
 | EXPORTAFV | NUMBER(1,0) | Sem descrição | OPERACIONAL | — |
 | NUMTABELA | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
 | CODESTABELECIMENTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| ATUALIZAF11 | VARCHAR2(1) | Atualiza preço função F11 ¿ Define se a região receberá os dados da replicação (função F11), utilizado na rotina 201. | OPERACIONAL | — |
+| ATUALIZAF11 | VARCHAR2(1) | Atualiza preço função F11 — Define se a região receberá os dados da replicação (função F11), utilizado na rotina 201. | OPERACIONAL | — |
 | OBS | VARCHAR2(60) | Campo para informar observações importantes sobre a Região. | OPERACIONAL | — |
 | VLFRETEKGPADRAO | NUMBER(10,4) | Valor de Frete Kg por Região, que será gravado na Tabela de Preço (PCTABPR.VLACRESFRETEKG). | OPERACIONAL | — |
 | VLFRETEKGVENDA | NUMBER(10,4) | Valor de Venda Kg por Região. | OPERACIONAL | — |

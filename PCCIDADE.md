@@ -4,7 +4,7 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODCIDADE | NUMBER(6,0) | codcidade ¿ Ajuda para o campo | CHAVE PRIMÁRIA (PK) | — |
+| CODCIDADE | NUMBER(6,0) | codcidade — Ajuda para o campo | CHAVE PRIMÁRIA (PK) | — |
 | NOMECIDADE | VARCHAR2(80) | Nome | OPERACIONAL | — |
 | CODIBGE | NUMBER(10,0) | Código do IBGE | OPERACIONAL | — |
 | UF | VARCHAR2(2) | UF | OPERACIONAL | — |

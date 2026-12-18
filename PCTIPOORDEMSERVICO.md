@@ -12,7 +12,7 @@
 | PARTICIPANTERCA | VARCHAR2(1) | Participante RCA. | OPERACIONAL | — |
 | PARTICIPANTESUPERVISOR | VARCHAR2(1) | Participante supervisor. | OPERACIONAL | — |
 | OSCOMODATO | VARCHAR2(1) | Campo para definir se o tipo de serviço é de uma ordem de serviço de comodato | OPERACIONAL | — |
-| PERMITEFATOSABERTA | VARCHAR2(1) | Campo para definir se é permitido Faturar Ordens de serviços que estão com o status ¿Aberta¿ | OPERACIONAL | — |
+| PERMITEFATOSABERTA | VARCHAR2(1) | Campo para definir se é permitido Faturar Ordens de serviços que estão com o status "Aberta" | OPERACIONAL | — |
 | GERAREMESSCOMODATO | VARCHAR2(1) | Campo para definir que ao faturar a Ordem de serviço deve ser gerada uma nota de remessa de comodato | OPERACIONAL | — |
 | ALTERASTATUSOS | VARCHAR2(1) | Alterar automaticamente o status da OS no faturamento | OPERACIONAL | — |
 | PARTICIPANTEFUNC | VARCHAR2(1) | Participante de funcionario | OPERACIONAL | — |

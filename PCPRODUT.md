@@ -4,43 +4,43 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(6,0) | Código ¿ Código identificador do produto | CHAVE PRIMÁRIA (PK) | [PCPRODFILIAL](PCPRODFILIAL.md) |
-| DESCRICAO | VARCHAR2(40) | Descrição ¿ Descrição do produto | OPERACIONAL | — |
-| EMBALAGEM | VARCHAR2(12) | Embalagem ¿ Unidade da embalagem de venda do produto | OPERACIONAL | — |
-| UNIDADE | VARCHAR2(2) | Unidade de venda ¿ Unidade de venda (controle do estoque) | OPERACIONAL | — |
-| PESOLIQ | NUMBER(12,6) | Peso líquido (Kg) ¿ Indica Peso Líquido do produto | OPERACIONAL | — |
-| PESOBRUTO | NUMBER(12,6) | Peso bruto (Kg) ¿ Indica Peso Bruto do produto | OPERACIONAL | — |
-| CODEPTO | NUMBER(6,0) | Departamento ¿ Código do departamento vinculado ao produto, cadastro rotina 513 | OPERACIONAL | — |
-| CODSEC | NUMBER(6,0) | Seção ¿ Código da Seção vinculado ao produto cadastro, rotina 571 | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código — Código identificador do produto | CHAVE PRIMÁRIA (PK) | [PCPRODFILIAL](PCPRODFILIAL.md) |
+| DESCRICAO | VARCHAR2(40) | Descrição — Descrição do produto | OPERACIONAL | — |
+| EMBALAGEM | VARCHAR2(12) | Embalagem — Unidade da embalagem de venda do produto | OPERACIONAL | — |
+| UNIDADE | VARCHAR2(2) | Unidade de venda — Unidade de venda (controle do estoque) | OPERACIONAL | — |
+| PESOLIQ | NUMBER(12,6) | Peso líquido (Kg) — Indica Peso Líquido do produto | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(12,6) | Peso bruto (Kg) — Indica Peso Bruto do produto | OPERACIONAL | — |
+| CODEPTO | NUMBER(6,0) | Departamento — Código do departamento vinculado ao produto, cadastro rotina 513 | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Seção — Código da Seção vinculado ao produto cadastro, rotina 571 | OPERACIONAL | — |
 | PCOMINT1 | NUMBER(6,2) | % Vendedor interno | OPERACIONAL | — |
-| TEMREPOS | NUMBER(4,0) | Tempo de reposição estoque(dias) ¿ Quantidade de dias para reposição do produto no estoque, utilizado para calculo da sugestão de compra | OPERACIONAL | — |
-| QTUNIT | NUMBER(6,2) | Qtde unit.embalagem(Venda) ¿ Quantidade unitária na embalagem de venda | OPERACIONAL | — |
+| TEMREPOS | NUMBER(4,0) | Tempo de reposição estoque(dias) — Quantidade de dias para reposição do produto no estoque, utilizado para calculo da sugestão de compra | OPERACIONAL | — |
+| QTUNIT | NUMBER(6,2) | Qtde unit.embalagem(Venda) — Quantidade unitária na embalagem de venda | OPERACIONAL | — |
 | OBS | VARCHAR2(2) | Observação: | OPERACIONAL | — |
 | PCOMREP1 | NUMBER(6,2) | % Representante | OPERACIONAL | — |
 | PCOMEXT1 | NUMBER(6,2) | % Vendedor externo | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Fornecedor ¿ Código do fornecedor vinculado ao produto, cadastro rotina 202 | CHAVE ESTRANGEIRA (FK) | [PCFORNEC](PCFORNEC.md) |
-| DTCADASTRO | DATE | Dt.Cadastro ¿ Data do cadastro do produto | OPERACIONAL | — |
-| VOLUME | NUMBER(20,8) | Volume(m3) ¿ Indica o volume do produto M³ | OPERACIONAL | — |
-| CODAUXILIAR | NUMBER(20,0) | Unidade Venda [EAN8, UPC12, EAN13, e DUN14] ¿ Indica qual é o código de barras do produto na unidade de venda. | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Fornecedor — Código do fornecedor vinculado ao produto, cadastro rotina 202 | CHAVE ESTRANGEIRA (FK) | [PCFORNEC](PCFORNEC.md) |
+| DTCADASTRO | DATE | Dt.Cadastro — Data do cadastro do produto | OPERACIONAL | — |
+| VOLUME | NUMBER(20,8) | Volume(m3) — Indica o volume do produto M³ | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Unidade Venda [EAN8, UPC12, EAN13, e DUN14] — Indica qual é o código de barras do produto na unidade de venda. | OPERACIONAL | — |
 | CLASSE | VARCHAR2(1) | Classe produto | OPERACIONAL | — |
-| LASTROPAL | NUMBER(10,4) | Lastro ¿ É o número de embalagens (unidades) masters que formam a base do palete. | OPERACIONAL | — |
-| ALTURAPAL | NUMBER(10,4) | Altura ¿ É o número de latros que formam a altura máxima permitida da carga no palete, ou seja, este número é limitado pela altura e peso máximos do palete. | OPERACIONAL | — |
-| QTTOTPAL | NUMBER(8,2) | Qtde total palete ¿ É a norma de paletização (lastro x camada), ou seja, o total de embalagens (unidades) masters que formam o palete. | OPERACIONAL | — |
+| LASTROPAL | NUMBER(10,4) | Lastro — É o número de embalagens (unidades) masters que formam a base do palete. | OPERACIONAL | — |
+| ALTURAPAL | NUMBER(10,4) | Altura — É o número de latros que formam a altura máxima permitida da carga no palete, ou seja, este número é limitado pela altura e peso máximos do palete. | OPERACIONAL | — |
+| QTTOTPAL | NUMBER(8,2) | Qtde total palete — É a norma de paletização (lastro x camada), ou seja, o total de embalagens (unidades) masters que formam o palete. | OPERACIONAL | — |
 | PRAZOVAL | NUMBER(4,0) | Prazo validade(dias) | OPERACIONAL | — |
-| QTUNITCX | NUMBER(8,2) | Qtde embalagem master(Compra) ¿ Quantas unidade de compra vem na unidade de venda? | OPERACIONAL | — |
-| REVENDA | VARCHAR2(1) | Revenda ¿ Define se o produto é para revenda. | OPERACIONAL | — |
-| IMPORTADO | VARCHAR2(1) | Produto importado ¿ Define se o produto é importado utilizado no módulo de importação. | OPERACIONAL | — |
+| QTUNITCX | NUMBER(8,2) | Qtde embalagem master(Compra) — Quantas unidade de compra vem na unidade de venda? | OPERACIONAL | — |
+| REVENDA | VARCHAR2(1) | Revenda — Define se o produto é para revenda. | OPERACIONAL | — |
+| IMPORTADO | VARCHAR2(1) | Produto importado — Define se o produto é importado utilizado no módulo de importação. | OPERACIONAL | — |
 | FOLHAROSTO | VARCHAR2(1) | FOLHAROSTO | OPERACIONAL | — |
 | DTEXCLUSAO | DATE | Data Exclusão | OPERACIONAL | — |
-| MODULO | NUMBER(2,0) | Módulo ¿ Endereçamento do produto, módulo são considerados depósitos dentro do sistema | OPERACIONAL | — |
-| RUA | NUMBER(4,0) | Rua ¿ Endereçamento do produto, Indica a Rua do produtos. Rua são considerados os corredores de movimentação. | OPERACIONAL | — |
-| APTO | NUMBER(4,0) | Apartamento ¿ Endereçamento do produto, Indica o Apartamento do produto. Apartamentos são considerados os andares dos paletes. | OPERACIONAL | — |
+| MODULO | NUMBER(2,0) | Módulo — Endereçamento do produto, módulo são considerados depósitos dentro do sistema | OPERACIONAL | — |
+| RUA | NUMBER(4,0) | Rua — Endereçamento do produto, Indica a Rua do produtos. Rua são considerados os corredores de movimentação. | OPERACIONAL | — |
+| APTO | NUMBER(4,0) | Apartamento — Endereçamento do produto, Indica o Apartamento do produto. Apartamentos são considerados os andares dos paletes. | OPERACIONAL | — |
 | DTULTALTCOM | DATE | Data da ultima alteração de comissão. | OPERACIONAL | — |
 | CAMPANHA | VARCHAR2(1) | Campanha(excluido) | OPERACIONAL | — |
-| CODPRODPRINC | NUMBER(6,0) | Cód. prod. principal ¿ Define se o produto é master(mesmo código de produto) ou filho(código diferente) | OPERACIONAL | — |
-| OBS2 | VARCHAR2(2) | Fora de linha ¿ Define se o produto está fora de linha para compra | OPERACIONAL | — |
-| PERCIPI | NUMBER(14,4) | % IPI ¿ Percentual IPI utilizado na entrada da mercadoria | OPERACIONAL | — |
-| UNIDADEMASTER | VARCHAR2(2) | Unidade master de compra ¿ Unidade de compra junto ao fornecedor | OPERACIONAL | — |
+| CODPRODPRINC | NUMBER(6,0) | Cód. prod. principal — Define se o produto é master(mesmo código de produto) ou filho(código diferente) | OPERACIONAL | — |
+| OBS2 | VARCHAR2(2) | Fora de linha — Define se o produto está fora de linha para compra | OPERACIONAL | — |
+| PERCIPI | NUMBER(14,4) | % IPI — Percentual IPI utilizado na entrada da mercadoria | OPERACIONAL | — |
+| UNIDADEMASTER | VARCHAR2(2) | Unidade master de compra — Unidade de compra junto ao fornecedor | OPERACIONAL | — |
 | CORREDOR | VARCHAR2(4) | CORREDOR | OPERACIONAL | — |
 | LARGURAM3 | NUMBER(10,6) | Largura do produto na norma pallete. | OPERACIONAL | — |
 | ALTURAM3 | NUMBER(10,6) | Altura do produto na norma pallete. | OPERACIONAL | — |
@@ -53,10 +53,10 @@
 | CLASSEESTOQUE | VARCHAR2(1) | Classe estoque | OPERACIONAL | — |
 | CLASSECOMPRA | VARCHAR2(1) | Classe compra | OPERACIONAL | — |
 | PERICM | NUMBER(12,4) | Descricao coluna PERICM | OPERACIONAL | — |
-| PERCDESC | NUMBER(12,4) | Total desconto ¿ Total de desconto dentro da NF concedidos | OPERACIONAL | — |
+| PERCDESC | NUMBER(12,4) | Total desconto — Total de desconto dentro da NF concedidos | OPERACIONAL | — |
 | PERCST | NUMBER(12,4) | Vl.Pauta | OPERACIONAL | — |
-| PERCBON | NUMBER(14,4) | % Bonific.Mercadoria ¿ Percentual de bonificação em mercadoria utilizado nos pedidos de compra | OPERACIONAL | — |
-| PERCFRETE | NUMBER(14,4) | % Frete CIF ¿ Percentual de frete CIF concedido na NF entrada | OPERACIONAL | — |
+| PERCBON | NUMBER(14,4) | % Bonific.Mercadoria — Percentual de bonificação em mercadoria utilizado nos pedidos de compra | OPERACIONAL | — |
+| PERCFRETE | NUMBER(14,4) | % Frete CIF — Percentual de frete CIF concedido na NF entrada | OPERACIONAL | — |
 | MOEDA | VARCHAR2(1) | Moeda | OPERACIONAL | — |
 | DTDOLAR | VARCHAR2(1) | Data Conv.Dolar | OPERACIONAL | — |
 | DESCRICAO1 | VARCHAR2(45) | Descrição 1 | OPERACIONAL | — |
@@ -66,41 +66,41 @@
 | CLASSIFICFISCAL | VARCHAR2(20) | Classificação fiscal(Tare DF) | OPERACIONAL | — |
 | CUSTOREP | NUMBER(18,6) | Custo de reposição da fabrica. | OPERACIONAL | — |
 | DTULTALTCUSTOREP | DATE | Data da ultima atualização do custo reposição da fabrica. | OPERACIONAL | — |
-| NBM | VARCHAR2(15) | NCM ¿ Nomenclatura Comum do Mercosul que posiciona a mercadoria para efeitos tributação. | OPERACIONAL | — |
-| CODFAB | VARCHAR2(30) | Cód. Fábrica ¿ Código do produto utilizado pelo fornecedor destacado na NF de entrada. | OPERACIONAL | — |
+| NBM | VARCHAR2(15) | NCM — Nomenclatura Comum do Mercosul que posiciona a mercadoria para efeitos tributação. | OPERACIONAL | — |
+| CODFAB | VARCHAR2(30) | Cód. Fábrica — Código do produto utilizado pelo fornecedor destacado na NF de entrada. | OPERACIONAL | — |
 | TRIBFEDERAL | VARCHAR2(15) | TRIBFEDERAL | OPERACIONAL | — |
 | PERCIPIVENDA | NUMBER(10,2) | PERCIPIVENDA | OPERACIONAL | — |
-| PERCDESC1 | NUMBER(12,4) | % Desconto comercial 1 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERCDESC2 | NUMBER(12,4) | % Desconto comercial 2 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERCDESC3 | NUMBER(12,4) | % Desconto comercial 3 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERCDESC4 | NUMBER(12,4) | % Desconto comercial 4 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERICMSANTECIPADO | NUMBER(14,4) | % ICMS Antecipado ¿ Percentual de ICMS antecipado utilizado na entrada da mercadoria | OPERACIONAL | — |
+| PERCDESC1 | NUMBER(12,4) | % Desconto comercial 1 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC2 | NUMBER(12,4) | % Desconto comercial 2 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC3 | NUMBER(12,4) | % Desconto comercial 3 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC4 | NUMBER(12,4) | % Desconto comercial 4 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERICMSANTECIPADO | NUMBER(14,4) | % ICMS Antecipado — Percentual de ICMS antecipado utilizado na entrada da mercadoria | OPERACIONAL | — |
 | CODPRODSIMILAR | NUMBER(6,0) | CODPRODSIMILAR | OPERACIONAL | — |
-| CODCATEGORIA | NUMBER(6,0) | Categoria ¿ Código da Categoria vinculado ao produto, cadastro rotina 549 | OPERACIONAL | — |
-| CODSUBCATEGORIA | NUMBER(6,0) | Sub-Categoria ¿ Código da Sub-Categoria vinculado ao produto, cadastro rotina 569 | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Código filial ¿ Vincula o produto somente a uma filial, caso seja nulo(ESC), esse produto será utilizado em todas as filiais. | OPERACIONAL | — |
-| TIPODESCARGA | VARCHAR2(1) | Tipo de calculo descarga ¿ Indica se o calculo de receita de descarga será por peso ou volume | OPERACIONAL | — |
+| CODCATEGORIA | NUMBER(6,0) | Categoria — Código da Categoria vinculado ao produto, cadastro rotina 549 | OPERACIONAL | — |
+| CODSUBCATEGORIA | NUMBER(6,0) | Sub-Categoria — Código da Sub-Categoria vinculado ao produto, cadastro rotina 569 | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código filial — Vincula o produto somente a uma filial, caso seja nulo(ESC), esse produto será utilizado em todas as filiais. | OPERACIONAL | — |
+| TIPODESCARGA | VARCHAR2(1) | Tipo de calculo descarga — Indica se o calculo de receita de descarga será por peso ou volume | OPERACIONAL | — |
 | STATUS | VARCHAR2(1) | Status | OPERACIONAL | — |
-| PERCOUTRASDESP | NUMBER(14,4) | % Outras despesas dentro NF ¿ Percentual outras despesas dentro da NF entrada | OPERACIONAL | — |
-| PERCFRETEFOB | NUMBER(18,6) | % Frete FOB ¿ Percentual de frete FOB concedido na NF entrada | OPERACIONAL | — |
-| PERCDESPADICIONAL | NUMBER(14,4) | % ST GUIA ¿ Percentual de ST utilizado na entrada da mercadoria | OPERACIONAL | — |
+| PERCOUTRASDESP | NUMBER(14,4) | % Outras despesas dentro NF — Percentual outras despesas dentro da NF entrada | OPERACIONAL | — |
+| PERCFRETEFOB | NUMBER(18,6) | % Frete FOB — Percentual de frete FOB concedido na NF entrada | OPERACIONAL | — |
+| PERCDESPADICIONAL | NUMBER(14,4) | % ST GUIA — Percentual de ST utilizado na entrada da mercadoria | OPERACIONAL | — |
 | PERCDESPFIN | NUMBER(14,4) | PERCDESPFIN | OPERACIONAL | — |
-| VLBONIFIC | NUMBER(18,6) | Vlr. Bonific. Dinheiro ¿ Percentual de bonificação em mercadoria utilizado nos pedidos de compra | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Vlr. Bonific. Dinheiro — Percentual de bonificação em mercadoria utilizado nos pedidos de compra | OPERACIONAL | — |
 | PRECOFIXO | VARCHAR2(1) | Preço fixo | OPERACIONAL | — |
-| PISCOFINSRETIDO | VARCHAR2(1) | Pis/Cofins Retido ¿ Define se o PIS/COFINS Retido na fonte. | OPERACIONAL | — |
+| PISCOFINSRETIDO | VARCHAR2(1) | Pis/Cofins Retido — Define se o PIS/COFINS Retido na fonte. | OPERACIONAL | — |
 | PERCCOMMOT | NUMBER(8,2) | Percentual comissão motorista. | OPERACIONAL | — |
 | IVARESSARC | NUMBER(10,2) | Percentual IVA ressarcimento. | OPERACIONAL | — |
 | ICMSRESSARC | NUMBER(10,2) | Percentual ICMS ressarcimento. | OPERACIONAL | — |
-| TIPOVOLUMEDESCARGA | VARCHAR2(2) | Tipo Vol.descarga ¿ Indica se a descarga do produto será Caixa ou Fardo | OPERACIONAL | — |
+| TIPOVOLUMEDESCARGA | VARCHAR2(2) | Tipo Vol.descarga — Indica se a descarga do produto será Caixa ou Fardo | OPERACIONAL | — |
 | COMISSAOFIXA | VARCHAR2(1) | COMISSAOFIXA | OPERACIONAL | — |
 | USACLASSIFICACAO | VARCHAR2(1) | Utiliza classificação arroz | OPERACIONAL | — |
 | PERCIVAICMANTECIP | NUMBER(10,2) | PERCIVAICMANTECIP | OPERACIONAL | — |
 | PERCALIQINTICMANTECIP | NUMBER(12,4) | PERCALIQINTICMANTECIP | OPERACIONAL | — |
 | PERCALIQEXTICMANTECIP | NUMBER(12,4) | PERCALIQEXTICMANTECIP | OPERACIONAL | — |
-| PERCICMRED | NUMBER(12,4) | % ICMS Red. ¿ Percentual alíquota reduzida de ICMS utilizado na entrada da mercadoria | OPERACIONAL | — |
-| PERCIVA | NUMBER(12,4) | % IVA ¿ Percentual de IVA para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
-| PERCALIQINT | NUMBER(12,4) | % Aliq.Interna ¿ Percentual alíquota interna(ICMS da NF entrada) para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
-| PERCALIQEXT | NUMBER(12,4) | % Aliq.Externa ¿ Percentual alíquota externa(venda dentro do estado) para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
+| PERCICMRED | NUMBER(12,4) | % ICMS Red. — Percentual alíquota reduzida de ICMS utilizado na entrada da mercadoria | OPERACIONAL | — |
+| PERCIVA | NUMBER(12,4) | % IVA — Percentual de IVA para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
+| PERCALIQINT | NUMBER(12,4) | % Aliq.Interna — Percentual alíquota interna(ICMS da NF entrada) para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
+| PERCALIQEXT | NUMBER(12,4) | % Aliq.Externa — Percentual alíquota externa(venda dentro do estado) para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
 | CODAUXILIAR2 | NUMBER(14,0) | Código barra embalagem master. | OPERACIONAL | — |
 | VENDADIRETA | VARCHAR2(1) | VENDADIRETA | OPERACIONAL | — |
 | PASSELIVRE | VARCHAR2(1) | Passa livre | OPERACIONAL | — |
@@ -109,12 +109,12 @@
 | NUMERO2 | NUMBER(6,2) | NUMERO2 | OPERACIONAL | — |
 | APTO2 | NUMBER(2,0) | APTO2 | OPERACIONAL | — |
 | CODPASSEFISCAL | NUMBER(8,0) | Cód.Passe fiscal | OPERACIONAL | — |
-| TIPOALTURAPALETE | NUMBER(2,0) | Tp.Altura palete ¿ Campo específico para integração | OPERACIONAL | — |
+| TIPOALTURAPALETE | NUMBER(2,0) | Tp.Altura palete — Campo específico para integração | OPERACIONAL | — |
 | NUMLOTE | VARCHAR2(20) | Nº Lote | OPERACIONAL | — |
 | DTVENC | DATE | Dt.Vencimento | OPERACIONAL | — |
 | PERINDENIZ | NUMBER(5,2) | Indenização | OPERACIONAL | — |
-| PERPIS | NUMBER(12,4) | % PIS ¿ Percentual de PIS utilizado na entrada da mercadoria | OPERACIONAL | — |
-| MULTIPLO | NUMBER(18,6) | Múltiplo ¿ Indica qual é o múltiplo do produto, não poderá realizar operações se a quantidade não for multipla ao informado nesse campo | OPERACIONAL | — |
+| PERPIS | NUMBER(12,4) | % PIS — Percentual de PIS utilizado na entrada da mercadoria | OPERACIONAL | — |
+| MULTIPLO | NUMBER(18,6) | Múltiplo — Indica qual é o múltiplo do produto, não poderá realizar operações se a quantidade não for multipla ao informado nesse campo | OPERACIONAL | — |
 | VLVENDATEMP | NUMBER(16,2) | VLVENDATEMP | OPERACIONAL | — |
 | TIPOMERC | VARCHAR2(2) | Tipo de mercadoria | OPERACIONAL | — |
 | NORMAFORNECEDOR | VARCHAR2(10) | Norma Fornec. | OPERACIONAL | — |
@@ -126,8 +126,8 @@
 | LOTEPRODUCAO | NUMBER(14,2) | LOTEPRODUCAO | OPERACIONAL | — |
 | AUTORIZATIPO4 | VARCHAR2(1) | AUTORIZATIPO4 | OPERACIONAL | — |
 | ACEITAVENDAFRACAO | VARCHAR2(1) | Aceita venda fracionada | OPERACIONAL | — |
-| CODFUNCCADASTRO | NUMBER(8,0) | Cód. Funcionário cadastro ¿ Código do usuário que cadastrou o produto | OPERACIONAL | — |
-| CODFUNCULTALTER | NUMBER(8,0) | Cód. Funcionário últ.alteração ¿ Código do usuário que fez a última alteração no cadastro | OPERACIONAL | — |
+| CODFUNCCADASTRO | NUMBER(8,0) | Cód. Funcionário cadastro — Código do usuário que cadastrou o produto | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Cód. Funcionário últ.alteração — Código do usuário que fez a última alteração no cadastro | OPERACIONAL | — |
 | CODFISCAL | NUMBER(10,0) | CODFISCAL | OPERACIONAL | — |
 | SITTRIBUT | VARCHAR2(3) | SITTRIBUT | OPERACIONAL | — |
 | MARGEMMIN | NUMBER(4,2) | % Margem mínima de venda | OPERACIONAL | — |
@@ -150,32 +150,32 @@
 | PONTOREPOSICAO | NUMBER(8,2) | Ponto de reposição | OPERACIONAL | — |
 | TIPOPALPUL | NUMBER(2,0) | TIPOPALPUL | OPERACIONAL | — |
 | CODTIPOESTRUTURAPUL | NUMBER(3,0) | CODTIPOESTRUTURAPUL | OPERACIONAL | — |
-| CODPRODMASTER | NUMBER(6,0) | Cód.prod. Master ¿ Define se o produto é o principal (mesmo código de produto) ou filho(código diferente) | OPERACIONAL | — |
+| CODPRODMASTER | NUMBER(6,0) | Cód.prod. Master — Define se o produto é o principal (mesmo código de produto) ou filho(código diferente) | OPERACIONAL | — |
 | QTUNITCT | NUMBER(6,2) | QTUNITCT | OPERACIONAL | — |
 | RUACT | NUMBER(4,0) | RUACT | OPERACIONAL | — |
 | NUMEROCT | NUMBER(6,2) | NUMEROCT | OPERACIONAL | — |
 | APTOCT | NUMBER(2,0) | APTOCT | OPERACIONAL | — |
 | MODULOCT | NUMBER(2,0) | MODULOCT | OPERACIONAL | — |
-| RUACX | NUMBER(4,0) | Rua ¿ Endereçamento do produto. Indica a Rua do produtos. Rua são considerados os corredores de movimentação. | OPERACIONAL | — |
-| APTOCX | NUMBER(4,0) | Apartamento ¿ Endereçamento do produto. Indica o Apartamento do produto. Apartamentos são considerados os andares dos paletes. | OPERACIONAL | — |
-| MODULOCX | NUMBER(2,0) | Módulo ¿ Endereçamento do produto, módulo são considerados depósitos dentro do sistema | OPERACIONAL | — |
+| RUACX | NUMBER(4,0) | Rua — Endereçamento do produto. Indica a Rua do produtos. Rua são considerados os corredores de movimentação. | OPERACIONAL | — |
+| APTOCX | NUMBER(4,0) | Apartamento — Endereçamento do produto. Indica o Apartamento do produto. Apartamentos são considerados os andares dos paletes. | OPERACIONAL | — |
+| MODULOCX | NUMBER(2,0) | Módulo — Endereçamento do produto, módulo são considerados depósitos dentro do sistema | OPERACIONAL | — |
 | UNIDADECT | VARCHAR2(2) | UNIDADECT | OPERACIONAL | — |
-| VLPAUTA | NUMBER(18,6) | Valor pauta ¿ Valor de pauta para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
+| VLPAUTA | NUMBER(18,6) | Valor pauta — Valor de pauta para calculo do ST utilizado na entrada da mercadoria | OPERACIONAL | — |
 | VLPAUTAIPI | NUMBER(18,6) | Informar valor da pauta do IPI na tabela PCPRODUT. | OPERACIONAL | — |
-| EMBALAGEMMASTER | VARCHAR2(12) | Embalagem Master ¿ Unidade da embalagem de Master do produto | OPERACIONAL | — |
+| EMBALAGEMMASTER | VARCHAR2(12) | Embalagem Master — Unidade da embalagem de Master do produto | OPERACIONAL | — |
 | EMBALAGEMCT | VARCHAR2(12) | EMBALAGEMCT | OPERACIONAL | — |
 | NUMDIASMAXVENDA | NUMBER(3,0) | NUMDIASMAXVENDA | OPERACIONAL | — |
 | USAALIQCREDICMSDIFER | VARCHAR2(1) | USAALIQCREDICMSDIFER | OPERACIONAL | — |
 | PERCALIQCREDICMSDIFEREST | NUMBER(5,2) | PERCALIQCREDICMSDIFEREST | OPERACIONAL | — |
 | PERCALIQCREDICMSDIFERINTER | NUMBER(5,2) | PERCALIQCREDICMSDIFERINTER | OPERACIONAL | — |
 | PSICOTROPICO | VARCHAR2(1) | Psicotrópico | OPERACIONAL | — |
-| CODLINHAPROD | NUMBER(6,0) | Linha do Produto ¿ indica qual é a linha que o produto pertence cadastro rotina 559. | OPERACIONAL | — |
-| CUSTOREPTAB | NUMBER(18,6) | Preço compra fáb.futuro ¿ Preço de compra futuro, cadastrado e atualizado pela rotina 240. | OPERACIONAL | — |
+| CODLINHAPROD | NUMBER(6,0) | Linha do Produto — indica qual é a linha que o produto pertence cadastro rotina 559. | OPERACIONAL | — |
+| CUSTOREPTAB | NUMBER(18,6) | Preço compra fáb.futuro — Preço de compra futuro, cadastrado e atualizado pela rotina 240. | OPERACIONAL | — |
 | PRECOMAXCONSUM | NUMBER(18,6) | Preço máximo comsumidor atual | OPERACIONAL | — |
 | PRECOMAXCONSUMTAB | NUMBER(18,6) | Preço máximo comsumidor futuro | OPERACIONAL | — |
-| PERCDESC5 | NUMBER(12,4) | % Desconto comercial 5 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| NUMLISTAINVENTROT | NUMBER(6,0) | Nº Listagem ¿ Indica que o produto pertence a uma determinada lista para a realização de inventários rotativos constantes. | OPERACIONAL | — |
-| NUMSEQINVENTROT | NUMBER(6,0) | Nº Seq.item na listagem ¿ Indica qual é a sequência do item na lista que está informado para o produto no linventário | OPERACIONAL | — |
+| PERCDESC5 | NUMBER(12,4) | % Desconto comercial 5 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| NUMLISTAINVENTROT | NUMBER(6,0) | Nº Listagem — Indica que o produto pertence a uma determinada lista para a realização de inventários rotativos constantes. | OPERACIONAL | — |
+| NUMSEQINVENTROT | NUMBER(6,0) | Nº Seq.item na listagem — Indica qual é a sequência do item na lista que está informado para o produto no linventário | OPERACIONAL | — |
 | MEDICAMENTOHOSPITALAR | VARCHAR2(1) | MEDICAMENTOHOSPITALAR | OPERACIONAL | — |
 | PERCBONIFICVENDA | NUMBER(5,2) | % Bonificação de Venda | OPERACIONAL | — |
 | PRINCIPIOATIVO | VARCHAR2(100) | PRINCIPIOATIVO | OPERACIONAL | — |
@@ -184,7 +184,7 @@
 | PREDIO | NUMBER(3,0) | PREDIO | OPERACIONAL | — |
 | NIVEL | NUMBER(3,0) | NIVEL | OPERACIONAL | — |
 | CODEQUIPE | NUMBER(4,0) | CODEQUIPE | OPERACIONAL | — |
-| PERCSUFRAMA | NUMBER(12,4) | %Suframa/Repasse ¿ A Superintendência da Zona Franca de Manaus (Suframa) é uma autarquia vinculada ao Ministério do Desenvolvimento, Indústria e Comércio Exterior que administra a Zona Franca de Manaus - ZFM, | OPERACIONAL | — |
+| PERCSUFRAMA | NUMBER(12,4) | %Suframa/Repasse — A Superintendência da Zona Franca de Manaus (Suframa) é uma autarquia vinculada ao Ministério do Desenvolvimento, Indústria e Comércio Exterior que administra a Zona Franca de Manaus - ZFM, | OPERACIONAL | — |
 | EXPORTABALANCA | VARCHAR2(1) | Exportação para balança | OPERACIONAL | — |
 | CODINFNUTRI | NUMBER(14,0) | Código informação nutricional | OPERACIONAL | — |
 | SOMENTETV3 | VARCHAR2(1) | SOMENTETV3 | OPERACIONAL | — |
@@ -205,26 +205,26 @@
 | VOLUMEREC | NUMBER(20,8) | VOLUMEREC | OPERACIONAL | — |
 | PRAZO | NUMBER(4,0) | PRAZO | OPERACIONAL | — |
 | PRAZOENTR | NUMBER(3,0) | PRAZOENTR | OPERACIONAL | — |
-| CODPRINCIPATIVO | NUMBER(10,0) | Principio ativo ¿ Indica o principio ativo do produto, gerlmente medicamentos. | OPERACIONAL | — |
+| CODPRINCIPATIVO | NUMBER(10,0) | Principio ativo — Indica o principio ativo do produto, gerlmente medicamentos. | OPERACIONAL | — |
 | CODPRODSINTEGRA | VARCHAR2(20) | Cód. Produto Sintegra | OPERACIONAL | — |
 | TIPORESTRICAOMED | VARCHAR2(2) | TIPORESTRICAOMED | OPERACIONAL | — |
 | INFORMACOESTECNICAS | VARCHAR2(500) | Informações técnicas | OPERACIONAL | — |
 | FRETEESPECIAL | VARCHAR2(1) | Usa frete especial | OPERACIONAL | — |
-| DIRFOTOPROD | VARCHAR2(100) | Diretório para foto do produto ¿ Indica o caminho para que as demais rotinas localizem a imagem salva do produto. | OPERACIONAL | — |
+| DIRFOTOPROD | VARCHAR2(100) | Diretório para foto do produto — Indica o caminho para que as demais rotinas localizem a imagem salva do produto. | OPERACIONAL | — |
 | CUSTOREPMC | NUMBER(18,6) | CUSTOREPMC | OPERACIONAL | — |
 | TIPOMP | VARCHAR2(2) | TIPOMP | OPERACIONAL | — |
-| PESOBRUTOMASTER | NUMBER(10,3) | Peso Master ¿ Indica o peso bruto da embalagem master | OPERACIONAL | — |
+| PESOBRUTOMASTER | NUMBER(10,3) | Peso Master — Indica o peso bruto da embalagem master | OPERACIONAL | — |
 | PESOLIQMASTER | NUMBER(10,3) | PESOLIQMASTER | OPERACIONAL | — |
 | PCKROTATIVO | VARCHAR2(1) | PCKROTATIVO | OPERACIONAL | — |
 | PRAZOEXPURGO | NUMBER(3,0) | PRAZOEXPURGO | OPERACIONAL | — |
 | NUMULTEXPURGO | NUMBER(10,0) | NUMULTEXPURGO | OPERACIONAL | — |
 | DTULTEXPURGO | DATE | DTULTEXPURGO | OPERACIONAL | — |
 | DTPROXEXPURGO | DATE | DTPROXEXPURGO | OPERACIONAL | — |
-| PERCDESC6 | NUMBER(12,4) | % Desconto comercial 6 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERCDESC7 | NUMBER(12,4) | % Desconto comercial 7 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERCDESC8 | NUMBER(12,4) | % Desconto comercial 8 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERCDESC9 | NUMBER(12,4) | % Desconto comercial 9 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
-| PERCDESC10 | NUMBER(12,4) | % Desconto comercial 10 ¿ Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC6 | NUMBER(12,4) | % Desconto comercial 6 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC7 | NUMBER(12,4) | % Desconto comercial 7 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC8 | NUMBER(12,4) | % Desconto comercial 8 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC9 | NUMBER(12,4) | % Desconto comercial 9 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
+| PERCDESC10 | NUMBER(12,4) | % Desconto comercial 10 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
 | NUMORIGINAL | VARCHAR2(20) | Número original | OPERACIONAL | — |
 | DEPOSITOCX | NUMBER(3,0) | DEPOSITOCX | OPERACIONAL | — |
 | PREDIOCX | NUMBER(3,0) | PREDIOCX | OPERACIONAL | — |
@@ -237,7 +237,7 @@
 | DESCRICAO6 | VARCHAR2(45) | Descrição 6 | OPERACIONAL | — |
 | DESCRICAO7 | VARCHAR2(45) | Descrição 7 | OPERACIONAL | — |
 | CUSTOPROXIMACOMPRA | NUMBER(18,6) | CUSTOPROXIMACOMPRA | OPERACIONAL | — |
-| CODDISTRIB | VARCHAR2(4) | Distribuição ¿ Indica o código da distribuição, utilizado para determinar se a separação será por Pedido ou por Rua | OPERACIONAL | — |
+| CODDISTRIB | VARCHAR2(4) | Distribuição — Indica o código da distribuição, utilizado para determinar se a separação será por Pedido ou por Rua | OPERACIONAL | — |
 | ABASTEPALETE | VARCHAR2(1) | ABASTEPALETE | OPERACIONAL | — |
 | ABASTEPALETECX | VARCHAR2(1) | ABASTEPALETECX | OPERACIONAL | — |
 | FRACIONADO | VARCHAR2(1) | Fracionado | OPERACIONAL | — |
@@ -264,7 +264,7 @@
 | ANVISADESCPRINCAT4 | VARCHAR2(100) | ANVISADESCPRINCAT4 | OPERACIONAL | — |
 | ANVISACOEFTEC | VARCHAR2(20) | ANVISACOEFTEC | OPERACIONAL | — |
 | ANVISAUNCOEFTEC | VARCHAR2(3) | ANVISAUNCOEFTEC | OPERACIONAL | — |
-| PAISORIGEM | VARCHAR2(40) | País origem ¿ País de origem do produto | OPERACIONAL | — |
+| PAISORIGEM | VARCHAR2(40) | País origem — País de origem do produto | OPERACIONAL | — |
 | TIPOEMBALAGEMNESTLE | NUMBER(2,0) | TIPOEMBALAGEMNESTLE | OPERACIONAL | — |
 | CODENDERECOAP | NUMBER(10,0) | CODENDERECOAP | OPERACIONAL | — |
 | CODENDERECOCX | NUMBER(10,0) | CODENDERECOCX | OPERACIONAL | — |
@@ -276,12 +276,12 @@
 | MEXIEPS | NUMBER(10,6) | MEXIEPS | OPERACIONAL | — |
 | MEXFPGC | NUMBER(10,6) | MEXFPGC | OPERACIONAL | — |
 | USACROSS | VARCHAR2(1) | USACROSS | OPERACIONAL | — |
-| USAWMS | VARCHAR2(1) | Usa WMS ¿ Define se o produto tem controle de estoque no WMS(módulo 17). | OPERACIONAL | — |
+| USAWMS | VARCHAR2(1) | Usa WMS — Define se o produto tem controle de estoque no WMS(módulo 17). | OPERACIONAL | — |
 | CODGENEROFISCAL | NUMBER(6,0) | CODGENEROFISCAL | OPERACIONAL | — |
 | QTMAXGONDULA | NUMBER(6,0) | QTMAXGONDULA | OPERACIONAL | — |
 | QTMINGONDULA | NUMBER(6,0) | QTMINGONDULA | OPERACIONAL | — |
 | UTILIZARVASILHAME | VARCHAR2(1) | Produto com vasilhame | OPERACIONAL | — |
-| CODVASILHAME | NUMBER(6,0) | Código Vasilhame ¿ Indica qual é o código do produto que é vasilhame do que está sendo editado ou pesquisado | OPERACIONAL | — |
+| CODVASILHAME | NUMBER(6,0) | Código Vasilhame — Indica qual é o código do produto que é vasilhame do que está sendo editado ou pesquisado | OPERACIONAL | — |
 | NUMSEQATU | NUMBER | NUMSEQATU | OPERACIONAL | — |
 | TIPOEMBALAGE | VARCHAR2(2) | TIPOEMBALAGE | OPERACIONAL | — |
 | TIPOCARGA | NUMBER(4,0) | TIPOCARGA | OPERACIONAL | — |
@@ -294,8 +294,8 @@
 | COMISSAOPORLUCRATIVIDADE | VARCHAR2(1) | COMISSAOPORLUCRATIVIDADE | OPERACIONAL | — |
 | VLIPIPESO | NUMBER(12,4) | VLIPIPESO | OPERACIONAL | — |
 | TIPOCOMISSAO | VARCHAR2(1) | Define se o produto utiliza Comissão Padrão ou Comissão por Lucratividade. | OPERACIONAL | — |
-| TIPOESTOQUE | VARCHAR2(2) | Tipo estoque ¿ Indica se o produto é frios, padrão ou Rolos (Fios) | OPERACIONAL | — |
-| PESOPECA | NUMBER(20,8) | Peso intermediário ¿ Indica o peso médio de uma peça de produtos do tipo frios | OPERACIONAL | — |
+| TIPOESTOQUE | VARCHAR2(2) | Tipo estoque — Indica se o produto é frios, padrão ou Rolos (Fios) | OPERACIONAL | — |
+| PESOPECA | NUMBER(20,8) | Peso intermediário — Indica o peso médio de uma peça de produtos do tipo frios | OPERACIONAL | — |
 | RESTRICAOTRANSP | VARCHAR2(1) | Define se o produto tem restrição "N" (Normal) ou "C" (Congelado). | OPERACIONAL | — |
 | CODPRAZOENT | VARCHAR2(4) | Campo de ligação com o Prazo de Entrega (PCPRAZO), que será usado para cálculo da data de entrega do item do pedido de compra. | OPERACIONAL | — |
 | QTMETROS | NUMBER(18,6) | Na rotina 203, pasta Armazenagem, receberá a metragem do produto. | OPERACIONAL | — |
@@ -310,9 +310,9 @@
 | CODFISCALBONIFIC | NUMBER(10,0) | Código Fiscal utilizado nas Entradas Bonificadas. | OPERACIONAL | — |
 | CODFISCALSR | NUMBER(10,0) | Código Fiscal utilizado nas Entradas de Simples Remessas. | OPERACIONAL | — |
 | CUSTOREPANT | NUMBER(18,6) | Preco de Compra anterior a atualização. | OPERACIONAL | — |
-| ESTOQUEPORLOTE | VARCHAR2(1) | Usa controle por lote ¿ Indica se o controle de estoque do produto será realizado por lotes ou não (Parâmetro impacta diretamento no processo de expedição e faturamento do produto). | OPERACIONAL | — |
+| ESTOQUEPORLOTE | VARCHAR2(1) | Usa controle por lote — Indica se o controle de estoque do produto será realizado por lotes ou não (Parâmetro impacta diretamento no processo de expedição e faturamento do produto). | OPERACIONAL | — |
 | PROXNUMLOTE | NUMBER(8,0) | Prox.nº lote | OPERACIONAL | — |
-| CONTROLAVALIDADEDOLOTE | VARCHAR2(1) | Controla validade por lote ¿ Informa se será permitido recebimento de mercadoria abaixo da data de validade informado pelo usuário | OPERACIONAL | — |
+| CONTROLAVALIDADEDOLOTE | VARCHAR2(1) | Controla validade por lote — Informa se será permitido recebimento de mercadoria abaixo da data de validade informado pelo usuário | OPERACIONAL | — |
 | PREFIXOLOTE | VARCHAR2(5) | Prefixo lote | OPERACIONAL | — |
 | PRAZOMEDIOVENDA | NUMBER(5,0) | Prazo Médio de Venda. O Produto não poderá ser vendido quando o Prazo Médio é maior que o informado. | OPERACIONAL | — |
 | PERCCREDICMPRESUMIDO | NUMBER(12,4) | Indica o percentual de crédito ICMS presumido para o produto. | OPERACIONAL | — |
@@ -326,15 +326,15 @@
 | QTMINIMAATACADO | NUMBER(6,0) | QTMINIMAATACADO | OPERACIONAL | — |
 | QTMINIMAATACADOF | NUMBER(6,0) | QTMINIMAATACADOF | OPERACIONAL | — |
 | CONCILIAIMPORTACAO | VARCHAR2(1) | Indica se para o produto deverá ter ou não conciliação de importação. | OPERACIONAL | — |
-| PERCBONOUTRAS | NUMBER(18,6) | % Bonific.Outras ¿ Percentual de bonificação em mercadoria utilizado nos pedidos de compra | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(18,6) | % Bonific.Outras — Percentual de bonificação em mercadoria utilizado nos pedidos de compra | OPERACIONAL | — |
 | PERCIMPORTACAO | NUMBER(12,4) | PERCIMPORTACAO | OPERACIONAL | — |
 | PERCOFINSIMP | NUMBER(8,2) | PERCOFINSIMP | OPERACIONAL | — |
 | PERPISIMP | NUMBER(8,2) | PERPISIMP | OPERACIONAL | — |
 | VLMAODEOBRA | NUMBER(12,6) | Valor da Mão de Obra ao montar o Produto. | OPERACIONAL | — |
 | PCOMPROF1 | NUMBER(6,2) | PCOMPROF1 | OPERACIONAL | — |
-| CODRISCO | VARCHAR2(4) | Código Risco ¿ Indica o código dos risco previamente cadatrado na rotina 235 | OPERACIONAL | — |
-| CODACONDICIONAMENTO | VARCHAR2(4) | Código Acondicionamento ¿ Indica o código do acondicionamento previamente cadatrado na rotina 235 | OPERACIONAL | — |
-| CONFERENOCHECKOUT | VARCHAR2(1) | Conferir produtos no checkout ¿ Incica se o produto será conferido nas rotina de checkout ou se passarão como conferidos | OPERACIONAL | — |
+| CODRISCO | VARCHAR2(4) | Código Risco — Indica o código dos risco previamente cadatrado na rotina 235 | OPERACIONAL | — |
+| CODACONDICIONAMENTO | VARCHAR2(4) | Código Acondicionamento — Indica o código do acondicionamento previamente cadatrado na rotina 235 | OPERACIONAL | — |
+| CONFERENOCHECKOUT | VARCHAR2(1) | Conferir produtos no checkout — Incica se o produto será conferido nas rotina de checkout ou se passarão como conferidos | OPERACIONAL | — |
 | VLCALORICO | VARCHAR2(100) | VLCALORICO | OPERACIONAL | — |
 | PROTEINA | VARCHAR2(100) | PROTEINA | OPERACIONAL | — |
 | LIPIDEO | VARCHAR2(100) | LIPIDEO | OPERACIONAL | — |
@@ -596,7 +596,7 @@
 | ENVIAINFTECNICANFE | VARCHAR2(1) | Informações Técnicas | OPERACIONAL | — |
 | CONTROLADOIBAMA | VARCHAR2(1) | Controlado pelo IBAMA | OPERACIONAL | — |
 | CESTABASICALEGIS | VARCHAR2(1) | Cesta Básica - Legislação | OPERACIONAL | — |
-| CODINTERNO | VARCHAR2(20) | Código interno ¿ Caso esteja preenchido, será considerado como "Código do produto" na geração da NF-e e nos demais arquivos fiscais. Geralmente é informado o cód.do produto do sistema anterior. Ele deverá ser único e não poderá ser repetido. | OPERACIONAL | — |
+| CODINTERNO | VARCHAR2(20) | Código interno — Caso esteja preenchido, será considerado como "Código do produto" na geração da NF-e e nos demais arquivos fiscais. Geralmente é informado o cód.do produto do sistema anterior. Ele deverá ser único e não poderá ser repetido. | OPERACIONAL | — |
 | APLICACOES | VARCHAR2(500) | Sem descrição | OPERACIONAL | — |
 | CODUSUULTALTCOM | NUMBER(8,0) | Ultimo usuario altera politica comercial | OPERACIONAL | — |
 | UTILIZASELO | VARCHAR2(1) | Identifica se o produto utiliza controle de selo IPI | OPERACIONAL | — |
@@ -668,17 +668,17 @@
 | REDBASEIVAICMSANTECIP | NUMBER(18,6) | % Redução IVA Icms Antecipado | OPERACIONAL | — |
 | REDBASEALIQEXTICMSANTECIP | NUMBER(18,6) | % Redução Aliquota externa ICMS Antecipado. | OPERACIONAL | — |
 | CONSIDERARICMSANTECIPCUSTOCONT | VARCHAR2(1) | Considerar ICMS Antecipado no Custo Contabil | OPERACIONAL | — |
-| CODSALMED | NUMBER(6,0) | Código Sal Medicamento ¿ Código do Sal do Medicamento | OPERACIONAL | — |
+| CODSALMED | NUMBER(6,0) | Código Sal Medicamento — Código do Sal do Medicamento | OPERACIONAL | — |
 | FORMAESTERILIZACAO | VARCHAR2(500) | Forma de Esterilização | OPERACIONAL | — |
 | APLICAPERCREDALIQIPI | VARCHAR2(1) | Define se haverá redução da Alíquota de IPI | OPERACIONAL | — |
 | GTINCODAUXILIARTRIB | NUMBER(2,0) | GTIN Unid. Venda Tributável | OPERACIONAL | — |
 | CODAUXILIARTRIB | NUMBER(20,0) | Unidade Venda Tributável [EAN8, UPC12, EAN13, e DUN14] | OPERACIONAL | — |
 | VERIFCRAMOATIVCALCST | VARCHAR2(1) | Verificar ramo de atividade para cálculo do ST | OPERACIONAL | — |
-| COMODATO | VARCHAR2(1) | Controle de Comodato / Sped Fiscal ¿ Esse campo será usado no SPED Fiscal para informar que o produto está no estoque mas é de outra empresa. Os produtos definidos como "Sim" serão gerados com código 2 no campo 7 do registro H010 | OPERACIONAL | — |
+| COMODATO | VARCHAR2(1) | Controle de Comodato / Sped Fiscal — Esse campo será usado no SPED Fiscal para informar que o produto está no estoque mas é de outra empresa. Os produtos definidos como "Sim" serão gerados com código 2 no campo 7 do registro H010 | OPERACIONAL | — |
 | LINKFABRICANTE | VARCHAR2(100) | Link do site do fabricante para visualizar informações do produto | OPERACIONAL | — |
-| PRODUSAENGRADADO | VARCHAR2(1) | Produto Utiliza Engradado ¿ Define se o produto utiliza engradado na venda. | OPERACIONAL | — |
-| CODPRODENGRADADO | NUMBER(6,0) | Código Engradado ¿ Indica qual é o engradado utilizado para o produto na venda. | OPERACIONAL | — |
-| FATCONVPRODENGRAD | NUMBER(18,6) | Fator de Conversão Engradado ¿ Indica o valor de conversão entre o produto vendido e o engradado. | OPERACIONAL | — |
+| PRODUSAENGRADADO | VARCHAR2(1) | Produto Utiliza Engradado — Define se o produto utiliza engradado na venda. | OPERACIONAL | — |
+| CODPRODENGRADADO | NUMBER(6,0) | Código Engradado — Indica qual é o engradado utilizado para o produto na venda. | OPERACIONAL | — |
+| FATCONVPRODENGRAD | NUMBER(18,6) | Fator de Conversão Engradado — Indica o valor de conversão entre o produto vendido e o engradado. | OPERACIONAL | — |
 | CODCEST | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
 | CODCESTDEV | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
 | PERCENTUALCPRB | NUMBER(26,6) | Percentual de CPRB para o serviço | OPERACIONAL | — |
@@ -701,7 +701,7 @@
 | GERAICMSLIVROFISCALENT | VARCHAR2(1) | Gera ICMS no Livro fiscal | OPERACIONAL | — |
 | UTILIZACREDREDPISCOFINS | VARCHAR2(1) | Utiliza aliq. PIS/COFINS Suspenso | OPERACIONAL | — |
 | ENVIAECOMMERCE | VARCHAR2(1) | Identifica se o produto será enviado ao e-commerce | OPERACIONAL | — |
-| PERMITIRBROKERTV5 | VARCHAR2(1) | Utilizável em broker tv5 ¿ Defini se o produto pode ser utilizado em pedidos broker do condvenda = 5 | OPERACIONAL | — |
+| PERMITIRBROKERTV5 | VARCHAR2(1) | Utilizável em broker tv5 — Defini se o produto pode ser utilizado em pedidos broker do condvenda = 5 | OPERACIONAL | — |
 | VLFRETE | NUMBER(18,6) | Valor Frete | OPERACIONAL | — |
 | ANTIDUMPING | VARCHAR2(1) | Este campo é usado pela rotina 3010 para tratar o rateio do antidumping | OPERACIONAL | — |
 | PERCFUNCEP | NUMBER(18,6) | Percentual de FUNCEP | OPERACIONAL | — |
@@ -709,8 +709,8 @@
 | VERIFCDESCCAIXAFECHADA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | PERCDESCCAIXAFECHADA | NUMBER(16,8) | Sem descrição | OPERACIONAL | — |
 | ENDERECAMENTOCUBAGEM | VARCHAR2(1) | Endereçamento por cubagem | OPERACIONAL | — |
-| DTULTALTCAD | DATE | Dt. Ult. Alteração Cadastral ¿ Este campo será preenchido sempre que houver uma alteração no cadastro do produto pela rotina 203 | OPERACIONAL | — |
-| CODFUNCULTALTCAD | NUMBER(8,0) | Cod.Func. Ult. Alteração Cadastral ¿ Este campo será preenchido sempre que houver uma alteração no cadastro do produto pela rotina 203 | OPERACIONAL | — |
+| DTULTALTCAD | DATE | Dt. Ult. Alteração Cadastral — Este campo será preenchido sempre que houver uma alteração no cadastro do produto pela rotina 203 | OPERACIONAL | — |
+| CODFUNCULTALTCAD | NUMBER(8,0) | Cod.Func. Ult. Alteração Cadastral — Este campo será preenchido sempre que houver uma alteração no cadastro do produto pela rotina 203 | OPERACIONAL | — |
 | PESOBRUTOFRETE | NUMBER(18,6) | Peso bruto do frete FOB. | OPERACIONAL | — |
 | PERCCSLL | NUMBER(18,6) | Percentual do CSLL | OPERACIONAL | — |
 | VLIPIPAUTATV10 | NUMBER(18,6) | Valor do IPI pauta para transferencias | OPERACIONAL | — |
@@ -718,13 +718,13 @@
 | CODFISCALREMENTFUT | NUMBER(10,0) | Cod.Fiscal Remessa Entrega Futura | OPERACIONAL | — |
 | CODFISCALENTENTFUT | NUMBER(10,0) | Cod.Fiscal Entrada Entrega futura | OPERACIONAL | — |
 | SITTRIBUTENTFUT | VARCHAR2(3) | Sit.Tribut. Entrega Futura | OPERACIONAL | — |
-| LICITUSARCAP | VARCHAR2(1) | Usar CAP ¿ Usar CAP (Coeficiente de Adequação de Preços) | OPERACIONAL | — |
-| LICITPERCDESONERACAP | NUMBER(18,6) | % Desoneração CAP ¿ Percentual de Desoneração do CAP | OPERACIONAL | — |
-| USAECOMMERCEUNILEVER | VARCHAR2(1) | Usa no E-commerce da Unilever ¿ Com essa opção marcada o registro será enviado para o E-Commerce da Unilever | OPERACIONAL | — |
-| LICITUSARDESONERAICM | VARCHAR2(1) | Usar Desoneração ICMS ¿ Usar Desoneração de ICMS | OPERACIONAL | — |
-| LICITPERCDESONERAICM | NUMBER(18,6) | % Desoneração ICMS ¿ Percentual de Desoneração de ICMS | OPERACIONAL | — |
+| LICITUSARCAP | VARCHAR2(1) | Usar CAP — Usar CAP (Coeficiente de Adequação de Preços) | OPERACIONAL | — |
+| LICITPERCDESONERACAP | NUMBER(18,6) | % Desoneração CAP — Percentual de Desoneração do CAP | OPERACIONAL | — |
+| USAECOMMERCEUNILEVER | VARCHAR2(1) | Usa no E-commerce da Unilever — Com essa opção marcada o registro será enviado para o E-Commerce da Unilever | OPERACIONAL | — |
+| LICITUSARDESONERAICM | VARCHAR2(1) | Usar Desoneração ICMS — Usar Desoneração de ICMS | OPERACIONAL | — |
+| LICITPERCDESONERAICM | NUMBER(18,6) | % Desoneração ICMS — Percentual de Desoneração de ICMS | OPERACIONAL | — |
 | PERCIVA2 | NUMBER(12,4) | Alíquota de ST Outorgado | OPERACIONAL | — |
-| LICITCONVENIOISENCAOICMS | VARCHAR2(40) | Convênio Isen. ICMS ¿ Convênio de Isenção de ICMS | OPERACIONAL | — |
+| LICITCONVENIOISENCAOICMS | VARCHAR2(40) | Convênio Isen. ICMS — Convênio de Isenção de ICMS | OPERACIONAL | — |
 | PERCENTUALISS | NUMBER(26,6) | Indica o percentual de ISS para serviços | OPERACIONAL | — |
 | EMBVENDAECOMMERCEUNILEVER | VARCHAR2(1) | Tipo da embalagem de venda no e-commerce da Unilever | OPERACIONAL | — |
 | CODFISCALBENEFICSAIDA | NUMBER(10,0) | CFOP saída para beneficiamento | OPERACIONAL | — |
@@ -749,9 +749,9 @@
 | CODPRINCIPATIVO2 | NUMBER(10,0) | Indica o princípio ativo secundário do produto. | OPERACIONAL | — |
 | BLOQUEIOACORDOPARCERIA | VARCHAR2(1) | Bloquear no Acordo de Parceria | OPERACIONAL | — |
 | UTILIZAMULTIPLICADOR | VARCHAR2(1) | Utiliza multiplicador na conferência | OPERACIONAL | — |
-| PGLP | NUMBER(7,4) | Percentual do GLP derivado de petroleo no produto GLP ¿ Informar o percentual do GLP derivado de petroleo no produto. | OPERACIONAL | — |
-| PGNN | NUMBER(7,4) | Percentual de gás natural nacional GLGNn para o produto GLP ¿ Informar o percentual do GLP derivado de petroleo no produto. | OPERACIONAL | — |
-| PGNI | NUMBER(7,4) | Percentual de gás natural importado GLGNi para o produto GLP ¿ Informar o percentual do GLP derivado de petroleo no produto. | OPERACIONAL | — |
+| PGLP | NUMBER(7,4) | Percentual do GLP derivado de petroleo no produto GLP — Informar o percentual do GLP derivado de petroleo no produto. | OPERACIONAL | — |
+| PGNN | NUMBER(7,4) | Percentual de gás natural nacional GLGNn para o produto GLP — Informar o percentual do GLP derivado de petroleo no produto. | OPERACIONAL | — |
+| PGNI | NUMBER(7,4) | Percentual de gás natural importado GLGNi para o produto GLP — Informar o percentual do GLP derivado de petroleo no produto. | OPERACIONAL | — |
 | VPART | NUMBER(23,10) | Deve ser informado neste campo o valor por quilograma sem ICMS. | OPERACIONAL | — |
 | FATORCONVERSAOBIONEXO | NUMBER(6,2) | Fator Conversão Bionexo | OPERACIONAL | — |
 | PGLI | NUMBER(7,4) | Sem descrição | OPERACIONAL | — |
@@ -775,9 +775,9 @@
 | UTILIZAINTEGRACAOKIBON | VARCHAR2(1) | Utiliza integração Kibon DMS. | OPERACIONAL | — |
 | PREDOMINANCIA | VARCHAR2(2) | Predominância do Produto | OPERACIONAL | — |
 | USABASEREDICMSPRESUMIDO | VARCHAR2(1) | Utilizar Base Reduzida para Crédito Presumido | OPERACIONAL | — |
-| NUMERO | NUMBER(9,2) | Número ¿ Endereçamento do produto, Indica o Número do produto. Números são considerados Intervalos, geralmente o espaço de um palete é um número. | OPERACIONAL | — |
+| NUMERO | NUMBER(9,2) | Número — Endereçamento do produto, Indica o Número do produto. Números são considerados Intervalos, geralmente o espaço de um palete é um número. | OPERACIONAL | — |
 | NUMEROCX | NUMBER(9,2) | Indica o numero do endereço do produto. | OPERACIONAL | — |
-| ALIQUOTATCIF | NUMBER(18,6) | Alíquota TCIF ¿ Alíquota que será calcula o valor do TCIF. Caso não informado será considerado 1.5%. | OPERACIONAL | — |
+| ALIQUOTATCIF | NUMBER(18,6) | Alíquota TCIF — Alíquota que será calcula o valor do TCIF. Caso não informado será considerado 1.5%. | OPERACIONAL | — |
 | CLASSEVENDAQT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | PMPFMEDICAMENTO | NUMBER(18,6) | PMPF do Medicamento | OPERACIONAL | — |
 | PRECOFABRICA | NUMBER(18,6) | Preço Fábrica do Medicamento | OPERACIONAL | — |

@@ -12,8 +12,8 @@
 | ORIGEM_PRODUTO | VARCHAR2(3) | Origem da Mercadoria ou Serviço | OPERACIONAL | — |
 | CFOP | VARCHAR2(4) | Código CFOP (Código Fiscal de Operação e Prestação) | OPERACIONAL | — |
 | CFOP_ENTRADA | VARCHAR2(4) | Código CFOP (Código Fiscal de Operação e Prestação) | OPERACIONAL | — |
-| CEST | VARCHAR2(7) | Código Especificador da Substituição Tributária ¿ Identifica mercadorias e bens passíveis de antecipação e de substituição tributária. | OPERACIONAL | — |
-| ICMS_CST | VARCHAR2(3) | Código de Situação Tributária e Código de Situação da Operação ¿ Simples Nacional ¿ CSOSN. | OPERACIONAL | — |
+| CEST | VARCHAR2(7) | Código Especificador da Substituição Tributária — Identifica mercadorias e bens passíveis de antecipação e de substituição tributária. | OPERACIONAL | — |
+| ICMS_CST | VARCHAR2(3) | Código de Situação Tributária e Código de Situação da Operação — Simples Nacional — CSOSN. | OPERACIONAL | — |
 | ICMS_BC_COMPOSICAO | VARCHAR2(3) | Código do indicador da fórmula para determinação da base de cálculo e valor do ICMS. | OPERACIONAL | — |
 | ICMS_BC_COMPOSICAO_FCP | VARCHAR2(3) | Código do indicador da fórmula para determinação da base de cálculo e valor do FCP. | OPERACIONAL | — |
 | ICMS_BC_COMPOSICAO_SN_ESPECIAL | VARCHAR2(3) | Código do indicador da fórmula para determinação da base de cálculo e valor do ICMS, caso o contribuinte não fosse enquadrado no Simples Nacional. | OPERACIONAL | — |
@@ -28,7 +28,7 @@
 | ICMS_UNIDADE_PAUTA | VARCHAR2(3) | Unidade de medida utilizada pela legislação para indicar um valor de pauta específico. | OPERACIONAL | — |
 | ICMS_DIF_ALIQ_NAO_CONTRIB | VARCHAR2(12) | Percentual de diferencial de alíquotas. | OPERACIONAL | — |
 | CREDITO_ICMS_PERCENTUAL_CREDIT | VARCHAR2(12) | Percentual de crédito a ser apropriado. | OPERACIONAL | — |
-| ICMS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿ | OPERACIONAL | — |
+| ICMS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico" | OPERACIONAL | — |
 | ICMS_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | ICMS_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | ICMS_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
@@ -48,7 +48,7 @@
 | ICMSST_MVALISTANEUTRAAJUSTADO | VARCHAR2(12) | Percentual de Margem de Valor Agregado de produtos da lista neutra (ajustado). Somente para produtos farmacêuticos e medicamentos. | OPERACIONAL | — |
 | ICMS_ST_VALOR_PAUTA | VARCHAR2(18) | Valor da pauta (em R$). Utilizado para base de cálculo do imposto. | OPERACIONAL | — |
 | ICMS_ST_UNIDADE_PAUTA | VARCHAR2(3) | Unidade de medida utilizada pela legislação para indicar um valor de pauta específico. | OPERACIONAL | — |
-| ICMS_ST_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿ | OPERACIONAL | — |
+| ICMS_ST_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico" | OPERACIONAL | — |
 | ICMS_ST_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | ICMS_ST_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | ICMS_ST_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
@@ -64,21 +64,21 @@
 | ICMS_UF_DEST_PERC_PARTILHA_DES | VARCHAR2(12) | Percentual provisório de partilha do ICMS interestadual. | OPERACIONAL | — |
 | ICMS_UF_DEST_VALOR_PAUTA | VARCHAR2(18) | Valor da pauta. Valor utilizado para determinação do valor da base de cálculo do imposto. | OPERACIONAL | — |
 | ICMS_UF_DEST_UNIDADE_PAUTA | VARCHAR2(3) | Unidade de medida utilizada pela legislação para indicar um valor de pauta específico. | OPERACIONAL | — |
-| ICMS_UF_DEST_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| ICMS_UF_DEST_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | ICMS_UF_DEST_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | ICMS_UF_DEST_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | ICMS_UF_DEST_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | ICMS_UF_DEST_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
-| CREDITO_ICMS_INDICADOR_CREDITO | VARCHAR2(3) | Indicação se há ou não crédito e forma de sua apropriação. Vide tabela ¿indicador_credito¿ | OPERACIONAL | — |
+| CREDITO_ICMS_INDICADOR_CREDITO | VARCHAR2(3) | Indicação se há ou não crédito e forma de sua apropriação. Vide tabela "indicador_credito" | OPERACIONAL | — |
 | CREDITO_ICMS_CST_ENTRADA | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
-| CREDITO_ICMS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| CREDITO_ICMS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | CREDITO_ICMS_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | CREDITO_ICMS_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | CREDITO_ICMS_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | CREDITO_ICMS_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
-| ICMS_ANTECIPACAO_TIPO_ANTECIPA | VARCHAR2(3) | Tipo de antecipação. Vide tabela ¿tipo_antecipacao¿. | OPERACIONAL | — |
-| ICMS_ANTECIPACAO_ENCERRA_TRIB | VARCHAR2(1) | Encerramento da tributação, sendo: 0 ¿ Não encerra a fase de tributação na entrada;  1 ¿ Encerra a fase de tributação na entrada | OPERACIONAL | — |
-| ICMS_ANTECIPACAO_RESPONSAVEL | VARCHAR2(1) | Indicação do responsável pelo recolhimento do imposto antecipado, sendo: D ¿ Responsabilidade do destinatário R ¿ Responsabilidade do remetente | OPERACIONAL | — |
+| ICMS_ANTECIPACAO_TIPO_ANTECIPA | VARCHAR2(3) | Tipo de antecipação. Vide tabela "tipo_antecipacao". | OPERACIONAL | — |
+| ICMS_ANTECIPACAO_ENCERRA_TRIB | VARCHAR2(1) | Encerramento da tributação, sendo: 0 — Não encerra a fase de tributação na entrada;  1 — Encerra a fase de tributação na entrada | OPERACIONAL | — |
+| ICMS_ANTECIPACAO_RESPONSAVEL | VARCHAR2(1) | Indicação do responsável pelo recolhimento do imposto antecipado, sendo: D — Responsabilidade do destinatário R — Responsabilidade do remetente | OPERACIONAL | — |
 | ICMSANTECIPACAO_BCCOMPOSIFCP | VARCHAR2(3) | Código do indicador da fórmula para determinação da base de cálculo e valor do FCP. | OPERACIONAL | — |
 | ICMSANTECIPACAO_PREDBCINTDEST | VARCHAR2(12) | Percentual de redução de base de cálculo da UF de destino da operação. | OPERACIONAL | — |
 | ICMSANTECIPACAO_ALIQINTDEST | VARCHAR2(12) | Alíquota interna da UF de destino da operação. Se houver FCP será informado acrescido da alíquota. | OPERACIONAL | — |
@@ -92,85 +92,85 @@
 | ICMSANTECIPACAO_MVALISTANEUAJU | VARCHAR2(12) | Percentual de Margem de Valor Agregado de produtos da lista neutra (ajustado). Somente para produtos farmacêuticos e medicamentos. | OPERACIONAL | — |
 | ICMS_ANTECIPACAO_VALOR_PAUTA | VARCHAR2(20) | Valor da pauta (em R$). Utilizado para base de cálculo do imposto. | OPERACIONAL | — |
 | ICMS_ANTECIPACAO_UNIDADE_PAUTA | VARCHAR2(3) | Unidade de medida utilizada pela legislação para indicar um valor de pauta específico. | OPERACIONAL | — |
-| ICMS_ANTECIPACAO_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| ICMS_ANTECIPACAO_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | ICMS_ANTECIPACAO_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | ICMS_ANTECIPACAO_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | ICMSANTECIPACAO_DISPOLEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | ICMS_ANTECIPACAO_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
 | ICMS_ANTECIPACAO_ESTATISTICA | VARCHAR2(100) | Código indicador do campo que sofreu alteração em relação ao último retorno de tributação. É aceita lista de códigos, separados por pipe. | OPERACIONAL | — |
 | ICMS_ANTECIPACAO_SEVERIDADE | VARCHAR2(1) | Este campo poderá ser utilizado para destacar alterações que provoquem maior impacto no resultado da tributação. O preenchimento indicará o nível de severidade, de menor (zero) até o maior (5). | OPERACIONAL | — |
-| CREDITOICMSANTECIPACAO_INDCRED | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela ¿indicador_credito¿. | OPERACIONAL | — |
+| CREDITOICMSANTECIPACAO_INDCRED | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela "indicador_credito". | OPERACIONAL | — |
 | CREDITOICMSANTECIPACAO_CSTENT | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
 | CREDITOICMSANTECIPACAO_PERCRED | VARCHAR2(12) | Percentual de crédito a ser apropriado. | OPERACIONAL | — |
-| CREDITOICMSANTECIPACAO_GENERIC | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para quais não haja campo específico no leiaute. Vide Tabela ¿Campo generico¿. | OPERACIONAL | — |
+| CREDITOICMSANTECIPACAO_GENERIC | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para quais não haja campo específico no leiaute. Vide Tabela "Campo generico". | OPERACIONAL | — |
 | CREDITOICMSANTECIPACAO_VIGDE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | CREDITOICMSANTECIPACAO_VIGATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | CREDITOICMSANTECIPACAO_DISPLEG | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | CREDITOICMSANTECIPACAO_OBS | VARCHAR2(200) | Indicação de mensagem e/ou de dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
 | IPI_CST | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
 | IPI_CENQ | VARCHAR2(3) | Código de Enquadramento Legal do IPI. | OPERACIONAL | — |
-| IPI_BC_COMPOSICAO | VARCHAR2(3) | Base de cálculo composição. Vide tabela ¿bc_composicao¿. | OPERACIONAL | — |
+| IPI_BC_COMPOSICAO | VARCHAR2(3) | Base de cálculo composição. Vide tabela "bc_composicao". | OPERACIONAL | — |
 | IPI_P_RED_BC | VARCHAR2(12) | Percentual de redução de base de cálculo. | OPERACIONAL | — |
 | IPI_P_RED_ALIQ | VARCHAR2(12) | Percentual de redução de alíquota. | OPERACIONAL | — |
 | IPI_ALIQUOTA | VARCHAR2(12) | Alíquota (em %). | OPERACIONAL | — |
 | IPI_VALOR_POR_UNID_TRIB | VARCHAR2(20) | Valor por unidade tributável (em R$). Utilizado para base de cálculo do imposto. | OPERACIONAL | — |
 | IPI_P_RED_VAL_IMP | VARCHAR2(12) | Percentual de redução do valor do imposto. | OPERACIONAL | — |
-| IPI_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo generico¿. | OPERACIONAL | — |
+| IPI_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo generico". | OPERACIONAL | — |
 | IPI_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | IPI_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | IPI_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | IPI_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
 | IPI_INF_ADICIONAIS | VARCHAR2(200) | Expressão obrigatória a constar no documento fiscal em decorrência do dispositivo legal da tributação apresentada. | OPERACIONAL | — |
-| IPI_ESTATISTICA | VARCHAR2(100) | Código indicador do campo que sofreu a alteração em relação ao último retorno de tributação. É aceita lista de códigos, separados por pipe. Vide tabela ¿Códigos do campo estatística¿. | OPERACIONAL | — |
+| IPI_ESTATISTICA | VARCHAR2(100) | Código indicador do campo que sofreu a alteração em relação ao último retorno de tributação. É aceita lista de códigos, separados por pipe. Vide tabela "Códigos do campo estatística". | OPERACIONAL | — |
 | IPI_SEVERIDADE | VARCHAR2(1) | Este campo poderá ser utilizado para destacar alterações que provoquem maior impacto no resultado da tributação. O preenchimento indicará o nível de severidade, de menor (zero) até o maior (5) | OPERACIONAL | — |
-| CREDITO_IPI_INDICADOR_CREDITO | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela ¿indicador_credito¿. | OPERACIONAL | — |
+| CREDITO_IPI_INDICADOR_CREDITO | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela "indicador_credito". | OPERACIONAL | — |
 | CREDITO_IPI_CST_ENTRADA | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
 | CREDITO_IPI_PERCENTUAL_CREDITO | VARCHAR2(12) | Percentual de crédito a ser apropriado. | OPERACIONAL | — |
-| CREDITO_IPI_GENERICO | VARCHAR2(12) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| CREDITO_IPI_GENERICO | VARCHAR2(12) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | CREDITO_IPI_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | CREDITO_IPI_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | CREDITO_IPI_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | CREDITO_IPI_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
 | PIS_CST | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
-| PIS_BC_COMPOSICAO | VARCHAR2(3) | Base de cálculo composição. Vide tabela ¿bc_composicao¿. | OPERACIONAL | — |
+| PIS_BC_COMPOSICAO | VARCHAR2(3) | Base de cálculo composição. Vide tabela "bc_composicao". | OPERACIONAL | — |
 | PIS_P_RED_BC | VARCHAR2(12) | Percentual de redução de base de cálculo. | OPERACIONAL | — |
 | PIS_ALIQUOTA | VARCHAR2(12) | Alíquota (em %). | OPERACIONAL | — |
 | PIS_ALIQUOTA_ESPECIFICA | VARCHAR2(18) | Alíquota específica (em R$). Utilizado para cálculo da contribuição. | OPERACIONAL | — |
-| PIS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| PIS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | PIS_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | PIS_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | PIS_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | PIS_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
 | PIS_INF_ADICIONAIS | VARCHAR2(200) | Expressão obrigatória a constar no documento fiscal em decorrência do dispositivo legal da tributação apresentada. | OPERACIONAL | — |
-| PIS_CODIGO_NATUREZA_RECEITA | VARCHAR2(3) | Código da natureza da receita. Tabelas disponíveis no site: www.receita.fazenda.gov.br, no menu ¿Projetos¿, ¿EFD-Contribuições¿, ¿Tabelas de códigos¿. | OPERACIONAL | — |
+| PIS_CODIGO_NATUREZA_RECEITA | VARCHAR2(3) | Código da natureza da receita. Tabelas disponíveis no site: www.receita.fazenda.gov.br, no menu "Projetos", "EFD-Contribuições", "Tabelas de códigos". | OPERACIONAL | — |
 | PIS_ESTATISTICA | VARCHAR2(100) | Código indicador do campo que sofreu alteração em relação ao último retorno de tributação. É aceita a lista de códigos, separados por pipe. | OPERACIONAL | — |
 | PIS_SEVERIDADE | VARCHAR2(1) | Este campo poderá ser utilizado para destacar alterações que provoquem maior impacto no resultado da tributação. O preenchimento indicará o nível de severidade, de menos (zero) até o maior (5). | OPERACIONAL | — |
-| CREDITO_PIS_INDICADOR_CREDITO | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela ¿indicador_credito. | OPERACIONAL | — |
+| CREDITO_PIS_INDICADOR_CREDITO | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela "indicador_credito". | OPERACIONAL | — |
 | CREDITO_PIS_CST_ENTRADA | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
 | CREDITO_PIS_PERCENTUAL_CREDITO | VARCHAR2(12) | Percentual de crédito a ser apropriado. | OPERACIONAL | — |
-| CREDITO_PIS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| CREDITO_PIS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | CREDITO_PIS_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | CREDITO_PIS_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | CREDITO_PIS_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | CREDITO_PIS_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
 | COFINS_CST | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
-| COFINS_BC_COMPOSICAO | VARCHAR2(3) | Base de cálculo composição. Vide tabela ¿bc_composicao¿. | OPERACIONAL | — |
+| COFINS_BC_COMPOSICAO | VARCHAR2(3) | Base de cálculo composição. Vide tabela "bc_composicao". | OPERACIONAL | — |
 | COFINS_P_RED_BC | VARCHAR2(12) | Percentual de redução de base de cálculo. | OPERACIONAL | — |
 | COFINS_ALIQUOTA | VARCHAR2(12) | Alíquota (em %). | OPERACIONAL | — |
 | COFINS_ALIQUOTA_ESPECIFICA | VARCHAR2(18) | Alíquota específica (em R$). Utilizado para cálculo da contribuição. | OPERACIONAL | — |
-| COFINS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| COFINS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | COFINS_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | COFINS_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | COFINS_DISPOSITIVO_LEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |
 | COFINS_OBSERVACOES | VARCHAR2(200) | Indicação de um dispositivo legal que traz condições para a aplicação da tributação apresentada. | OPERACIONAL | — |
 | COFINS_INF_ADICIONAIS | VARCHAR2(200) | Expressão obrigatória a constar no documento fiscal em decorrência do dispositivo legal da tributação apresentada. | OPERACIONAL | — |
-| COFINS_CODIGO_NATUREZA_RECEITA | VARCHAR2(3) | Código da natureza da receita. Tabelas disponíveis no site: www.receita.fazenda.golv.br, no menu ¿Projetos¿, ¿EFD-Contribuições¿, ¿Tabelas de códigos¿. | OPERACIONAL | — |
+| COFINS_CODIGO_NATUREZA_RECEITA | VARCHAR2(3) | Código da natureza da receita. Tabelas disponíveis no site: www.receita.fazenda.golv.br, no menu "Projetos", "EFD-Contribuições", "Tabelas de códigos". | OPERACIONAL | — |
 | COFINS_ESTATISTICA | VARCHAR2(100) | Código indicador do campo que sofreu alteração em relação ao último retorno de tributação. É aceita lista de códigos, separados por pipe. | OPERACIONAL | — |
 | COFINS_SEVERIDADE | VARCHAR2(1) | Este campo poderá ser utilizado para destacar alterações que provoquem maior impacto no resultado de tributação. O preenchimento indicará o nível de severidade, de menor (zero) até o maior (5). | OPERACIONAL | — |
-| CREDITOCOFINS_INDICADORCREDITO | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela ¿indicador_credito¿. | OPERACIONAL | — |
+| CREDITOCOFINS_INDICADORCREDITO | VARCHAR2(3) | Indicação se há ou não crédito e a forma de sua apropriação. Vide tabela "indicador_credito". | OPERACIONAL | — |
 | CREDITO_COFINS_CST_ENTRADA | VARCHAR2(3) | Código de Situação Tributária. | OPERACIONAL | — |
 | CREDITOCOFINS_PERCREDITO | VARCHAR2(12) | Percentual de crédito a ser apropriado. | OPERACIONAL | — |
-| CREDITO_COFINS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela ¿Campo genérico¿. | OPERACIONAL | — |
+| CREDITO_COFINS_GENERICO | VARCHAR2(200) | Campo texto destinado ao retorno de uma ou mais informações de interesse do usuário para as quais não haja campo específico no leiaute. Vide Tabela "Campo genérico". | OPERACIONAL | — |
 | CREDITO_COFINS_VIGENCIA_DE | VARCHAR2(20) | Data de início da vigência da tributação. | OPERACIONAL | — |
 | CREDITO_COFINS_VIGENCIA_ATE | VARCHAR2(20) | Data de término da vigência da tributação. Quando estiver vazio indica que está vigente por tempo indeterminado. | OPERACIONAL | — |
 | CREDITOCOFINS_DISPOSITIVOLEGAL | VARCHAR2(200) | Norma legal que ampara a tributação indicada. | OPERACIONAL | — |

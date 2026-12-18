@@ -26,7 +26,7 @@
 | DTCAD | DATE | Data do cadastro | OPERACIONAL | — |
 | DTULTALTER | DATE | Data da última alteração | OPERACIONAL | — |
 | OBSERVACAO | VARCHAR2(4000) | OBSERVAÇÃO | OPERACIONAL | — |
-| NUMREGIAO | NUMBER(4,0) | Número da Região ¿ Caso sistema trabalhe com tributação por endereço de entrega, e não utilize tributação por UF, no momento do cálculo dos impostos, será utilizada a região do endereço de entrega para impostos. | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Número da Região — Caso sistema trabalhe com tributação por endereço de entrega, e não utilize tributação por UF, no momento do cálculo dos impostos, será utilizada a região do endereço de entrega para impostos. | OPERACIONAL | — |
 | FANTASIA | VARCHAR2(100) | Identificação da empresa onde é a entrega | OPERACIONAL | — |
 | CODSEQEND | NUMBER(8,0) | Código sequencial de identificação de endereço | OPERACIONAL | — |
 | DTSYNCPATHFIND | DATE | Indica a Data de Sincronização com o Path Find | OPERACIONAL | — |
@@ -37,7 +37,7 @@
 | CEPRECEBEDOR | VARCHAR2(9) | CEP Recebedor | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
 | APELIDOUNIDADE | VARCHAR2(4000) | Sem descrição | OPERACIONAL | — |
-| IERECEBEDOR | NUMBER(15,0) | IE do recebedor ¿ Inscrição estadual do Recebedor da mercadoria | OPERACIONAL | — |
+| IERECEBEDOR | NUMBER(15,0) | IE do recebedor — Inscrição estadual do Recebedor da mercadoria | OPERACIONAL | — |
 
 ---
 *Documentação gerada automaticamente.*
