@@ -29,3 +29,18 @@ jobs:
             git status --short
             exit 1
           fi
+
+      - name: Testar índice FTS5 e servidor MCP
+        run: |
+          python3 scripts/build_search_index.py
+          python3 -c '
+          import json, subprocess
+          reqs = [
+              {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05"}},
+              {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {"name": "search_columns", "arguments": {"query": "VLCBS", "limit": 3}}},
+          ]
+          p = subprocess.run(["python3", "scripts/mcp_server.py"], input="\n".join(json.dumps(r) for r in reqs) + "\n", capture_output=True, text=True, check=True)
+          lines = [json.loads(l) for l in p.stdout.splitlines() if l.strip()]
+          assert len(lines) == 2 and "VLCBS" in lines[1]["result"]["content"][0]["text"]
+          print("MCP smoke test OK")
+          '

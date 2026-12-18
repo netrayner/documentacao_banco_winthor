@@ -74,6 +74,22 @@ def parse_table_md(path: Path) -> tuple[str, str, list[tuple[str, str, str, str,
     return oracle_desc, notes, cols
 
 
+def compute_schema_signature(root: Path) -> str:
+    """Assinatura leve baseada em mtime/tamanho dos índices para auto-refresh."""
+    watched = [
+        root / "schema_metadata.json",
+        root / "views" / "_INDICE_VIEWS.md",
+        root / "plsql" / "_INDICE_PLSQL.md",
+        root / "triggers" / "_INDICE_TRIGGERS.md",
+    ]
+    parts = []
+    for p in watched:
+        if p.is_file():
+            st = p.stat()
+            parts.append(f"{p.name}:{st.st_mtime_ns}:{st.st_size}")
+    return "|".join(parts)
+
+
 def build_index(root: Path, db_path: Path) -> tuple[int, int, int]:
     tmp_path = db_path.with_suffix(".db.tmp")
     if tmp_path.exists():
@@ -86,6 +102,11 @@ def build_index(root: Path, db_path: Path) -> tuple[int, int, int]:
         """
         PRAGMA journal_mode = OFF;
         PRAGMA synchronous = OFF;
+
+        CREATE TABLE meta (
+            key TEXT PRIMARY KEY,
+            value TEXT NOT NULL
+        );
 
         CREATE TABLE tables (
             table_name TEXT PRIMARY KEY,
@@ -214,6 +235,11 @@ def build_index(root: Path, db_path: Path) -> tuple[int, int, int]:
                     ("TRIGGER", tname, refs, summary),
                 )
                 obj_count += 1
+
+    cur.execute(
+        "INSERT OR REPLACE INTO meta (key, value) VALUES ('schema_signature', ?)",
+        (compute_schema_signature(root),),
+    )
 
     conn.commit()
     conn.close()

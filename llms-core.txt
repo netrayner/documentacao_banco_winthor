@@ -535,7 +535,17 @@
 | FULFILLMENT | VARCHAR2(1) | Campo que indica se o pedido foi importado no fluxo de Fulfillment | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Pedidos válidos:** filtre `DTCANCEL IS NULL` (para faturamento já efetivado, prefira cruzar com `PCNFSAID` via `PCPEDC.NUMTRANSVENDA = PCNFSAID.NUMTRANSVENDA`).
+- **Relacionamentos principais:**
+  - Itens do pedido: `PCPEDI.NUMPED = PCPEDC.NUMPED`
+  - Cliente / RCA / Filial / Cobrança / Carga: `CODCLI` → `PCCLIENT.CODCLI`, `CODUSUR` → `PCUSUARI.CODUSUR`, `CODFILIAL` → `PCFILIAL.CODIGO`, `CODCOB` → `PCCOB.CODCOB`, `NUMCAR` → `PCCARREG.NUMCAR`.
+- **Origem do pedido (`ORIGEMPED`):** em apurações de transporte/entrega, pedidos com `ORIGEMPED IN ('B', 'R', 'A')` costumam ser tratados separadamente dos pedidos normais de venda.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
 
 # 📊 Tabela: PCPEDI
 
@@ -1021,7 +1031,17 @@
 | VLBASEIPI | NUMBER(18,6) | Valor base de IPI | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos principais:**
+  - Cabeçalho do pedido: `PCPEDI.NUMPED = PCPEDC.NUMPED`
+  - Produto: `PCPEDI.CODPROD = PCPRODUT.CODPROD` (peso/volume total do item: `NVL(PCPRODUT.VOLUME, 0) * NVL(PCPEDI.QT, 0)`)
+  - Carregamento: `PCPEDI.NUMCAR = PCCARREG.NUMCAR`
+- **Quantidades e preços:** `QT` > 0 indica quantidade pedida válida; evite somar itens de pedidos cancelados juntando com `PCPEDC` (`DTCANCEL IS NULL`).
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
 
 # 📊 Tabela: PCNFSAID
 
@@ -4527,7 +4547,15 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 | ALIQISTAB | NUMBER(18,6) | Alíquota do IS | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Chave composta:** filtre sempre por `CODPROD` e `NUMREGIAO` (ex.: `LEFT JOIN PCTABPR T ON T.CODPROD = P.CODPROD AND T.NUMREGIAO = 1`).
+- **Região do cliente:** a região comercial padrão de cada cliente é obtida em `PCTABPRCLI` (`SELECT NVL(NUMREGIAO, 1) FROM PCTABPRCLI WHERE CODCLI = :CODCLI`).
+- **Preço mínimo:** controlado por `PRECOMINIMOVENDA` por produto/região (`CODPROD`, `NUMREGIAO`).
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
 
 # 📊 Tabela: PCEST
 
@@ -4741,7 +4769,15 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 | VALORSTGUIAULTENT | NUMBER(18,6) | Valor ST Guia relativo a ultima entrada | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Chave composta:** sempre filtre ou faça `JOIN` por `CODPROD` **e** `CODFILIAL` (`JOIN PCPRODUT P ON E.CODPROD = P.CODPROD`).
+- **Estoque disponível vs. físico:** `QTESTGER` representa o estoque gerencial e `QTEST` o físico; para produtos com saldo positivo use `NVL(E.QTESTGER, 0) > 0 OR NVL(E.QTEST, 0) > 0`.
+- **Custo e cobertura:** custo financeiro/contábil via `NVL(E.CUSTOFIN, NVL(E.CUSTOCONT, 0))`; dias de cobertura via `QTESTGER / QTVENDDIA` (quando `QTVENDDIA > 0`).
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
 
 # 📊 Tabela: PCFILIAL
 
@@ -7606,7 +7642,19 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 | BORDEROESCRITURAL | VARCHAR2(1) | Determina se o borderô é do tipo escritural | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos principais:**
+  - Conta gerencial: `INNER JOIN PCCONTA C ON L.CODCONTA = C.CODCONTA`
+  - Fornecedor: `INNER JOIN PCFORNEC F ON L.CODFORNEC = F.CODFORNEC`
+- **Títulos em aberto vs. pagos:**
+  - Em aberto: `L.DTPAGTO IS NULL AND L.VALOR > NVL(L.VPAGO, 0)`
+  - Pagos / baixados: `L.DTPAGTO IS NOT NULL AND NVL(L.VPAGO, 0) > 0` (valor pago em `NVL(L.VPAGO, L.VALOR)`).
+- **Datas:** `DTLANC` (lançamento), `DTEMISSAO` (emissão), `DTVENC` (vencimento) e `DTPAGTO` (pagamento). Use `NVL(NULLIF(L.NUMNOTA, 0), L.RECNUM)` como identificador de documento.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
 
 # 📊 Tabela: PCCONTA
 

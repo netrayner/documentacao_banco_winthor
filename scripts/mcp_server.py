@@ -29,12 +29,27 @@ DB_PATH = ROOT / "winthor_index.db"
 if str(Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from build_search_index import build_index  # noqa: E402
+from build_search_index import build_index, compute_schema_signature  # noqa: E402
 
 
 def ensure_db() -> sqlite3.Connection:
-    if not DB_PATH.is_file():
+    current_sig = compute_schema_signature(ROOT)
+    needs_rebuild = not DB_PATH.is_file()
+    if not needs_rebuild:
+        try:
+            conn = sqlite3.connect(str(DB_PATH))
+            row = conn.execute(
+                "SELECT value FROM meta WHERE key = 'schema_signature'"
+            ).fetchone()
+            if not row or row[0] != current_sig:
+                needs_rebuild = True
+            conn.close()
+        except sqlite3.Error:
+            needs_rebuild = True
+
+    if needs_rebuild:
         build_index(ROOT, DB_PATH)
+
     conn = sqlite3.connect(str(DB_PATH))
     conn.row_factory = sqlite3.Row
     return conn

@@ -529,4 +529,14 @@
 | FULFILLMENT | VARCHAR2(1) | Campo que indica se o pedido foi importado no fluxo de Fulfillment | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Pedidos válidos:** filtre `DTCANCEL IS NULL` (para faturamento já efetivado, prefira cruzar com `PCNFSAID` via `PCPEDC.NUMTRANSVENDA = PCNFSAID.NUMTRANSVENDA`).
+- **Relacionamentos principais:**
+  - Itens do pedido: `PCPEDI.NUMPED = PCPEDC.NUMPED`
+  - Cliente / RCA / Filial / Cobrança / Carga: `CODCLI` → `PCCLIENT.CODCLI`, `CODUSUR` → `PCUSUARI.CODUSUR`, `CODFILIAL` → `PCFILIAL.CODIGO`, `CODCOB` → `PCCOB.CODCOB`, `NUMCAR` → `PCCARREG.NUMCAR`.
+- **Origem do pedido (`ORIGEMPED`):** em apurações de transporte/entrega, pedidos com `ORIGEMPED IN ('B', 'R', 'A')` costumam ser tratados separadamente dos pedidos normais de venda.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

@@ -535,7 +535,17 @@
 | FULFILLMENT | VARCHAR2(1) | Campo que indica se o pedido foi importado no fluxo de Fulfillment | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Pedidos válidos:** filtre `DTCANCEL IS NULL` (para faturamento já efetivado, prefira cruzar com `PCNFSAID` via `PCPEDC.NUMTRANSVENDA = PCNFSAID.NUMTRANSVENDA`).
+- **Relacionamentos principais:**
+  - Itens do pedido: `PCPEDI.NUMPED = PCPEDC.NUMPED`
+  - Cliente / RCA / Filial / Cobrança / Carga: `CODCLI` → `PCCLIENT.CODCLI`, `CODUSUR` → `PCUSUARI.CODUSUR`, `CODFILIAL` → `PCFILIAL.CODIGO`, `CODCOB` → `PCCOB.CODCOB`, `NUMCAR` → `PCCARREG.NUMCAR`.
+- **Origem do pedido (`ORIGEMPED`):** em apurações de transporte/entrega, pedidos com `ORIGEMPED IN ('B', 'R', 'A')` costumam ser tratados separadamente dos pedidos normais de venda.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
 
 # 📊 Tabela: PCPEDI
 
@@ -1021,7 +1031,17 @@
 | VLBASEIPI | NUMBER(18,6) | Valor base de IPI | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos principais:**
+  - Cabeçalho do pedido: `PCPEDI.NUMPED = PCPEDC.NUMPED`
+  - Produto: `PCPEDI.CODPROD = PCPRODUT.CODPROD` (peso/volume total do item: `NVL(PCPRODUT.VOLUME, 0) * NVL(PCPEDI.QT, 0)`)
+  - Carregamento: `PCPEDI.NUMCAR = PCCARREG.NUMCAR`
+- **Quantidades e preços:** `QT` > 0 indica quantidade pedida válida; evite somar itens de pedidos cancelados juntando com `PCPEDC` (`DTCANCEL IS NULL`).
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*
 
 # 📊 Tabela: PCNFSAID
 
@@ -5110,4 +5130,12 @@
 | ALIQISTAB | NUMBER(18,6) | Alíquota do IS | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Chave composta:** filtre sempre por `CODPROD` e `NUMREGIAO` (ex.: `LEFT JOIN PCTABPR T ON T.CODPROD = P.CODPROD AND T.NUMREGIAO = 1`).
+- **Região do cliente:** a região comercial padrão de cada cliente é obtida em `PCTABPRCLI` (`SELECT NVL(NUMREGIAO, 1) FROM PCTABPRCLI WHERE CODCLI = :CODCLI`).
+- **Preço mínimo:** controlado por `PRECOMINIMOVENDA` por produto/região (`CODPROD`, `NUMREGIAO`).
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

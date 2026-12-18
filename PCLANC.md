@@ -209,4 +209,16 @@
 | BORDEROESCRITURAL | VARCHAR2(1) | Determina se o borderô é do tipo escritural | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos principais:**
+  - Conta gerencial: `INNER JOIN PCCONTA C ON L.CODCONTA = C.CODCONTA`
+  - Fornecedor: `INNER JOIN PCFORNEC F ON L.CODFORNEC = F.CODFORNEC`
+- **Títulos em aberto vs. pagos:**
+  - Em aberto: `L.DTPAGTO IS NULL AND L.VALOR > NVL(L.VPAGO, 0)`
+  - Pagos / baixados: `L.DTPAGTO IS NOT NULL AND NVL(L.VPAGO, 0) > 0` (valor pago em `NVL(L.VPAGO, L.VALOR)`).
+- **Datas:** `DTLANC` (lançamento), `DTEMISSAO` (emissão), `DTVENC` (vencimento) e `DTPAGTO` (pagamento). Use `NVL(NULLIF(L.NUMNOTA, 0), L.RECNUM)` como identificador de documento.
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

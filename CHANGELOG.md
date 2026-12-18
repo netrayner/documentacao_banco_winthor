@@ -7,6 +7,14 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 - Preencher gradualmente as colunas que não possuem comentário no Oracle (`Sem descrição`) nas tabelas principais (`PCPEDC`, `PCPEDI`, `PCPRODUT`, `PCEST`, `PCCLIENT`, `PCPREST`, `PCNFSAID`).
 - Mapear FKs lógicas adicionais (sem constraint física no Oracle) nas tabelas principais.
 
+## 2026-12-18
+
+### Adicionado
+
+- **Auto-refresh do índice FTS5 no MCP:** `scripts/build_search_index.py` agora grava `schema_signature` na tabela `meta` e `scripts/mcp_server.py` reconstrói `winthor_index.db` automaticamente quando detecta alterações (ex.: após `git pull`).
+- **CI expandido:** `scripts/build_dictionary.py --check` agora valida também links internos em `views/`, `plsql/` e `triggers/`; `.github/workflows/validate-dictionary.yml` executa também o build do FTS5 e smoke test do `mcp_server.py`.
+- **Regras de negócio e boas práticas SQL:** enriquecidas mais 5 tabelas centrais (`PCPEDC`, `PCPEDI`, `PCEST`, `PCTABPR`, `PCLANC`), totalizando 18 tabelas com regras SQL práticas.
+
 ## 2026-12-17
 
 ### Adicionado

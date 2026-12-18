@@ -482,4 +482,14 @@
 | VLBASEIPI | NUMBER(18,6) | Valor base de IPI | OPERACIONAL | — |
 
 ---
-*Documentação gerada automaticamente.*
+
+## 📌 Regras de Negócio e Boas Práticas SQL
+
+- **Relacionamentos principais:**
+  - Cabeçalho do pedido: `PCPEDI.NUMPED = PCPEDC.NUMPED`
+  - Produto: `PCPEDI.CODPROD = PCPRODUT.CODPROD` (peso/volume total do item: `NVL(PCPRODUT.VOLUME, 0) * NVL(PCPEDI.QT, 0)`)
+  - Carregamento: `PCPEDI.NUMCAR = PCCARREG.NUMCAR`
+- **Quantidades e preços:** `QT` > 0 indica quantidade pedida válida; evite somar itens de pedidos cancelados juntando com `PCPEDC` (`DTCANCEL IS NULL`).
+
+---
+*Documentação gerada automaticamente e enriquecida com regras SQL do WinThor.*

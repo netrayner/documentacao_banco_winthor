@@ -268,6 +268,19 @@ def run_checks(root: Path) -> int:
             if target and not (root / target).exists():
                 errors.append(f"{doc_name}: link quebrado -> {link}")
 
+    for folder in ("views", "plsql", "triggers"):
+        d = root / folder
+        if not d.is_dir():
+            continue
+        for doc in sorted(d.glob("*.md")):
+            txt = doc.read_text(encoding="utf-8")
+            for link in MD_LINK_RE.findall(txt):
+                if link.startswith(("http://", "https://", "#")):
+                    continue
+                target_path = (doc.parent / link.split("#", 1)[0]).resolve()
+                if not target_path.exists():
+                    errors.append(f"{folder}/{doc.name}: link quebrado -> {link}")
+
     meta_path = root / "schema_metadata.json"
     if not meta_path.is_file():
         errors.append("schema_metadata.json não encontrado")
