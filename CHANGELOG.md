@@ -4,8 +4,19 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 ## [Próximos passos]
 
-- Preencher gradualmente as colunas que não possuem comentário no Oracle (`Sem descrição`) nas tabelas principais (`PCPEDC`, `PCPEDI`, `PCPRODUT`, `PCEST`, `PCCLIENT`, `PCPREST`, `PCNFSAID`).
-- Mapear FKs lógicas adicionais (sem constraint física no Oracle) nas tabelas principais.
+- Preencher as colunas restantes marcadas como `Sem descrição` nas tabelas principais (especialmente `PCCLIENT` e `PCPEDC`) e revisar tabelas secundárias de alto uso (`PCMOV`, `PCNFENT`, `PCLANC`).
+- Expandir o mapeamento de FKs lógicas para demais tabelas centrais (`PCMOV`, `PCNFENT`, `PCLANC`, `PCTABPR`, `PCPEDIDO`, `PCITEM`, `PCCARREG`).
+
+## 2026-12-21
+
+### Adicionado
+
+- **Descrições preenchidas por referência cruzada nas 7 tabelas principais:** **573 descrições** recuperadas de colunas já documentadas no próprio repositório (com limpeza de duplicidades `\t` e *overrides* curados para colunas ambíguas): `PCPEDC` (+145), `PCNFSAID` (+138), `PCPREST` (+129), `PCPEDI` (+92), `PCEST` (+44), `PCCLIENT` (+23) e `PCPRODUT` (+2).
+- **FKs lógicas mapeadas nas 7 tabelas principais:** **103 FKs lógicas** adicionadas no formato `[TABELA](TABELA.md) (lógica)` (compatível com links clicáveis e com `get_related` do servidor MCP): `PCPEDC` (+27), `PCNFSAID` (+26), `PCPREST` (+17), `PCPEDI` (+13), `PCCLIENT` (+10), `PCPRODUT` (+8) e `PCEST` (+2).
+
+### Corrigido
+
+- **`README.md`:** sincronizadas contagens de `llms-full.txt` (`83.343 linhas, 4,99 MB`), data de atualização (`21/12/2026`) e seção "Limitações conhecidas" (versão `9.0.17.000` já registrada em `schema_metadata.json`).
 
 ## 2026-12-18
 

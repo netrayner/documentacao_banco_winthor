@@ -11,7 +11,7 @@
 | PESOLIQ | NUMBER(12,6) | Peso líquido (Kg) — Indica Peso Líquido do produto | OPERACIONAL | — |
 | PESOBRUTO | NUMBER(12,6) | Peso bruto (Kg) — Indica Peso Bruto do produto | OPERACIONAL | — |
 | CODEPTO | NUMBER(6,0) | Departamento — Código do departamento vinculado ao produto, cadastro rotina 513 | OPERACIONAL | — |
-| CODSEC | NUMBER(6,0) | Seção — Código da Seção vinculado ao produto cadastro, rotina 571 | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Seção — Código da Seção vinculado ao produto cadastro, rotina 571 | OPERACIONAL | [PCSECAO](PCSECAO.md) (lógica) |
 | PCOMINT1 | NUMBER(6,2) | % Vendedor interno | OPERACIONAL | — |
 | TEMREPOS | NUMBER(4,0) | Tempo de reposição estoque(dias) — Quantidade de dias para reposição do produto no estoque, utilizado para calculo da sugestão de compra | OPERACIONAL | — |
 | QTUNIT | NUMBER(6,2) | Qtde unit.embalagem(Venda) — Quantidade unitária na embalagem de venda | OPERACIONAL | — |
@@ -76,9 +76,9 @@
 | PERCDESC4 | NUMBER(12,4) | % Desconto comercial 4 — Desconto comercial concedido pelo fornecedor dentro da NF | OPERACIONAL | — |
 | PERICMSANTECIPADO | NUMBER(14,4) | % ICMS Antecipado — Percentual de ICMS antecipado utilizado na entrada da mercadoria | OPERACIONAL | — |
 | CODPRODSIMILAR | NUMBER(6,0) | CODPRODSIMILAR | OPERACIONAL | — |
-| CODCATEGORIA | NUMBER(6,0) | Categoria — Código da Categoria vinculado ao produto, cadastro rotina 549 | OPERACIONAL | — |
-| CODSUBCATEGORIA | NUMBER(6,0) | Sub-Categoria — Código da Sub-Categoria vinculado ao produto, cadastro rotina 569 | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Código filial — Vincula o produto somente a uma filial, caso seja nulo(ESC), esse produto será utilizado em todas as filiais. | OPERACIONAL | — |
+| CODCATEGORIA | NUMBER(6,0) | Categoria — Código da Categoria vinculado ao produto, cadastro rotina 549 | OPERACIONAL | [PCCATEGORIA](PCCATEGORIA.md) (lógica) |
+| CODSUBCATEGORIA | NUMBER(6,0) | Sub-Categoria — Código da Sub-Categoria vinculado ao produto, cadastro rotina 569 | OPERACIONAL | [PCSUBCATEGORIA](PCSUBCATEGORIA.md) (lógica) |
+| CODFILIAL | VARCHAR2(2) | Código filial — Vincula o produto somente a uma filial, caso seja nulo(ESC), esse produto será utilizado em todas as filiais. | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
 | TIPODESCARGA | VARCHAR2(1) | Tipo de calculo descarga — Indica se o calculo de receita de descarga será por peso ou volume | OPERACIONAL | — |
 | STATUS | VARCHAR2(1) | Status | OPERACIONAL | — |
 | PERCOUTRASDESP | NUMBER(14,4) | % Outras despesas dentro NF — Percentual outras despesas dentro da NF entrada | OPERACIONAL | — |
@@ -126,8 +126,8 @@
 | LOTEPRODUCAO | NUMBER(14,2) | LOTEPRODUCAO | OPERACIONAL | — |
 | AUTORIZATIPO4 | VARCHAR2(1) | AUTORIZATIPO4 | OPERACIONAL | — |
 | ACEITAVENDAFRACAO | VARCHAR2(1) | Aceita venda fracionada | OPERACIONAL | — |
-| CODFUNCCADASTRO | NUMBER(8,0) | Cód. Funcionário cadastro — Código do usuário que cadastrou o produto | OPERACIONAL | — |
-| CODFUNCULTALTER | NUMBER(8,0) | Cód. Funcionário últ.alteração — Código do usuário que fez a última alteração no cadastro | OPERACIONAL | — |
+| CODFUNCCADASTRO | NUMBER(8,0) | Cód. Funcionário cadastro — Código do usuário que cadastrou o produto | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODFUNCULTALTER | NUMBER(8,0) | Cód. Funcionário últ.alteração — Código do usuário que fez a última alteração no cadastro | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
 | CODFISCAL | NUMBER(10,0) | CODFISCAL | OPERACIONAL | — |
 | SITTRIBUT | VARCHAR2(3) | SITTRIBUT | OPERACIONAL | — |
 | MARGEMMIN | NUMBER(4,2) | % Margem mínima de venda | OPERACIONAL | — |
@@ -434,8 +434,8 @@
 | QTDEMAXSEPARPEDIDO | NUMBER(4,0) | Indica a quantidade máxima para separação por pedido. | OPERACIONAL | — |
 | PERCDESPFORANF | NUMBER(12,4) | Indica o percentual de despesa fora da nota. | OPERACIONAL | — |
 | PRAZOMAXINDENIZACAO | NUMBER(3,0) | Indica o prazo máximo para indenização ou troca. | OPERACIONAL | — |
-| CODFILIALRETIRA | VARCHAR2(2) | Indica o código da filial retira padrão. | OPERACIONAL | — |
-| CODMARCA | NUMBER(8,0) | Indica o peso da embalagem. | OPERACIONAL | — |
+| CODFILIALRETIRA | VARCHAR2(2) | Indica o código da filial retira padrão. | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODMARCA | NUMBER(8,0) | Indica o peso da embalagem. | OPERACIONAL | [PCMARCA](PCMARCA.md) (lógica) |
 | PESOEMBALAGEM | NUMBER(14,7) | Indica o peso da embalagem. | OPERACIONAL | — |
 | EX_DOSEAMENTO | VARCHAR2(1) | Exibir o doseamento do produto. | OPERACIONAL | — |
 | EX_IMPUREZA | VARCHAR2(1) | Exibir impureza do produto. | OPERACIONAL | — |
@@ -679,7 +679,7 @@
 | PRODUSAENGRADADO | VARCHAR2(1) | Produto Utiliza Engradado — Define se o produto utiliza engradado na venda. | OPERACIONAL | — |
 | CODPRODENGRADADO | NUMBER(6,0) | Código Engradado — Indica qual é o engradado utilizado para o produto na venda. | OPERACIONAL | — |
 | FATCONVPRODENGRAD | NUMBER(18,6) | Fator de Conversão Engradado — Indica o valor de conversão entre o produto vendido e o engradado. | OPERACIONAL | — |
-| CODCEST | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
+| CODCEST | VARCHAR2(7) | Código do CEST | OPERACIONAL | — |
 | CODCESTDEV | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
 | PERCENTUALCPRB | NUMBER(26,6) | Percentual de CPRB para o serviço | OPERACIONAL | — |
 | CODIGOCNAE | NUMBER(20,0) | Código CNAE referente ao serviço | OPERACIONAL | — |
@@ -778,7 +778,7 @@
 | NUMERO | NUMBER(9,2) | Número — Endereçamento do produto, Indica o Número do produto. Números são considerados Intervalos, geralmente o espaço de um palete é um número. | OPERACIONAL | — |
 | NUMEROCX | NUMBER(9,2) | Indica o numero do endereço do produto. | OPERACIONAL | — |
 | ALIQUOTATCIF | NUMBER(18,6) | Alíquota TCIF — Alíquota que será calcula o valor do TCIF. Caso não informado será considerado 1.5%. | OPERACIONAL | — |
-| CLASSEVENDAQT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| CLASSEVENDAQT | VARCHAR2(1) | Classe de Venda em Qtde. | OPERACIONAL | — |
 | PMPFMEDICAMENTO | NUMBER(18,6) | PMPF do Medicamento | OPERACIONAL | — |
 | PRECOFABRICA | NUMBER(18,6) | Preço Fábrica do Medicamento | OPERACIONAL | — |
 | USAPMPFBASEST | VARCHAR2(1) | Usa Preço Máximo Pessoa Física como Base de ST | OPERACIONAL | — |

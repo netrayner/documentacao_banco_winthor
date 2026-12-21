@@ -21,13 +21,13 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 | Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.647 tabelas |
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
 | Contextos fatiados (IA) | [`llms-core.txt`](llms-core.txt) + [`llms-vendas.txt`](llms-vendas.txt), [`llms-fiscal-reforma.txt`](llms-fiscal-reforma.txt), [`llms-compras.txt`](llms-compras.txt), [`llms-financeiro.txt`](llms-financeiro.txt), [`llms-estoque-wms.txt`](llms-estoque-wms.txt) |
-| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 83.295 linhas, 4,98 MB |
+| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 83.343 linhas, 4,99 MB |
 | Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
 | Views do banco | [`views/_INDICE_VIEWS.md`](views/_INDICE_VIEWS.md) — **199** views com colunas e tabelas base |
 | Functions / Packages PL/SQL | [`plsql/_INDICE_PLSQL.md`](plsql/_INDICE_PLSQL.md) — **334** objetos com assinaturas e dependências |
 | Triggers | [`triggers/_INDICE_TRIGGERS.md`](triggers/_INDICE_TRIGGERS.md) — **429** triggers mapeadas por tabela |
 
-Última atualização do repositório: **17/12/2026** (WinThor **`9.0.17.000`**, extração Oracle **`2026-12-17`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
+Última atualização do repositório: **21/12/2026** (WinThor **`9.0.17.000`**, extração Oracle **`2026-12-17`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
 
 ---
 
@@ -65,7 +65,7 @@ PCPEDI e PCSUPERV. Trate as datas usando TRUNC(PCPEDC.DATA).
 
 - Cole o conteúdo de `llms.txt` para contextualizar a IA sobre as regras do WinThor.
 - Anexe um recorte modular conforme a tarefa (`llms-core.txt`, `llms-vendas.txt`, `llms-fiscal-reforma.txt`, `llms-compras.txt`, `llms-financeiro.txt` ou `llms-estoque-wms.txt`) — muito mais rápido e econômico que o arquivo completo.
-- Ou anexe `llms-full.txt` (4,98 MB) apenas para análises sobre o schema inteiro.
+- Ou anexe `llms-full.txt` (4,99 MB) apenas para análises sobre o schema inteiro.
 
 ### Via Servidor MCP Local (Cursor / Claude Desktop / Antigravity)
 
@@ -157,7 +157,7 @@ python3 scripts/build_dictionary.py --check
 ## ⚠️ Limitações conhecidas
 
 - **Descrições ausentes (`Sem descrição`)**: colunas que não possuíam comentário no dicionário Oracle original estão marcadas como `Sem descrição` (os antigos marcadores `NaN` foram totalmente removidos em 06/12/2026). Contribuições com descrições reais conferidas no WinThor são bem-vindas.
-- **Versão do WinThor da extração atual não registrada**: a versão exata do ERP na extração original de 07/10/2026 não foi anotada. A partir desta versão, o campo `winthor_version` em [`schema_metadata.json`](schema_metadata.json) deve ser preenchido via `scripts/build_dictionary.py --winthor-version ...` a cada regeneração.
+- **Versão do WinThor registrada**: a extração atual corresponde ao WinThor **`9.0.17.000`** (`2026-12-17`), registrada em [`schema_metadata.json`](schema_metadata.json). A cada nova extração, atualize via `scripts/build_dictionary.py --winthor-version ...`.
 - **Sem dados de negócio**: este repositório documenta o schema, não os dados. Nenhuma linha de pedido, cliente ou título está aqui.
 
 ---

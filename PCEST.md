@@ -4,12 +4,12 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODFILIAL | VARCHAR2(2) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| CODPROD | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| QTEST | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODPROD | NUMBER(6,0) | Código do produto | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) (lógica) |
+| QTEST | NUMBER(22,8) | Estoque Contábil do produto | OPERACIONAL | — |
 | ESTMIN | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| DTULTENT | DATE | Sem descrição | OPERACIONAL | — |
-| DTULTSAIDA | DATE | Sem descrição | OPERACIONAL | — |
+| DTULTENT | DATE | Data da última entrada | OPERACIONAL | — |
+| DTULTSAIDA | DATE | Data da última saída | OPERACIONAL | — |
 | QTVENDMES | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTVENDMES1 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTVENDMES2 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
@@ -19,33 +19,33 @@
 | VLVENDMES | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
 | QTVENDDIA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | VLVENDDIA | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| QTPEDIDA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| VLCUSTODIAREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| VLCUSTOMESREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| VLCUSTODIAFIN | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| VLCUSTOMESFIN | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| QTESTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTPEDIDA | NUMBER(16,3) | Qtde pedida de compra | OPERACIONAL | — |
+| VLCUSTODIAREAL | NUMBER(12,2) | Custo Real do dia | OPERACIONAL | — |
+| VLCUSTOMESREAL | NUMBER(12,2) | Custo Real do Mês | OPERACIONAL | — |
+| VLCUSTODIAFIN | NUMBER(12,2) | Custo Financeiro dia | OPERACIONAL | — |
+| VLCUSTOMESFIN | NUMBER(12,2) | Custo Financeiro do Mês | OPERACIONAL | — |
+| QTESTANT | NUMBER(16,3) | Quantidade estoque anterior | OPERACIONAL | — |
 | PCUSTOANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QTRESERV | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
-| QTULTENT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QTESTGER | NUMBER(22,8) | Sem descrição | OPERACIONAL | — |
+| QTRESERV | NUMBER(22,8) | Qtde reservada | OPERACIONAL | — |
+| QTULTENT | NUMBER(16,3) | Indica a quantidade da ultima entrada. | OPERACIONAL | — |
+| CUSTOULTENT | NUMBER(18,6) | Custo da Última Entrada | OPERACIONAL | — |
+| QTESTGER | NUMBER(22,8) | Qtde de estoque gerencial | OPERACIONAL | — |
 | QTENTDIA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTENTMES | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | VLVENDDIAREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
 | VLVENDMESREAL | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| CUSTOCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QTBLOQUEADA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOCONT | NUMBER(18,6) | Custo Contábíl | OPERACIONAL | — |
+| QTBLOQUEADA | NUMBER(20,6) | Quantidade bloqueada | OPERACIONAL | — |
 | FIMESTOQUE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| QTINDENIZ | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
+| QTINDENIZ | NUMBER(20,6) | QUANTIDADE INDENIZADA | OPERACIONAL | — |
 | QTULTINVENT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTVENDAPERDIDA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| CUSTOREAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOREP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VALORULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREAL | NUMBER(18,6) | Custo Real | OPERACIONAL | — |
+| CUSTOFIN | NUMBER(18,6) | Custo Financeiro | OPERACIONAL | — |
+| CUSTOREP | NUMBER(18,6) | Custo de reposição | OPERACIONAL | — |
+| VALORULTENT | NUMBER(18,6) | Valor da Última Entrada | OPERACIONAL | — |
 | QTBLOQTRANSF | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| QTPENDENTE | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
+| QTPENDENTE | NUMBER(16,3) | QUANTIDADE PENDENTE | OPERACIONAL | — |
 | QTVENDSEMANA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTVENDSEMANA1 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTVENDSEMANA2 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
@@ -53,33 +53,33 @@
 | QTGIRODIA | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | PERCEVOLUCAOVENDA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
 | VLVENDMESANT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| VLCUSTOMESFINANT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| VLCUSTOMESREALANT | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
+| VLCUSTOMESFINANT | NUMBER(14,2) | Custo Financeiro do Mês anterior | OPERACIONAL | — |
+| VLCUSTOMESREALANT | NUMBER(14,2) | Custo Real do Mês anterior | OPERACIONAL | — |
 | NUMNOTAULTENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | PCOMPRAULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLSTULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| MODULO | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| RUA | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| APTO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| VLSTULTENT | NUMBER(18,6) | Valor do ST da última entrada | OPERACIONAL | — |
+| MODULO | NUMBER(2,0) | Módulo | OPERACIONAL | — |
+| RUA | NUMBER(4,0) | Rua do produto no estoque. | OPERACIONAL | — |
+| APTO | NUMBER(4,0) | Descricao coluna APTO | OPERACIONAL | — |
 | DTULTINVENT | DATE | Sem descrição | OPERACIONAL | — |
-| CUSTODOLAR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VALORULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTODOLAR | NUMBER(18,6) | Custo Dolar | OPERACIONAL | — |
+| CUSTOULTENTMED | NUMBER(18,6) | backup campo PCHISTEST | OPERACIONAL | — |
+| VALORULTENTMED | NUMBER(18,6) | backup campo PCHISTEST | OPERACIONAL | — |
 | QTRESERVMED | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTREQUISICAO | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| CUSTOREALSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOREALSEMST | NUMBER(18,6) | Custo real sem st | OPERACIONAL | — |
 | DTULTPEDCOMPRA | DATE | Sem descrição | OPERACIONAL | — |
-| CUSTOULTPEDCOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| CUSTOULTPEDCOMPRA | NUMBER(18,6) | backup campo PCHISTEST | OPERACIONAL | — |
+| CUSTOULTENTFIN | NUMBER(18,6) | Custo Financeiro última entrada | OPERACIONAL | — |
 | DTULTDESDOBRA | DATE | Sem descrição | OPERACIONAL | — |
-| CORREDOR | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| CORREDOR | NUMBER(4,0) | CORREDOR | OPERACIONAL | — |
 | QTLOJA | NUMBER(20,8) | Sem descrição | OPERACIONAL | — |
-| BASEBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| STBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOPROXIMACOMPRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSENTULTENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| MOTIVOBLOQESTOQUE | VARCHAR2(80) | Sem descrição | OPERACIONAL | — |
+| BASEBCR | NUMBER(18,6) | Valor base BCR | OPERACIONAL | — |
+| STBCR | NUMBER(18,6) | ST de BCR | OPERACIONAL | — |
+| CUSTOPROXIMACOMPRA | NUMBER(18,6) | Custo próxima compra | OPERACIONAL | — |
+| NUMTRANSENTULTENT | NUMBER(10,0) | Número da transação da última entrada | OPERACIONAL | — |
+| CUSTOULTENTANT | NUMBER(18,6) | Custo última entrada anterior | OPERACIONAL | — |
+| MOTIVOBLOQESTOQUE | VARCHAR2(80) | Indica o motivo do bloqueio do estoque por lote. | OPERACIONAL | — |
 | CODDEVOL | NUMBER(4,0) | Código do motivo de devolução que é cadastrada na rotina 518 onde o tipo é BO. | OPERACIONAL | — |
 | QTDEVOLMES | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | QTDEVOLMES1 | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
@@ -150,7 +150,7 @@
 | VLIPIULTENT | NUMBER(18,6) | Valor de IPI da ultima entrada | OPERACIONAL | — |
 | PERCIPIULTENT | NUMBER(18,6) | Percentual de IPI da ultima entrada | OPERACIONAL | — |
 | QTTRANSITOTV13 | NUMBER(22,8) | Quantidade de estoque em trânsito | OPERACIONAL | — |
-| CODCEST | VARCHAR2(7) | Sem descrição | OPERACIONAL | — |
+| CODCEST | VARCHAR2(7) | Código do CEST | OPERACIONAL | — |
 | IDENTIFICADOR | NUMBER(16,0) | Identificar o número da transação que realizou a ultima alteração | OPERACIONAL | — |
 | TEMESTOQUEECOMMERCE | VARCHAR2(1) | Identifica se tem ou não estoque no e-commerce (InfraCommerce/Unilever) | OPERACIONAL | — |
 | QTINDUSTRIA | NUMBER(20,6) | Estoque físico da industria no estoque geral | OPERACIONAL | — |
@@ -197,7 +197,7 @@
 | PERICMSANTECIPADOULTENT | NUMBER(12,4) | PERCENTUAL DE ICMS ANTECIPADO DA ULTIMA ENTRADA | OPERACIONAL | — |
 | PERICMULTENT | NUMBER(12,4) | PERCENTUAL DE ICMS DA ULTIMA ENTRADA | OPERACIONAL | — |
 | QTTRANSITOBENEFIC | NUMBER(22,8) | Quantidade de estoque em trânsito específica para beneficiamento | OPERACIONAL | — |
-| NUMERO | NUMBER(9,2) | Sem descrição | OPERACIONAL | — |
+| NUMERO | NUMBER(9,2) | Número | OPERACIONAL | — |
 | NUMEROCX | NUMBER(9,2) | Indica o numero do endereço do produto. | OPERACIONAL | — |
 | CSTULTENT | VARCHAR2(3) | CST relativo à ultima entrada | OPERACIONAL | — |
 | ORIGEMERCTRIBULTENT | VARCHAR2(3) | Origem do produto para situação tributária relativo a ultima entrada | OPERACIONAL | — |
