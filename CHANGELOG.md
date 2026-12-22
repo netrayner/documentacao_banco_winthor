@@ -4,8 +4,14 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 ## [Próximos passos]
 
-- Preencher as colunas restantes marcadas como `Sem descrição` nas tabelas principais (especialmente `PCCLIENT` e `PCPEDC`) e revisar tabelas secundárias de alto uso (`PCMOV`, `PCNFENT`, `PCLANC`).
-- Expandir o mapeamento de FKs lógicas para demais tabelas centrais (`PCMOV`, `PCNFENT`, `PCLANC`, `PCTABPR`, `PCPEDIDO`, `PCITEM`, `PCCARREG`).
+- Preencher as colunas restantes marcadas como `Sem descrição` nas tabelas principais (`PCCLIENT`, `PCPEDC`, `PCEST`) e secundárias (`PCTABPR`, `PCCARREG`, `PCNFENT`).
+
+## 2026-12-22
+
+### Adicionado
+
+- **Descrições preenchidas por referência cruzada nas 7 tabelas secundárias de alto uso:** **428 descrições** recuperadas de colunas já documentadas no repositório: `PCMOV` (+237), `PCLANC` (+61), `PCNFENT` (+58), `PCCARREG` (+37), `PCTABPR` (+34) e `PCITEM` (+1).
+- **FKs lógicas mapeadas nas 7 tabelas secundárias:** **56 FKs lógicas** adicionadas no formato `[TABELA](TABELA.md) (lógica)`: `PCMOV` (+22), `PCPEDIDO` (+8), `PCNFENT` (+7), `PCLANC` (+7), `PCCARREG` (+6), `PCTABPR` (+3) e `PCITEM` (+3).
 
 ## 2026-12-21
 

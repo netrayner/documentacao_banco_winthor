@@ -2,10 +2,10 @@
   "winthor_version": "9.0.17.000",
   "extracted_at": "2026-12-17",
   "extraction_routine": "Oracle ALL_TAB_COLUMNS + ALL_COL_COMMENTS + PCDICIONARIOITEM + ALL_CONSTRAINTS + PCDICIONARIOFKITEM + PCVERSAOBD",
-  "last_build_at": "2026-12-21",
+  "last_build_at": "2026-12-22",
   "tables_count": 2647,
   "columns_count": 55736,
   "llms_full_lines": 83343,
-  "llms_full_bytes": 5237402,
+  "llms_full_bytes": 5244164,
   "notes": "Schema convertido para tabelas Markdown reais; marcadores NaN removidos em 2026-12-06; llms-full.txt definido como arquivo consolidado canônico."
 }

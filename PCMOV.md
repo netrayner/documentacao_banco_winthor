@@ -4,257 +4,257 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| DTMOV | DATE | Sem descrição | OPERACIONAL | — |
-| CODPROD | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODOPER | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| DTMOV | DATE | Data da movimentação | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código do produto | OPERACIONAL | [PCPRODUT](PCPRODUT.md) (lógica) |
+| NUMNOTA | NUMBER(10,0) | Número da nota | OPERACIONAL | — |
+| CODOPER | VARCHAR2(2) | Código da Operação | OPERACIONAL | — |
 | QT | NUMBER(20,6) | Quantidade faturada da mercadoria. | OPERACIONAL | — |
 | PUNIT | NUMBER(18,6) | Preço unitario da mercadoria. | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
 | STATUS | VARCHAR2(2) | Classificação ABC do produto. | OPERACIONAL | — |
-| CODCLI | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODUSUR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CUSTOFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMCAR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| NUMPED | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| PTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMREGIAO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| CUSTOCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| ST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| SITTRIBUT | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| BASEICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| BASEICST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| ALIQICST | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
-| QTCONT | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
-| PUNITCONT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOREAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODEPTO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODSEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| VLFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLOUTROS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOCONTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOREALANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOFINANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMBONUS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODPLPAG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PERCIPI | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCICM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCST | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCBON | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCFRETE | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCDESC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSDEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VALORULTENTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VALORULTENT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QTESTGERANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| QTESTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| QTSALDOESTGER | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| QTSALDOEST | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| VLBASEIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLIPI | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CODMOTORISTA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| PERICMSANTECIPADO | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| NUMLANCCP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFISCAL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODST | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| PUNITNF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCOM | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODFILIALNF | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| VLDESCONTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CODDEVOL | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| ESTOQUEDESBLOQUEADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VLBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCDESPADICIONAL | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCDESPFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCFRETEFOB | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCOUTRASDESP | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLOUTRASDESP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLDESCCUSTOCMV | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCIVA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCINTEIRO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
-| PERCQUEBRADO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
-| PERCIMPUREZA | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
-| PERCVERMELHO | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
-| PERCUMIDADE | NUMBER(6,3) | Sem descrição | OPERACIONAL | — |
-| NUMBONO | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| PERCICMRED | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| QTVENDAEMB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
-| PVENDAEMB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
-| NUMSEQ | NUMBER(20,0) | Sem descrição | OPERACIONAL | — |
-| QTEMBALAGEM | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
-| PVENDAEMBALAGEM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOREP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMIDF | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| NUMFORMULARIO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODCERTIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODAUXILIAR | NUMBER(20,0) | Cód.Auxiliar do produto. | OPERACIONAL | — |
-| DTCANCEL | DATE | Sem descrição | OPERACIONAL | — |
-| DTMOVLOG | DATE | Sem descrição | OPERACIONAL | — |
-| CODPRODPRINC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| PERPIS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLCREDPIS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLCREDICMS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERICMFRETE | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| VLCREDICMSFRETE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QTULTENTANT | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
-| DTULTENTANT | DATE | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VALORULTENTMED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTMEDANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VALORULTENTMEDANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELA2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QTAVARIA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
-| HORAPRODUCAO | DATE | Sem descrição | OPERACIONAL | — |
-| VLDESCSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCOUTROSCUSTOS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| CODFUNCREQ | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DATAFABRICACAO | DATE | Sem descrição | OPERACIONAL | — |
-| DATAVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
-| REFCOR | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| CODFUNCLANC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DATALIBQUARENTENA | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCQUARENTENA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| QTHORAS | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
-| QTDEVOL | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
-| VLDESCICMISENCAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMLOTE | VARCHAR2(15) | Sem descrição | OPERACIONAL | — |
-| NUMOP | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSOP | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CUSTOREALSEMSTANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOREALSEMST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLINDENIZ | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCSUFRAMA | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| TIPOTIS | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ALIQUOTATIS | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| INDLOCAL | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERICMGUIAPROPRIA | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
-| CUSTOREPANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCICMCP | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSAVULSA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| IVA | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS1 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| ALIQICMS2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PAUTA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCBASERED | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| VLDESCCOM | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERDESCCOM | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLDESCFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERDESCFIN | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERBONIFIC | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| HORALANC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| MINUTOLANC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| ROTINALANC | VARCHAR2(48) | Sem descrição | OPERACIONAL | — |
-| EQUIPLANC | VARCHAR2(64) | Sem descrição | OPERACIONAL | — |
-| FUNCLANC | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
-| PERFRETECMV | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| VLDESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| STCLIENTEGNRE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| COMPLEMENTO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CUSTOFINEST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCBASEREDSTFONTE | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCBASEREDST | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERDESCCUSTO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CODICMTAB | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| TXVENDA | NUMBER(8,6) | Sem descrição | OPERACIONAL | — |
-| NUMFORMULARIO2 | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| PERCOM2 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCOM3 | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERCISS | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| VLISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCCREDICMPRESUMIDO | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTFIN | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTFINANT | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| BASEBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| STBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CODPROMOCAO | VARCHAR2(10) | Sem descrição | OPERACIONAL | — |
-| PRAZOMEDIO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| LOCALIZACAO | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
+| CODCLI | NUMBER(8,0) | Código do cliente | OPERACIONAL | [PCCLIENT](PCCLIENT.md) (lógica) |
+| CODUSUR | NUMBER(8,0) | Código do RCA | OPERACIONAL | [PCUSUARI](PCUSUARI.md) (lógica) |
+| CUSTOFIN | NUMBER(18,6) | Custo Financeiro | OPERACIONAL | — |
+| NUMCAR | NUMBER(8,0) | Número do carregamento | OPERACIONAL | [PCCARREG](PCCARREG.md) (lógica) |
+| NUMPED | NUMBER(10,0) | Número do pedido | OPERACIONAL | [PCPEDC](PCPEDC.md) (lógica) |
+| PTABELA | NUMBER(18,6) | Preço tabela | OPERACIONAL | — |
+| NUMREGIAO | NUMBER(4,0) | Número da região | OPERACIONAL | [PCREGIAO](PCREGIAO.md) (lógica) |
+| CUSTOCONT | NUMBER(18,6) | Custo Contábíl | OPERACIONAL | — |
+| ST | NUMBER(18,6) | Valor do ST | OPERACIONAL | — |
+| SITTRIBUT | VARCHAR2(3) | Situação tributária | OPERACIONAL | — |
+| BASEICMS | NUMBER(18,6) | Base do icms | OPERACIONAL | — |
+| BASEICST | NUMBER(18,6) | Valor Base de Substituição de Tributação. | OPERACIONAL | — |
+| ALIQICST | NUMBER(4,2) | Alíquota de ICST. | OPERACIONAL | — |
+| QTCONT | NUMBER(20,6) | Qt.Entrada. | OPERACIONAL | — |
+| PUNITCONT | NUMBER(18,6) | Indica o valor unitário. | OPERACIONAL | — |
+| CUSTOREAL | NUMBER(18,6) | Custo Real | OPERACIONAL | — |
+| NUMNOTADEV | NUMBER(10,0) | Número da nota de devolução | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Número da transação de venda | OPERACIONAL | [PCNFSAID](PCNFSAID.md) (lógica) |
+| CODEPTO | NUMBER(6,0) | Código do departamento | OPERACIONAL | — |
+| CODSEC | NUMBER(6,0) | Código da Seção | OPERACIONAL | [PCSECAO](PCSECAO.md) (lógica) |
+| VLFRETE | NUMBER(18,6) | Valor do frete | OPERACIONAL | — |
+| VLOUTROS | NUMBER(18,6) | Valor de outras despesas | OPERACIONAL | — |
+| CUSTOCONTANT | NUMBER(18,6) | Custo contábil anterior | OPERACIONAL | — |
+| CUSTOREALANT | NUMBER(18,6) | Custo real anterior. | OPERACIONAL | — |
+| CUSTOFINANT | NUMBER(18,6) | Custo financeiro anterior. | OPERACIONAL | — |
+| NUMBONUS | NUMBER(10,0) | Descricao coluna NUMBONUS | OPERACIONAL | [PCBONUSC](PCBONUSC.md) (lógica) |
+| NUMTRANSENT | NUMBER(10,0) | Transação de entrada | OPERACIONAL | [PCNFENT](PCNFENT.md) (lógica) |
+| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | [PCFORNEC](PCFORNEC.md) (lógica) |
+| CODPLPAG | NUMBER(4,0) | Código do plano de pagamento | OPERACIONAL | [PCPLPAG](PCPLPAG.md) (lógica) |
+| PERCIPI | NUMBER(12,4) | Percentual de IPI | OPERACIONAL | — |
+| PERCICM | NUMBER(12,4) | Alíquota de ICMS | OPERACIONAL | — |
+| PERCST | NUMBER(12,4) | Percentual do st nf | OPERACIONAL | — |
+| PERCBON | NUMBER(12,4) | Percentual de bonificacao. | OPERACIONAL | — |
+| PERCFRETE | NUMBER(12,4) | Percentual do frete | OPERACIONAL | — |
+| PERCDESC | NUMBER(18,6) | Percentual de desconto | OPERACIONAL | — |
+| NUMTRANSDEV | NUMBER(10,0) | Número de transferência de devolução | OPERACIONAL | — |
+| CUSTOULTENTANT | NUMBER(18,6) | Custo última entrada anterior | OPERACIONAL | — |
+| VALORULTENTANT | NUMBER(18,6) | Valor ultima entrada anterior | OPERACIONAL | — |
+| CUSTOULTENT | NUMBER(18,6) | Custo da Última Entrada | OPERACIONAL | — |
+| VALORULTENT | NUMBER(18,6) | Valor da Última Entrada | OPERACIONAL | — |
+| QTESTGERANT | NUMBER(16,3) | QUANTIDADE GERENCIAL ANTERIOR | OPERACIONAL | — |
+| QTESTANT | NUMBER(16,3) | Quantidade estoque anterior | OPERACIONAL | — |
+| QTSALDOESTGER | NUMBER(16,3) | Quantidade saldo estoque gerencial | OPERACIONAL | — |
+| QTSALDOEST | NUMBER(16,3) | Quantidade saldo estoque | OPERACIONAL | — |
+| VLBASEIPI | NUMBER(18,6) | Valor base de IPI | OPERACIONAL | — |
+| VLIPI | NUMBER(18,6) | Valor do IPI | OPERACIONAL | — |
+| CODMOTORISTA | NUMBER(8,0) | Código do motorista | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| PERICMSANTECIPADO | NUMBER(12,4) | Percentual do ICMS antecipado. | OPERACIONAL | — |
+| NUMLANCCP | NUMBER(8,0) | Número do lançamento CCP | OPERACIONAL | — |
+| CODFISCAL | NUMBER(8,0) | Código Fiscal | OPERACIONAL | — |
+| CODST | NUMBER(4,0) | Código do ST | OPERACIONAL | [PCTRIBUT](PCTRIBUT.md) (lógica) |
+| PUNITNF | NUMBER(18,6) | Preço unitário da NF | OPERACIONAL | — |
+| PERCOM | NUMBER(8,4) | Percentual de comissão | OPERACIONAL | — |
+| CODFILIALNF | VARCHAR2(2) | Filial Virtual | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| VLDESCONTO | NUMBER(18,6) | Valor Desconto | OPERACIONAL | — |
+| CODDEVOL | NUMBER(4,0) | Código | OPERACIONAL | — |
+| ESTOQUEDESBLOQUEADO | VARCHAR2(1) | Estoque desbloqueado | OPERACIONAL | — |
+| VLBONIFIC | NUMBER(18,6) | Valor de bonificação | OPERACIONAL | — |
+| PERCDESPADICIONAL | NUMBER(12,4) | Percentual ST GUIA. | OPERACIONAL | — |
+| PERCDESPFIN | NUMBER(12,4) | % Desp. financ. (Vendor) | OPERACIONAL | — |
+| PERCFRETEFOB | NUMBER(12,4) | % de frete FOB para o fornecedor na filial. | OPERACIONAL | — |
+| PERCOUTRASDESP | NUMBER(12,4) | Percentual Outras Despesas. | OPERACIONAL | — |
+| VLOUTRASDESP | NUMBER(18,6) | Acréscimos no item | OPERACIONAL | — |
+| PERCDESCFIN | NUMBER(12,4) | Percentual de desconto financeiro por linha de prazo | OPERACIONAL | — |
+| VLDESCCUSTOCMV | NUMBER(12,4) | Valor desconto custo CMV | OPERACIONAL | — |
+| PERCIVA | NUMBER(12,4) | Alíquota de iva | OPERACIONAL | — |
+| PERCINTEIRO | NUMBER(6,3) | Classificação arroz rotina 1330. | OPERACIONAL | — |
+| PERCQUEBRADO | NUMBER(6,3) | % quebrado | OPERACIONAL | — |
+| PERCIMPUREZA | NUMBER(6,3) | Classificação arroz rotina 1330. | OPERACIONAL | — |
+| PERCVERMELHO | NUMBER(6,3) | Classificação arroz rotina 1330. | OPERACIONAL | — |
+| PERCUMIDADE | NUMBER(6,3) | % umidade | OPERACIONAL | — |
+| NUMBONO | NUMBER(8,0) | Número do bonus | OPERACIONAL | — |
+| PERCICMRED | NUMBER(12,4) | Alíquota de redução ICMS | OPERACIONAL | — |
+| QTVENDAEMB | NUMBER(12,3) | Quantidade venda embralagem | OPERACIONAL | — |
+| PVENDAEMB | NUMBER(12,3) | Preço de venda embalagem | OPERACIONAL | — |
+| NUMSEQ | NUMBER(20,0) | Número sequencial dos itens | OPERACIONAL | — |
+| QTEMBALAGEM | NUMBER(12,3) | Quantidade embalagem | OPERACIONAL | — |
+| PVENDAEMBALAGEM | NUMBER(18,6) | Preço de venda embalagem | OPERACIONAL | — |
+| CUSTOREP | NUMBER(18,6) | Custo de reposição | OPERACIONAL | — |
+| NUMIDF | VARCHAR2(30) | Número IDF | OPERACIONAL | — |
+| NUMFORMULARIO | NUMBER(10,0) | Número do formulário. | OPERACIONAL | — |
+| CODCERTIFIC | NUMBER(8,0) | Código do certificado | OPERACIONAL | — |
+| CODAUXILIAR | NUMBER(20,0) | Cód.Auxiliar do produto. | OPERACIONAL | [PCEMBALAGEM](PCEMBALAGEM.md) (lógica) |
+| DTCANCEL | DATE | Data de cancelamento | OPERACIONAL | — |
+| DTMOVLOG | DATE | Data de gravação do registro no banco de dados | OPERACIONAL | — |
+| CODPRODPRINC | NUMBER(6,0) | Código do produto principal | OPERACIONAL | — |
+| PERPIS | NUMBER(12,4) | Percentual PIS | OPERACIONAL | — |
+| VLCREDPIS | NUMBER(18,6) | Valor do crédito de pis | OPERACIONAL | — |
+| VLCREDICMS | NUMBER(18,6) | Valor do crédito de icms | OPERACIONAL | — |
+| PERICMFRETE | NUMBER(6,2) | Percentual ICMS frete CIF. | OPERACIONAL | — |
+| VLCREDICMSFRETE | NUMBER(18,6) | Valor do ICMS frete CIF. | OPERACIONAL | — |
+| QTULTENTANT | NUMBER(16,3) | Quantidade ultima entrada anterior | OPERACIONAL | — |
+| DTULTENTANT | DATE | Data de última entrada anterior. | OPERACIONAL | — |
+| CUSTOULTENTMED | NUMBER(18,6) | backup campo PCHISTEST | OPERACIONAL | — |
+| VALORULTENTMED | NUMBER(18,6) | backup campo PCHISTEST | OPERACIONAL | — |
+| CUSTOULTENTMEDANT | NUMBER(18,6) | Custo Última Entrada média anterior. | OPERACIONAL | — |
+| VALORULTENTMEDANT | NUMBER(18,6) | Valor ultima entrada medicamento anterior | OPERACIONAL | — |
+| PTABELA2 | NUMBER(18,6) | Preço tabela 2 | OPERACIONAL | — |
+| QTAVARIA | NUMBER(20,6) | Quantidade de item avariado | OPERACIONAL | — |
+| HORAPRODUCAO | DATE | Hora da produção. | OPERACIONAL | — |
+| VLDESCSUFRAMA | NUMBER(18,6) | Valor desconto suframa | OPERACIONAL | — |
+| PERCOUTROSCUSTOS | NUMBER(12,4) | Percentual de outros custos do item de importação. | OPERACIONAL | — |
+| CODFUNCREQ | NUMBER(8,0) | Código do funcionário requisição | OPERACIONAL | — |
+| DATAFABRICACAO | DATE | Indica a data de fabricação do item. | OPERACIONAL | — |
+| DATAVALIDADE | DATE | Data de Validade | OPERACIONAL | — |
+| REFCOR | VARCHAR2(20) | Referencia | OPERACIONAL | — |
+| CODFUNCLANC | NUMBER(8,0) | Código Funcionário. | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| DATALIBQUARENTENA | DATE | Data de liberação da quarentena. | OPERACIONAL | — |
+| CODFUNCQUARENTENA | NUMBER(8,0) | Código do funcionário em quarentena. | OPERACIONAL | — |
+| QTHORAS | NUMBER(6,2) | Quantidade horas | OPERACIONAL | — |
+| QTDEVOL | NUMBER(20,6) | Quantidade devolvida da indenização. | OPERACIONAL | — |
+| VLDESCICMISENCAO | NUMBER(18,6) | VALOR DESONERAÇÃO IMPOSTO | OPERACIONAL | — |
+| NUMLOTE | VARCHAR2(15) | Número do lote | OPERACIONAL | — |
+| NUMOP | NUMBER(8,0) | Indica o numero da ordem de produção. | OPERACIONAL | — |
+| NUMTRANSOP | NUMBER(10,0) | Número de transação de ordem de produção | OPERACIONAL | — |
+| CUSTOREALSEMSTANT | NUMBER(18,6) | Custo real sem ST anterior. | OPERACIONAL | — |
+| CUSTOREALSEMST | NUMBER(18,6) | Custo real sem st | OPERACIONAL | — |
+| VLINDENIZ | NUMBER(18,6) | Valor indenização | OPERACIONAL | — |
+| PERCSUFRAMA | NUMBER(12,4) | Percentual do suframa | OPERACIONAL | — |
+| VLSUFRAMA | NUMBER(18,6) | Valor total da suframa | OPERACIONAL | — |
+| TIPOTIS | VARCHAR2(1) | Tipo TIS | OPERACIONAL | — |
+| ALIQUOTATIS | NUMBER(5,2) | Aliquota TATIS | OPERACIONAL | — |
+| INDLOCAL | VARCHAR2(1) | Indicador local | OPERACIONAL | — |
+| PERICMGUIAPROPRIA | NUMBER(5,2) | Percentual de ICM quando é guia própria | OPERACIONAL | — |
+| CUSTOREPANT | NUMBER(18,6) | Custo Reposição Anterior. | OPERACIONAL | — |
+| PERCICMCP | NUMBER(10,2) | Percentual de ICM Contas a Pagar | OPERACIONAL | — |
+| NUMTRANSAVULSA | NUMBER(10,0) | O número da transação de Ordem de serviço avulsa usada na reserva. | OPERACIONAL | — |
+| IVA | NUMBER(8,4) | Valor do IVA, que será informada quando o ST for agregado ao valor de outras despesas | OPERACIONAL | — |
+| ALIQICMS1 | NUMBER(12,4) | Alíquota de ICMS Interna. | OPERACIONAL | — |
+| ALIQICMS2 | NUMBER(12,4) | Alíquota de ICMS Externa. | OPERACIONAL | — |
+| PAUTA | NUMBER(18,6) | Valor de pauta do ICMS | OPERACIONAL | — |
+| PERCBASERED | NUMBER(8,4) | Percentual de Base de Redução. | OPERACIONAL | — |
+| VLDESCCOM | NUMBER(18,6) | Valor desconto de comissão | OPERACIONAL | — |
+| PERDESCCOM | NUMBER(12,4) | Percentual de desconto comercial. | OPERACIONAL | — |
+| VLDESCFIN | NUMBER(18,6) | Valor do desconto financeiro | OPERACIONAL | — |
+| PERDESCFIN | NUMBER(12,4) | Mesmo campo gravado no pedido, que é replicado durante o faturamento. | OPERACIONAL | — |
+| PERBONIFIC | NUMBER(12,4) | Percentual de bonificação | OPERACIONAL | — |
+| HORALANC | VARCHAR2(2) | Hora de entrega | OPERACIONAL | — |
+| MINUTOLANC | VARCHAR2(2) | Minuto do lançamento. | OPERACIONAL | — |
+| ROTINALANC | VARCHAR2(48) | ROTINA QUE GRAVOU A INFORMACAO | OPERACIONAL | — |
+| EQUIPLANC | VARCHAR2(64) | Equipamento Lançamento | OPERACIONAL | — |
+| FUNCLANC | VARCHAR2(30) | Funcionário logado que alterou o registro | OPERACIONAL | — |
+| PERFRETECMV | NUMBER(8,4) | Percentual frete CMV | OPERACIONAL | — |
+| VLDESCRODAPE | NUMBER(18,6) | Valor desconto rodapé | OPERACIONAL | — |
+| STCLIENTEGNRE | NUMBER(18,6) | Situação tributária cliente GNRE | OPERACIONAL | — |
+| COMPLEMENTO | VARCHAR2(40) | Complemento | OPERACIONAL | — |
+| CUSTOFINEST | NUMBER(18,6) | Campo para registrar o custo financeiro original do produto. | OPERACIONAL | — |
+| PERCBASEREDSTFONTE | NUMBER(8,4) | Percentual de base de redução ST fonte | OPERACIONAL | — |
+| PERCBASEREDST | NUMBER(8,4) | Será utilizado para o cálculo de redução de base de ST (rotina 209). | OPERACIONAL | — |
+| PERDESCCUSTO | NUMBER(8,4) | Percentual de desconto do custo | OPERACIONAL | — |
+| CODICMTAB | NUMBER(8,4) | Codigo ICMS | OPERACIONAL | — |
+| TXVENDA | NUMBER(8,6) | Taxa de venda | OPERACIONAL | — |
+| NUMFORMULARIO2 | NUMBER(10,0) | Número do formulário 2 | OPERACIONAL | — |
+| PERCOM2 | NUMBER(8,4) | Indica a comissão do primeiro profissional. | OPERACIONAL | — |
+| PERCOM3 | NUMBER(8,4) | Indica a comissão do segundo profissional. | OPERACIONAL | — |
+| PERCISS | NUMBER(8,4) | Percentual de ISS de serviço de transporte | OPERACIONAL | — |
+| VLISS | NUMBER(18,6) | Valor ISS | OPERACIONAL | — |
+| PERCCREDICMPRESUMIDO | NUMBER(8,4) | Percentual do crédido presumido | OPERACIONAL | — |
+| CUSTOULTENTFIN | NUMBER(18,6) | Custo Financeiro última entrada | OPERACIONAL | — |
+| CUSTOULTENTFINANT | NUMBER(18,6) | Custo da Última Entrada Financeira Anterior | OPERACIONAL | — |
+| BASEBCR | NUMBER(18,6) | Valor base BCR | OPERACIONAL | — |
+| STBCR | NUMBER(18,6) | ST de BCR | OPERACIONAL | — |
+| CODPROMOCAO | VARCHAR2(10) | Código da promoção. | OPERACIONAL | — |
+| PRAZOMEDIO | NUMBER(4,0) | Prazo médio | OPERACIONAL | — |
+| LOCALIZACAO | VARCHAR2(40) | Descricao coluna LOCALIZACAO | OPERACIONAL | — |
 | VLCREDPRESUMIDO | NUMBER(18,6) | Indica o valor do credito presumido de ICMS. | OPERACIONAL | — |
-| VLREPASSE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PBONIFIC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLREPASSE | NUMBER(18,6) | Valor Repasse | OPERACIONAL | — |
+| PBONIFIC | NUMBER(18,6) | Preço bonificação | OPERACIONAL | — |
 | PERCVENDA | NUMBER(5,2) | Indica o percentual negociado na venda. | OPERACIONAL | — |
-| NUMTRANSENTULTENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSENTULTENTANT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| PERCIVA2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCALIQINT2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLPAUTA2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| PERCALIQEXT2 | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLBASEGNRE | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
-| VLDESCPISSUFRAMA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QTBLOQUEADA | NUMBER(20,6) | Sem descrição | OPERACIONAL | — |
-| BRINDE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| ITEMDIVERGENTE | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PVENDABASE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| QUALDIVERGENCIA | VARCHAR2(6) | Sem descrição | OPERACIONAL | — |
-| CUSTOULTENTANT2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PRODBONIFICADO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PERCMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| PERCMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| PERCMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| VLMEXIVA | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| VLMEXIEPS | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| VLMEXFPGC | NUMBER(10,6) | Sem descrição | OPERACIONAL | — |
-| VLADICIONALBCST | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLDESCFLEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLREDCOMISS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| TIPODESCAPLICADO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| PBASERCA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PESOBRUTO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLFRETEPORKG | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLFRETECONHEC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLVERBACMV | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| NUMVERBAREBCMV | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| CODEQUIPAMENTO | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| BASEICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLICMSBCR | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCOMSUP | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| PERREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLREDCOMISSSUP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCICM2 | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSENTULTENT | NUMBER(10,0) | Número da transação da última entrada | OPERACIONAL | — |
+| NUMTRANSENTULTENTANT | NUMBER(10,0) | Número de transação de entrada da ultima entrada anterior | OPERACIONAL | — |
+| PERCIVA2 | NUMBER(12,4) | Alíquota de ST Outorgado | OPERACIONAL | — |
+| PERCALIQINT2 | NUMBER(12,4) | Não utilizado. | OPERACIONAL | — |
+| VLPAUTA2 | NUMBER(12,4) | Não utilizado. | OPERACIONAL | — |
+| PERCALIQEXT2 | NUMBER(12,4) | Não utilizado. | OPERACIONAL | — |
+| VLBASEGNRE | NUMBER(20,6) | Valor base GNRE | OPERACIONAL | — |
+| VLDESCPISSUFRAMA | NUMBER(18,6) | Valor desconto PIS suframa | OPERACIONAL | — |
+| QTBLOQUEADA | NUMBER(20,6) | Quantidade bloqueada | OPERACIONAL | — |
+| BRINDE | VARCHAR2(1) | Brinde. | OPERACIONAL | — |
+| ITEMDIVERGENTE | VARCHAR2(1) | Item divergente | OPERACIONAL | — |
+| PVENDABASE | NUMBER(18,6) | Preço de venda base | OPERACIONAL | — |
+| QUALDIVERGENCIA | VARCHAR2(6) | Divergencia do item | OPERACIONAL | — |
+| CUSTOULTENTANT2 | NUMBER(18,6) | Custo Última Entrada anterior 2. | OPERACIONAL | — |
+| PRODBONIFICADO | VARCHAR2(1) | Identificador produto bonificado. | OPERACIONAL | — |
+| PERCMEXIVA | NUMBER(10,6) | Campo usado no Winthor Mexico. | OPERACIONAL | — |
+| PERCMEXIEPS | NUMBER(10,6) | Campo usado no Winthor Mexico. | OPERACIONAL | — |
+| PERCMEXFPGC | NUMBER(10,6) | Campo usado no Winthor Mexico. | OPERACIONAL | — |
+| VLMEXIVA | NUMBER(10,6) | Valor de IVA informado para NFs de consumo/imobilizado (quando a NF não tem itens). | OPERACIONAL | — |
+| VLMEXIEPS | NUMBER(10,6) | Campo usado no Winthor Mexico. | OPERACIONAL | — |
+| VLMEXFPGC | NUMBER(10,6) | Campo usado no Winthor Mexico. | OPERACIONAL | — |
+| VLADICIONALBCST | NUMBER(18,6) | Valor adicional base de calculo st | OPERACIONAL | — |
+| PERDESCFLEX | NUMBER(18,6) | Percentual de desconto Flex | OPERACIONAL | — |
+| VLDESCFLEX | NUMBER(18,6) | Valor desconto Flex | OPERACIONAL | — |
+| PERREDCOMISS | NUMBER(18,6) | Percentual de Redução da Comissão | OPERACIONAL | — |
+| VLREDCOMISS | NUMBER(18,6) | Valor redução comissão supervisor | OPERACIONAL | — |
+| TIPODESCAPLICADO | VARCHAR2(2) | Tipo de desconto aplicado | OPERACIONAL | — |
+| PBASERCA | NUMBER(18,6) | Preço base RCA. | OPERACIONAL | — |
+| PESOBRUTO | NUMBER(18,6) | Peso Bruto | OPERACIONAL | — |
+| VLFRETEPORKG | NUMBER(18,6) | Valor do frete FOB por KG para o fornecedor na filial. | OPERACIONAL | — |
+| VLFRETECONHEC | NUMBER(18,6) | Valor frete FOB. | OPERACIONAL | — |
+| VLVERBACMV | NUMBER(18,6) | Valor verba fornecedor para redução CMV. | OPERACIONAL | — |
+| NUMVERBAREBCMV | NUMBER(6,0) | Número da verba CMV | OPERACIONAL | — |
+| CODEQUIPAMENTO | NUMBER(10,0) | Código do equipamento | OPERACIONAL | — |
+| BASEICMSBCR | NUMBER(18,6) | Base ICMS Retido | OPERACIONAL | — |
+| VLICMSBCR | NUMBER(18,6) | Valor ICMS BCR | OPERACIONAL | — |
+| PERCOMSUP | NUMBER(8,4) | Percentual de comissão do supervisor | OPERACIONAL | — |
+| PERREDCOMISSSUP | NUMBER(18,6) | Percentual de redução comissão por supervisor | OPERACIONAL | — |
+| VLREDCOMISSSUP | NUMBER(18,6) | Valor redução comissão supervisor | OPERACIONAL | — |
+| PERCICM2 | NUMBER(10,2) | Percentual de ICM 2 | OPERACIONAL | — |
 | ALIQSTSAIDA | NUMBER(8,4) | Alíquota de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual como exemplo legislação do estado de Alagoas. Esta substituição tributária não afeta o valor da venda ou CMV. | OPERACIONAL | — |
 | BASESTSAIDA | NUMBER(18,6) | Base de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual, como exemplo legislação do estado de Alagoas. Esta substituição tributária não afeta o valor da venda ou CMV. | OPERACIONAL | — |
 | STSAIDA | NUMBER(18,6) | Base de Substituição Tributária para uso em casos de redução de base de st conforme legislação estadual, como exemplo legislação do estado de Alagoas. | OPERACIONAL | — |
-| QTCX | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
-| QTPECAS | NUMBER(14,6) | Sem descrição | OPERACIONAL | — |
+| QTCX | NUMBER(14,6) | Quantidade caixa | OPERACIONAL | — |
+| QTPECAS | NUMBER(14,6) | Quantidade de peças | OPERACIONAL | — |
 | CODECF | VARCHAR2(4) | Cód.de tributação do ECF . | OPERACIONAL | — |
 | PERCIVAMEX | NUMBER(8,4) | Utilizado no cálculo do IVA (México) | OPERACIONAL | — |
 | BASEIVAMEX | NUMBER(18,6) | Utilizado no cálculo do IVA (México) | OPERACIONAL | — |
 | VLIVAMEX | NUMBER(18,6) | Utilizado no cálculo do IVA (México) | OPERACIONAL | — |
-| BASEICMS2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| BASEICMS2 | NUMBER(18,6) | Base de ICMS 2. | OPERACIONAL | — |
 | NUMSEQPED | NUMBER(6,0) | Identificar qual é o produto do pedido de compra que gerou o desdobramento do mesmo no Item da Nota. | OPERACIONAL | — |
-| PERACRESCIMOPF | NUMBER(8,4) | Sem descrição | OPERACIONAL | — |
-| BASEACRESCIMOPF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLACRESCIMOPF | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PERACRESCIMOPF | NUMBER(8,4) | Percentual acrescimo | OPERACIONAL | — |
+| BASEACRESCIMOPF | NUMBER(18,6) | Base de acrescimo | OPERACIONAL | — |
+| VLACRESCIMOPF | NUMBER(18,6) | Valor acrescimo | OPERACIONAL | — |
 | REDBASEIVA | NUMBER(18,6) | Será utilizado para Redução da Base de Cálculo de Substituição Tributária na Entrada. | OPERACIONAL | — |
 | REDBASEALIQEXT | NUMBER(18,6) | Será utilizado para Redução da Base de Cálculo da Aliquota Externa ref a substituição Tributária na Entrada. | OPERACIONAL | — |
-| NUMNEGOCIACAO | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
-| CODFILIALRETIRA | VARCHAR2(2) | Código da Filial Retira. | OPERACIONAL | — |
-| NUMVERBAOUTRAS | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| PERCBONOUTRAS | NUMBER(14,4) | Sem descrição | OPERACIONAL | — |
-| VLBONIFICOUTRAS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCIMPORTACAO | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
-| VLSISCOMEX | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLADUANEIRA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLIMPORTACAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERCOFINS | NUMBER(12,4) | Sem descrição | OPERACIONAL | — |
-| VLCREDCOFINS | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLOUTRASDESPIMP | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| VLACRESCRODAPE | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| NUMNEGOCIACAO | NUMBER(12,0) | Numero da negociação de importação. | OPERACIONAL | — |
+| CODFILIALRETIRA | VARCHAR2(2) | Código da Filial Retira. | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| NUMVERBAOUTRAS | NUMBER(8,0) | Número de outras verbas | OPERACIONAL | — |
+| PERCBONOUTRAS | NUMBER(14,4) | % Bonificação Outras Verbas | OPERACIONAL | — |
+| VLBONIFICOUTRAS | NUMBER(18,6) | Valor de outras bonificacoes. | OPERACIONAL | — |
+| PERCIMPORTACAO | NUMBER(8,2) | Percentual de Importação | OPERACIONAL | — |
+| VLSISCOMEX | NUMBER(18,6) | Valor referente a despesas com SISCOMEX | OPERACIONAL | — |
+| VLADUANEIRA | NUMBER(18,6) | Valor referente a despesas aduaneiras | OPERACIONAL | — |
+| VLIMPORTACAO | NUMBER(18,6) | Percentual imposto importação | OPERACIONAL | — |
+| PERCOFINS | NUMBER(12,4) | Percentual COFINS | OPERACIONAL | — |
+| VLCREDCOFINS | NUMBER(18,6) | Valor do crédito de cofins | OPERACIONAL | — |
+| VLOUTRASDESPIMP | NUMBER(18,6) | Valor referente a outras despesas de importação | OPERACIONAL | — |
+| VLACRESCRODAPE | NUMBER(18,6) | Valor acrescimo rodape | OPERACIONAL | — |
 | VLPIS | NUMBER(18,6) | Valor do PIS. | OPERACIONAL | — |
 | NUMTRANSDEVFOR | NUMBER(10,0) | Valor do PIS. \|Campo do tipo numérico, de tamanho 18, com 6 casas decimais. | OPERACIONAL | — |
-| PERDESCISENTOICMS | NUMBER(4,2) | Sem descrição | OPERACIONAL | — |
-| PLIQPED | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PROMOCAOBIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
+| PERDESCISENTOICMS | NUMBER(4,2) | % DESCONTO ISENÇÃO ICMS | OPERACIONAL | — |
+| PLIQPED | NUMBER(18,6) | Preço líquido do pedido | OPERACIONAL | — |
+| PROMOCAOBIRO | VARCHAR2(1) | Promoção BIRO | OPERACIONAL | — |
 | CODFISCALOUTRASDESPENT | NUMBER(4,0) | Indicar a CFOP a ser utilizado para a tributação do valor de outras despesas. | OPERACIONAL | — |
 | ALIQICMOUTRASDESPENT | NUMBER(4,2) | Indicar a alíquota a ser utilizada para tributação do valor de outras despesas. | OPERACIONAL | — |
 | CODFISCALFRETEENT | NUMBER(4,0) | Indicar CFOP a ser utilizado para tributação do valor de frete CIF. | OPERACIONAL | — |
@@ -262,7 +262,7 @@
 | FATORCUSTONATRANSF | NUMBER(18,6) | Indicar a alíquota a ser utilizado para tributação do valor de frete CIF. \|Campo do tipo numérico, de tamanho 4, com 2 casas decimais. | OPERACIONAL | — |
 | TIPOITEM | VARCHAR2(1) | Utilizado no Faturamento (rotina 1400), gravando os seguintes valores: C - Cesta / I - Item da Cesta / N - nda. | OPERACIONAL | — |
 | VLBASESTFORANF | NUMBER(18,6) | Utilizado no Faturamento (rotina 1400), gravando os seguintes valores: C - Cesta / I - Item da Cesta / N - nda. \|Campo caracter de tamanho 1 | OPERACIONAL | — |
-| VLDESPADICIONAL | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| VLDESPADICIONAL | NUMBER(18,6) | Valor do ST GUIA. | OPERACIONAL | — |
 | PVENDA1 | NUMBER(18,6) | Valor do preço a vista, para realização de cálculo de comissão sobre preço a vista. | OPERACIONAL | — |
 | PERCAGREGADORST | NUMBER(8,4) | Valor do preço a vista, para realização de cálculo de comissão sobre preço a vista. \|Campo do tipo numérico, de tamanho 18, sendo 6 casas decimais. | OPERACIONAL | — |
 | PRECOPAUTA | NUMBER(18,6) | Indica o Preço de Pauta. | OPERACIONAL | — |
@@ -274,9 +274,9 @@
 | PERCVLBONIFIC | NUMBER(12,4) | Percentual da verba em dinheiro (segue padrão da tabela PCITEM) | OPERACIONAL | — |
 | APROVEITACREDICMS | VARCHAR2(1) | Campo para indicar se o produto sera aproveitado credito de icms na entrada | OPERACIONAL | — |
 | DTEXPORTACAOSERVINT | DATE | Campo para indicar se o produto sera aproveitado credito de icms na entrada\|Campo do tipo caracter, de tamanho 1. | OPERACIONAL | — |
-| EXPORTADOSERVINT | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| IMPORTADOSERVPRINC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DTIMPORTACAOSERVPRINC | DATE | Sem descrição | OPERACIONAL | — |
+| EXPORTADOSERVINT | VARCHAR2(1) | Exportado servidor | OPERACIONAL | — |
+| IMPORTADOSERVPRINC | VARCHAR2(1) | Importado do servidor | OPERACIONAL | — |
+| DTIMPORTACAOSERVPRINC | DATE | Data de importação do servidor principal. | OPERACIONAL | — |
 | CODVASILHAME | NUMBER(6,0) | Código do Vasilhame associado ao produto. \|Campo do tipo numérico, de tamanho 6, sem casas decimais. | OPERACIONAL | — |
 | APROVEITACREDPISCOFINS | VARCHAR2(1) | Código do Vasilhame associado ao produto. \|Campo do tipo numérico, de tamanho 6, sem casas decimais. | OPERACIONAL | — |
 | VLULTENTCONTSEMST | NUMBER(18,6) | Valor da última entrada contábil. | OPERACIONAL | — |
@@ -305,7 +305,7 @@
 | QTCONF | NUMBER(20,6) | Indica a quantidade conferida. | OPERACIONAL | — |
 | DTINICIOCONF | DATE | Indica a data de inicio da conferência. | OPERACIONAL | — |
 | DTFIMCONF | DATE | Indica a data de fim da conferência. | OPERACIONAL | — |
-| CODFUNCCONF | NUMBER(8,0) | Indica o código do funcionário que realizou a conferência. | OPERACIONAL | — |
+| CODFUNCCONF | NUMBER(8,0) | Indica o código do funcionário que realizou a conferência. | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
 | CODFUNCEMBAL | NUMBER(8,0) | Indica o código do funcionário embalador. | OPERACIONAL | — |
 | QTUNITEMB | NUMBER(18,6) | Indica a quantidade uitaria da embalagem. | OPERACIONAL | — |
 | VLFRETE_RATEIO | NUMBER(18,6) | Indica o valor do frete no raterio. | OPERACIONAL | — |
@@ -430,7 +430,7 @@
 | QTINDUSTRIA | NUMBER(20,6) | Estoque indústira na movimentação de entrada, saída e cancelamento | OPERACIONAL | — |
 | DEVSIMBOLICA | VARCHAR2(1) | Devolucao Simbolica S ou N | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
-| CODMARCA | NUMBER(8,0) | Código da marca do produto que está cadastrado no cadastro de produto | OPERACIONAL | — |
+| CODMARCA | NUMBER(8,0) | Código da marca do produto que está cadastrado no cadastro de produto | OPERACIONAL | [PCMARCA](PCMARCA.md) (lógica) |
 | CUSTOULTENTFISCAL | NUMBER(18,6) | Custo Patrimonial | OPERACIONAL | — |
 | CODIGOTRIBUTACAOCBS | NUMBER(10,0) | Código da tributação cadastrada na rotina 4000 PCTRIBUTACAO. | OPERACIONAL | — |
 | CSTCBS | VARCHAR2(3) | Código de Situação Tributária específico da CBS. | OPERACIONAL | — |
@@ -497,7 +497,7 @@
 | VCBSCOMPRAGOV | NUMBER(23,10) | Valor do Tributo da CBS calculado para compra governamental | OPERACIONAL | — |
 | VITEM | NUMBER(22,10) | Valor do item | OPERACIONAL | — |
 | SOMATOTALNF_CBSIBS | VARCHAR2(1) | Define se o valor do CBSIBS irá somar no valor total da nota S(Sim) ou N(Não) | OPERACIONAL | — |
-| NUMLISTA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
+| NUMLISTA | NUMBER(6,0) | Número da Lista de Presente | OPERACIONAL | — |
 | PERCREDBASEIS | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
 | CPFRESPTECNICOAGRICOLA | VARCHAR2(14) | CPF Responsável Técnico Agrícola | OPERACIONAL | — |
 | NUMRECEITUARIOAGRICOLA | VARCHAR2(30) | Nº Receituário Agrícola | OPERACIONAL | — |
@@ -506,7 +506,7 @@
 | INDTOT | NUMBER(1,0) | Gravar valor da tag indTot do xml | OPERACIONAL | — |
 | VCBSESTCRED | NUMBER(15,2) | Valor CBS Estorno de Crédito | OPERACIONAL | — |
 | VIBSESTCRED | NUMBER(15,2) | Valor IBS Estorno de Crédito | OPERACIONAL | — |
-| CODROTA | NUMBER(10,0) | Código da rota de abastecimento de compra PCROTACOMPRAC | OPERACIONAL | — |
+| CODROTA | NUMBER(10,0) | Código da rota de abastecimento de compra PCROTACOMPRAC | OPERACIONAL | [PCROTAEXP](PCROTAEXP.md) (lógica) |
 | CODFILIALDESTINO | VARCHAR2(2) | Código da filial de destino da compra da rota de abastecimento de compra | OPERACIONAL | — |
 | VDEVTRIBIBSMUN | NUMBER(23,10) | Valor do tributo devolvido referente ao IBS Mun | OPERACIONAL | — |
 | VDEVTRIBIBSUF | NUMBER(23,10) | Valor do tributo devolvido referente ao IBS UF | OPERACIONAL | — |

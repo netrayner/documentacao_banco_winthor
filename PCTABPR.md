@@ -4,32 +4,32 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(6,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| NUMREGIAO | NUMBER(4,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| PTABELA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PERDESCMAX | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
+| CODPROD | NUMBER(6,0) | Código do produto | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) (lógica) |
+| NUMREGIAO | NUMBER(4,0) | Número da região | CHAVE PRIMÁRIA (PK) | [PCREGIAO](PCREGIAO.md) (lógica) |
+| PTABELA | NUMBER(18,6) | Preço tabela | OPERACIONAL | — |
+| PVENDA | NUMBER(18,6) | Preço de venda | OPERACIONAL | — |
+| PERDESCMAX | NUMBER(10,2) | Percentual máximo de desconto. | OPERACIONAL | — |
 | PERDESCMAXTAB | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| POFERTA | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
+| POFERTA | NUMBER(12,3) | VALOR DA OFERTA | OPERACIONAL | — |
 | POFERTATAB | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
-| MARGEM | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| MARGEM | NUMBER(6,2) | Campo indica o valor aceito na diferença durante a baixa automatica | OPERACIONAL | — |
 | DTULTALTPVENDA | DATE | Sem descrição | OPERACIONAL | — |
-| EXCLUIDO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| PTABELA1 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELA2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELA3 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELA4 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELA5 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELA6 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELA7 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA1 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA3 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA4 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA5 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA6 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDA7 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| CODST | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
+| EXCLUIDO | VARCHAR2(1) | Campo que informa se coleção esta ativa | OPERACIONAL | — |
+| PTABELA1 | NUMBER(18,6) | PTabela mais impostos | OPERACIONAL | — |
+| PTABELA2 | NUMBER(18,6) | Preço tabela 2 | OPERACIONAL | — |
+| PTABELA3 | NUMBER(18,6) | Preço tabela 3 | OPERACIONAL | — |
+| PTABELA4 | NUMBER(18,6) | Preço tabela 4 | OPERACIONAL | — |
+| PTABELA5 | NUMBER(18,6) | Preço tabela 5 | OPERACIONAL | — |
+| PTABELA6 | NUMBER(18,6) | Preço tabela 6 | OPERACIONAL | — |
+| PTABELA7 | NUMBER(18,6) | Preço tabela 7 | OPERACIONAL | — |
+| PVENDA1 | NUMBER(18,6) | Valor do preço a vista, para realização de cálculo de comissão sobre preço a vista. | OPERACIONAL | — |
+| PVENDA2 | NUMBER(18,6) | Preço venda 2 | OPERACIONAL | — |
+| PVENDA3 | NUMBER(18,6) | Preço venda 3 | OPERACIONAL | — |
+| PVENDA4 | NUMBER(18,6) | Preço venda 4 | OPERACIONAL | — |
+| PVENDA5 | NUMBER(18,6) | Preço venda 5 | OPERACIONAL | — |
+| PVENDA6 | NUMBER(18,6) | Preço venda 6 | OPERACIONAL | — |
+| PVENDA7 | NUMBER(18,6) | Preço venda 7 | OPERACIONAL | — |
+| CODST | NUMBER(4,0) | Código do ST | OPERACIONAL | [PCTRIBUT](PCTRIBUT.md) (lógica) |
 | MARGEM_ESP | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
 | PFRETE | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
 | TABELAEMITIDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
@@ -42,8 +42,8 @@
 | COTAITEMTAB | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | QTDESCAUTORTAB | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
 | PERDESCMAXBALCAO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| PERDESCMAXTABBALCAO | NUMBER(10,2) | Sem descrição | OPERACIONAL | — |
-| PERDESCFOB | NUMBER(5,2) | Sem descrição | OPERACIONAL | — |
+| PERDESCMAXTABBALCAO | NUMBER(10,2) | % desconto futuro balcão | OPERACIONAL | — |
+| PERDESCFOB | NUMBER(5,2) | Percentual de Desconto FOB. | OPERACIONAL | — |
 | PTABELAMED | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
 | PVENDAMED | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
 | PTABELAMED1 | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
@@ -65,24 +65,24 @@
 | PTABELAFUTURO | NUMBER(12,3) | Sem descrição | OPERACIONAL | — |
 | DTULTALTPTABELAFUTURO | DATE | Sem descrição | OPERACIONAL | — |
 | DTULTALTPTABELA | DATE | Sem descrição | OPERACIONAL | — |
-| PCOMREP1 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
+| PCOMREP1 | NUMBER(6,2) | Taxa de comissão para representante. | OPERACIONAL | — |
 | PCOMREP2 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
 | PCOMREP3 | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
 | PERCACRESCIMOFRETE | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
-| DTEMISSAOETIQ | DATE | Sem descrição | OPERACIONAL | — |
-| NUMSEQATU | NUMBER | Sem descrição | OPERACIONAL | — |
-| PRECOFAB | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| DTEMISSAOETIQ | DATE | Data da emissão de etiqueta da oferta. | OPERACIONAL | — |
+| NUMSEQATU | NUMBER | Numseqatu | OPERACIONAL | — |
+| PRECOFAB | NUMBER(18,6) | Preço de Fábrica do produto | OPERACIONAL | — |
 | ATUALIZAR | VARCHAR2(1) | Na rotina 201, indicará se o preço da região será atualizado pela tecla F11, ou não. | OPERACIONAL | — |
-| PTABELAATAC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PTABELAATAC1 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PTABELAATAC | NUMBER(18,6) | Preço futuro atacado | OPERACIONAL | — |
+| PTABELAATAC1 | NUMBER(18,6) | PTabelaAtac mais impostos | OPERACIONAL | — |
 | PTABELAATAC2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | PTABELAATAC3 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | PTABELAATAC4 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | PTABELAATAC5 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | PTABELAATAC6 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | PTABELAATAC7 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDAATAC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
-| PVENDAATAC1 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| PVENDAATAC | NUMBER(18,6) | Preço de Venda Atacado. | OPERACIONAL | — |
+| PVENDAATAC1 | NUMBER(18,6) | Descricao coluna PVENDAATAC1 | OPERACIONAL | — |
 | PVENDAATAC2 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | PVENDAATAC3 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | PVENDAATAC4 | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
@@ -92,7 +92,7 @@
 | PRECOANTERIORATAC | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
 | VLACRESFRETEKG | NUMBER(12,6) | Contém o valor do frete por kilo. | OPERACIONAL | — |
 | DTINICIOVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
-| DTFIMVALIDADE | DATE | Sem descrição | OPERACIONAL | — |
+| DTFIMVALIDADE | DATE | Data final de validade. | OPERACIONAL | — |
 | INDICEPRECO | NUMBER(12,8) | Índice que será multiplicado ao preço de venda para que seja calculado o preço de Atacado ou de Varejo. | OPERACIONAL | — |
 | DTIMPORTINTEGRACAO | DATE | Data da última importação do registro na filial de destino da informação. | OPERACIONAL | — |
 | PERCIPIVENDATAB | NUMBER(18,6) | Indica o percentural do IPI venda futuro. | OPERACIONAL | — |

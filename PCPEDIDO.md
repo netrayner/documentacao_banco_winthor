@@ -4,13 +4,13 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| NUMPED | NUMBER(6,0) | Numero do pedido. | CHAVE PRIMÁRIA (PK) | — |
+| NUMPED | NUMBER(6,0) | Numero do pedido. | CHAVE PRIMÁRIA (PK) | [PCPEDC](PCPEDC.md) (lógica) |
 | DTEMISSAO | DATE | Data de emissao do pedido. | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Codigo do fornecedor. | OPERACIONAL | — |
+| CODFORNEC | NUMBER(6,0) | Codigo do fornecedor. | OPERACIONAL | [PCFORNEC](PCFORNEC.md) (lógica) |
 | VLTOTAL | NUMBER(12,2) | Valor total do pedido. | OPERACIONAL | — |
 | DTPREVENT | DATE | Data de previsao de entrada. | OPERACIONAL | — |
 | OBS | VARCHAR2(100) | Observacao linha 1. | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Codigo da filial. | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Codigo da filial. | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
 | TRANSPORTE | VARCHAR2(28) | Nome da transportadora. | OPERACIONAL | — |
 | FRETE | VARCHAR2(1) | Tipo de frete. | OPERACIONAL | — |
 | VLENTREGUE | NUMBER(12,2) | Valor entregue. | OPERACIONAL | — |
@@ -22,9 +22,9 @@
 | TIPOBONIFIC | VARCHAR2(2) | Tipo do pedido: Normal, bonificado, consignado, consumo proprio. | OPERACIONAL | — |
 | VLPRODUTO | NUMBER(14,2) | Valor do produto. | OPERACIONAL | — |
 | REBAIXARPR | VARCHAR2(1) | Se deve rebaixar o preco. | OPERACIONAL | — |
-| CODCONTA | NUMBER(10,0) | Codigo da conta. | OPERACIONAL | — |
+| CODCONTA | NUMBER(10,0) | Codigo da conta. | OPERACIONAL | [PCCONTA](PCCONTA.md) (lógica) |
 | NUMBONIFIC | NUMBER(8,0) | Não utilizado. | OPERACIONAL | — |
-| CODPLPAG | NUMBER(6,0) | Codigo do plano de pagamento rotina 256. | OPERACIONAL | — |
+| CODPLPAG | NUMBER(6,0) | Codigo do plano de pagamento rotina 256. | OPERACIONAL | [PCPLPAG](PCPLPAG.md) (lógica) |
 | TIPOVENC | VARCHAR2(1) | Tipo de vencimento (Faturamento, Embarque, Entrega, Emissao Pedido, Dia Fixo, Bonificado). | OPERACIONAL | — |
 | DTFATUR | DATE | Data do faturamento. | OPERACIONAL | — |
 | DTEMBARQUE | DATE | Data de embarque | OPERACIONAL | — |
@@ -69,7 +69,7 @@
 | CODFUNCALTERACAO | NUMBER(8,0) | Codigo do funcionario da alteracao. | OPERACIONAL | — |
 | UTILIZAFRETECALCICMS | VARCHAR2(1) | Considera frete CIF para calculo do ICMS. | OPERACIONAL | — |
 | NFIMPORTACAO | CHAR(1) | Numero da nota fiscal de importacao (rotina 3002). | OPERACIONAL | — |
-| NUMTRANSVENDA | NUMBER(10,0) | Numero de transacao de venda. | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Numero de transacao de venda. | OPERACIONAL | [PCNFSAID](PCNFSAID.md) (lógica) |
 | UTILIZAOUTRASDESPCALCIPI | VARCHAR2(1) | Utilizado na rotina 209 e 1301, caso o valor seja igual a "S" será utilizado o valor de outras despesas para cálculo de IPI. | OPERACIONAL | — |
 | VLVERBAOUTRAS | NUMBER(12,2) | Valor de outras verbas. | OPERACIONAL | — |
 | CODFUNC | NUMBER(8,0) | Codigo do funcionario. | OPERACIONAL | — |
@@ -81,7 +81,7 @@
 | CONSIPICALCBASEST | VARCHAR2(1) | Considera IPI para calculo da base ST. | OPERACIONAL | — |
 | CONSIPICALCBASECREPRES | VARCHAR2(1) | Considera IPI para calculo da base de credito presumido. | OPERACIONAL | — |
 | INCLUIRFRETECUSTOCPAGAR | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| CODMOEDA | NUMBER(6,0) | Codigo da moeda utilizada para digitar pedido de compra. | OPERACIONAL | — |
+| CODMOEDA | NUMBER(6,0) | Codigo da moeda utilizada para digitar pedido de compra. | OPERACIONAL | [PCMOEDA](PCMOEDA.md) (lógica) |
 | COTACAO | NUMBER(18,6) | Valor da cotação escolhida para digitação do pedido de compra. | OPERACIONAL | — |
 | EREABASTECIMENTO | VARCHAR2(1) | Indica se é de reabastecimento. | OPERACIONAL | — |
 | CODPARCELA | NUMBER(6,0) | Código da Parcela. | OPERACIONAL | — |
@@ -182,7 +182,7 @@
 | USADRAWBACK | VARCHAR2(1) | PIS/COFINS DrawBack | OPERACIONAL | — |
 | MODALIDADEPGTOADIANT | VARCHAR2(100) | Descrição da modalidade de pagamento adiantamento | OPERACIONAL | — |
 | MODALIDADEPGTOPRAZO | VARCHAR2(100) | Descrição da modalidade de pagamento a prazo | OPERACIONAL | — |
-| NUMBONUS | NUMBER(6,0) | Numero do Bonus | OPERACIONAL | — |
+| NUMBONUS | NUMBER(6,0) | Numero do Bonus | OPERACIONAL | [PCBONUSC](PCBONUSC.md) (lógica) |
 | DTEXPEDI | DATE | Data de Exportação para EDI | OPERACIONAL | — |
 | CODDESPACHANTE2 | NUMBER(6,0) | Códido de fornecedor despachante Courier | OPERACIONAL | — |
 | AVALIACAOVENDA | VARCHAR2(2) | Período de Avaliação de venda para calculo da sugestão de compra | OPERACIONAL | — |

@@ -342,80 +342,80 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| RECNUM | NUMBER(8,0) | Sem descrição | CHAVE PRIMÁRIA (PK) | — |
-| DTLANC | DATE | Sem descrição | OPERACIONAL | — |
-| CODCONTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODFORNEC | NUMBER(9,0) | Descricao coluna CODFORNEC | OPERACIONAL | — |
-| HISTORICO | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
-| NUMNOTA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| DUPLIC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VALOR | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| DTVENC | DATE | Sem descrição | OPERACIONAL | — |
-| VPAGO | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| DTPAGTO | DATE | Sem descrição | OPERACIONAL | — |
+| RECNUM | NUMBER(8,0) | RecNum da tabela PCLANC | CHAVE PRIMÁRIA (PK) | — |
+| DTLANC | DATE | Data de lançamento do título no sistema (data)\tData de lançamento do título no sistema (data) | OPERACIONAL | — |
+| CODCONTA | NUMBER(10,0) | Código da conta | OPERACIONAL | [PCCONTA](PCCONTA.md) (lógica) |
+| CODFORNEC | NUMBER(9,0) | Descricao coluna CODFORNEC | OPERACIONAL | [PCFORNEC](PCFORNEC.md) (lógica) |
+| HISTORICO | VARCHAR2(200) | Gerou histórico para o registro, sim ou não. | OPERACIONAL | — |
+| NUMNOTA | NUMBER(10,0) | Número da nota | OPERACIONAL | — |
+| DUPLIC | VARCHAR2(1) | Número da duplicata (parcela) a pagar\tNúmero da duplicata (parcela) a pagar | OPERACIONAL | — |
+| VALOR | NUMBER(12,2) | Valor | OPERACIONAL | — |
+| DTVENC | DATE | Data de vencimento | OPERACIONAL | — |
+| VPAGO | NUMBER(12,2) | Valor que foi pago no título\tValor que foi pago no título | OPERACIONAL | — |
+| DTPAGTO | DATE | Data de pagamento do título (data)\tData de pagamento do título (data) | OPERACIONAL | — |
 | LOCALIZACAO | VARCHAR2(200) | Descricao coluna LOCALIZACAO | OPERACIONAL | — |
-| NUMNOTADEV | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| VALORDEV | NUMBER(12,2) | Sem descrição | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
+| NUMNOTADEV | NUMBER(10,0) | Número da nota de devolução | OPERACIONAL | — |
+| VALORDEV | NUMBER(12,2) | Valor de devolução da nota do título\tValor de devolução da nota do título | OPERACIONAL | — |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
 | INDICE | VARCHAR2(1) | Indice de risco do título. | OPERACIONAL | — |
-| PRORROG | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NUMCHEQUE | VARCHAR2(20) | Sem descrição | OPERACIONAL | — |
-| NUMBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| DTBORDER | DATE | Sem descrição | OPERACIONAL | — |
-| VPAGOBORDERO | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| NUMSEQBORDERO | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMCHEQUE2 | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| NUMBANCO | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| DESCONTOFIN | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| TXPERM | NUMBER(14,2) | Sem descrição | OPERACIONAL | — |
-| TIPOLANC | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| DTEMISSAO | DATE | Sem descrição | OPERACIONAL | — |
-| DTCHEQ | DATE | Sem descrição | OPERACIONAL | — |
-| NUMVIA | NUMBER(2,0) | Sem descrição | OPERACIONAL | — |
-| TIPOPARCEIRO | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| NOMEFUNC | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| ASSINATURA | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| DTASSINATURA | DATE | Sem descrição | OPERACIONAL | — |
-| TIPOPAGTO | VARCHAR2(3) | Sem descrição | OPERACIONAL | — |
-| NUMBCODESTDOC | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| NUMAGDESTDOC | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMCCDESTDOC | NUMBER(12,0) | Sem descrição | OPERACIONAL | — |
-| NUMDVDESTDOC | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| NUMCODBARRA | VARCHAR2(44) | Sem descrição | OPERACIONAL | — |
-| NUMTRANSENT | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| NUMTAB | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| CODFORNECPRINC | NUMBER(9,0) | Descricao coluna CODFORNECPRINC | OPERACIONAL | — |
-| HISTORICO2 | VARCHAR2(200) | Sem descrição | OPERACIONAL | — |
+| PRORROG | NUMBER(4,0) | Se foi prorrogado | OPERACIONAL | — |
+| NUMCHEQUE | VARCHAR2(20) | Número do cheque | OPERACIONAL | — |
+| NUMBORDERO | NUMBER(6,0) | Número de borderô do título\tNúmero de borderô do título | OPERACIONAL | — |
+| DTBORDER | DATE | Data do borderô | OPERACIONAL | — |
+| VPAGOBORDERO | NUMBER(14,2) | Valor pago no borderô\tValor pago no borderô | OPERACIONAL | — |
+| NUMSEQBORDERO | NUMBER(6,0) | Sequência Dentro do Borderô | OPERACIONAL | — |
+| NUMCHEQUE2 | NUMBER(8,0) | Cópia do campo da PCLANC. | OPERACIONAL | — |
+| NUMBANCO | NUMBER(4,0) | Número do banco | OPERACIONAL | — |
+| DESCONTOFIN | NUMBER(14,2) | Valor de desconto aplicado ao título\tValor de desconto aplicado ao título | OPERACIONAL | — |
+| TXPERM | NUMBER(14,2) | Valor da taxa de juros do título\tValor da taxa de juros do título | OPERACIONAL | — |
+| TIPOLANC | VARCHAR2(1) | Tipo de lançamento | OPERACIONAL | — |
+| DTEMISSAO | DATE | Data de emissão | OPERACIONAL | — |
+| DTCHEQ | DATE | Data da Inclusão em Cheque | OPERACIONAL | — |
+| NUMVIA | NUMBER(2,0) | Número da via | OPERACIONAL | — |
+| TIPOPARCEIRO | VARCHAR2(1) | Tipo do parceiro vinculado ao título\tTipo do parceiro vinculado ao título | OPERACIONAL | — |
+| NOMEFUNC | VARCHAR2(40) | Nome do funcionário | OPERACIONAL | — |
+| ASSINATURA | VARCHAR2(40) | Código MD-5 | OPERACIONAL | — |
+| DTASSINATURA | DATE | Data da Assinatura | OPERACIONAL | — |
+| TIPOPAGTO | VARCHAR2(3) | Tipo de pagamento | OPERACIONAL | — |
+| NUMBCODESTDOC | NUMBER(4,0) | Número do banco de destino do documento | OPERACIONAL | — |
+| NUMAGDESTDOC | NUMBER(6,0) | Número da agência de destino do documento | OPERACIONAL | — |
+| NUMCCDESTDOC | NUMBER(12,0) | Número da conta corrente destino do documento | OPERACIONAL | — |
+| NUMDVDESTDOC | VARCHAR2(2) | Número do digito verificador de destino do documento | OPERACIONAL | — |
+| NUMCODBARRA | VARCHAR2(44) | Número do código de barras | OPERACIONAL | — |
+| NUMTRANSENT | NUMBER(10,0) | Transação de entrada | OPERACIONAL | [PCNFENT](PCNFENT.md) (lógica) |
+| NUMTAB | NUMBER(8,0) | Número da tabela | OPERACIONAL | — |
+| CODFORNECPRINC | NUMBER(9,0) | Descricao coluna CODFORNECPRINC | OPERACIONAL | [PCFORNEC](PCFORNEC.md) (lógica) |
+| HISTORICO2 | VARCHAR2(200) | Histórico 2 | OPERACIONAL | — |
 | MOEDA | VARCHAR2(4) | Descricao coluna MOEDA | OPERACIONAL | — |
-| DTMOEDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
-| VLIRRF | NUMBER(8,2) | Sem descrição | OPERACIONAL | — |
+| DTMOEDA | VARCHAR2(1) | Data da moeda | OPERACIONAL | — |
+| VLIRRF | NUMBER(8,2) | Grava o valor do IRRF | OPERACIONAL | — |
 | VLSESTSENAT | NUMBER(18,6) | Grava o valor do SEST/SENAT. | OPERACIONAL | — |
-| NUMTRANSADIANTFOR | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| CODFUNCBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| NUMAGDESTDOC2 | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMVIASFICHACP | NUMBER(4,0) | Sem descrição | OPERACIONAL | — |
-| DVAG | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
-| CODFUNCAUTOR | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DTAUTOR | DATE | Sem descrição | OPERACIONAL | — |
-| CODROTINABAIXA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| NUMTRANS | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
-| PORTADORCHEQUE | VARCHAR2(40) | Sem descrição | OPERACIONAL | — |
-| CODFUNCRECLASSIFIC | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DTRECLASSIFIC | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCESTORNOBAIXA | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
-| DTESTORNOBAIXA | DATE | Sem descrição | OPERACIONAL | — |
-| DTPRORROG | DATE | Sem descrição | OPERACIONAL | — |
+| NUMTRANSADIANTFOR | NUMBER(10,0) | Número de transação de adiantamento de fornecedor | OPERACIONAL | — |
+| CODFUNCBAIXA | NUMBER(8,0) | Código do Funcionário que Executou a Baixa | OPERACIONAL | — |
+| NUMAGDESTDOC2 | NUMBER(6,0) | Número da agência de destino do documento 2 | OPERACIONAL | — |
+| NUMVIASFICHACP | NUMBER(4,0) | Número de vias da ficha | OPERACIONAL | — |
+| DVAG | VARCHAR2(2) | DvAg | OPERACIONAL | — |
+| CODFUNCAUTOR | NUMBER(8,0) | Código do funcionário | OPERACIONAL | — |
+| DTAUTOR | DATE | Data do autor | OPERACIONAL | — |
+| CODROTINABAIXA | NUMBER(6,0) | Código da rotina que efetuou a baixa do lançamento | OPERACIONAL | — |
+| NUMTRANS | NUMBER(10,0) | Número da Transação | OPERACIONAL | — |
+| PORTADORCHEQUE | VARCHAR2(40) | Portador do Cheque | OPERACIONAL | — |
+| CODFUNCRECLASSIFIC | NUMBER(8,0) | Código do funcionário que fez a reclassificação | OPERACIONAL | — |
+| DTRECLASSIFIC | DATE | Data da reclassificação | OPERACIONAL | — |
+| CODFUNCESTORNOBAIXA | NUMBER(8,0) | Código do Funcionário que Executou o Estorno da Baixa | OPERACIONAL | — |
+| DTESTORNOBAIXA | DATE | Data de estorno de baixa de lançamento | OPERACIONAL | — |
+| DTPRORROG | DATE | Data da prorrogação | OPERACIONAL | — |
 | CODCOMPRADOR | NUMBER(8,0) | Comprador do produto. Na rotina de 1301 - Entrada de Mercadoria será pesquisado o código comprador do pedido de compra e gravar nesse campo. | OPERACIONAL | — |
-| MOEDAESTRANGEIRA | NUMBER(6,0) | Sem descrição | OPERACIONAL | — |
-| COTACAO | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| MOEDAESTRANGEIRA | NUMBER(6,0) | Código da moeda estrangeira | OPERACIONAL | — |
+| COTACAO | NUMBER(18,6) | Valor da contação | OPERACIONAL | — |
 | RECNUMPRINC | NUMBER(8,0) | Armazena em cada lançamento de rateio, o número do primeiro lançamento gerado. Agrupara lançamentos gerados que foram rateados em diversas contas diferentes. | OPERACIONAL | — |
-| COTACAOBAIXA | NUMBER(18,6) | Sem descrição | OPERACIONAL | — |
+| COTACAOBAIXA | NUMBER(18,6) | Valor da baixa da cotação | OPERACIONAL | — |
 | FROTA_QTLITROS | NUMBER(20,6) | Dados de Frota: quantidade de litros que foi abastecido (rotinas 631/749). | OPERACIONAL | — |
 | FROTA_CODPRACA | NUMBER(4,0) | Dados de Frota: praça que foi feito o abastecimento, conserto, troca de pneu, travessia de balsa, etc. (rotinas 631/749). | OPERACIONAL | — |
 | FROTA_NUMCAR | NUMBER(8,0) | Dados de Frota: carregamento (viagem) em que as despesas foram feitas (rotina 749). | OPERACIONAL | — |
 | FROTA_CODVEICULO | NUMBER(4,0) | Dados de Frota: código do veículo. Necessário para infomar despesas que não são feitas em viagem, como pintura de baú (rotina 749). | OPERACIONAL | — |
 | FROTA_COMISSAO | NUMBER(14,2) | Dados de Frota: valor da comissão paga ao motorista (rotina 1206). | OPERACIONAL | — |
-| NUMTRANSVENDA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
+| NUMTRANSVENDA | NUMBER(10,0) | Número da transação de venda | OPERACIONAL | [PCNFSAID](PCNFSAID.md) (lógica) |
 | NUMDIIMPORTACAO | VARCHAR2(40) | Campo utilizado para armazenar o número do documento de importação | OPERACIONAL | — |
 | ADIANTAMENTO | VARCHAR2(1) | Campo para identificar se o lançamento de contas a pagar é proveniente de um adiantamento - (Rotina 745). | OPERACIONAL | — |
 | FROTA_DTABASTECE | DATE | Dados de Frota: data e horário do abastecimento. | OPERACIONAL | — |
@@ -429,7 +429,7 @@
 | NFSERVICO | VARCHAR2(1) | Campo para indicar se o título gerado é referente a uma nota fiscal de serviço. | OPERACIONAL | — |
 | DTPAGADIANTFOR | DATE | Data que o lancto. adiant. fornecedor foi pago (conciliado) pela 746. | OPERACIONAL | — |
 | DTULTALTER | DATE | Data da última alteração do lançamento pela rotina 750. | OPERACIONAL | — |
-| CODFUNCULTALTER | NUMBER(8,0) | Código do funcionário da última alteração do lançamento pela rotina 750. | OPERACIONAL | — |
+| CODFUNCULTALTER | NUMBER(8,0) | Código do funcionário da última alteração do lançamento pela rotina 750. | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
 | DTDESD | DATE | Indica a data de desdobramento dos títulos gerados. | OPERACIONAL | — |
 | PAGTONOMEDOCLIENTE | VARCHAR2(1) | Indica se o responsável pela pagamento da GNRE é o cliente. | OPERACIONAL | — |
 | DTCOMPETENCIA | DATE | Indica a data da competencia. | OPERACIONAL | — |

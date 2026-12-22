@@ -4,8 +4,8 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(6,0) | Codigo do produto. | CHAVE PRIMÁRIA (PK) | — |
-| NUMPED | NUMBER(10,0) | Numero do pedido. | CHAVE PRIMÁRIA (PK) | — |
+| CODPROD | NUMBER(6,0) | Codigo do produto. | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) (lógica) |
+| NUMPED | NUMBER(10,0) | Numero do pedido. | CHAVE PRIMÁRIA (PK) | [PCPEDC](PCPEDC.md) (lógica) |
 | PCOMPRA | NUMBER(18,6) | Preco de compra. | OPERACIONAL | — |
 | QTPEDIDA | NUMBER(20,6) | Quantidade pedida. | OPERACIONAL | — |
 | QTENTREGUE | NUMBER(20,6) | Quantidade entregue. | OPERACIONAL | — |
@@ -259,7 +259,7 @@
 | TIPOEMBALAGEMPEDIDO | VARCHAR2(1) | Representa a unidade em que o item foi digitado (Venda ou Master) | OPERACIONAL | — |
 | MULTIMPLOUNIDADEMASTER | VARCHAR2(1) | Representa se a quantidade digitada é ou não multiplo da unidade master | OPERACIONAL | — |
 | PESOLIQDI | NUMBER(12,6) | Peso Líquido calculo rateiro Importação | OPERACIONAL | — |
-| CODFAB | VARCHAR2(30) | Sem descrição | OPERACIONAL | — |
+| CODFAB | VARCHAR2(30) | Código Fábrico Produto CIAP | OPERACIONAL | — |
 | VLDESCICMSDIF | NUMBER(18,6) | Valor de ICMS diferido | OPERACIONAL | — |
 | OBSBLOQUEIO | VARCHAR2(500) | Observação com o motivo do bloqueio | OPERACIONAL | — |
 | NUMSEQCONTROLE | NUMBER(6,0) | Número sequencial utilizado no vinculo do controle de embarque e pedido master | OPERACIONAL | — |
@@ -314,7 +314,7 @@
 | PERCFEEF | NUMBER(12,4) | PERCENTUAL FEEF | OPERACIONAL | — |
 | BASECALCSTFEEF | NUMBER(22,6) | BASECALCSTFEEF | OPERACIONAL | — |
 | VLCALCFEEF | NUMBER(22,6) | VLCALCFEEF | OPERACIONAL | — |
-| CODROTA | NUMBER(10,0) | Código da rota(PCROTACOMPRAC) vinculado ao produto | OPERACIONAL | — |
+| CODROTA | NUMBER(10,0) | Código da rota(PCROTACOMPRAC) vinculado ao produto | OPERACIONAL | [PCROTAEXP](PCROTAEXP.md) (lógica) |
 | CODFILIALPEDIDOCOMPRA | VARCHAR2(2) | Código da filial do primeiro pedido de compra (ORDEM 1) relacionado a (PCROTACOMPRAI) | OPERACIONAL | — |
 | CODFILIALDESTINO | VARCHAR2(2) | Código da filial de destino da compra | OPERACIONAL | — |
 | ORDEM | NUMBER(10,0) | Ordem sequencial relacionada ao CODROTA | OPERACIONAL | — |
