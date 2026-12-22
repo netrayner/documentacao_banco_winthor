@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CBENEF
 
-**Tabelas base referenciadas:** [PCCODIGOBENEFICIOFISCALVINCULO](../PCCODIGOBENEFICIOFISCALVINCULO.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCFILIAL](../PCFILIAL.md), [PCTABPR](../PCTABPR.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCCODIGOBENEFICIOFISCALVINCULO](../tables/fiscal/PCCODIGOBENEFICIOFISCALVINCULO.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCTABPR](../tables/vendas/PCTABPR.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

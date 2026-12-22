@@ -1,6 +1,6 @@
 # 👁️ View: VW_PDV_MONITOR
 
-**Tabelas base referenciadas:** [PCCAIXA](../PCCAIXA.md)
+**Tabelas base referenciadas:** [PCCAIXA](../tables/financeiro/PCCAIXA.md)
 
 ### Colunas Expostas
 

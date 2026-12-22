@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_MARCA
 
-**Tabelas base referenciadas:** [PCMARCA](../PCMARCA.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCMARCA](../tables/core/PCMARCA.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

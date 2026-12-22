@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_NATUREZARECEITA
 
-**Tabelas `PC*` referenciadas:** [PCEXCTABESCRSPED](../PCEXCTABESCRSPED.md), [PCTABESCRSPED](../PCTABESCRSPED.md)
+**Tabelas `PC*` referenciadas:** [PCEXCTABESCRSPED](../tables/fiscal/PCEXCTABESCRSPED.md), [PCTABESCRSPED](../tables/fiscal/PCTABESCRSPED.md)
 
 ### Comentários do Código (Oracle)
 

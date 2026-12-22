@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CTBDELENCERRAMENTO
 
-**Tabelas `PC*` referenciadas:** [PCENCERRAMENTO](../PCENCERRAMENTO.md), [PCFILASALDOCNB](../PCFILASALDOCNB.md), [PCLANCAMENTO](../PCLANCAMENTO.md), [PCMODELOPC](../PCMODELOPC.md)
+**Tabelas `PC*` referenciadas:** [PCENCERRAMENTO](../tables/outros/PCENCERRAMENTO.md), [PCFILASALDOCNB](../tables/financeiro/PCFILASALDOCNB.md), [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md), [PCMODELOPC](../tables/outros/PCMODELOPC.md)
 
 ### Comentários do Código (Oracle)
 

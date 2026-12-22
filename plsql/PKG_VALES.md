@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_VALES
 
-**Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCONSUM](../PCCONSUM.md), [PCCONTA](../PCCONTA.md), [PCCORREN](../PCCORREN.md), [PCEMPR](../PCEMPR.md), [PCESTCR](../PCESTCR.md), [PCLANC](../PCLANC.md), [PCLIB](../PCLIB.md), [PCMOVCR](../PCMOVCR.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCBANCO](../tables/core/PCBANCO.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCONTA](../tables/financeiro/PCCONTA.md), [PCCORREN](../tables/outros/PCCORREN.md), [PCEMPR](../tables/core/PCEMPR.md), [PCESTCR](../tables/fiscal/PCESTCR.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCLIB](../tables/outros/PCLIB.md), [PCMOVCR](../tables/financeiro/PCMOVCR.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

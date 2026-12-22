@@ -200,7 +200,8 @@ def build_indice_geral(tables: list[tuple[Path, str]], meta: dict) -> str:
         "",
     ]
     for path, _text in tables:
-        lines.append(f"- [{path.stem}]({path.name})")
+        rel = path.relative_to(path.parents[2]).as_posix()
+        lines.append(f"- [{path.stem}]({rel})")
     lines.append("")
     return "\n".join(lines)
 
@@ -208,7 +209,7 @@ def build_indice_geral(tables: list[tuple[Path, str]], meta: dict) -> str:
 def run_checks(root: Path) -> int:
     """Executa verificações de integridade no repositório."""
     errors: list[str] = []
-    table_files = sorted(root.glob("PC*.md"))
+    table_files = sorted(root.glob("tables/*/*.md"))
 
     nan_files = 0
     legacy_files = 0
@@ -338,7 +339,7 @@ def main() -> int:
 
     meta["last_build_at"] = dt.date.today().isoformat()
 
-    table_paths = sorted(root.glob("PC*.md"))
+    table_paths = sorted(root.glob("tables/*/*.md"))
     tables: list[tuple[Path, str]] = []
     table_map: dict[str, str] = {}
     total_columns = 0

@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_NOME_MARCA
 
-**Tabelas `PC*` referenciadas:** [PCMARCA](../PCMARCA.md)
+**Tabelas `PC*` referenciadas:** [PCMARCA](../tables/core/PCMARCA.md)
 
 ### Assinaturas e Parâmetros
 

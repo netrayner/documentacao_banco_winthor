@@ -1,6 +1,6 @@
 # 👁️ View: VW_ALIENACAO_FORNEC
 
-**Tabelas base referenciadas:** [PCALIENAFORNEC](../PCALIENAFORNEC.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCALIENAFORNEC](../tables/compras/PCALIENAFORNEC.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

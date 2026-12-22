@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PARAMFILIAL
 
-**Tabelas `PC*` referenciadas:** [PCMETAPARAMFILIAL](../PCMETAPARAMFILIAL.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md)
+**Tabelas `PC*` referenciadas:** [PCMETAPARAMFILIAL](../tables/vendas/PCMETAPARAMFILIAL.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md)
 
 ### Assinaturas e Parâmetros
 

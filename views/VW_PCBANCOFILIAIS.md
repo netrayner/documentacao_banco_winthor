@@ -1,6 +1,6 @@
 # 👁️ View: VW_PCBANCOFILIAIS
 
-**Tabelas base referenciadas:** [PCBANCOFILIAIS](../PCBANCOFILIAIS.md)
+**Tabelas base referenciadas:** [PCBANCOFILIAIS](../tables/financeiro/PCBANCOFILIAIS.md)
 
 ### Colunas Expostas
 

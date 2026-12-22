@@ -1,6 +1,6 @@
 # 👁️ View: VW_PCCRECLI
 
-**Tabelas base referenciadas:** [PCCRECLI](../PCCRECLI.md)
+**Tabelas base referenciadas:** [PCCRECLI](../tables/outros/PCCRECLI.md)
 
 ### Colunas Expostas
 

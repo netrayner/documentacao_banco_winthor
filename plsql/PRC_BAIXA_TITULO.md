@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_BAIXA_TITULO
 
-**Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCONSUM](../PCCONSUM.md), [PCESTCR](../PCESTCR.md), [PCFILASUPPLI](../PCFILASUPPLI.md), [PCLANC](../PCLANC.md), [PCMOVCR](../PCMOVCR.md), [PCPREST](../PCPREST.md), [PCSUPPLICONTAGERENCIAL](../PCSUPPLICONTAGERENCIAL.md)
+**Tabelas `PC*` referenciadas:** [PCBANCO](../tables/core/PCBANCO.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCESTCR](../tables/fiscal/PCESTCR.md), [PCFILASUPPLI](../tables/outros/PCFILASUPPLI.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCMOVCR](../tables/financeiro/PCMOVCR.md), [PCPREST](../tables/financeiro/PCPREST.md), [PCSUPPLICONTAGERENCIAL](../tables/financeiro/PCSUPPLICONTAGERENCIAL.md)
 
 ### Comentários do Código (Oracle)
 

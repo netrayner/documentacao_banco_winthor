@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CCTALIQUOTA
 
-**Tabelas base referenciadas:** [PCCIDADE](../PCCIDADE.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCTRIBUTACAO](../PCTRIBUTACAO.md)
+**Tabelas base referenciadas:** [PCCIDADE](../tables/outros/PCCIDADE.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCTRIBUTACAO](../tables/fiscal/PCTRIBUTACAO.md)
 
 ### Colunas Expostas
 

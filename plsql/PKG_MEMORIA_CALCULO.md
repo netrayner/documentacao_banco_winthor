@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_MEMORIA_CALCULO
 
-**Tabelas `PC*` referenciadas:** [PCCENTRALMEMORIA](../PCCENTRALMEMORIA.md)
+**Tabelas `PC*` referenciadas:** [PCCENTRALMEMORIA](../tables/outros/PCCENTRALMEMORIA.md)
 
 ### Assinaturas e Parâmetros
 

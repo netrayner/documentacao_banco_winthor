@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_1031_ALIQICMS1FIGURA
 
-**Tabelas `PC*` referenciadas:** [PCNFENT](../PCNFENT.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBENTRADA](../PCTRIBENTRADA.md), [PCTRIBFIGURA](../PCTRIBFIGURA.md)
+**Tabelas `PC*` referenciadas:** [PCNFENT](../tables/compras/PCNFENT.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTRIBENTRADA](../tables/compras/PCTRIBENTRADA.md), [PCTRIBFIGURA](../tables/fiscal/PCTRIBFIGURA.md)
 
 ### Assinaturas e Parâmetros
 

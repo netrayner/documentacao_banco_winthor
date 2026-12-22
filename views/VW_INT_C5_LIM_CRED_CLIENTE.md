@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_LIM_CRED_CLIENTE
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCFINALIZADORA](../PCFINALIZADORA.md), [PCLIMCREDCOB](../PCLIMCREDCOB.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md), [PCLIMCREDCOB](../tables/financeiro/PCLIMCREDCOB.md)
 
 ### Colunas Expostas
 

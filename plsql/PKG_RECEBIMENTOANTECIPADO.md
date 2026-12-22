@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_RECEBIMENTOANTECIPADO
 
-**Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCCONTROI](../PCCONTROI.md), [PCCRECLI](../PCCRECLI.md), [PCMOVCR](../PCMOVCR.md), [PCORCAVENDAC](../PCORCAVENDAC.md), [PCPEDC](../PCPEDC.md), [PCPRESTANTECIPADA](../PCPRESTANTECIPADA.md), [PCROTINAI](../PCROTINAI.md)
+**Tabelas `PC*` referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCONTROI](../tables/outros/PCCONTROI.md), [PCCRECLI](../tables/outros/PCCRECLI.md), [PCMOVCR](../tables/financeiro/PCMOVCR.md), [PCORCAVENDAC](../tables/vendas/PCORCAVENDAC.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPRESTANTECIPADA](../tables/fiscal/PCPRESTANTECIPADA.md), [PCROTINAI](../tables/outros/PCROTINAI.md)
 
 ### Comentários do Código (Oracle)
 

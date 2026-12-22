@@ -1,6 +1,6 @@
 # 👁️ View: V_CTBFILIAL
 
-**Tabelas base referenciadas:** [PCCONFEXERCICIO](../PCCONFEXERCICIO.md), [PCCONFFILIAL](../PCCONFFILIAL.md), [PCCONTADOR](../PCCONTADOR.md), [PCFILIAL](../PCFILIAL.md), [PCGRUPOFILIAL](../PCGRUPOFILIAL.md), [PCSOCIO](../PCSOCIO.md)
+**Tabelas base referenciadas:** [PCCONFEXERCICIO](../tables/fiscal/PCCONFEXERCICIO.md), [PCCONFFILIAL](../tables/outros/PCCONFFILIAL.md), [PCCONTADOR](../tables/financeiro/PCCONTADOR.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCGRUPOFILIAL](../tables/outros/PCGRUPOFILIAL.md), [PCSOCIO](../tables/outros/PCSOCIO.md)
 
 ### Colunas Expostas
 

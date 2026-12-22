@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_VALIDA_CUSTO
 
-**Tabelas `PC*` referenciadas:** [PCCOMPOSICAO](../PCCOMPOSICAO.md), [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCESTCOM](../PCESTCOM.md), [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFCUSTO_JSON](../PCNFCUSTO_JSON.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPRODUT](../PCPRODUT.md), [PCTRANSFVIRT](../PCTRANSFVIRT.md)
+**Tabelas `PC*` referenciadas:** [PCCOMPOSICAO](../tables/outros/PCCOMPOSICAO.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFCUSTO_JSON](../tables/fiscal/PCNFCUSTO_JSON.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTRANSFVIRT](../tables/vendas/PCTRANSFVIRT.md)
 
 ### Assinaturas e Parâmetros
 

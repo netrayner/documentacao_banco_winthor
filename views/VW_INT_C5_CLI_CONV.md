@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CLI_CONV
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCFINALIZADORA](../PCFINALIZADORA.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md)
 
 ### Colunas Expostas
 

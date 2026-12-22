@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_VALIDAR_PCPRAZOADICIONAL
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md), [PCPRAZOADICIONAL](../PCPRAZOADICIONAL.md), [PCREGIAO](../PCREGIAO.md), [PCSUPERV](../PCSUPERV.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPRAZOADICIONAL](../tables/outros/PCPRAZOADICIONAL.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCSUPERV](../tables/core/PCSUPERV.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

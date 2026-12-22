@@ -1,6 +1,6 @@
 # 👁️ View: V_CTBCONFEXERCICIO
 
-**Tabelas base referenciadas:** [PCBLOQCONTABMES](../PCBLOQCONTABMES.md), [PCCONFEXERCICIO](../PCCONFEXERCICIO.md), [PCCONFFILIAL](../PCCONFFILIAL.md), [PCCONTADOR](../PCCONTADOR.md), [PCFILIAL](../PCFILIAL.md), [PCGRUPOFILIAL](../PCGRUPOFILIAL.md), [PCPLANOCONTA](../PCPLANOCONTA.md), [PCSOCIO](../PCSOCIO.md)
+**Tabelas base referenciadas:** [PCBLOQCONTABMES](../tables/financeiro/PCBLOQCONTABMES.md), [PCCONFEXERCICIO](../tables/fiscal/PCCONFEXERCICIO.md), [PCCONFFILIAL](../tables/outros/PCCONFFILIAL.md), [PCCONTADOR](../tables/financeiro/PCCONTADOR.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCGRUPOFILIAL](../tables/outros/PCGRUPOFILIAL.md), [PCPLANOCONTA](../tables/financeiro/PCPLANOCONTA.md), [PCSOCIO](../tables/outros/PCSOCIO.md)
 
 ### Colunas Expostas
 

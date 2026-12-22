@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_RECEBIMENTO
 
-**Tabelas `PC*` referenciadas:** [PCBONUSC](../PCBONUSC.md), [PCBONUSI](../PCBONUSI.md), [PCCONSUM](../PCCONSUM.md), [PCLOTE](../PCLOTE.md), [PCLOTEDESD](../PCLOTEDESD.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLEPREENT](../PCMOVCOMPLEPREENT.md), [PCMOVPREENT](../PCMOVPREENT.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCBONUSC](../tables/compras/PCBONUSC.md), [PCBONUSI](../tables/compras/PCBONUSI.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCLOTE](../tables/estoque-wms/PCLOTE.md), [PCLOTEDESD](../tables/estoque-wms/PCLOTEDESD.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLEPREENT](../tables/outros/PCMOVCOMPLEPREENT.md), [PCMOVPREENT](../tables/outros/PCMOVPREENT.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Assinaturas e Parâmetros
 

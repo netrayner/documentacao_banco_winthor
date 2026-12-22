@@ -1,6 +1,6 @@
 # 👁️ View: VW_CLIENTESRCA
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCUSUARI](../PCUSUARI.md), [PCUSURCLI](../PCUSURCLI.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCUSUARI](../tables/core/PCUSUARI.md), [PCUSURCLI](../tables/outros/PCUSURCLI.md)
 
 ### Colunas Expostas
 

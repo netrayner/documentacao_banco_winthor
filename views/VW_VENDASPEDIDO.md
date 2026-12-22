@@ -1,6 +1,6 @@
 # 👁️ View: VW_VENDASPEDIDO
 
-**Tabelas base referenciadas:** [PCATIVI](../PCATIVI.md), [PCCIDADE](../PCCIDADE.md), [PCCLIENT](../PCCLIENT.md), [PCDEPTO](../PCDEPTO.md), [PCDISTRIB](../PCDISTRIB.md), [PCEMPR](../PCEMPR.md), [PCFORNEC](../PCFORNEC.md), [PCGERENTE](../PCGERENTE.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPLPAG](../PCPLPAG.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCSUPERV](../PCSUPERV.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas base referenciadas:** [PCATIVI](../tables/outros/PCATIVI.md), [PCCIDADE](../tables/outros/PCCIDADE.md), [PCCLIENT](../tables/core/PCCLIENT.md), [PCDEPTO](../tables/core/PCDEPTO.md), [PCDISTRIB](../tables/fiscal/PCDISTRIB.md), [PCEMPR](../tables/core/PCEMPR.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCGERENTE](../tables/core/PCGERENTE.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPRACA](../tables/core/PCPRACA.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCSUPERV](../tables/core/PCSUPERV.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: FATURAMENTOCOMPLE_MED
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md), [PCPRESTPREFAT](../PCPRESTPREFAT.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCNFSAIDPREFAT](../tables/outros/PCNFSAIDPREFAT.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPRESTPREFAT](../tables/fiscal/PCPRESTPREFAT.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

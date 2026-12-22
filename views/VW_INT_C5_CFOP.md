@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CFOP
 
-**Tabelas base referenciadas:** [PCCFO](../PCCFO.md), [PCCONSOLIDATRIBUTACAO](../PCCONSOLIDATRIBUTACAO.md)
+**Tabelas base referenciadas:** [PCCFO](../tables/outros/PCCFO.md), [PCCONSOLIDATRIBUTACAO](../tables/fiscal/PCCONSOLIDATRIBUTACAO.md)
 
 ### Colunas Expostas
 

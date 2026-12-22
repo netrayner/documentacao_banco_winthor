@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_GERA_CONTACORR_ENTRADA_SAIDA
 
-**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../PCDADOS1070_TEMP.md), [PCHISTEST](../PCHISTEST.md), [PCHISTMOVENT](../PCHISTMOVENT.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVENT](../PCMOVENT.md), [PCMOVSAID](../PCMOVSAID.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../tables/outros/PCDADOS1070_TEMP.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCHISTMOVENT](../tables/fiscal/PCHISTMOVENT.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCMOVENT](../tables/outros/PCMOVENT.md), [PCMOVSAID](../tables/outros/PCMOVSAID.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Comentários do Código (Oracle)
 

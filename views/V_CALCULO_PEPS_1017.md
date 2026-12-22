@@ -1,6 +1,6 @@
 # 👁️ View: V_CALCULO_PEPS_1017
 
-**Tabelas base referenciadas:** [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVSAID](../PCMOVSAID.md), [PCMOVSAID_SII](../PCMOVSAID_SII.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCMOVSAID](../tables/outros/PCMOVSAID.md), [PCMOVSAID_SII](../tables/outros/PCMOVSAID_SII.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

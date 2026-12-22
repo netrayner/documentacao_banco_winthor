@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_PROCESSOS_FISCAIS
 
-**Tabelas `PC*` referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas `PC*` referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCNFSAIDPREFAT](../tables/outros/PCNFSAIDPREFAT.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Comentários do Código (Oracle)
 

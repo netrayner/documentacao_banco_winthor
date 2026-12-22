@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_DEFINIR_CODFISCAL_NF
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCFILIAL](../PCFILIAL.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

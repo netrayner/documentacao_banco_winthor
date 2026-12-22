@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_DESC2048FIDELIDADE
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDESCONTOFIDELIDADE](../PCDESCONTOFIDELIDADE.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCDESCONTOFIDELIDADE](../tables/vendas/PCDESCONTOFIDELIDADE.md)
 
 ### Colunas Expostas
 

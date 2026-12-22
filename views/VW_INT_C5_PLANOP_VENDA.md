@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PLANOP_VENDA
 
-**Tabelas base referenciadas:** [PCPLPAG](../PCPLPAG.md)
+**Tabelas base referenciadas:** [PCPLPAG](../tables/core/PCPLPAG.md)
 
 ### Colunas Expostas
 

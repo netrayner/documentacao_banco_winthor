@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_GERAR_PEDIDO_BRINDE_BNF
 
-**Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md), [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCCOBPLPAG](../PCCOBPLPAG.md), [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCORIGEMPRECO](../PCORIGEMPRECO.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPLPAG](../PCPLPAG.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCTIPOBONIFIC](../PCTIPOBONIFIC.md), [PCTRIBUT](../PCTRIBUT.md), [PCUSUARI](../PCUSUARI.md), [PCVENDACONSUM](../PCVENDACONSUM.md)
+**Tabelas `PC*` referenciadas:** [PCCARREG](../tables/vendas/PCCARREG.md), [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOB](../tables/core/PCCOB.md), [PCCOBPLPAG](../tables/outros/PCCOBPLPAG.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCORIGEMPRECO](../tables/vendas/PCORIGEMPRECO.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPRACA](../tables/core/PCPRACA.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTIPOBONIFIC](../tables/outros/PCTIPOBONIFIC.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md), [PCUSUARI](../tables/core/PCUSUARI.md), [PCVENDACONSUM](../tables/vendas/PCVENDACONSUM.md)
 
 ### Comentários do Código (Oracle)
 

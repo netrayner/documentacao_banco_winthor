@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_EMBPROD
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCMARCA](../PCMARCA.md), [PCPARAMETROS2651](../PCPARAMETROS2651.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCMARCA](../tables/core/PCMARCA.md), [PCPARAMETROS2651](../tables/outros/PCPARAMETROS2651.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTABPR](../tables/vendas/PCTABPR.md)
 
 ### Colunas Expostas
 

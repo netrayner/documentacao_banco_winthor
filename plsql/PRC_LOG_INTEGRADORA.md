@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_LOG_INTEGRADORA
 
-**Tabelas `PC*` referenciadas:** [PCLOG_INTEGRADORA](../PCLOG_INTEGRADORA.md)
+**Tabelas `PC*` referenciadas:** [PCLOG_INTEGRADORA](../tables/outros/PCLOG_INTEGRADORA.md)
 
 ### Assinaturas e Parâmetros
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_ATUALIZA_ROTA
 
-**Tabelas `PC*` referenciadas:** [PCMOTNAOCOMPRA](../PCMOTNAOCOMPRA.md), [PCMOTVISITA](../PCMOTVISITA.md), [PCMOVROTACLI](../PCMOVROTACLI.md), [PCPEDC](../PCPEDC.md), [PCROTACLI](../PCROTACLI.md), [PCVISITA](../PCVISITA.md)
+**Tabelas `PC*` referenciadas:** [PCMOTNAOCOMPRA](../tables/compras/PCMOTNAOCOMPRA.md), [PCMOTVISITA](../tables/vendas/PCMOTVISITA.md), [PCMOVROTACLI](../tables/vendas/PCMOVROTACLI.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCROTACLI](../tables/vendas/PCROTACLI.md), [PCVISITA](../tables/vendas/PCVISITA.md)
 
 ### Assinaturas e Parâmetros
 

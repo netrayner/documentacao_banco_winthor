@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FILIAL_ESTOQUEWMS
 
-**Tabelas `PC*` referenciadas:** [PCPARAMETROWMS](../PCPARAMETROWMS.md)
+**Tabelas `PC*` referenciadas:** [PCPARAMETROWMS](../tables/estoque-wms/PCPARAMETROWMS.md)
 
 ### Assinaturas e Parâmetros
 

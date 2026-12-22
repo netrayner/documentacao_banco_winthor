@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_SALDORCAMENOSDESCFIN
 
-**Tabelas `PC*` referenciadas:** [PCPEDC](../PCPEDC.md), [PCSALDORCA](../PCSALDORCA.md)
+**Tabelas `PC*` referenciadas:** [PCPEDC](../tables/vendas/PCPEDC.md), [PCSALDORCA](../tables/financeiro/PCSALDORCA.md)
 
 ### Comentários do Código (Oracle)
 

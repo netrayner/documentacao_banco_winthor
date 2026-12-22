@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_CONTASAPAGAR
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCCONTA](../PCCONTA.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCHIST](../PCHIST.md), [PCLANC](../PCLANC.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCONTA](../tables/financeiro/PCCONTA.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCHIST](../tables/fiscal/PCHIST.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

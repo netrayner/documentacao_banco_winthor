@@ -1,6 +1,6 @@
 # 👁️ View: VW_GRUPOSCAMPANHA_RCA
 
-**Tabelas base referenciadas:** [PCGRUPOSCAMPANHAC](../PCGRUPOSCAMPANHAC.md), [PCGRUPOSCAMPANHAI](../PCGRUPOSCAMPANHAI.md)
+**Tabelas base referenciadas:** [PCGRUPOSCAMPANHAC](../tables/vendas/PCGRUPOSCAMPANHAC.md), [PCGRUPOSCAMPANHAI](../tables/vendas/PCGRUPOSCAMPANHAI.md)
 
 ### Colunas Expostas
 

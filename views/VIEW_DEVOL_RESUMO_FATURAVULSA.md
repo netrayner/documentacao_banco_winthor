@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_DEVOL_RESUMO_FATURAVULSA
 
-**Tabelas base referenciadas:** [PCATIVI](../PCATIVI.md), [PCCLIENT](../PCCLIENT.md), [PCCOORDENADORVENDA](../PCCOORDENADORVENDA.md), [PCESTCOM](../PCESTCOM.md), [PCFORNEC](../PCFORNEC.md), [PCGERENTE](../PCGERENTE.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCSUPERV](../PCSUPERV.md), [PCTABDEV](../PCTABDEV.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas base referenciadas:** [PCATIVI](../tables/outros/PCATIVI.md), [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOORDENADORVENDA](../tables/vendas/PCCOORDENADORVENDA.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCGERENTE](../tables/core/PCGERENTE.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCPRACA](../tables/core/PCPRACA.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCSUPERV](../tables/core/PCSUPERV.md), [PCTABDEV](../tables/outros/PCTABDEV.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Colunas Expostas
 

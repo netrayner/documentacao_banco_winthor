@@ -1,6 +1,6 @@
 # 👁️ View: V_CTBEXPIMP
 
-**Tabelas base referenciadas:** [PCFILIAL](../PCFILIAL.md)
+**Tabelas base referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md)
 
 ### Colunas Expostas
 

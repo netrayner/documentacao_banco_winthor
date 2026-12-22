@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_FSICA
 
-**Tabelas base referenciadas:** [PCFICHAREST](../PCFICHAREST.md), [PCLOGMOVFICHA](../PCLOGMOVFICHA.md), [PCORCAVENDAC](../PCORCAVENDAC.md), [PCORCAVENDAI](../PCORCAVENDAI.md)
+**Tabelas base referenciadas:** [PCFICHAREST](../tables/fiscal/PCFICHAREST.md), [PCLOGMOVFICHA](../tables/outros/PCLOGMOVFICHA.md), [PCORCAVENDAC](../tables/vendas/PCORCAVENDAC.md), [PCORCAVENDAI](../tables/vendas/PCORCAVENDAI.md)
 
 ### Colunas Expostas
 

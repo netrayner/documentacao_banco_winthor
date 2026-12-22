@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_BUSCA_DIAS_ROTEIRO
 
-**Tabelas `PC*` referenciadas:** [PCDATAS](../PCDATAS.md)
+**Tabelas `PC*` referenciadas:** [PCDATAS](../tables/outros/PCDATAS.md)
 
 ### Comentários do Código (Oracle)
 

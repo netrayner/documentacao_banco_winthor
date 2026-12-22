@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_VALIDACOES
 
-**Tabelas `PC*` referenciadas:** [PCEMPR](../PCEMPR.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md)
+**Tabelas `PC*` referenciadas:** [PCEMPR](../tables/core/PCEMPR.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md)
 
 ### Comentários do Código (Oracle)
 

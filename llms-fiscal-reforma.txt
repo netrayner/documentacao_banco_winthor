@@ -614,12 +614,12 @@
 | PERCDESPFORANF | NUMBER(12,4) | %Desp.Fora da NF. | OPERACIONAL | — |
 | PERCDESPFIN | NUMBER(18,6) | Vlr.Desp.Fora da NF. | OPERACIONAL | — |
 | SITTRIBUT | VARCHAR2(3) | Situação Tributária. | OPERACIONAL | — |
-| CODFISCALENT | NUMBER(8,0) | Cód.Fiscal - Entrada. | CHAVE ESTRANGEIRA (FK) | [PCCFO](PCCFO.md) |
-| CODFISCALENTBONIFIC | NUMBER(8,0) | Cód.Fiscal - Entrada bonificação. | CHAVE ESTRANGEIRA (FK) | [PCCFO](PCCFO.md) |
-| CODFISCALENTSR | NUMBER(8,0) | Cód.Fiscal - Entrada simples remessa. | CHAVE ESTRANGEIRA (FK) | [PCCFO](PCCFO.md) |
-| CODFISCALENTTRANSF | NUMBER(8,0) | Cód.Fiscal - Entrada transferência. | CHAVE ESTRANGEIRA (FK) | [PCCFO](PCCFO.md) |
-| CODFISCALCONSIG | NUMBER(8,0) | Cód.Fiscal - Entrada consignação. | CHAVE ESTRANGEIRA (FK) | [PCCFO](PCCFO.md) |
-| CODFISCALCONSIGFAT | NUMBER(8,0) | Cód.Fiscal - Entrada consig.fatura. | CHAVE ESTRANGEIRA (FK) | [PCCFO](PCCFO.md) |
+| CODFISCALENT | NUMBER(8,0) | Cód.Fiscal - Entrada. | CHAVE ESTRANGEIRA (FK) | [PCCFO](../outros/PCCFO.md) |
+| CODFISCALENTBONIFIC | NUMBER(8,0) | Cód.Fiscal - Entrada bonificação. | CHAVE ESTRANGEIRA (FK) | [PCCFO](../outros/PCCFO.md) |
+| CODFISCALENTSR | NUMBER(8,0) | Cód.Fiscal - Entrada simples remessa. | CHAVE ESTRANGEIRA (FK) | [PCCFO](../outros/PCCFO.md) |
+| CODFISCALENTTRANSF | NUMBER(8,0) | Cód.Fiscal - Entrada transferência. | CHAVE ESTRANGEIRA (FK) | [PCCFO](../outros/PCCFO.md) |
+| CODFISCALCONSIG | NUMBER(8,0) | Cód.Fiscal - Entrada consignação. | CHAVE ESTRANGEIRA (FK) | [PCCFO](../outros/PCCFO.md) |
+| CODFISCALCONSIGFAT | NUMBER(8,0) | Cód.Fiscal - Entrada consig.fatura. | CHAVE ESTRANGEIRA (FK) | [PCCFO](../outros/PCCFO.md) |
 | DTCADASTRO | DATE | Data de cadastro. | OPERACIONAL | — |
 | PERPISIMP | NUMBER(8,2) | Valor percentual do PIS que incide sobre a mercadoria de importação. | OPERACIONAL | — |
 | PERCOFINSIMP | NUMBER(8,2) | Valor percentual do COFINS que incide sobre a mercadoria de importação. | OPERACIONAL | — |
@@ -1326,16 +1326,16 @@
 | NUMNOTA | NUMBER(10,0) | Número da nota fiscal | OPERACIONAL | — |
 | DTSAIDA | DATE | Data de saída | OPERACIONAL | — |
 | VLTOTAL | NUMBER(12,2) | Valor total. | OPERACIONAL | — |
-| CODCONT | VARCHAR2(8) | Código da conta contábil/gerencial | OPERACIONAL | [PCCONTA](PCCONTA.md) (lógica) |
+| CODCONT | VARCHAR2(8) | Código da conta contábil/gerencial | OPERACIONAL | [PCCONTA](../financeiro/PCCONTA.md) (lógica) |
 | CODFISCAL | NUMBER(8,0) | Código fiscal (CFOP) | OPERACIONAL | — |
-| CODCLI | NUMBER(6,0) | Código do cliente | OPERACIONAL | [PCCLIENT](PCCLIENT.md) (lógica) |
+| CODCLI | NUMBER(6,0) | Código do cliente | OPERACIONAL | [PCCLIENT](../core/PCCLIENT.md) (lógica) |
 | CAIXA | NUMBER(8,0) | Caixa | OPERACIONAL | — |
-| CODUSUR | NUMBER(4,0) | Código do RCA (vendedor) | OPERACIONAL | [PCUSUARI](PCUSUARI.md) (lógica) |
+| CODUSUR | NUMBER(4,0) | Código do RCA (vendedor) | OPERACIONAL | [PCUSUARI](../core/PCUSUARI.md) (lógica) |
 | DTENTREGA | DATE | Data de entrega | OPERACIONAL | — |
 | COMISSAO | NUMBER(12,2) | Indica a comissão do RCA | OPERACIONAL | — |
 | VLTOTGER | NUMBER(12,2) | Valor total. | OPERACIONAL | — |
 | VLTABELA | NUMBER(12,2) | Valor de preço de tabela | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
 | VLDESCONTO | NUMBER(12,2) | Valor total do desconto. | OPERACIONAL | — |
 | TIPOVENDA | VARCHAR2(2) | Tipo de venda | OPERACIONAL | — |
 | OBS | VARCHAR2(120) | Observação | OPERACIONAL | — |
@@ -1345,26 +1345,26 @@
 | VLOUTRASDESP | NUMBER(14,2) | Acréscimos no item | OPERACIONAL | — |
 | TOTPESO | NUMBER(18,6) | Total de peso | OPERACIONAL | — |
 | TOTVOLUME | NUMBER(18,6) | Descricao coluna TOTVOLUME | OPERACIONAL | — |
-| CODPRACA | NUMBER(6,0) | Código da praça | OPERACIONAL | [PCPRACA](PCPRACA.md) (lógica) |
+| CODPRACA | NUMBER(6,0) | Código da praça | OPERACIONAL | [PCPRACA](../core/PCPRACA.md) (lógica) |
 | NUMITENS | NUMBER(4,0) | Número de itens | OPERACIONAL | — |
-| CODEMITENTE | NUMBER(8,0) | Código do emitente | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODEMITENTE | NUMBER(8,0) | Código do emitente | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | DTCANCEL | DATE | Data de cancelamento | OPERACIONAL | — |
 | NUMCAR | NUMBER(8,0) | Número do carregamento | OPERACIONAL | [PCCARREG](PCCARREG.md) (lógica) |
-| CODCOB | VARCHAR2(4) | Código da cobrança | OPERACIONAL | [PCCOB](PCCOB.md) (lógica) |
+| CODCOB | VARCHAR2(4) | Código da cobrança | OPERACIONAL | [PCCOB](../core/PCCOB.md) (lógica) |
 | NUMPED | NUMBER(10,0) | Número do pedido | OPERACIONAL | [PCPEDC](PCPEDC.md) (lógica) |
 | STRIBUT | NUMBER(14,2) | Situação Tributária | OPERACIONAL | — |
 | ICMSRETIDO | NUMBER(14,2) | ICMS retido | OPERACIONAL | — |
 | BCST | NUMBER(14,2) | Base de Cálculo ST. | OPERACIONAL | — |
 | CODDEVOL | NUMBER(4,0) | Código | OPERACIONAL | — |
 | NFFORNEC | NUMBER(10,0) | NF do fornecedor | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | [PCFORNEC](PCFORNEC.md) (lógica) |
+| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | [PCFORNEC](../core/PCFORNEC.md) (lógica) |
 | CODDOC | VARCHAR2(4) | Código do Documento. | OPERACIONAL | — |
 | NUMTRANSVENDA | NUMBER(10,0) | Número da transação de venda | CHAVE PRIMÁRIA (PK) | — |
-| CODPLPAG | NUMBER(4,0) | Código do plano de pagamento | OPERACIONAL | [PCPLPAG](PCPLPAG.md) (lógica) |
-| CODFUNCCANCEL | NUMBER(8,0) | Usuário cancelamento | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODPLPAG | NUMBER(4,0) | Código do plano de pagamento | OPERACIONAL | [PCPLPAG](../core/PCPLPAG.md) (lógica) |
+| CODFUNCCANCEL | NUMBER(8,0) | Usuário cancelamento | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | NUMTAB | NUMBER(4,0) | Número da tabela | OPERACIONAL | — |
 | NUMSEQ | NUMBER(20,0) | Número sequencial | OPERACIONAL | — |
-| CODSUPERVISOR | NUMBER(4,0) | Código do supervisor | OPERACIONAL | [PCSUPERV](PCSUPERV.md) (lógica) |
+| CODSUPERVISOR | NUMBER(4,0) | Código do supervisor | OPERACIONAL | [PCSUPERV](../core/PCSUPERV.md) (lógica) |
 | CONDVENDA | NUMBER(5,0) | Indica a condição da venda. | OPERACIONAL | — |
 | VLDEVOLUCAO | NUMBER(14,2) | Valor das devoluções | OPERACIONAL | — |
 | VLBASEIPI | NUMBER(14,2) | Valor base de IPI | OPERACIONAL | — |
@@ -1372,7 +1372,7 @@
 | VLICMSANTECIPADO | NUMBER(12,2) | Valor do ICMS Antecipado | OPERACIONAL | — |
 | CODEPTO | NUMBER(6,0) | Código do departamento | OPERACIONAL | — |
 | VLTOTALNF | NUMBER(12,2) | Valor da nota. | OPERACIONAL | — |
-| CODFILIALNF | VARCHAR2(2) | Filial Virtual | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODFILIALNF | VARCHAR2(2) | Filial Virtual | OPERACIONAL | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
 | UF | VARCHAR2(2) | UF cliente. | OPERACIONAL | — |
 | VLBASE | NUMBER(12,2) | Valor da base | OPERACIONAL | — |
 | VLICMS | NUMBER(12,2) | Valor do ICMS | OPERACIONAL | — |
@@ -1401,11 +1401,11 @@
 | CODFORNECFRETE | NUMBER(6,0) | Indica o código da transportadora. | OPERACIONAL | — |
 | VLRECEBIDOCARTAO | NUMBER(12,2) | Valor recebido de cartão | OPERACIONAL | — |
 | NUMTRANSVENDAORIGEM | NUMBER(10,0) | Número de transação de venda de origem. | OPERACIONAL | — |
-| CODFUNCLANC | NUMBER(8,0) | Código Funcionário. | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODFUNCLANC | NUMBER(8,0) | Código Funcionário. | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | DTCANHOTO | DATE | Data do canhoto | OPERACIONAL | — |
 | NUMTRANSVENDADESTINO | NUMBER(10,0) | Número de transação da venda de destino. | OPERACIONAL | — |
-| CODUSUR3 | NUMBER(4,0) | Indica o código do segundo profissional. | OPERACIONAL | [PCUSUARI](PCUSUARI.md) (lógica) |
-| CODUSUR2 | NUMBER(4,0) | Indica o código do primeiro profissional. | OPERACIONAL | [PCUSUARI](PCUSUARI.md) (lógica) |
+| CODUSUR3 | NUMBER(4,0) | Indica o código do segundo profissional. | OPERACIONAL | [PCUSUARI](../core/PCUSUARI.md) (lógica) |
+| CODUSUR2 | NUMBER(4,0) | Indica o código do primeiro profissional. | OPERACIONAL | [PCUSUARI](../core/PCUSUARI.md) (lógica) |
 | HORALANC | VARCHAR2(2) | Hora de entrega | OPERACIONAL | — |
 | MINUTOLANC | VARCHAR2(2) | Minuto do lançamento. | OPERACIONAL | — |
 | ROTINALANC | VARCHAR2(48) | ROTINA QUE GRAVOU A INFORMACAO | OPERACIONAL | — |
@@ -1415,8 +1415,8 @@
 | PRAZOMEDIO | NUMBER(4,0) | Prazo médio | OPERACIONAL | — |
 | PRAZOADICIONAL | NUMBER(4,0) | Prazo adicional | OPERACIONAL | — |
 | VLFRETENF | NUMBER(12,2) | Valor nota fiscal | OPERACIONAL | — |
-| CODSUPERVISOR2 | NUMBER(4,0) | Código do supervisor 2 | OPERACIONAL | [PCSUPERV](PCSUPERV.md) (lógica) |
-| CODSUPERVISOR3 | NUMBER(4,0) | Código do supervisor 3 | OPERACIONAL | [PCSUPERV](PCSUPERV.md) (lógica) |
+| CODSUPERVISOR2 | NUMBER(4,0) | Código do supervisor 2 | OPERACIONAL | [PCSUPERV](../core/PCSUPERV.md) (lógica) |
+| CODSUPERVISOR3 | NUMBER(4,0) | Código do supervisor 3 | OPERACIONAL | [PCSUPERV](../core/PCSUPERV.md) (lógica) |
 | COMISSAO2 | NUMBER(12,2) | Indica a comissão do primeiro profissional. | OPERACIONAL | — |
 | COMISSAO3 | NUMBER(12,2) | Indica a comissão do segundo profissional. | OPERACIONAL | — |
 | VLISS | NUMBER(18,6) | Valor ISS | OPERACIONAL | — |
@@ -1429,7 +1429,7 @@
 | BCSTGNRE | NUMBER(14,2) | Base de Cálculo GNRE. | OPERACIONAL | — |
 | ICMSRETIDOGNRE | NUMBER(14,2) | ICMS retido GNRE | OPERACIONAL | — |
 | TIPODEVOL | VARCHAR2(2) | Tipo de Devolução | OPERACIONAL | — |
-| CODCLINF | NUMBER(6,0) | Código do cliente para o endereço de entraga da NF. | OPERACIONAL | [PCCLIENT](PCCLIENT.md) (lógica) |
+| CODCLINF | NUMBER(6,0) | Código do cliente para o endereço de entraga da NF. | OPERACIONAL | [PCCLIENT](../core/PCCLIENT.md) (lógica) |
 | VLIR | NUMBER(18,6) | Indica o valor de despesa de LTR. (Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | — |
 | PERCFRETE | NUMBER(8,4) | Percentual do frete | OPERACIONAL | — |
 | NUMREGIAOFRETE | NUMBER(4,0) | Número da região do frete. | OPERACIONAL | — |
@@ -1453,8 +1453,8 @@
 | KMFINALENTREGA | NUMBER(12,2) | km final de entrega. | OPERACIONAL | — |
 | VLPIS | NUMBER(18,6) | Valor do PIS a ser lançado na Geração de Nota Fiscal de Prestação de Serviço (rotina 1446). | OPERACIONAL | — |
 | PERDESCFIN | NUMBER(12,6) | Mesmo campo gravado no pedido, que é replicado durante o faturamento. | OPERACIONAL | — |
-| CODCLIRECEBEDOR | NUMBER(6,0) | Indica o cliente recebedor da mercadoria em pedidos feitos para redes de clientes. | OPERACIONAL | [PCCLIENT](PCCLIENT.md) (lógica) |
-| NUMREGIAO | NUMBER(4,0) | Região de preço usada na nota fiscal. | OPERACIONAL | [PCREGIAO](PCREGIAO.md) (lógica) |
+| CODCLIRECEBEDOR | NUMBER(6,0) | Indica o cliente recebedor da mercadoria em pedidos feitos para redes de clientes. | OPERACIONAL | [PCCLIENT](../core/PCCLIENT.md) (lógica) |
+| NUMREGIAO | NUMBER(4,0) | Região de preço usada na nota fiscal. | OPERACIONAL | [PCREGIAO](../core/PCREGIAO.md) (lógica) |
 | NUMORCAFILIAL | NUMBER(10,0) | Número Orçamento da Filial. | OPERACIONAL | — |
 | APRESENTOUCUPOMPROMOCAO | VARCHAR2(1) | Apresentou cupom na promoção | OPERACIONAL | — |
 | NSU | NUMBER(15,0) | NSU (número sequencial único) que deve ser gerado e impresso em todas as notas fiscais (entrada e saída). | OPERACIONAL | — |
@@ -1495,8 +1495,8 @@
 | LOCALDESEMBARACO | VARCHAR2(30) | Indica o local desembaraço. | OPERACIONAL | — |
 | CODREMETENTEFRETE | NUMBER(6,0) | Indica o código do remetente do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | — |
 | CODDESTINATARIOFRETE | NUMBER(6,0) | Indica o código do destinatário do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | — |
-| CODVEICULO | NUMBER(4,0) | Indica o código do veículo do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | [PCVEICUL](PCVEICUL.md) (lógica) |
-| CODMOTORISTA | NUMBER(8,0) | Indica o código do motorista do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODVEICULO | NUMBER(4,0) | Indica o código do veículo do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | [PCVEICUL](../core/PCVEICUL.md) (lógica) |
+| CODMOTORISTA | NUMBER(8,0) | Indica o código do motorista do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | CODPRACADESTFRETE | NUMBER(6,0) | Indica o código do frete (rota de entrega) do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | — |
 | OBSCONHECFRETE | VARCHAR2(400) | Indica a observação do conhecimento de frete.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | — |
 | VLSECCAT | NUMBER(18,6) | Indica o valor de despesa com escolta.(Utilizado apenas para o projeto 50507 - Transportadora) | OPERACIONAL | — |
@@ -1656,7 +1656,7 @@
 | OBSEXP | VARCHAR2(200) | Obs. De ocorrência de entrega de nota fiscal. | OPERACIONAL | — |
 | CONTAORDEM | VARCHAR2(1) | Indica que a venda TV7, TV8 é do tipo conta e ordem. | OPERACIONAL | — |
 | DTFAT | DATE | Data de faturamento | OPERACIONAL | — |
-| CODGERENTE | NUMBER(4,0) | Código do Gerente do RCA | OPERACIONAL | [PCGERENTE](PCGERENTE.md) (lógica) |
+| CODGERENTE | NUMBER(4,0) | Código do Gerente do RCA | OPERACIONAL | [PCGERENTE](../core/PCGERENTE.md) (lógica) |
 | NUMPEDCLI | VARCHAR2(15) | Número do pedido do cliente | OPERACIONAL | — |
 | MOTORISTAVEICULO | VARCHAR2(40) | Motorista Veículo | OPERACIONAL | — |
 | CONSUMIUNUMCTE | VARCHAR2(1) | Consumiu número de cte | OPERACIONAL | — |
@@ -2028,11 +2028,11 @@
 | NUMNOTA | NUMBER(10,0) | Número da nota | OPERACIONAL | — |
 | DTEMISSAO | DATE | Data de emissão | OPERACIONAL | — |
 | DTENT | DATE | Data da nota de entrada | OPERACIONAL | — |
-| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | [PCFORNEC](PCFORNEC.md) (lógica) |
+| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | [PCFORNEC](../core/PCFORNEC.md) (lógica) |
 | VLTOTAL | NUMBER(12,2) | Valor total do pedido | OPERACIONAL | — |
-| CODCONT | NUMBER(10,0) | Código da conta contábil da despesa | CHAVE PRIMÁRIA (PK) | [PCCONTA](PCCONTA.md) (lógica) |
+| CODCONT | NUMBER(10,0) | Código da conta contábil da despesa | CHAVE PRIMÁRIA (PK) | [PCCONTA](../financeiro/PCCONTA.md) (lógica) |
 | CODFISCAL | NUMBER(8,0) | Código Fiscal | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
 | OBS | VARCHAR2(255) | Observação | OPERACIONAL | — |
 | NUMVOL | NUMBER(12,0) | Número do volume | OPERACIONAL | — |
 | TOTPESO | NUMBER(18,6) | Total de peso | OPERACIONAL | — |
@@ -2052,7 +2052,7 @@
 | VLBASEIPI | NUMBER(14,2) | Valor base de IPI | OPERACIONAL | — |
 | CONCILIACAO | VARCHAR2(2) | Sem descrição | OPERACIONAL | — |
 | DTCONCIL | DATE | Campo para armazenar a data e hora de conciliação dos títulos. | OPERACIONAL | — |
-| CODFILIALNF | VARCHAR2(2) | Filial Virtual | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODFILIALNF | VARCHAR2(2) | Filial Virtual | OPERACIONAL | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
 | CALCDESCARGA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |
 | TEMPOAPRO | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
 | TEMPODESCARGA | NUMBER(6,2) | Tempo que demorou para descarregar | OPERACIONAL | — |
@@ -2072,7 +2072,7 @@
 | CODFUNCEXPARQOL | NUMBER(8,0) | Sem descrição | OPERACIONAL | — |
 | NUMSELONF | NUMBER(10,0) | Número do selo da NF | OPERACIONAL | — |
 | DTSELOFISCAL | DATE | Sem descrição | OPERACIONAL | — |
-| CODFUNCLANC | NUMBER(8,0) | Código Funcionário. | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODFUNCLANC | NUMBER(8,0) | Código Funcionário. | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | VLTOTGER | NUMBER(12,2) | Valor total. | OPERACIONAL | — |
 | NUMNOTAENTFUTURA | NUMBER(10,0) | Sem descrição | OPERACIONAL | — |
 | NUMNEGOCIACAO | NUMBER(12,0) | Numero da negociação de importação. | OPERACIONAL | — |
@@ -2460,7 +2460,7 @@
 | SOMAVLFORANFCUSTOCONTTV10 | VARCHAR2(1) | Define se será somado os valores fora da nota, ao custocont ao realizar um TV10 ou TV 9 | OPERACIONAL | — |
 | CODCONTASTGUIAENT | NUMBER(10,0) | Cod.Conta para gerar despesa do ST Guia | OPERACIONAL | — |
 | CODCONTATFCPGUIAENT | NUMBER(10,0) | Cod.Conta para gerar despesa do FCP ST Guia | OPERACIONAL | — |
-| CODPRACA | NUMBER(6,0) | Código da praça que é cadastrado na rotina 572 | OPERACIONAL | [PCPRACA](PCPRACA.md) (lógica) |
+| CODPRACA | NUMBER(6,0) | Código da praça que é cadastrado na rotina 572 | OPERACIONAL | [PCPRACA](../core/PCPRACA.md) (lógica) |
 | DEDUZICMSSTBCRSEMST | VARCHAR2(1) | Considera ICMS e ST BCR para calculo dos custos sem ST | OPERACIONAL | — |
 | VOLTARESTOQUEFILIALVIRTUAL | VARCHAR2(1) | Indica se o  estoque irá retornar para filial de venda | OPERACIONAL | — |
 | VOLTARESTOQUEFILIALRETIRA | VARCHAR2(1) | Indica se o estoque irá retornar para filial retira | OPERACIONAL | — |
@@ -2598,20 +2598,20 @@
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
 | DTMOV | DATE | Data da movimentação | OPERACIONAL | — |
-| CODPROD | NUMBER(6,0) | Código do produto | OPERACIONAL | [PCPRODUT](PCPRODUT.md) (lógica) |
+| CODPROD | NUMBER(6,0) | Código do produto | OPERACIONAL | [PCPRODUT](../core/PCPRODUT.md) (lógica) |
 | NUMNOTA | NUMBER(10,0) | Número da nota | OPERACIONAL | — |
 | CODOPER | VARCHAR2(2) | Código da Operação | OPERACIONAL | — |
 | QT | NUMBER(20,6) | Quantidade faturada da mercadoria. | OPERACIONAL | — |
 | PUNIT | NUMBER(18,6) | Preço unitario da mercadoria. | OPERACIONAL | — |
-| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODFILIAL | VARCHAR2(2) | Código da filial | OPERACIONAL | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
 | STATUS | VARCHAR2(2) | Classificação ABC do produto. | OPERACIONAL | — |
-| CODCLI | NUMBER(8,0) | Código do cliente | OPERACIONAL | [PCCLIENT](PCCLIENT.md) (lógica) |
-| CODUSUR | NUMBER(8,0) | Código do RCA | OPERACIONAL | [PCUSUARI](PCUSUARI.md) (lógica) |
+| CODCLI | NUMBER(8,0) | Código do cliente | OPERACIONAL | [PCCLIENT](../core/PCCLIENT.md) (lógica) |
+| CODUSUR | NUMBER(8,0) | Código do RCA | OPERACIONAL | [PCUSUARI](../core/PCUSUARI.md) (lógica) |
 | CUSTOFIN | NUMBER(18,6) | Custo Financeiro | OPERACIONAL | — |
 | NUMCAR | NUMBER(8,0) | Número do carregamento | OPERACIONAL | [PCCARREG](PCCARREG.md) (lógica) |
 | NUMPED | NUMBER(10,0) | Número do pedido | OPERACIONAL | [PCPEDC](PCPEDC.md) (lógica) |
 | PTABELA | NUMBER(18,6) | Preço tabela | OPERACIONAL | — |
-| NUMREGIAO | NUMBER(4,0) | Número da região | OPERACIONAL | [PCREGIAO](PCREGIAO.md) (lógica) |
+| NUMREGIAO | NUMBER(4,0) | Número da região | OPERACIONAL | [PCREGIAO](../core/PCREGIAO.md) (lógica) |
 | CUSTOCONT | NUMBER(18,6) | Custo Contábíl | OPERACIONAL | — |
 | ST | NUMBER(18,6) | Valor do ST | OPERACIONAL | — |
 | SITTRIBUT | VARCHAR2(3) | Situação tributária | OPERACIONAL | — |
@@ -2624,16 +2624,16 @@
 | NUMNOTADEV | NUMBER(10,0) | Número da nota de devolução | OPERACIONAL | — |
 | NUMTRANSVENDA | NUMBER(10,0) | Número da transação de venda | OPERACIONAL | [PCNFSAID](PCNFSAID.md) (lógica) |
 | CODEPTO | NUMBER(6,0) | Código do departamento | OPERACIONAL | — |
-| CODSEC | NUMBER(6,0) | Código da Seção | OPERACIONAL | [PCSECAO](PCSECAO.md) (lógica) |
+| CODSEC | NUMBER(6,0) | Código da Seção | OPERACIONAL | [PCSECAO](../core/PCSECAO.md) (lógica) |
 | VLFRETE | NUMBER(18,6) | Valor do frete | OPERACIONAL | — |
 | VLOUTROS | NUMBER(18,6) | Valor de outras despesas | OPERACIONAL | — |
 | CUSTOCONTANT | NUMBER(18,6) | Custo contábil anterior | OPERACIONAL | — |
 | CUSTOREALANT | NUMBER(18,6) | Custo real anterior. | OPERACIONAL | — |
 | CUSTOFINANT | NUMBER(18,6) | Custo financeiro anterior. | OPERACIONAL | — |
-| NUMBONUS | NUMBER(10,0) | Descricao coluna NUMBONUS | OPERACIONAL | [PCBONUSC](PCBONUSC.md) (lógica) |
-| NUMTRANSENT | NUMBER(10,0) | Transação de entrada | OPERACIONAL | [PCNFENT](PCNFENT.md) (lógica) |
-| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | [PCFORNEC](PCFORNEC.md) (lógica) |
-| CODPLPAG | NUMBER(4,0) | Código do plano de pagamento | OPERACIONAL | [PCPLPAG](PCPLPAG.md) (lógica) |
+| NUMBONUS | NUMBER(10,0) | Descricao coluna NUMBONUS | OPERACIONAL | [PCBONUSC](../compras/PCBONUSC.md) (lógica) |
+| NUMTRANSENT | NUMBER(10,0) | Transação de entrada | OPERACIONAL | [PCNFENT](../compras/PCNFENT.md) (lógica) |
+| CODFORNEC | NUMBER(6,0) | Código do fornecedor | OPERACIONAL | [PCFORNEC](../core/PCFORNEC.md) (lógica) |
+| CODPLPAG | NUMBER(4,0) | Código do plano de pagamento | OPERACIONAL | [PCPLPAG](../core/PCPLPAG.md) (lógica) |
 | PERCIPI | NUMBER(12,4) | Percentual de IPI | OPERACIONAL | — |
 | PERCICM | NUMBER(12,4) | Alíquota de ICMS | OPERACIONAL | — |
 | PERCST | NUMBER(12,4) | Percentual do st nf | OPERACIONAL | — |
@@ -2651,14 +2651,14 @@
 | QTSALDOEST | NUMBER(16,3) | Quantidade saldo estoque | OPERACIONAL | — |
 | VLBASEIPI | NUMBER(18,6) | Valor base de IPI | OPERACIONAL | — |
 | VLIPI | NUMBER(18,6) | Valor do IPI | OPERACIONAL | — |
-| CODMOTORISTA | NUMBER(8,0) | Código do motorista | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODMOTORISTA | NUMBER(8,0) | Código do motorista | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | PERICMSANTECIPADO | NUMBER(12,4) | Percentual do ICMS antecipado. | OPERACIONAL | — |
 | NUMLANCCP | NUMBER(8,0) | Número do lançamento CCP | OPERACIONAL | — |
 | CODFISCAL | NUMBER(8,0) | Código Fiscal | OPERACIONAL | — |
-| CODST | NUMBER(4,0) | Código do ST | OPERACIONAL | [PCTRIBUT](PCTRIBUT.md) (lógica) |
+| CODST | NUMBER(4,0) | Código do ST | OPERACIONAL | [PCTRIBUT](../fiscal/PCTRIBUT.md) (lógica) |
 | PUNITNF | NUMBER(18,6) | Preço unitário da NF | OPERACIONAL | — |
 | PERCOM | NUMBER(8,4) | Percentual de comissão | OPERACIONAL | — |
-| CODFILIALNF | VARCHAR2(2) | Filial Virtual | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODFILIALNF | VARCHAR2(2) | Filial Virtual | OPERACIONAL | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
 | VLDESCONTO | NUMBER(18,6) | Valor Desconto | OPERACIONAL | — |
 | CODDEVOL | NUMBER(4,0) | Código | OPERACIONAL | — |
 | ESTOQUEDESBLOQUEADO | VARCHAR2(1) | Estoque desbloqueado | OPERACIONAL | — |
@@ -2687,7 +2687,7 @@
 | NUMIDF | VARCHAR2(30) | Número IDF | OPERACIONAL | — |
 | NUMFORMULARIO | NUMBER(10,0) | Número do formulário. | OPERACIONAL | — |
 | CODCERTIFIC | NUMBER(8,0) | Código do certificado | OPERACIONAL | — |
-| CODAUXILIAR | NUMBER(20,0) | Cód.Auxiliar do produto. | OPERACIONAL | [PCEMBALAGEM](PCEMBALAGEM.md) (lógica) |
+| CODAUXILIAR | NUMBER(20,0) | Cód.Auxiliar do produto. | OPERACIONAL | [PCEMBALAGEM](../core/PCEMBALAGEM.md) (lógica) |
 | DTCANCEL | DATE | Data de cancelamento | OPERACIONAL | — |
 | DTMOVLOG | DATE | Data de gravação do registro no banco de dados | OPERACIONAL | — |
 | CODPRODPRINC | NUMBER(6,0) | Código do produto principal | OPERACIONAL | — |
@@ -2711,7 +2711,7 @@
 | DATAFABRICACAO | DATE | Indica a data de fabricação do item. | OPERACIONAL | — |
 | DATAVALIDADE | DATE | Data de Validade | OPERACIONAL | — |
 | REFCOR | VARCHAR2(20) | Referencia | OPERACIONAL | — |
-| CODFUNCLANC | NUMBER(8,0) | Código Funcionário. | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODFUNCLANC | NUMBER(8,0) | Código Funcionário. | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | DATALIBQUARENTENA | DATE | Data de liberação da quarentena. | OPERACIONAL | — |
 | CODFUNCQUARENTENA | NUMBER(8,0) | Código do funcionário em quarentena. | OPERACIONAL | — |
 | QTHORAS | NUMBER(6,2) | Quantidade horas | OPERACIONAL | — |
@@ -2831,7 +2831,7 @@
 | REDBASEIVA | NUMBER(18,6) | Será utilizado para Redução da Base de Cálculo de Substituição Tributária na Entrada. | OPERACIONAL | — |
 | REDBASEALIQEXT | NUMBER(18,6) | Será utilizado para Redução da Base de Cálculo da Aliquota Externa ref a substituição Tributária na Entrada. | OPERACIONAL | — |
 | NUMNEGOCIACAO | NUMBER(12,0) | Numero da negociação de importação. | OPERACIONAL | — |
-| CODFILIALRETIRA | VARCHAR2(2) | Código da Filial Retira. | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
+| CODFILIALRETIRA | VARCHAR2(2) | Código da Filial Retira. | OPERACIONAL | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
 | NUMVERBAOUTRAS | NUMBER(8,0) | Número de outras verbas | OPERACIONAL | — |
 | PERCBONOUTRAS | NUMBER(14,4) | % Bonificação Outras Verbas | OPERACIONAL | — |
 | VLBONIFICOUTRAS | NUMBER(18,6) | Valor de outras bonificacoes. | OPERACIONAL | — |
@@ -2898,7 +2898,7 @@
 | QTCONF | NUMBER(20,6) | Indica a quantidade conferida. | OPERACIONAL | — |
 | DTINICIOCONF | DATE | Indica a data de inicio da conferência. | OPERACIONAL | — |
 | DTFIMCONF | DATE | Indica a data de fim da conferência. | OPERACIONAL | — |
-| CODFUNCCONF | NUMBER(8,0) | Indica o código do funcionário que realizou a conferência. | OPERACIONAL | [PCEMPR](PCEMPR.md) (lógica) |
+| CODFUNCCONF | NUMBER(8,0) | Indica o código do funcionário que realizou a conferência. | OPERACIONAL | [PCEMPR](../core/PCEMPR.md) (lógica) |
 | CODFUNCEMBAL | NUMBER(8,0) | Indica o código do funcionário embalador. | OPERACIONAL | — |
 | QTUNITEMB | NUMBER(18,6) | Indica a quantidade uitaria da embalagem. | OPERACIONAL | — |
 | VLFRETE_RATEIO | NUMBER(18,6) | Indica o valor do frete no raterio. | OPERACIONAL | — |
@@ -3023,7 +3023,7 @@
 | QTINDUSTRIA | NUMBER(20,6) | Estoque indústira na movimentação de entrada, saída e cancelamento | OPERACIONAL | — |
 | DEVSIMBOLICA | VARCHAR2(1) | Devolucao Simbolica S ou N | OPERACIONAL | — |
 | DTMXSALTER | DATE | Sem descrição | OPERACIONAL | — |
-| CODMARCA | NUMBER(8,0) | Código da marca do produto que está cadastrado no cadastro de produto | OPERACIONAL | [PCMARCA](PCMARCA.md) (lógica) |
+| CODMARCA | NUMBER(8,0) | Código da marca do produto que está cadastrado no cadastro de produto | OPERACIONAL | [PCMARCA](../core/PCMARCA.md) (lógica) |
 | CUSTOULTENTFISCAL | NUMBER(18,6) | Custo Patrimonial | OPERACIONAL | — |
 | CODIGOTRIBUTACAOCBS | NUMBER(10,0) | Código da tributação cadastrada na rotina 4000 PCTRIBUTACAO. | OPERACIONAL | — |
 | CSTCBS | VARCHAR2(3) | Código de Situação Tributária específico da CBS. | OPERACIONAL | — |
@@ -3099,7 +3099,7 @@
 | INDTOT | NUMBER(1,0) | Gravar valor da tag indTot do xml | OPERACIONAL | — |
 | VCBSESTCRED | NUMBER(15,2) | Valor CBS Estorno de Crédito | OPERACIONAL | — |
 | VIBSESTCRED | NUMBER(15,2) | Valor IBS Estorno de Crédito | OPERACIONAL | — |
-| CODROTA | NUMBER(10,0) | Código da rota de abastecimento de compra PCROTACOMPRAC | OPERACIONAL | [PCROTAEXP](PCROTAEXP.md) (lógica) |
+| CODROTA | NUMBER(10,0) | Código da rota de abastecimento de compra PCROTACOMPRAC | OPERACIONAL | [PCROTAEXP](../core/PCROTAEXP.md) (lógica) |
 | CODFILIALDESTINO | VARCHAR2(2) | Código da filial de destino da compra da rota de abastecimento de compra | OPERACIONAL | — |
 | VDEVTRIBIBSMUN | NUMBER(23,10) | Valor do tributo devolvido referente ao IBS Mun | OPERACIONAL | — |
 | VDEVTRIBIBSUF | NUMBER(23,10) | Valor do tributo devolvido referente ao IBS UF | OPERACIONAL | — |
@@ -3147,8 +3147,8 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(6,0) | Codigo do produto. | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) (lógica) |
-| NUMPED | NUMBER(10,0) | Numero do pedido. | CHAVE PRIMÁRIA (PK) | [PCPEDC](PCPEDC.md) (lógica) |
+| CODPROD | NUMBER(6,0) | Codigo do produto. | CHAVE PRIMÁRIA (PK) | [PCPRODUT](../core/PCPRODUT.md) (lógica) |
+| NUMPED | NUMBER(10,0) | Numero do pedido. | CHAVE PRIMÁRIA (PK) | [PCPEDC](../vendas/PCPEDC.md) (lógica) |
 | PCOMPRA | NUMBER(18,6) | Preco de compra. | OPERACIONAL | — |
 | QTPEDIDA | NUMBER(20,6) | Quantidade pedida. | OPERACIONAL | — |
 | QTENTREGUE | NUMBER(20,6) | Quantidade entregue. | OPERACIONAL | — |
@@ -3457,7 +3457,7 @@
 | PERCFEEF | NUMBER(12,4) | PERCENTUAL FEEF | OPERACIONAL | — |
 | BASECALCSTFEEF | NUMBER(22,6) | BASECALCSTFEEF | OPERACIONAL | — |
 | VLCALCFEEF | NUMBER(22,6) | VLCALCFEEF | OPERACIONAL | — |
-| CODROTA | NUMBER(10,0) | Código da rota(PCROTACOMPRAC) vinculado ao produto | OPERACIONAL | [PCROTAEXP](PCROTAEXP.md) (lógica) |
+| CODROTA | NUMBER(10,0) | Código da rota(PCROTACOMPRAC) vinculado ao produto | OPERACIONAL | [PCROTAEXP](../core/PCROTAEXP.md) (lógica) |
 | CODFILIALPEDIDOCOMPRA | VARCHAR2(2) | Código da filial do primeiro pedido de compra (ORDEM 1) relacionado a (PCROTACOMPRAI) | OPERACIONAL | — |
 | CODFILIALDESTINO | VARCHAR2(2) | Código da filial de destino da compra | OPERACIONAL | — |
 | ORDEM | NUMBER(10,0) | Ordem sequencial relacionada ao CODROTA | OPERACIONAL | — |
@@ -3516,7 +3516,7 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(6,0) | Código — Código identificador do produto | CHAVE PRIMÁRIA (PK) | [PCPRODFILIAL](PCPRODFILIAL.md) |
+| CODPROD | NUMBER(6,0) | Código — Código identificador do produto | CHAVE PRIMÁRIA (PK) | [PCPRODFILIAL](../outros/PCPRODFILIAL.md) |
 | DESCRICAO | VARCHAR2(40) | Descrição — Descrição do produto | OPERACIONAL | — |
 | EMBALAGEM | VARCHAR2(12) | Embalagem — Unidade da embalagem de venda do produto | OPERACIONAL | — |
 | UNIDADE | VARCHAR2(2) | Unidade de venda — Unidade de venda (controle do estoque) | OPERACIONAL | — |
@@ -3589,7 +3589,7 @@
 | PERICMSANTECIPADO | NUMBER(14,4) | % ICMS Antecipado — Percentual de ICMS antecipado utilizado na entrada da mercadoria | OPERACIONAL | — |
 | CODPRODSIMILAR | NUMBER(6,0) | CODPRODSIMILAR | OPERACIONAL | — |
 | CODCATEGORIA | NUMBER(6,0) | Categoria — Código da Categoria vinculado ao produto, cadastro rotina 549 | OPERACIONAL | [PCCATEGORIA](PCCATEGORIA.md) (lógica) |
-| CODSUBCATEGORIA | NUMBER(6,0) | Sub-Categoria — Código da Sub-Categoria vinculado ao produto, cadastro rotina 569 | OPERACIONAL | [PCSUBCATEGORIA](PCSUBCATEGORIA.md) (lógica) |
+| CODSUBCATEGORIA | NUMBER(6,0) | Sub-Categoria — Código da Sub-Categoria vinculado ao produto, cadastro rotina 569 | OPERACIONAL | [PCSUBCATEGORIA](../outros/PCSUBCATEGORIA.md) (lógica) |
 | CODFILIAL | VARCHAR2(2) | Código filial — Vincula o produto somente a uma filial, caso seja nulo(ESC), esse produto será utilizado em todas as filiais. | OPERACIONAL | [PCFILIAL](PCFILIAL.md) (lógica) |
 | TIPODESCARGA | VARCHAR2(1) | Tipo de calculo descarga — Indica se o calculo de receita de descarga será por peso ou volume | OPERACIONAL | — |
 | STATUS | VARCHAR2(1) | Status | OPERACIONAL | — |
@@ -4004,7 +4004,7 @@
 | SIMPRO | VARCHAR2(20) | Código do produto no Simpro. | OPERACIONAL | — |
 | VLRAPLICINT | NUMBER(18,6) | Valor interno para Integração APLIC. | OPERACIONAL | — |
 | SUBSTANCIA | VARCHAR2(10) | Gravar a substancia do produto para obter um controle especial | OPERACIONAL | — |
-| CODEXCECAOPISCOFINS | NUMBER(6,0) | Código da exceção PIS/COFINS | CHAVE ESTRANGEIRA (FK) | [PCEXPISCOFINS](PCEXPISCOFINS.md) |
+| CODEXCECAOPISCOFINS | NUMBER(6,0) | Código da exceção PIS/COFINS | CHAVE ESTRANGEIRA (FK) | [PCEXPISCOFINS](../fiscal/PCEXPISCOFINS.md) |
 | NOMEECOMMERCE | VARCHAR2(200) | Nome do produto para e-commerce | OPERACIONAL | — |
 | TITULOECOMMERCE | VARCHAR2(200) | Título do produto para e-commerce | OPERACIONAL | — |
 | SUBTITULOECOMMERCE | VARCHAR2(200) | Subtitulo do produto para e-commerce | OPERACIONAL | — |
@@ -4372,8 +4372,8 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODPROD | NUMBER(6,0) | Código do produto | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) (lógica) |
-| NUMREGIAO | NUMBER(4,0) | Número da região | CHAVE PRIMÁRIA (PK) | [PCREGIAO](PCREGIAO.md) (lógica) |
+| CODPROD | NUMBER(6,0) | Código do produto | CHAVE PRIMÁRIA (PK) | [PCPRODUT](../core/PCPRODUT.md) (lógica) |
+| NUMREGIAO | NUMBER(4,0) | Número da região | CHAVE PRIMÁRIA (PK) | [PCREGIAO](../core/PCREGIAO.md) (lógica) |
 | PTABELA | NUMBER(18,6) | Preço tabela | OPERACIONAL | — |
 | PVENDA | NUMBER(18,6) | Preço de venda | OPERACIONAL | — |
 | PERDESCMAX | NUMBER(10,2) | Percentual máximo de desconto. | OPERACIONAL | — |
@@ -4397,7 +4397,7 @@ O integrador sincroniza tanto o campo booleano `revenda` quanto o código origin
 | PVENDA5 | NUMBER(18,6) | Preço venda 5 | OPERACIONAL | — |
 | PVENDA6 | NUMBER(18,6) | Preço venda 6 | OPERACIONAL | — |
 | PVENDA7 | NUMBER(18,6) | Preço venda 7 | OPERACIONAL | — |
-| CODST | NUMBER(4,0) | Código do ST | OPERACIONAL | [PCTRIBUT](PCTRIBUT.md) (lógica) |
+| CODST | NUMBER(4,0) | Código do ST | OPERACIONAL | [PCTRIBUT](../fiscal/PCTRIBUT.md) (lógica) |
 | MARGEM_ESP | NUMBER(6,2) | Sem descrição | OPERACIONAL | — |
 | PFRETE | NUMBER(10,4) | Sem descrição | OPERACIONAL | — |
 | TABELAEMITIDA | VARCHAR2(1) | Sem descrição | OPERACIONAL | — |

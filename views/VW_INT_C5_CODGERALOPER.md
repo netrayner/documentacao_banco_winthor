@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CODGERALOPER
 
-**Tabelas base referenciadas:** [PCCFO](../PCCFO.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md)
+**Tabelas base referenciadas:** [PCCFO](../tables/outros/PCCFO.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_CTBGETSALDO
 
-**Tabelas `PC*` referenciadas:** [PCMODELOPC](../PCMODELOPC.md), [PCSALDO](../PCSALDO.md)
+**Tabelas `PC*` referenciadas:** [PCMODELOPC](../tables/outros/PCMODELOPC.md), [PCSALDO](../tables/financeiro/PCSALDO.md)
 
 ### Assinaturas e Parâmetros
 

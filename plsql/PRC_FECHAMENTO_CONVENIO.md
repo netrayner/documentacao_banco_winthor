@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FECHAMENTO_CONVENIO
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCDESD](../PCDESD.md), [PCFECHACONVENIO](../PCFECHACONVENIO.md), [PCFILIAL](../PCFILIAL.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPLPAG](../PCPLPAG.md), [PCPREST](../PCPREST.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOB](../tables/core/PCCOB.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCDESD](../tables/outros/PCDESD.md), [PCFECHACONVENIO](../tables/outros/PCFECHACONVENIO.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Assinaturas e Parâmetros
 

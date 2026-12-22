@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PRODCOMPOSTO
 
-**Tabelas base referenciadas:** [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCFORMPROD](../PCFORMPROD.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCFORMPROD](../tables/outros/PCFORMPROD.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CARTAOPRESENTE
 
-**Tabelas base referenciadas:** [PCCADGIFTCARD](../PCCADGIFTCARD.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md)
+**Tabelas base referenciadas:** [PCCADGIFTCARD](../tables/outros/PCCADGIFTCARD.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_LOG
 
-**Tabelas `PC*` referenciadas:** [PCLOGALTERACAODADOS](../PCLOGALTERACAODADOS.md)
+**Tabelas `PC*` referenciadas:** [PCLOGALTERACAODADOS](../tables/outros/PCLOGALTERACAODADOS.md)
 
 ### Assinaturas e Parâmetros
 

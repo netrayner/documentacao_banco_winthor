@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_GERARPEDTV8_VA2
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCITEMROLO](../PCITEMROLO.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPEDICESTA](../PCPEDICESTA.md), [PCUSUARI](../PCUSUARI.md), [PCVENDACONSUM](../PCVENDACONSUM.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCITEMROLO](../tables/outros/PCITEMROLO.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPEDICESTA](../tables/fiscal/PCPEDICESTA.md), [PCUSUARI](../tables/core/PCUSUARI.md), [PCVENDACONSUM](../tables/vendas/PCVENDACONSUM.md)
 
 ### Assinaturas e Parâmetros
 

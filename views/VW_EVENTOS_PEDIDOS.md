@@ -1,6 +1,6 @@
 # 👁️ View: VW_EVENTOS_PEDIDOS
 
-**Tabelas base referenciadas:** [PCCARREG](../PCCARREG.md), [PCCORTEI](../PCCORTEI.md), [PCEVENTOSPEDIDO](../PCEVENTOSPEDIDO.md), [PCLOGTRANSFNFCARREG](../PCLOGTRANSFNFCARREG.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCTABDEV](../PCTABDEV.md)
+**Tabelas base referenciadas:** [PCCARREG](../tables/vendas/PCCARREG.md), [PCCORTEI](../tables/outros/PCCORTEI.md), [PCEVENTOSPEDIDO](../tables/fiscal/PCEVENTOSPEDIDO.md), [PCLOGTRANSFNFCARREG](../tables/fiscal/PCLOGTRANSFNFCARREG.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCTABDEV](../tables/outros/PCTABDEV.md)
 
 ### Colunas Expostas
 

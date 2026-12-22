@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CALCULAICMS_ESTOQUE
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCTEMP_ENTRADA_ESTOQUE](../PCTEMP_ENTRADA_ESTOQUE.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCTEMP_ENTRADA_ESTOQUE](../tables/fiscal/PCTEMP_ENTRADA_ESTOQUE.md)
 
 ### Comentários do Código (Oracle)
 

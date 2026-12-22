@@ -1,6 +1,6 @@
 # 👁️ View: VW_METAS
 
-**Tabelas base referenciadas:** [PCMETA](../PCMETA.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas base referenciadas:** [PCMETA](../tables/vendas/PCMETA.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Colunas Expostas
 

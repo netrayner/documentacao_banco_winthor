@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_DIAFIXO
 
-**Tabelas `PC*` referenciadas:** [PCFINALIZADORA](../PCFINALIZADORA.md), [PCPLPAG](../PCPLPAG.md)
+**Tabelas `PC*` referenciadas:** [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md), [PCPLPAG](../tables/core/PCPLPAG.md)
 
 ### Assinaturas e Parâmetros
 

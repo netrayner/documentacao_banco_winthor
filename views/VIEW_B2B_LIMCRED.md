@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_B2B_LIMCRED
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCECOMMERCEB2BFILA](../PCECOMMERCEB2BFILA.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCECOMMERCEB2BFILA](../tables/vendas/PCECOMMERCEB2BFILA.md)
 
 ### Colunas Expostas
 

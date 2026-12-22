@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PC_CONTAS_DESBLOQUEIO_BLOQUEIO
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCPREST](../PCPREST.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Assinaturas e Parâmetros
 

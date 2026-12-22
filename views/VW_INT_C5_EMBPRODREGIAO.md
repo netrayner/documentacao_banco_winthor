@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_EMBPRODREGIAO
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCMARCA](../PCMARCA.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCMARCA](../tables/core/PCMARCA.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTABPR](../tables/vendas/PCTABPR.md)
 
 ### Colunas Expostas
 

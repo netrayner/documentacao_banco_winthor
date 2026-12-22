@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FATC_BUSCARDADOSCLIENTE
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCPEDC](../PCPEDC.md), [PCVENDACONSUM](../PCVENDACONSUM.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCVENDACONSUM](../tables/vendas/PCVENDACONSUM.md)
 
 ### Assinaturas e Parâmetros
 

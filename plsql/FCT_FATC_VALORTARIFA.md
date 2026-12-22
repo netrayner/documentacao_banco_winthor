@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FCT_FATC_VALORTARIFA
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCPEDC](../PCPEDC.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOB](../tables/core/PCCOB.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCPEDC](../tables/vendas/PCPEDC.md)
 
 ### Comentários do Código (Oracle)
 

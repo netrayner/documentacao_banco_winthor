@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_ALTERADTVENCTITULO
 
-**Tabelas `PC*` referenciadas:** [PCLANC](../PCLANC.md), [PCPREST](../PCPREST.md), [PCPRESTPREFAT](../PCPRESTPREFAT.md)
+**Tabelas `PC*` referenciadas:** [PCLANC](../tables/financeiro/PCLANC.md), [PCPREST](../tables/financeiro/PCPREST.md), [PCPRESTPREFAT](../tables/fiscal/PCPRESTPREFAT.md)
 
 ### Comentários do Código (Oracle)
 

@@ -1,6 +1,6 @@
 # 👁️ View: V_CALCULO_ULTIMAENTRADA
 
-**Tabelas base referenciadas:** [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

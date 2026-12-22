@@ -6,6 +6,6 @@
   "tables_count": 2647,
   "columns_count": 55736,
   "llms_full_lines": 83343,
-  "llms_full_bytes": 5244164,
+  "llms_full_bytes": 5247640,
   "notes": "Schema convertido para tabelas Markdown reais; marcadores NaN removidos em 2026-12-06; llms-full.txt definido como arquivo consolidado canônico."
 }

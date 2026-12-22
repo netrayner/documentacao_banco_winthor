@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PLPAG
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDEPARAPLPAGC5](../PCDEPARAPLPAGC5.md), [PCPLPAG](../PCPLPAG.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCDEPARAPLPAGC5](../tables/outros/PCDEPARAPLPAGC5.md), [PCPLPAG](../tables/core/PCPLPAG.md)
 
 ### Colunas Expostas
 

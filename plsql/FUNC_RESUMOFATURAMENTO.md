@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FUNC_RESUMOFATURAMENTO
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md)
 
 ### Assinaturas e Parâmetros
 

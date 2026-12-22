@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_BUSCARDADOSAUXILIARES
 
-**Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md), [PCPEDC](../PCPEDC.md), [PCPRACA](../PCPRACA.md), [PCTABPRCLI](../PCTABPRCLI.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPRACA](../tables/core/PCPRACA.md), [PCTABPRCLI](../tables/vendas/PCTABPRCLI.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

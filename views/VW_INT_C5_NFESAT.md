@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_NFESAT
 
-**Tabelas base referenciadas:** [PCFILIAL](../PCFILIAL.md)
+**Tabelas base referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_CORTE
 
-**Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md), [PCCONSUM](../PCCONSUM.md), [PCCORTE](../PCCORTE.md), [PCCORTEI](../PCCORTEI.md), [PCEST](../PCEST.md), [PCESTENDERECO](../PCESTENDERECO.md), [PCFILIAL](../PCFILIAL.md), [PCMOVENDPEND](../PCMOVENDPEND.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCUSUARI](../PCUSUARI.md), [PCWMS](../PCWMS.md)
+**Tabelas `PC*` referenciadas:** [PCCARREG](../tables/vendas/PCCARREG.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCORTE](../tables/outros/PCCORTE.md), [PCCORTEI](../tables/outros/PCCORTEI.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCESTENDERECO](../tables/fiscal/PCESTENDERECO.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOVENDPEND](../tables/estoque-wms/PCMOVENDPEND.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCUSUARI](../tables/core/PCUSUARI.md), [PCWMS](../tables/estoque-wms/PCWMS.md)
 
 ### Comentários do Código (Oracle)
 

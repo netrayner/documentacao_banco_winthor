@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_RETORNA_CREDCON_NFDEVOL
 
-**Tabelas `PC*` referenciadas:** [PCCRECLI](../PCCRECLI.md), [PCNFENT](../PCNFENT.md)
+**Tabelas `PC*` referenciadas:** [PCCRECLI](../tables/outros/PCCRECLI.md), [PCNFENT](../tables/compras/PCNFENT.md)
 
 ### Assinaturas e Parâmetros
 

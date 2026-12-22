@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_CANCELA_NF_SR_ESTOQUE
 
-**Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md), [PCCONSUM](../PCCONSUM.md), [PCEMPR](../PCEMPR.md), [PCENDERECO](../PCENDERECO.md), [PCEST](../PCEST.md), [PCLANC](../PCLANC.md), [PCLOTE](../PCLOTE.md), [PCMOV](../PCMOV.md), [PCMOVEND](../PCMOVEND.md), [PCMOVLOTE](../PCMOVLOTE.md), [PCNFBASE](../PCNFBASE.md), [PCNFCAN](../PCNFCAN.md), [PCNFSAID](../PCNFSAID.md), [PCPREST](../PCPREST.md)
+**Tabelas `PC*` referenciadas:** [PCCARREG](../tables/vendas/PCCARREG.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMPR](../tables/core/PCEMPR.md), [PCENDERECO](../tables/estoque-wms/PCENDERECO.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCLOTE](../tables/estoque-wms/PCLOTE.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVEND](../tables/estoque-wms/PCMOVEND.md), [PCMOVLOTE](../tables/estoque-wms/PCMOVLOTE.md), [PCNFBASE](../tables/fiscal/PCNFBASE.md), [PCNFCAN](../tables/fiscal/PCNFCAN.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Comentários do Código (Oracle)
 

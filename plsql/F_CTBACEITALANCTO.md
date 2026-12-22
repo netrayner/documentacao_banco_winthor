@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_CTBACEITALANCTO
 
-**Tabelas `PC*` referenciadas:** [PCBLOQCONTABDIA](../PCBLOQCONTABDIA.md), [PCCONFFILIAL](../PCCONFFILIAL.md), [PCENCERRAMENTO](../PCENCERRAMENTO.md)
+**Tabelas `PC*` referenciadas:** [PCBLOQCONTABDIA](../tables/financeiro/PCBLOQCONTABDIA.md), [PCCONFFILIAL](../tables/outros/PCCONFFILIAL.md), [PCENCERRAMENTO](../tables/outros/PCENCERRAMENTO.md)
 
 ### Assinaturas e Parâmetros
 

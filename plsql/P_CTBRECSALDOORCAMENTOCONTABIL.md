@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CTBRECSALDOORCAMENTOCONTABIL
 
-**Tabelas `PC*` referenciadas:** [PCMODELOPC](../PCMODELOPC.md), [PCORCAMENTOCONTABIL](../PCORCAMENTOCONTABIL.md)
+**Tabelas `PC*` referenciadas:** [PCMODELOPC](../tables/outros/PCMODELOPC.md), [PCORCAMENTOCONTABIL](../tables/financeiro/PCORCAMENTOCONTABIL.md)
 
 ### Assinaturas e Parâmetros
 

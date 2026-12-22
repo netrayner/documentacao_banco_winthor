@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_CACELA_NF_CEARA
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCEMPR](../PCEMPR.md), [PCFILIAL](../PCFILIAL.md), [PCLOGCR](../PCLOGCR.md), [PCMOV](../PCMOV.md), [PCNFBASE](../PCNFBASE.md), [PCNFCAN](../PCNFCAN.md), [PCNFSAID](../PCNFSAID.md), [PCPEDI](../PCPEDI.md), [PCPREST](../PCPREST.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMPR](../tables/core/PCEMPR.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCLOGCR](../tables/outros/PCLOGCR.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFBASE](../tables/fiscal/PCNFBASE.md), [PCNFCAN](../tables/fiscal/PCNFCAN.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPREST](../tables/financeiro/PCPREST.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

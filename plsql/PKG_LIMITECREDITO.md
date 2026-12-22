@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_LIMITECREDITO
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCEMPR](../PCEMPR.md), [PCLIMCRED](../PCLIMCRED.md), [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md), [PCPREST](../PCPREST.md), [PCSUPPLICLIENTE](../PCSUPPLICLIENTE.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOB](../tables/core/PCCOB.md), [PCEMPR](../tables/core/PCEMPR.md), [PCLIMCRED](../tables/financeiro/PCLIMCRED.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPREST](../tables/financeiro/PCPREST.md), [PCSUPPLICLIENTE](../tables/vendas/PCSUPPLICLIENTE.md)
 
 ### Assinaturas e Parâmetros
 

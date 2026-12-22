@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_VERIFICA_SENHA
 
-**Tabelas `PC*` referenciadas:** [PCEMPR](../PCEMPR.md)
+**Tabelas `PC*` referenciadas:** [PCEMPR](../tables/core/PCEMPR.md)
 
 ### Assinaturas e Parâmetros
 

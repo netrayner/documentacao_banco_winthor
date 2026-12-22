@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_ESTORNAR_PRODUCAO
 
-**Tabelas `PC*` referenciadas:** [PCAVULSA](../PCAVULSA.md), [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCOPC](../PCOPC.md)
+**Tabelas `PC*` referenciadas:** [PCAVULSA](../tables/outros/PCAVULSA.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOV](../tables/vendas/PCMOV.md), [PCOPC](../tables/outros/PCOPC.md)
 
 ### Assinaturas e Parâmetros
 

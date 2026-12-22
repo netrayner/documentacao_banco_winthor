@@ -1,6 +1,6 @@
 # 👁️ View: V_CLASSIFICMERC
 
-**Tabelas base referenciadas:** [PCCATEGORIA](../PCCATEGORIA.md), [PCCLASSIFICMERC](../PCCLASSIFICMERC.md), [PCDEPTO](../PCDEPTO.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCPRODUT](../PCPRODUT.md), [PCSECAO](../PCSECAO.md), [PCSUBCATEGORIA](../PCSUBCATEGORIA.md)
+**Tabelas base referenciadas:** [PCCATEGORIA](../tables/core/PCCATEGORIA.md), [PCCLASSIFICMERC](../tables/outros/PCCLASSIFICMERC.md), [PCDEPTO](../tables/core/PCDEPTO.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCSECAO](../tables/core/PCSECAO.md), [PCSUBCATEGORIA](../tables/outros/PCSUBCATEGORIA.md)
 
 ### Colunas Expostas
 

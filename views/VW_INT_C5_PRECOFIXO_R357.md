@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PRECOFIXO_R357
 
-**Tabelas base referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCPRECOPROM](../PCPRECOPROM.md), [PCPRECOPROMLOG](../PCPRECOPROMLOG.md)
+**Tabelas base referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCPRECOPROM](../tables/vendas/PCPRECOPROM.md), [PCPRECOPROMLOG](../tables/vendas/PCPRECOPROMLOG.md)
 
 ### Colunas Expostas
 

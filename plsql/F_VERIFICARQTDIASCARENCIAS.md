@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_VERIFICARQTDIASCARENCIAS
 
-**Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md)
+**Tabelas `PC*` referenciadas:** [PCCOB](../tables/core/PCCOB.md)
 
 ### Assinaturas e Parâmetros
 

@@ -10,8 +10,8 @@
 
 | Coluna | Tipo | Descrição | Restrição | FK |
 | --- | --- | --- | --- | --- |
-| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | [PCFILIAL](PCFILIAL.md) (lógica) |
-| CODPROD | NUMBER(6,0) | Código do produto | CHAVE PRIMÁRIA (PK) | [PCPRODUT](PCPRODUT.md) (lógica) |
+| CODFILIAL | VARCHAR2(2) | Código da filial | CHAVE PRIMÁRIA (PK) | [PCFILIAL](../core/PCFILIAL.md) (lógica) |
+| CODPROD | NUMBER(6,0) | Código do produto | CHAVE PRIMÁRIA (PK) | [PCPRODUT](../core/PCPRODUT.md) (lógica) |
 | QTEST | NUMBER(22,8) | Estoque Contábil do produto | OPERACIONAL | — |
 | ESTMIN | NUMBER(16,3) | Sem descrição | OPERACIONAL | — |
 | DTULTENT | DATE | Data da última entrada | OPERACIONAL | — |

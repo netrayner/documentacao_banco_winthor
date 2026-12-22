@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_CODCLIORCA
 
-**Tabelas `PC*` referenciadas:** [PCORCAVENDAC](../PCORCAVENDAC.md)
+**Tabelas `PC*` referenciadas:** [PCORCAVENDAC](../tables/vendas/PCORCAVENDAC.md)
 
 ### Assinaturas e Parâmetros
 

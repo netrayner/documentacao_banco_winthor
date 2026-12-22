@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_ENDERECO_ALTERNATIVO
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCFILIAL](../PCFILIAL.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCFILIAL](../tables/core/PCFILIAL.md)
 
 ### Colunas Expostas
 

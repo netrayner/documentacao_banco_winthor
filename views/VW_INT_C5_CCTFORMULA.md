@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CCTFORMULA
 
-**Tabelas base referenciadas:** [PCCONSUM](../PCCONSUM.md)
+**Tabelas base referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md)
 
 ### Colunas Expostas
 

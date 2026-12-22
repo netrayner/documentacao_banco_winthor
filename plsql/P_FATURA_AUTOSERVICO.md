@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_FATURA_AUTOSERVICO
 
-**Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md)
+**Tabelas `PC*` referenciadas:** [PCCARREG](../tables/vendas/PCCARREG.md)
 
 ### Assinaturas e Parâmetros
 

@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_OBRIGARECEITUARIOAGRICOLA
 
-**Tabelas `PC*` referenciadas:** [PCNCM](../PCNCM.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCNCM](../tables/fiscal/PCNCM.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Assinaturas e Parâmetros
 

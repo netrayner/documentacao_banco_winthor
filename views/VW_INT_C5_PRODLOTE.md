@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PRODLOTE
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCFILIAL](../PCFILIAL.md), [PCLOTE](../PCLOTE.md), [PCPARAMETROS2651](../PCPARAMETROS2651.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCLOTE](../tables/estoque-wms/PCLOTE.md), [PCPARAMETROS2651](../tables/outros/PCPARAMETROS2651.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

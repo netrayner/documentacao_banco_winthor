@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_TRIB_PIS
 
-**Tabelas base referenciadas:** [PCTABPR](../PCTABPR.md), [PCTRIBPISCOFINS](../PCTRIBPISCOFINS.md)
+**Tabelas base referenciadas:** [PCTABPR](../tables/vendas/PCTABPR.md), [PCTRIBPISCOFINS](../tables/fiscal/PCTRIBPISCOFINS.md)
 
 ### Colunas Expostas
 

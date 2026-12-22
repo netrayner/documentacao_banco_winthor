@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: F17_PROCESSARKPI
 
-**Tabelas `PC*` referenciadas:** [PCKPI](../PCKPI.md), [PCKPICONSOLIDADO](../PCKPICONSOLIDADO.md)
+**Tabelas `PC*` referenciadas:** [PCKPI](../tables/outros/PCKPI.md), [PCKPICONSOLIDADO](../tables/outros/PCKPICONSOLIDADO.md)
 
 ### Comentários do Código (Oracle)
 

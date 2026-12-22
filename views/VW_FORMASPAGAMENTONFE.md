@@ -1,6 +1,6 @@
 # 👁️ View: VW_FORMASPAGAMENTONFE
 
-**Tabelas base referenciadas:** [PCCOBSEFAZ](../PCCOBSEFAZ.md)
+**Tabelas base referenciadas:** [PCCOBSEFAZ](../tables/outros/PCCOBSEFAZ.md)
 
 ### Colunas Expostas
 

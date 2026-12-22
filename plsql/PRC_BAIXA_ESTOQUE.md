@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_BAIXA_ESTOQUE
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCFORMPROD](../PCFORMPROD.md), [PCMOV](../PCMOV.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORMPROD](../tables/outros/PCFORMPROD.md), [PCMOV](../tables/vendas/PCMOV.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

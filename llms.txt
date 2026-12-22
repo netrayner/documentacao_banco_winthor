@@ -16,70 +16,70 @@
 
 ## Vendas e Faturamento
 
-- [PCPEDC](PCPEDC.md): Armazena o cabeçalho dos pedidos de venda, dados do cliente, vendedor (RCA), plano de pagamento, filial e totais financeiros. PK: `NUMPED`.
-- [PCPEDI](PCPEDI.md): Detalha os itens pertencentes a cada pedido de venda, incluindo produto, quantidade, preço de tabela e preço praticado. PK: `NUMPED`, `CODPROD`, `SEQ`.
-- [PCNFSAID](PCNFSAID.md): Registra os dados de cabeçalho das Notas Fiscais de Saída (Faturamento), chaves de acesso NFe e dados fiscais de envio. PK: `NUMTRANSVENDA`.
-- [PCMOV](PCMOV.md): Histórico central de movimentação de estoque e itens das notas fiscais de entrada/saída (preço de custo, impostos e depuração). PK: `NUMTRANSVENDA` / `NUMTRANSENT`.
-- [PCCARREG](PCCARREG.md): Gerencia os carregamentos, montagem de carga, veículos, motoristas e rotas de entrega. PK: `NUMCAR`.
-- [PCCLIENT](PCCLIENT.md): Cadastro mestre de clientes, limite de crédito, ramo de atividade, endereço e status comercial. PK: `CODCLI`.
-- [PCCOB](PCCOB.md): Cadastro das modalidades de cobrança (Boleto, Cartão, Dinheiro, Pix, Cheque) aceitas no ERP. PK: `CODCOB`.
-- [PCUSUARI](PCUSUARI.md): Cadastro de Vendedores / Representantes Comerciais Autônomos (RCA) e suas metas/comissões. PK: `CODUSUR`.
-- [PCSUPERV](PCSUPERV.md): Equipe de supervisão de vendas e associação com RCAs. PK: `CODSUPERVISOR`.
-- [PCGERENTE](PCGERENTE.md): Gerentes de vendas e estrutura hierárquica comercial. PK: `CODGERENTE`.
-- [PCPLPAG](PCPLPAG.md): Planos de pagamento, prazos de vencimento e parcelamento de vendas. PK: `CODPLPAG`.
-- [PCREGIAO](PCREGIAO.md): Regiões geográficas e praças de atuação comercial. PK: `NUMREGIAO`.
-- [PCPRACA](PCPRACA.md): Cadastro de praças/cidades vinculadas às regiões de vendas. PK: `CODPRACA`.
-- [PCMOTCANCPED](PCMOTCANCPED.md): Cadastro de motivos de cancelamento de pedidos de venda. PK: `CODMOTIVO`.
+- [PCPEDC](tables/vendas/PCPEDC.md): Armazena o cabeçalho dos pedidos de venda, dados do cliente, vendedor (RCA), plano de pagamento, filial e totais financeiros. PK: `NUMPED`.
+- [PCPEDI](tables/vendas/PCPEDI.md): Detalha os itens pertencentes a cada pedido de venda, incluindo produto, quantidade, preço de tabela e preço praticado. PK: `NUMPED`, `CODPROD`, `SEQ`.
+- [PCNFSAID](tables/vendas/PCNFSAID.md): Registra os dados de cabeçalho das Notas Fiscais de Saída (Faturamento), chaves de acesso NFe e dados fiscais de envio. PK: `NUMTRANSVENDA`.
+- [PCMOV](tables/vendas/PCMOV.md): Histórico central de movimentação de estoque e itens das notas fiscais de entrada/saída (preço de custo, impostos e depuração). PK: `NUMTRANSVENDA` / `NUMTRANSENT`.
+- [PCCARREG](tables/vendas/PCCARREG.md): Gerencia os carregamentos, montagem de carga, veículos, motoristas e rotas de entrega. PK: `NUMCAR`.
+- [PCCLIENT](tables/core/PCCLIENT.md): Cadastro mestre de clientes, limite de crédito, ramo de atividade, endereço e status comercial. PK: `CODCLI`.
+- [PCCOB](tables/core/PCCOB.md): Cadastro das modalidades de cobrança (Boleto, Cartão, Dinheiro, Pix, Cheque) aceitas no ERP. PK: `CODCOB`.
+- [PCUSUARI](tables/core/PCUSUARI.md): Cadastro de Vendedores / Representantes Comerciais Autônomos (RCA) e suas metas/comissões. PK: `CODUSUR`.
+- [PCSUPERV](tables/core/PCSUPERV.md): Equipe de supervisão de vendas e associação com RCAs. PK: `CODSUPERVISOR`.
+- [PCGERENTE](tables/core/PCGERENTE.md): Gerentes de vendas e estrutura hierárquica comercial. PK: `CODGERENTE`.
+- [PCPLPAG](tables/core/PCPLPAG.md): Planos de pagamento, prazos de vencimento e parcelamento de vendas. PK: `CODPLPAG`.
+- [PCREGIAO](tables/core/PCREGIAO.md): Regiões geográficas e praças de atuação comercial. PK: `NUMREGIAO`.
+- [PCPRACA](tables/core/PCPRACA.md): Cadastro de praças/cidades vinculadas às regiões de vendas. PK: `CODPRACA`.
+- [PCMOTCANCPED](tables/vendas/PCMOTCANCPED.md): Cadastro de motivos de cancelamento de pedidos de venda. PK: `CODMOTIVO`.
 
 ## Compras e Entradas
 
-- [PCPEDIDO](PCPEDIDO.md): Cabeçalho dos Pedidos de Compra emitidos para fornecedores. PK: `NUMPED`.
-- [PCITEM](PCITEM.md): Itens e mercadorias solicitadas nos Pedidos de Compra. PK: `NUMPED`, `CODPROD`.
-- [PCNFENT](PCNFENT.md): Cabeçalho das Notas Fiscais de Entrada de mercadorias, despesas e devoluções (itens registrados em [PCMOV](PCMOV.md)). PK: `NUMTRANSENT`.
-- [PCNFENTXML](PCNFENTXML.md): Dados de XML das Notas Fiscais de Entrada importadas. PK: `NUMTRANSENT`.
-- [PCFORNEC](PCFORNEC.md): Cadastro mestre de fornecedores, fabricantes e prestadores de serviço. PK: `CODFORNEC`.
-- [PCBONUSC](PCBONUSC.md): Cabeçalho de bônus e acordos comerciais de entrada com fornecedores. PK: `NUMBONUS`.
-- [PCBONUSI](PCBONUSI.md): Itens do bônus de entrada e divergências de recebimento. PK: `NUMBONUS`, `CODPROD`.
-- [PCCOTACOMPRA](PCCOTACOMPRA.md): Cotação de compras com fornecedores e cálculo de menor preço. PK: `NUMCOTACAO`.
+- [PCPEDIDO](tables/compras/PCPEDIDO.md): Cabeçalho dos Pedidos de Compra emitidos para fornecedores. PK: `NUMPED`.
+- [PCITEM](tables/compras/PCITEM.md): Itens e mercadorias solicitadas nos Pedidos de Compra. PK: `NUMPED`, `CODPROD`.
+- [PCNFENT](tables/compras/PCNFENT.md): Cabeçalho das Notas Fiscais de Entrada de mercadorias, despesas e devoluções (itens registrados em [PCMOV](tables/vendas/PCMOV.md)). PK: `NUMTRANSENT`.
+- [PCNFENTXML](tables/compras/PCNFENTXML.md): Dados de XML das Notas Fiscais de Entrada importadas. PK: `NUMTRANSENT`.
+- [PCFORNEC](tables/core/PCFORNEC.md): Cadastro mestre de fornecedores, fabricantes e prestadores de serviço. PK: `CODFORNEC`.
+- [PCBONUSC](tables/compras/PCBONUSC.md): Cabeçalho de bônus e acordos comerciais de entrada com fornecedores. PK: `NUMBONUS`.
+- [PCBONUSI](tables/compras/PCBONUSI.md): Itens do bônus de entrada e divergências de recebimento. PK: `NUMBONUS`, `CODPROD`.
+- [PCCOTACOMPRA](tables/compras/PCCOTACOMPRA.md): Cotação de compras com fornecedores e cálculo de menor preço. PK: `NUMCOTACAO`.
 
 ## Estoque e WMS
 
-- [PCEST](PCEST.md): Saldo de estoque físico, gerencial, reservado e pendente por produto e filial. PK: `CODPROD`, `CODFILIAL`.
-- [PCHISTEST](PCHISTEST.md): Histórico diário consolidado de saldos e custos de estoque. PK: `DATA`, `CODPROD`, `CODFILIAL`.
-- [PCESTEND](PCESTEND.md): Saldo de estoque detalhado por endereço físico (rua, prédio, nível, apartamento) no WMS. PK: `CODENDERECO`, `CODPROD`.
-- [PCENDERECO](PCENDERECO.md): Cadastro de endereços do armazém WMS (apanha, pulmão, área). PK: `CODENDERECO`.
-- [PCMOVEND](PCMOVEND.md): Movimentação interna de apanha, abastecimento e transferência WMS. PK: `NUMTRANSWMS`.
-- [PCABSTECEWMS](PCABSTECEWMS.md): Ordens de serviço de abastecimento preventivo e corretivo no WMS. PK: `NUMTRANSWMS`.
-- [PCCONFERENCIAWMS](PCCONFERENCIAWMS.md): Registros de conferência cega de recebimento e expedição WMS. PK: `NUMCONFERENCIA`.
-- [PCINVENT](PCINVENT.md): Cabeçalho dos inventários de estoque (geral, rotativo ou por setor). PK: `NUMINVENT`.
-- [PCINVENTITENS](PCINVENTITENS.md): Itens e endereços vinculados aos inventários de estoque. PK: `CODPROD`, `CODENDERECO`, `NUMINVENT`.
+- [PCEST](tables/estoque-wms/PCEST.md): Saldo de estoque físico, gerencial, reservado e pendente por produto e filial. PK: `CODPROD`, `CODFILIAL`.
+- [PCHISTEST](tables/estoque-wms/PCHISTEST.md): Histórico diário consolidado de saldos e custos de estoque. PK: `DATA`, `CODPROD`, `CODFILIAL`.
+- [PCESTEND](tables/estoque-wms/PCESTEND.md): Saldo de estoque detalhado por endereço físico (rua, prédio, nível, apartamento) no WMS. PK: `CODENDERECO`, `CODPROD`.
+- [PCENDERECO](tables/estoque-wms/PCENDERECO.md): Cadastro de endereços do armazém WMS (apanha, pulmão, área). PK: `CODENDERECO`.
+- [PCMOVEND](tables/estoque-wms/PCMOVEND.md): Movimentação interna de apanha, abastecimento e transferência WMS. PK: `NUMTRANSWMS`.
+- [PCABSTECEWMS](tables/estoque-wms/PCABSTECEWMS.md): Ordens de serviço de abastecimento preventivo e corretivo no WMS. PK: `NUMTRANSWMS`.
+- [PCCONFERENCIAWMS](tables/estoque-wms/PCCONFERENCIAWMS.md): Registros de conferência cega de recebimento e expedição WMS. PK: `NUMCONFERENCIA`.
+- [PCINVENT](tables/estoque-wms/PCINVENT.md): Cabeçalho dos inventários de estoque (geral, rotativo ou por setor). PK: `NUMINVENT`.
+- [PCINVENTITENS](tables/estoque-wms/PCINVENTITENS.md): Itens e endereços vinculados aos inventários de estoque. PK: `CODPROD`, `CODENDERECO`, `NUMINVENT`.
 
 ## Precificação, Produtos e Filiais
 
-- [PCPRODUT](PCPRODUT.md): Cadastro mestre de produtos, descrição, código de barras (EAN), NCM e embalagens. PK: `CODPROD`.
-- [PCTABPR](PCTABPR.md): Tabela de preços de venda por região, filial, margem de lucro e ST. PK: `NUMREGIAO`, `CODPROD`.
-- [PCPRODFILIAL](PCPRODFILIAL.md): Parâmetros e tributações do produto específicos por filial. PK: `CODPROD`, `CODFILIAL`.
-- [PCFILIAL](PCFILIAL.md): Cadastro das filiais do grupo (matriz, depósitos, filiais de venda). PK: `CODFILIAL`.
-- [PCEMBALAGEM](PCEMBALAGEM.md): Embalagens de venda, compra e conversão de unidades do produto. PK: `CODEMB`.
-- [PCCATEGORIA](PCCATEGORIA.md): Categorias de produtos para classificação mercadológica. PK: `CODCATEGORIA`.
-- [PCDEPTO](PCDEPTO.md): Departamentos comerciais (ex: Mercearia, Bebidas, Higiene). PK: `CODEPTO`.
-- [PCSECAO](PCSECAO.md): Seções mercadológicas pertencentes aos departamentos. PK: `CODSEC`.
-- [PCMARCA](PCMARCA.md): Marcas de produtos e fabricantes associados. PK: `CODMARCA`.
+- [PCPRODUT](tables/core/PCPRODUT.md): Cadastro mestre de produtos, descrição, código de barras (EAN), NCM e embalagens. PK: `CODPROD`.
+- [PCTABPR](tables/vendas/PCTABPR.md): Tabela de preços de venda por região, filial, margem de lucro e ST. PK: `NUMREGIAO`, `CODPROD`.
+- [PCPRODFILIAL](tables/outros/PCPRODFILIAL.md): Parâmetros e tributações do produto específicos por filial. PK: `CODPROD`, `CODFILIAL`.
+- [PCFILIAL](tables/core/PCFILIAL.md): Cadastro das filiais do grupo (matriz, depósitos, filiais de venda). PK: `CODFILIAL`.
+- [PCEMBALAGEM](tables/core/PCEMBALAGEM.md): Embalagens de venda, compra e conversão de unidades do produto. PK: `CODEMB`.
+- [PCCATEGORIA](tables/core/PCCATEGORIA.md): Categorias de produtos para classificação mercadológica. PK: `CODCATEGORIA`.
+- [PCDEPTO](tables/core/PCDEPTO.md): Departamentos comerciais (ex: Mercearia, Bebidas, Higiene). PK: `CODEPTO`.
+- [PCSECAO](tables/core/PCSECAO.md): Seções mercadológicas pertencentes aos departamentos. PK: `CODSEC`.
+- [PCMARCA](tables/core/PCMARCA.md): Marcas de produtos e fabricantes associados. PK: `CODMARCA`.
 
 ## Financeiro, Contábil e Fiscal
 
-- [PCPREST](PCPREST.md): Contas a Receber (títulos de clientes, duplicatas, cheques e cartões). PK: `NUMTRANSVENDA`, `PREST`.
-- [PCLANC](PCLANC.md): Contas a Pagar / Lançamentos de despesas, contas de consumo e fornecedores. PK: `RECNUM`.
-- [PCBANCO](PCBANCO.md): Cadastro de bancos, contas correntes e tesouraria. PK: `CODBANCO`.
-- [PCCONTA](PCCONTA.md): Plano de contas gerencial e financeiro para DRE. PK: `CODCONTA`.
-- [PCCONTABIL](PCCONTABIL.md): Lançamentos contábeis de integração (Débito / Crédito). PK: `NUMLANC`.
-- [PCTRIBUT](PCTRIBUT.md): Tabela de tributação de ICMS, código de figura tributária e substituição tributária. PK: `CODTRIBUT`.
-- [PCCONTROLELIVROFISCAL](PCCONTROLELIVROFISCAL.md): Controle de encerramento mensal do livro fiscal por filial. PK: `CODFILIAL`, `MES`, `ANO`.
-- [PCAPURACAOICMS](PCAPURACAOICMS.md): Livro de apuração mensal de ICMS e ICMS-ST. PK: `CODFILIAL`, `PERIODOMETRICO`.
-- [PCCSTTRIBUTACAOIBSCBS](PCCSTTRIBUTACAOIBSCBS.md): Situações tributárias (CST) e regras da Reforma Tributária (IBS / CBS / Simples Nacional).
-- [PCAPURACAOFISCALENTRADA](PCAPURACAOFISCALENTRADA.md): Apuração fiscal de entradas com campos de IBS, CBS e `CCLASSTRIB`.
-- [PCAPURACAOFISCALSAIDA](PCAPURACAOFISCALSAIDA.md): Apuração fiscal de saídas com campos de IBS, CBS e `CCLASSTRIB`.
-- [PCCODIGOCREDITOPRESUMIDO](PCCODIGOCREDITOPRESUMIDO.md): Códigos de crédito presumido (Reforma Tributária).
+- [PCPREST](tables/financeiro/PCPREST.md): Contas a Receber (títulos de clientes, duplicatas, cheques e cartões). PK: `NUMTRANSVENDA`, `PREST`.
+- [PCLANC](tables/financeiro/PCLANC.md): Contas a Pagar / Lançamentos de despesas, contas de consumo e fornecedores. PK: `RECNUM`.
+- [PCBANCO](tables/core/PCBANCO.md): Cadastro de bancos, contas correntes e tesouraria. PK: `CODBANCO`.
+- [PCCONTA](tables/financeiro/PCCONTA.md): Plano de contas gerencial e financeiro para DRE. PK: `CODCONTA`.
+- [PCCONTABIL](tables/financeiro/PCCONTABIL.md): Lançamentos contábeis de integração (Débito / Crédito). PK: `NUMLANC`.
+- [PCTRIBUT](tables/fiscal/PCTRIBUT.md): Tabela de tributação de ICMS, código de figura tributária e substituição tributária. PK: `CODTRIBUT`.
+- [PCCONTROLELIVROFISCAL](tables/fiscal/PCCONTROLELIVROFISCAL.md): Controle de encerramento mensal do livro fiscal por filial. PK: `CODFILIAL`, `MES`, `ANO`.
+- [PCAPURACAOICMS](tables/fiscal/PCAPURACAOICMS.md): Livro de apuração mensal de ICMS e ICMS-ST. PK: `CODFILIAL`, `PERIODOMETRICO`.
+- [PCCSTTRIBUTACAOIBSCBS](tables/fiscal/PCCSTTRIBUTACAOIBSCBS.md): Situações tributárias (CST) e regras da Reforma Tributária (IBS / CBS / Simples Nacional).
+- [PCAPURACAOFISCALENTRADA](tables/fiscal/PCAPURACAOFISCALENTRADA.md): Apuração fiscal de entradas com campos de IBS, CBS e `CCLASSTRIB`.
+- [PCAPURACAOFISCALSAIDA](tables/fiscal/PCAPURACAOFISCALSAIDA.md): Apuração fiscal de saídas com campos de IBS, CBS e `CCLASSTRIB`.
+- [PCCODIGOCREDITOPRESUMIDO](tables/fiscal/PCCODIGOCREDITOPRESUMIDO.md): Códigos de crédito presumido (Reforma Tributária).
 
 ---
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INTEGRA_DEVOLUCAO_AVULSA
 
-**Tabelas base referenciadas:** [PCALIENAFORNEC](../PCALIENAFORNEC.md), [PCESTCOM](../PCESTCOM.md), [PCFORNEC](../PCFORNEC.md), [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCALIENAFORNEC](../tables/compras/PCALIENAFORNEC.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

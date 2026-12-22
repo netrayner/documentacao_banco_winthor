@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_DEPARATRIBUTACAO
 
-**Tabelas base referenciadas:** [PCDEPARATRIBUTACAOC5](../PCDEPARATRIBUTACAOC5.md), [PCTRIBUTACAO](../PCTRIBUTACAO.md)
+**Tabelas base referenciadas:** [PCDEPARATRIBUTACAOC5](../tables/fiscal/PCDEPARATRIBUTACAOC5.md), [PCTRIBUTACAO](../tables/fiscal/PCTRIBUTACAO.md)
 
 ### Colunas Expostas
 

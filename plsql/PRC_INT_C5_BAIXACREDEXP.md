@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_INT_C5_BAIXACREDEXP
 
-**Tabelas `PC*` referenciadas:** [PCCRECLI](../PCCRECLI.md)
+**Tabelas `PC*` referenciadas:** [PCCRECLI](../tables/outros/PCCRECLI.md)
 
 ### Assinaturas e Parâmetros
 

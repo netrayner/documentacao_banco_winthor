@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_PRACA_CLI
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md)
 
 ### Assinaturas e Parâmetros
 

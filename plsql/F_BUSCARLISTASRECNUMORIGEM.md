@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_BUSCARLISTASRECNUMORIGEM
 
-**Tabelas `PC*` referenciadas:** [PCLANC](../PCLANC.md)
+**Tabelas `PC*` referenciadas:** [PCLANC](../tables/financeiro/PCLANC.md)
 
 ### Assinaturas e Parâmetros
 

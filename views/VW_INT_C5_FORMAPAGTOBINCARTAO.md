@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_FORMAPAGTOBINCARTAO
 
-**Tabelas base referenciadas:** [PCFINALIZADORA](../PCFINALIZADORA.md)
+**Tabelas base referenciadas:** [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_BUSCARDADOSPCPRODUT
 
-**Tabelas `PC*` referenciadas:** [PCFORNEC](../PCFORNEC.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCFORNEC](../tables/core/PCFORNEC.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Assinaturas e Parâmetros
 

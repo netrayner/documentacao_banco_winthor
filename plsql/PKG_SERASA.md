@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_SERASA
 
-**Tabelas `PC*` referenciadas:** [PCSERASA_CONSULTAS](../PCSERASA_CONSULTAS.md)
+**Tabelas `PC*` referenciadas:** [PCSERASA_CONSULTAS](../tables/outros/PCSERASA_CONSULTAS.md)
 
 ### Assinaturas e Parâmetros
 

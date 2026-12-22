@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FN_AJUSTA_DATA_ENTRADA
 
-**Tabelas `PC*` referenciadas:** [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md)
+**Tabelas `PC*` referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCNFENT](../tables/compras/PCNFENT.md)
 
 ### Comentários do Código (Oracle)
 

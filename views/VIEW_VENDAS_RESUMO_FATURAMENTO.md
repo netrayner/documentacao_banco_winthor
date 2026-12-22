@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_VENDAS_RESUMO_FATURAMENTO
 
-**Tabelas base referenciadas:** [PCATIVI](../PCATIVI.md), [PCCLIENT](../PCCLIENT.md), [PCCOORDENADORVENDA](../PCCOORDENADORVENDA.md), [PCEST](../PCEST.md), [PCFORNEC](../PCFORNEC.md), [PCGERENTE](../PCGERENTE.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPARAMPLANOVOO](../PCPARAMPLANOVOO.md), [PCPEDC](../PCPEDC.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCSUPERV](../PCSUPERV.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas base referenciadas:** [PCATIVI](../tables/outros/PCATIVI.md), [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOORDENADORVENDA](../tables/vendas/PCCOORDENADORVENDA.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCGERENTE](../tables/core/PCGERENTE.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPARAMPLANOVOO](../tables/outros/PCPARAMPLANOVOO.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPRACA](../tables/core/PCPRACA.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCSUPERV](../tables/core/PCSUPERV.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Colunas Expostas
 

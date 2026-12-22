@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_OFERTA_R2011
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCOFERTAPROGRAMADAC](../PCOFERTAPROGRAMADAC.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCOFERTAPROGRAMADAC](../tables/outros/PCOFERTAPROGRAMADAC.md)
 
 ### Colunas Expostas
 

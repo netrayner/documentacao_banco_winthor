@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CTBINTEGRACAOCONTABIL
 
-**Tabelas `PC*` referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCMOVCR](../PCMOVCR.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCREGRACONTABIL](../PCREGRACONTABIL.md)
+**Tabelas `PC*` referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOVCR](../tables/financeiro/PCMOVCR.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCREGRACONTABIL](../tables/financeiro/PCREGRACONTABIL.md)
 
 ### Assinaturas e Parâmetros
 

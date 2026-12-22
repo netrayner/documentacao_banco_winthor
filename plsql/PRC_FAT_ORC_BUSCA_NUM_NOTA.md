@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_ORC_BUSCA_NUM_NOTA
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCFILIAL](../tables/core/PCFILIAL.md)
 
 ### Comentários do Código (Oracle)
 

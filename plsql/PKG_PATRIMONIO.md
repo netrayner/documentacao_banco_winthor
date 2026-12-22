@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_PATRIMONIO
 
-**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../PCDADOS1070_TEMP.md)
+**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../tables/outros/PCDADOS1070_TEMP.md)
 
 ### Comentários do Código (Oracle)
 

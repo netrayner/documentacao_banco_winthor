@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FATC_BUSCARSERIENF
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCDOCC](../PCDOCC.md), [PCFILIAL](../PCFILIAL.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCDOCC](../tables/outros/PCDOCC.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md)
 
 ### Comentários do Código (Oracle)
 

@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FCT_CALCULARNUMPARCELAS
 
-**Tabelas `PC*` referenciadas:** [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md)
+**Tabelas `PC*` referenciadas:** [PCPEDC](../tables/vendas/PCPEDC.md), [PCPLPAG](../tables/core/PCPLPAG.md)
 
 ### Comentários do Código (Oracle)
 

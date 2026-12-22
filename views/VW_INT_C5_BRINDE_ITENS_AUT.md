@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_BRINDE_ITENS_AUT
 
-**Tabelas base referenciadas:** [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCPRODUT](../PCPRODUT.md), [PCPROMC](../PCPROMC.md), [PCPROMI](../PCPROMI.md)
+**Tabelas base referenciadas:** [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCPROMC](../tables/outros/PCPROMC.md), [PCPROMI](../tables/outros/PCPROMI.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_COBRANCA_WINTHOR
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOB](../tables/core/PCCOB.md)
 
 ### Colunas Expostas
 

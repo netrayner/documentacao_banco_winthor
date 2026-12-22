@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_GERA_CONTACORR_ENT_SAID_1017
 
-**Tabelas `PC*` referenciadas:** [PCDADOSGENERICOS](../PCDADOSGENERICOS.md), [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md), [PCMOVENT_SII](../PCMOVENT_SII.md), [PCMOVHISENT_SII](../PCMOVHISENT_SII.md), [PCMOVSAID_SII](../PCMOVSAID_SII.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas `PC*` referenciadas:** [PCDADOSGENERICOS](../tables/outros/PCDADOSGENERICOS.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVENT_SII](../tables/outros/PCMOVENT_SII.md), [PCMOVHISENT_SII](../tables/outros/PCMOVHISENT_SII.md), [PCMOVSAID_SII](../tables/outros/PCMOVSAID_SII.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Comentários do Código (Oracle)
 

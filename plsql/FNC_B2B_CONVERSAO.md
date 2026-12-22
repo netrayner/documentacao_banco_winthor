@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_B2B_CONVERSAO
 
-**Tabelas `PC*` referenciadas:** [PCECOMMERCEB2BPRODUTO](../PCECOMMERCEB2BPRODUTO.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCECOMMERCEB2BPRODUTO](../tables/vendas/PCECOMMERCEB2BPRODUTO.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Assinaturas e Parâmetros
 

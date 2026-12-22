@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_DEFINIR_CODFISCALPCMOV
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOV](../tables/vendas/PCMOV.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Comentários do Código (Oracle)
 

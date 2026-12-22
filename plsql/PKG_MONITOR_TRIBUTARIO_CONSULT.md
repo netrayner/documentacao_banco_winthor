@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_MONITOR_TRIBUTARIO_CONSULT
 
-**Tabelas `PC*` referenciadas:** [PCPARAMFILIAL](../PCPARAMFILIAL.md)
+**Tabelas `PC*` referenciadas:** [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md)
 
 ### Assinaturas e Parâmetros
 

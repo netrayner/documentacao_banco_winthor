@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_VALORTARIFA
 
-**Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCLIENT](../PCCLIENT.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCFORMAPGTOPEDIDO](../PCFORMAPGTOPEDIDO.md), [PCPARAMFAT](../PCPARAMFAT.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPEDC](../PCPEDC.md), [PCPEDCVCTO](../PCPEDCVCTO.md), [PCPLPAG](../PCPLPAG.md), [PCPLPAGPARCELAS](../PCPLPAGPARCELAS.md), [PCSUPPLICLIENTE](../PCSUPPLICLIENTE.md), [PCSUPPLIPARAMFAT](../PCSUPPLIPARAMFAT.md)
+**Tabelas `PC*` referenciadas:** [PCBANCO](../tables/core/PCBANCO.md), [PCCLIENT](../tables/core/PCCLIENT.md), [PCCOB](../tables/core/PCCOB.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCFORMAPGTOPEDIDO](../tables/vendas/PCFORMAPGTOPEDIDO.md), [PCPARAMFAT](../tables/outros/PCPARAMFAT.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDCVCTO](../tables/vendas/PCPEDCVCTO.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPLPAGPARCELAS](../tables/outros/PCPLPAGPARCELAS.md), [PCSUPPLICLIENTE](../tables/vendas/PCSUPPLICLIENTE.md), [PCSUPPLIPARAMFAT](../tables/outros/PCSUPPLIPARAMFAT.md)
 
 ### Assinaturas e Parâmetros
 

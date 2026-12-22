@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_NOME_SECAO
 
-**Tabelas `PC*` referenciadas:** [PCSECAO](../PCSECAO.md)
+**Tabelas `PC*` referenciadas:** [PCSECAO](../tables/core/PCSECAO.md)
 
 ### Assinaturas e Parâmetros
 

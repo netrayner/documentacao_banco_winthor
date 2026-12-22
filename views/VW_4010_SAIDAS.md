@@ -1,6 +1,6 @@
 # 👁️ View: VW_4010_SAIDAS
 
-**Tabelas base referenciadas:** [PCMOV](../PCMOV.md), [PCMOVCIAP](../PCMOVCIAP.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFBASE](../PCNFBASE.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas base referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCIAP](../tables/fiscal/PCMOVCIAP.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFBASE](../tables/fiscal/PCNFBASE.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Colunas Expostas
 

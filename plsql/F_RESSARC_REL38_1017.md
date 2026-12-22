@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_RESSARC_REL38_1017
 
-**Tabelas `PC*` referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVSAID](../PCMOVSAID.md), [PCNFENT](../PCNFENT.md), [PCPRODUT](../PCPRODUT.md), [PCTABTRIBENT](../PCTABTRIBENT.md), [PCTRIBENTRADA](../PCTRIBENTRADA.md), [PCTRIBFIGURA](../PCTRIBFIGURA.md)
+**Tabelas `PC*` referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCMOVSAID](../tables/outros/PCMOVSAID.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTABTRIBENT](../tables/outros/PCTABTRIBENT.md), [PCTRIBENTRADA](../tables/compras/PCTRIBENTRADA.md), [PCTRIBFIGURA](../tables/fiscal/PCTRIBFIGURA.md)
 
 ### Comentários do Código (Oracle)
 

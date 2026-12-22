@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_LEITRANSP
 
-**Tabelas base referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCNCM](../PCNCM.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCTABPR](../PCTABPR.md), [PCTRIBNCMFILIAL](../PCTRIBNCMFILIAL.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md), [PCNCM](../tables/fiscal/PCNCM.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCTABPR](../tables/vendas/PCTABPR.md), [PCTRIBNCMFILIAL](../tables/fiscal/PCTRIBNCMFILIAL.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

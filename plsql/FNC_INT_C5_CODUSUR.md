@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_CODUSUR
 
-**Tabelas `PC*` referenciadas:** [PCEMPR](../PCEMPR.md)
+**Tabelas `PC*` referenciadas:** [PCEMPR](../tables/core/PCEMPR.md)
 
 ### Assinaturas e Parâmetros
 

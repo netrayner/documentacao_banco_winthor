@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_DEBUGGING_FWPC
 
-**Tabelas `PC*` referenciadas:** [PCFWLOGDEBUG](../PCFWLOGDEBUG.md)
+**Tabelas `PC*` referenciadas:** [PCFWLOGDEBUG](../tables/outros/PCFWLOGDEBUG.md)
 
 ### Assinaturas e Parâmetros
 

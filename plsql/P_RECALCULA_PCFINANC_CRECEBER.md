@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_RECALCULA_PCFINANC_CRECEBER
 
-**Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md), [PCFINANC](../PCFINANC.md), [PCFINANC2](../PCFINANC2.md), [PCPREST](../PCPREST.md)
+**Tabelas `PC*` referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCFINANC](../tables/financeiro/PCFINANC.md), [PCFINANC2](../tables/financeiro/PCFINANC2.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Comentários do Código (Oracle)
 

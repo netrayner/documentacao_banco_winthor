@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_CALCDIAFIXO
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md)
 
 ### Assinaturas e Parâmetros
 

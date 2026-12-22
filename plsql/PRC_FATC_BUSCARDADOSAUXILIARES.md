@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FATC_BUSCARDADOSAUXILIARES
 
-**Tabelas `PC*` referenciadas:** [PCCAIXA](../PCCAIXA.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCPEDC](../PCPEDC.md), [PCPRACA](../PCPRACA.md), [PCREGIAO](../PCREGIAO.md), [PCTABPRCLI](../PCTABPRCLI.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCAIXA](../tables/financeiro/PCCAIXA.md), [PCCOB](../tables/core/PCCOB.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPRACA](../tables/core/PCPRACA.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCTABPRCLI](../tables/vendas/PCTABPRCLI.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

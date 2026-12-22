@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_RELCENTROCUSTO
 
-**Tabelas `PC*` referenciadas:** [PCCENTROCUSTO](../PCCENTROCUSTO.md)
+**Tabelas `PC*` referenciadas:** [PCCENTROCUSTO](../tables/fiscal/PCCENTROCUSTO.md)
 
 ### Assinaturas e Parâmetros
 

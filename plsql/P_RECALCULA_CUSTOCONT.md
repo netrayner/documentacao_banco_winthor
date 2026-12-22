@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_RECALCULA_CUSTOCONT
 
-**Tabelas `PC*` referenciadas:** [PCEST](../PCEST.md), [PCHISTEST](../PCHISTEST.md), [PCLISTAPROD_TMP](../PCLISTAPROD_TMP.md), [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md)
+**Tabelas `PC*` referenciadas:** [PCEST](../tables/estoque-wms/PCEST.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCLISTAPROD_TMP](../tables/fiscal/PCLISTAPROD_TMP.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFENT](../tables/compras/PCNFENT.md)
 
 ### Assinaturas e Parâmetros
 

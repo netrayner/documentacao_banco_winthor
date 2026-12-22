@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_CONTROLE_PCLANC
 
-**Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCONSUM](../PCCONSUM.md), [PCDESPESAIMPCE](../PCDESPESAIMPCE.md), [PCESTCR](../PCESTCR.md), [PCLANC](../PCLANC.md), [PCLANCTEMP](../PCLANCTEMP.md), [PCMOVCR](../PCMOVCR.md), [PCMOVCRFOR](../PCMOVCRFOR.md), [PCPRESTACAOCONTADETALHE](../PCPRESTACAOCONTADETALHE.md), [PCVERBA](../PCVERBA.md)
+**Tabelas `PC*` referenciadas:** [PCBANCO](../tables/core/PCBANCO.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCDESPESAIMPCE](../tables/financeiro/PCDESPESAIMPCE.md), [PCESTCR](../tables/fiscal/PCESTCR.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCLANCTEMP](../tables/fiscal/PCLANCTEMP.md), [PCMOVCR](../tables/financeiro/PCMOVCR.md), [PCMOVCRFOR](../tables/financeiro/PCMOVCRFOR.md), [PCPRESTACAOCONTADETALHE](../tables/fiscal/PCPRESTACAOCONTADETALHE.md), [PCVERBA](../tables/financeiro/PCVERBA.md)
 
 ### Assinaturas e Parâmetros
 

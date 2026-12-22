@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_GET_RESPONSAVEL_TECNICO
 
-**Tabelas base referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCCSRTWINTHOR](../PCCSRTWINTHOR.md), [PCFILIAL](../PCFILIAL.md)
+**Tabelas base referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCSRTWINTHOR](../tables/outros/PCCSRTWINTHOR.md), [PCFILIAL](../tables/core/PCFILIAL.md)
 
 ### Colunas Expostas
 

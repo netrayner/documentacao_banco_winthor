@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: PROX_DIAUTIL_FILIAL
 
-**Tabelas `PC*` referenciadas:** [PCDATAS](../PCDATAS.md), [PCDIASUTEIS](../PCDIASUTEIS.md)
+**Tabelas `PC*` referenciadas:** [PCDATAS](../tables/outros/PCDATAS.md), [PCDIASUTEIS](../tables/outros/PCDIASUTEIS.md)
 
 ### Assinaturas e Parâmetros
 

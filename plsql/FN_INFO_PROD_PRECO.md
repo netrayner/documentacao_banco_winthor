@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FN_INFO_PROD_PRECO
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCMARCA](../PCMARCA.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCMARCA](../tables/core/PCMARCA.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Comentários do Código (Oracle)
 

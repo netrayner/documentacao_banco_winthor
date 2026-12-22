@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_DDA706_AUTOMATICA
 
-**Tabelas `PC*` referenciadas:** [PCDDA706](../PCDDA706.md), [PCLANC](../PCLANC.md)
+**Tabelas `PC*` referenciadas:** [PCDDA706](../tables/outros/PCDDA706.md), [PCLANC](../tables/financeiro/PCLANC.md)
 
 ### Comentários do Código (Oracle)
 

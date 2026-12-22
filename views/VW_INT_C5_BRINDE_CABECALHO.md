@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_BRINDE_CABECALHO
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCPRODUT](../PCPRODUT.md), [PCPROMC](../PCPROMC.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCPROMC](../tables/outros/PCPROMC.md)
 
 ### Colunas Expostas
 

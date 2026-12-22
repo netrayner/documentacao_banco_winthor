@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_RELCAMPACUMUL
 
-**Tabelas `PC*` referenciadas:** [PCBRINDEEX](../PCBRINDEEX.md), [PCBRINDEEXPREMIO](../PCBRINDEEXPREMIO.md), [PCBRINDEEXVALIDACOES](../PCBRINDEEXVALIDACOES.md), [PCDEPTO](../PCDEPTO.md), [PCFORNEC](../PCFORNEC.md), [PCGRUPOSCAMPANHAC](../PCGRUPOSCAMPANHAC.md), [PCGRUPOSCAMPANHAI](../PCGRUPOSCAMPANHAI.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCSECAO](../PCSECAO.md)
+**Tabelas `PC*` referenciadas:** [PCBRINDEEX](../tables/vendas/PCBRINDEEX.md), [PCBRINDEEXPREMIO](../tables/vendas/PCBRINDEEXPREMIO.md), [PCBRINDEEXVALIDACOES](../tables/vendas/PCBRINDEEXVALIDACOES.md), [PCDEPTO](../tables/core/PCDEPTO.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCGRUPOSCAMPANHAC](../tables/vendas/PCGRUPOSCAMPANHAC.md), [PCGRUPOSCAMPANHAI](../tables/vendas/PCGRUPOSCAMPANHAI.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCSECAO](../tables/core/PCSECAO.md)
 
 ### Comentários do Código (Oracle)
 

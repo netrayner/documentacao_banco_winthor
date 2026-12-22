@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FATC_GERARNFCANCELADA
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md), [PCLOGFATUR](../PCLOGFATUR.md), [PCNFBASE](../PCNFBASE.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md), [PCTABTRIB](../PCTABTRIB.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCLOGFATUR](../tables/vendas/PCLOGFATUR.md), [PCNFBASE](../tables/fiscal/PCNFBASE.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRACA](../tables/core/PCPRACA.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTABPR](../tables/vendas/PCTABPR.md), [PCTABTRIB](../tables/outros/PCTABTRIB.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Comentários do Código (Oracle)
 

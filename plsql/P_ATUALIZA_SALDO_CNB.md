@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_ATUALIZA_SALDO_CNB
 
-**Tabelas `PC*` referenciadas:** [PCFILASALDOCNB](../PCFILASALDOCNB.md), [PCLOGALTERACAODADOS](../PCLOGALTERACAODADOS.md), [PCMODELOPC](../PCMODELOPC.md), [PCSALDO](../PCSALDO.md), [PCVERIFICAFILA](../PCVERIFICAFILA.md)
+**Tabelas `PC*` referenciadas:** [PCFILASALDOCNB](../tables/financeiro/PCFILASALDOCNB.md), [PCLOGALTERACAODADOS](../tables/outros/PCLOGALTERACAODADOS.md), [PCMODELOPC](../tables/outros/PCMODELOPC.md), [PCSALDO](../tables/financeiro/PCSALDO.md), [PCVERIFICAFILA](../tables/outros/PCVERIFICAFILA.md)
 
 ### Comentários do Código (Oracle)
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PISCOFINS
 
-**Tabelas base referenciadas:** [PCTRIBPISCOFINS](../PCTRIBPISCOFINS.md), [PCTRIBPISCOFINSVIGENCIA](../PCTRIBPISCOFINSVIGENCIA.md)
+**Tabelas base referenciadas:** [PCTRIBPISCOFINS](../tables/fiscal/PCTRIBPISCOFINS.md), [PCTRIBPISCOFINSVIGENCIA](../tables/fiscal/PCTRIBPISCOFINSVIGENCIA.md)
 
 ### Colunas Expostas
 

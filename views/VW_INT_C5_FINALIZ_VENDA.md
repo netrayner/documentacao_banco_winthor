@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_FINALIZ_VENDA
 
-**Tabelas base referenciadas:** [PCCOB](../PCCOB.md), [PCFINALIZADORA](../PCFINALIZADORA.md)
+**Tabelas base referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md)
 
 ### Colunas Expostas
 

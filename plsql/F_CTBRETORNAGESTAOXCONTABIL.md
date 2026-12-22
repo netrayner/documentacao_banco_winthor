@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_CTBRETORNAGESTAOXCONTABIL
 
-**Tabelas `PC*` referenciadas:** [PCLANCINTERMEDIARIA](../PCLANCINTERMEDIARIA.md), [PCREGRACONTABIL](../PCREGRACONTABIL.md)
+**Tabelas `PC*` referenciadas:** [PCLANCINTERMEDIARIA](../tables/financeiro/PCLANCINTERMEDIARIA.md), [PCREGRACONTABIL](../tables/financeiro/PCREGRACONTABIL.md)
 
 ### Comentários do Código (Oracle)
 

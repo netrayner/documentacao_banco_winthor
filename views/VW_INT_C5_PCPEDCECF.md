@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PCPEDCECF
 
-**Tabelas base referenciadas:** [PCPEDC](../PCPEDC.md)
+**Tabelas base referenciadas:** [PCPEDC](../tables/vendas/PCPEDC.md)
 
 ### Colunas Expostas
 

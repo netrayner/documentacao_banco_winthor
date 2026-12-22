@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CCTCENARIOIMPOSTO
 
-**Tabelas base referenciadas:** [PCTRIBUTACAO](../PCTRIBUTACAO.md)
+**Tabelas base referenciadas:** [PCTRIBUTACAO](../tables/fiscal/PCTRIBUTACAO.md)
 
 ### Colunas Expostas
 

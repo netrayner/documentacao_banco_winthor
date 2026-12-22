@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_VLACRESCIMOFCP
 
-**Tabelas `PC*` referenciadas:** [PCCONSOLIDATRIBUTACAO](../PCCONSOLIDATRIBUTACAO.md)
+**Tabelas `PC*` referenciadas:** [PCCONSOLIDATRIBUTACAO](../tables/fiscal/PCCONSOLIDATRIBUTACAO.md)
 
 ### Assinaturas e Parâmetros
 

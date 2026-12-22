@@ -1,6 +1,6 @@
 # 👁️ View: VW_PRECIFICACAO_EMBALAGEM
 
-**Tabelas base referenciadas:** [PCCLASSIFICMERC](../PCCLASSIFICMERC.md), [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCOFERTAPROGRAMADAC](../PCOFERTAPROGRAMADAC.md), [PCOFERTAPROGRAMADAI](../PCOFERTAPROGRAMADAI.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCTABPR](../PCTABPR.md), [PCTABTRIB](../PCTABTRIB.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCCLASSIFICMERC](../tables/outros/PCCLASSIFICMERC.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCOFERTAPROGRAMADAC](../tables/outros/PCOFERTAPROGRAMADAC.md), [PCOFERTAPROGRAMADAI](../tables/outros/PCOFERTAPROGRAMADAI.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCTABPR](../tables/vendas/PCTABPR.md), [PCTABTRIB](../tables/outros/PCTABTRIB.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

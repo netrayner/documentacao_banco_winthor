@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_B2B_PRECO
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCECOMMERCEB2B](../PCECOMMERCEB2B.md), [PCECOMMERCEB2BFILA](../PCECOMMERCEB2BFILA.md), [PCECOMMERCEB2BPRODUTO](../PCECOMMERCEB2BPRODUTO.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCFILIAL](../PCFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCECOMMERCEB2B](../tables/vendas/PCECOMMERCEB2B.md), [PCECOMMERCEB2BFILA](../tables/vendas/PCECOMMERCEB2BFILA.md), [PCECOMMERCEB2BPRODUTO](../tables/vendas/PCECOMMERCEB2BPRODUTO.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTABPR](../tables/vendas/PCTABPR.md)
 
 ### Comentários do Código (Oracle)
 

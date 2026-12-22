@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_OBTERNUMCAR
 
-**Tabelas `PC*` referenciadas:** [PCPEDC](../PCPEDC.md)
+**Tabelas `PC*` referenciadas:** [PCPEDC](../tables/vendas/PCPEDC.md)
 
 ### Assinaturas e Parâmetros
 

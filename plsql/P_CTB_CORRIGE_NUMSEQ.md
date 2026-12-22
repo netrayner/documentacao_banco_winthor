@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CTB_CORRIGE_NUMSEQ
 
-**Tabelas `PC*` referenciadas:** [PCENCERRAMENTO](../PCENCERRAMENTO.md), [PCLANCAMENTO](../PCLANCAMENTO.md)
+**Tabelas `PC*` referenciadas:** [PCENCERRAMENTO](../tables/outros/PCENCERRAMENTO.md), [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md)
 
 ### Comentários do Código (Oracle)
 

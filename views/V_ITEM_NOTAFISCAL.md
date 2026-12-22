@@ -1,6 +1,6 @@
 # 👁️ View: V_ITEM_NOTAFISCAL
 
-**Tabelas base referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCMOVCIAP](../PCMOVCIAP.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFBASE](../PCNFBASE.md), [PCNFBASEENT](../PCNFBASEENT.md), [PCNFBASESAID](../PCNFBASESAID.md), [PCNFENT](../PCNFENT.md), [PCNFENTPISCOFINS](../PCNFENTPISCOFINS.md), [PCNFSAID](../PCNFSAID.md), [PCPEDIDO](../PCPEDIDO.md), [PCPRODCIAP](../PCPRODCIAP.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCIAP](../tables/fiscal/PCMOVCIAP.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFBASE](../tables/fiscal/PCNFBASE.md), [PCNFBASEENT](../tables/outros/PCNFBASEENT.md), [PCNFBASESAID](../tables/outros/PCNFBASESAID.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFENTPISCOFINS](../tables/fiscal/PCNFENTPISCOFINS.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDIDO](../tables/compras/PCPEDIDO.md), [PCPRODCIAP](../tables/fiscal/PCPRODCIAP.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

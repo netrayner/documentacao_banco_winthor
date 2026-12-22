@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_OFERTA_R2017
 
-**Tabelas base referenciadas:** [PCDEPARAEMBALAGENSC5](../PCDEPARAEMBALAGENSC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md)
+**Tabelas base referenciadas:** [PCDEPARAEMBALAGENSC5](../tables/outros/PCDEPARAEMBALAGENSC5.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CCTCONFIGURACAO
 
-**Tabelas base referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md)
+**Tabelas base referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md)
 
 ### Colunas Expostas
 

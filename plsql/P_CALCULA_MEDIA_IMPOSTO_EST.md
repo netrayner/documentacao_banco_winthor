@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CALCULA_MEDIA_IMPOSTO_EST
 
-**Tabelas `PC*` referenciadas:** [PCHISTEST](../PCHISTEST.md), [PCLISTAPROD_TMP](../PCLISTAPROD_TMP.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md)
+**Tabelas `PC*` referenciadas:** [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCLISTAPROD_TMP](../tables/fiscal/PCLISTAPROD_TMP.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md)
 
 ### Comentários do Código (Oracle)
 

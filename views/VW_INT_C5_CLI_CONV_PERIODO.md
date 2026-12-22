@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CLI_CONV_PERIODO
 
-**Tabelas base referenciadas:** [PCFINALIZADORA](../PCFINALIZADORA.md), [PCPLPAG](../PCPLPAG.md)
+**Tabelas base referenciadas:** [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md), [PCPLPAG](../tables/core/PCPLPAG.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_PRECIFICACAO
 
-**Tabelas base referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCCOTACAOMOEDAI](../PCCOTACAOMOEDAI.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCTABPR](../PCTABPR.md), [PCTABTRIB](../PCTABTRIB.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCOTACAOMOEDAI](../tables/compras/PCCOTACAOMOEDAI.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCTABPR](../tables/vendas/PCTABPR.md), [PCTABTRIB](../tables/outros/PCTABTRIB.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

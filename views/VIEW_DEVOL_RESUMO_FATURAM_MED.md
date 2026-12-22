@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_DEVOL_RESUMO_FATURAM_MED
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCDEPTO](../PCDEPTO.md), [PCEMPR](../PCEMPR.md), [PCESTCOM](../PCESTCOM.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCMARCA](../PCMARCA.md), [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPLPAG](../PCPLPAG.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCSECAO](../PCSECAO.md), [PCSUPERV](../PCSUPERV.md), [PCTABDEV](../PCTABDEV.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCDEPTO](../tables/core/PCDEPTO.md), [PCEMPR](../tables/core/PCEMPR.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCMARCA](../tables/core/PCMARCA.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPRACA](../tables/core/PCPRACA.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCSECAO](../tables/core/PCSECAO.md), [PCSUPERV](../tables/core/PCSUPERV.md), [PCTABDEV](../tables/outros/PCTABDEV.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Colunas Expostas
 

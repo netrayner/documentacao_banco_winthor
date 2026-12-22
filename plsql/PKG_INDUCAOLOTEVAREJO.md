@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_INDUCAOLOTEVAREJO
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEMPR](../PCEMPR.md), [PCEST](../PCEST.md), [PCLOTE](../PCLOTE.md), [PCLOTEDESD](../PCLOTEDESD.md), [PCLOTELOJA](../PCLOTELOJA.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVLOJA](../PCMOVLOJA.md), [PCMOVLOJAITEM](../PCMOVLOJAITEM.md), [PCMOVLOJAITEMLOTE](../PCMOVLOJAITEMLOTE.md), [PCPEDIECF](../PCPEDIECF.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCEMPR](../tables/core/PCEMPR.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCLOTE](../tables/estoque-wms/PCLOTE.md), [PCLOTEDESD](../tables/estoque-wms/PCLOTEDESD.md), [PCLOTELOJA](../tables/estoque-wms/PCLOTELOJA.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCMOVLOJA](../tables/outros/PCMOVLOJA.md), [PCMOVLOJAITEM](../tables/outros/PCMOVLOJAITEM.md), [PCMOVLOJAITEMLOTE](../tables/estoque-wms/PCMOVLOJAITEMLOTE.md), [PCPEDIECF](../tables/fiscal/PCPEDIECF.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

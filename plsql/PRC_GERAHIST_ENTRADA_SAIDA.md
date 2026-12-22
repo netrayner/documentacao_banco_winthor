@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_GERAHIST_ENTRADA_SAIDA
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCESTNFENTC](../PCESTNFENTC.md), [PCESTNFENTI](../PCESTNFENTI.md), [PCFILIAL](../PCFILIAL.md), [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCESTNFENTC](../tables/fiscal/PCESTNFENTC.md), [PCESTNFENTI](../tables/fiscal/PCESTNFENTI.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFENT](../tables/compras/PCNFENT.md)
 
 ### Comentários do Código (Oracle)
 

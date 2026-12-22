@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: PROX_DIAUTIL
 
-**Tabelas `PC*` referenciadas:** [PCDATAS](../PCDATAS.md)
+**Tabelas `PC*` referenciadas:** [PCDATAS](../tables/outros/PCDATAS.md)
 
 ### Comentários do Código (Oracle)
 

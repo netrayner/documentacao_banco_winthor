@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_TRIB_UF_CONSOLIDADA
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md)
 
 ### Colunas Expostas
 

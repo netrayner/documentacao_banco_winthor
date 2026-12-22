@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_CENTRAL_TRIBUTOS
 
-**Tabelas `PC*` referenciadas:** [PCCONTROLETRIBUT](../PCCONTROLETRIBUT.md), [PCMOV](../PCMOV.md), [PCMOVPREFAT](../PCMOVPREFAT.md), [PCNFSAID](../PCNFSAID.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md)
+**Tabelas `PC*` referenciadas:** [PCCONTROLETRIBUT](../tables/fiscal/PCCONTROLETRIBUT.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVPREFAT](../tables/outros/PCMOVPREFAT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCNFSAIDPREFAT](../tables/outros/PCNFSAIDPREFAT.md)
 
 ### Assinaturas e Parâmetros
 

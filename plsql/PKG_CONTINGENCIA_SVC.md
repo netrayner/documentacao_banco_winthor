@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_CONTINGENCIA_SVC
 
-**Tabelas `PC*` referenciadas:** [PCCFO](../PCCFO.md), [PCDEVFORNEC](../PCDEVFORNEC.md), [PCDOCREFERENCIADO](../PCDOCREFERENCIADO.md), [PCESTCOM](../PCESTCOM.md), [PCFILIAL](../PCFILIAL.md), [PCINUTILIZARNFE](../PCINUTILIZARNFE.md), [PCLOGFATURAMENTO](../PCLOGFATURAMENTO.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFCAN](../PCNFCAN.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas `PC*` referenciadas:** [PCCFO](../tables/outros/PCCFO.md), [PCDEVFORNEC](../tables/compras/PCDEVFORNEC.md), [PCDOCREFERENCIADO](../tables/outros/PCDOCREFERENCIADO.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCINUTILIZARNFE](../tables/fiscal/PCINUTILIZARNFE.md), [PCLOGFATURAMENTO](../tables/vendas/PCLOGFATURAMENTO.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFCAN](../tables/fiscal/PCNFCAN.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Assinaturas e Parâmetros
 

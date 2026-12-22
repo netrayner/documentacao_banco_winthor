@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_GERA_UEPS_CONTA_CORRENTE
 
-**Tabelas `PC*` referenciadas:** [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCUEPSSALDOENT](../PCUEPSSALDOENT.md), [PCUEPSSALDOSAID](../PCUEPSSALDOSAID.md)
+**Tabelas `PC*` referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCUEPSSALDOENT](../tables/financeiro/PCUEPSSALDOENT.md), [PCUEPSSALDOSAID](../tables/financeiro/PCUEPSSALDOSAID.md)
 
 ### Comentários do Código (Oracle)
 

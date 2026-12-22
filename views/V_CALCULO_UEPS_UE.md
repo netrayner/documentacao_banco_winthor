@@ -1,6 +1,6 @@
 # 👁️ View: V_CALCULO_UEPS_UE
 
-**Tabelas base referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCUEPSSAIDUE](../PCUEPSSAIDUE.md)
+**Tabelas base referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCUEPSSAIDUE](../tables/outros/PCUEPSSAIDUE.md)
 
 ### Colunas Expostas
 

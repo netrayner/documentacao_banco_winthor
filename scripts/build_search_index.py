@@ -164,12 +164,13 @@ def build_index(root: Path, db_path: Path) -> tuple[int, int, int]:
 
     table_count = 0
     col_count = 0
-    for path in sorted(root.glob("PC*.md")):
+    for path in sorted(root.glob("tables/*/*.md")):
         tname = path.stem.upper()
         oracle_desc, notes, cols = parse_table_md(path)
+        rel_path = path.relative_to(root).as_posix()
         cur.execute(
             "INSERT INTO tables VALUES (?, ?, ?, ?, ?)",
-            (tname, oracle_desc, notes, len(cols), path.name),
+            (tname, oracle_desc, notes, len(cols), rel_path),
         )
         cur.execute(
             "INSERT INTO tables_fts VALUES (?, ?, ?)",

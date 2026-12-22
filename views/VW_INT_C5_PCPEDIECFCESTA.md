@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PCPEDIECFCESTA
 
-**Tabelas base referenciadas:** [PCCONSOLIDATRIBUTACAO](../PCCONSOLIDATRIBUTACAO.md), [PCDEPARAREGIAOC5](../PCDEPARAREGIAOC5.md), [PCDEPARATRIBUTACAOC5](../PCDEPARATRIBUTACAOC5.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCCONSOLIDATRIBUTACAO](../tables/fiscal/PCCONSOLIDATRIBUTACAO.md), [PCDEPARAREGIAOC5](../tables/vendas/PCDEPARAREGIAOC5.md), [PCDEPARATRIBUTACAOC5](../tables/fiscal/PCDEPARATRIBUTACAOC5.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

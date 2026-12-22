@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PCPEDICANCECF
 
-**Tabelas base referenciadas:** [PCCONSOLIDATRIBUTACAO](../PCCONSOLIDATRIBUTACAO.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCCONSOLIDATRIBUTACAO](../tables/fiscal/PCCONSOLIDATRIBUTACAO.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

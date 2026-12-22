@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FUNC_RETORNADIAFINANCEIRO
 
-**Tabelas `PC*` referenciadas:** [PCAUXDIASFINANCEIRO](../PCAUXDIASFINANCEIRO.md), [PCDATAS](../PCDATAS.md), [PCDIASUTEIS](../PCDIASUTEIS.md)
+**Tabelas `PC*` referenciadas:** [PCAUXDIASFINANCEIRO](../tables/financeiro/PCAUXDIASFINANCEIRO.md), [PCDATAS](../tables/outros/PCDATAS.md), [PCDIASUTEIS](../tables/outros/PCDIASUTEIS.md)
 
 ### Comentários do Código (Oracle)
 

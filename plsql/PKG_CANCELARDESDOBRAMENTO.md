@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_CANCELARDESDOBRAMENTO
 
-**Tabelas `PC*` referenciadas:** [PCDESDMAP](../PCDESDMAP.md), [PCDESDPREST](../PCDESDPREST.md)
+**Tabelas `PC*` referenciadas:** [PCDESDMAP](../tables/outros/PCDESDMAP.md), [PCDESDPREST](../tables/fiscal/PCDESDPREST.md)
 
 ### Assinaturas e Parâmetros
 

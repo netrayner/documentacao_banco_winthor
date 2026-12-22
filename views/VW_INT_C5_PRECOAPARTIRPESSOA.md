@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PRECOAPARTIRPESSOA
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md)
 
 ### Colunas Expostas
 

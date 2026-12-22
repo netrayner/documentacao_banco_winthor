@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CTBRECALCULASALDO
 
-**Tabelas `PC*` referenciadas:** [PCLANCAMENTO](../PCLANCAMENTO.md), [PCMODELOPC](../PCMODELOPC.md), [PCSALDO](../PCSALDO.md), [PCVERIFICAFILA](../PCVERIFICAFILA.md)
+**Tabelas `PC*` referenciadas:** [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md), [PCMODELOPC](../tables/outros/PCMODELOPC.md), [PCSALDO](../tables/financeiro/PCSALDO.md), [PCVERIFICAFILA](../tables/outros/PCVERIFICAFILA.md)
 
 ### Assinaturas e Parâmetros
 

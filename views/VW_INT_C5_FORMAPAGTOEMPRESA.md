@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_FORMAPAGTOEMPRESA
 
-**Tabelas base referenciadas:** [PCCOB](../PCCOB.md), [PCFILIAL](../PCFILIAL.md), [PCFINALIZADORA](../PCFINALIZADORA.md), [PCPLPAG](../PCPLPAG.md)
+**Tabelas base referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md), [PCPLPAG](../tables/core/PCPLPAG.md)
 
 ### Colunas Expostas
 

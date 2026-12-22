@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_CONF_AUDITOR
 
-**Tabelas base referenciadas:** [PCAUDITOR_DADOS](../PCAUDITOR_DADOS.md), [PCSALDOESTOQUE_TEMP2](../PCSALDOESTOQUE_TEMP2.md)
+**Tabelas base referenciadas:** [PCAUDITOR_DADOS](../tables/outros/PCAUDITOR_DADOS.md), [PCSALDOESTOQUE_TEMP2](../tables/fiscal/PCSALDOESTOQUE_TEMP2.md)
 
 ### Colunas Expostas
 

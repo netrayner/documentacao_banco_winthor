@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_SINC_PDV_CONSINCO_UTIL
 
-**Tabelas `PC*` referenciadas:** [PCFILAMENSAGEM](../PCFILAMENSAGEM.md), [PCFILAMENSAGEMERRO](../PCFILAMENSAGEMERRO.md)
+**Tabelas `PC*` referenciadas:** [PCFILAMENSAGEM](../tables/outros/PCFILAMENSAGEM.md), [PCFILAMENSAGEMERRO](../tables/outros/PCFILAMENSAGEMERRO.md)
 
 ### Assinaturas e Parâmetros
 

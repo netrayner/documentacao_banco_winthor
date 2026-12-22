@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_DADOSBANCARIOS
 
-**Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCLIENT](../PCCLIENT.md), [PCINTEGRACAOTGI](../PCINTEGRACAOTGI.md), [PCPREST](../PCPREST.md)
+**Tabelas `PC*` referenciadas:** [PCBANCO](../tables/core/PCBANCO.md), [PCCLIENT](../tables/core/PCCLIENT.md), [PCINTEGRACAOTGI](../tables/outros/PCINTEGRACAOTGI.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Assinaturas e Parâmetros
 

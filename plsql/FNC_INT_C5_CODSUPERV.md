@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_CODSUPERV
 
-**Tabelas `PC*` referenciadas:** [PCEMPR](../PCEMPR.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCEMPR](../tables/core/PCEMPR.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Assinaturas e Parâmetros
 

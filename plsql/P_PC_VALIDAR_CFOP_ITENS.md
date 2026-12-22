@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_VALIDAR_CFOP_ITENS
 
-**Tabelas `PC*` referenciadas:** [PCMOV](../PCMOV.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas `PC*` referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Comentários do Código (Oracle)
 

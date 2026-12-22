@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_DESC561PRODUTO
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCDESCONTO](../PCDESCONTO.md), [PCDESCONTOLOG](../PCDESCONTOLOG.md), [PCEMBALAGEM](../PCEMBALAGEM.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCDESCONTO](../tables/vendas/PCDESCONTO.md), [PCDESCONTOLOG](../tables/vendas/PCDESCONTOLOG.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md)
 
 ### Colunas Expostas
 

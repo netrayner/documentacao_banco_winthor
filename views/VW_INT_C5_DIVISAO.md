@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_DIVISAO
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDEPARAREGIAOC5](../PCDEPARAREGIAOC5.md), [PCFILIAL](../PCFILIAL.md), [PCREGIAO](../PCREGIAO.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCDEPARAREGIAOC5](../tables/vendas/PCDEPARAREGIAOC5.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCREGIAO](../tables/core/PCREGIAO.md)
 
 ### Colunas Expostas
 

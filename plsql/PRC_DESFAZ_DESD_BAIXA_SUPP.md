@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_DESFAZ_DESD_BAIXA_SUPP
 
-**Tabelas `PC*` referenciadas:** [PCDESD](../PCDESD.md), [PCDESDPREST](../PCDESDPREST.md), [PCFECHAMENTOMAP](../PCFECHAMENTOMAP.md), [PCNFSAID](../PCNFSAID.md), [PCPARAMCANCEL](../PCPARAMCANCEL.md), [PCPEDC](../PCPEDC.md), [PCPREST](../PCPREST.md)
+**Tabelas `PC*` referenciadas:** [PCDESD](../tables/outros/PCDESD.md), [PCDESDPREST](../tables/fiscal/PCDESDPREST.md), [PCFECHAMENTOMAP](../tables/outros/PCFECHAMENTOMAP.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPARAMCANCEL](../tables/outros/PCPARAMCANCEL.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Comentários do Código (Oracle)
 

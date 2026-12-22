@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_GERA_RESSARCIMENTO_NACIONAL
 
-**Tabelas `PC*` referenciadas:** [PCDADOSGENERICOS](../PCDADOSGENERICOS.md), [PCDADOSXML](../PCDADOSXML.md), [PCHISTEST](../PCHISTEST.md), [PCLISTAPROD_TMP](../PCLISTAPROD_TMP.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVTEMP](../PCMOVTEMP.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCRESSARCIMENTONACIONAL](../PCRESSARCIMENTONACIONAL.md)
+**Tabelas `PC*` referenciadas:** [PCDADOSGENERICOS](../tables/outros/PCDADOSGENERICOS.md), [PCDADOSXML](../tables/fiscal/PCDADOSXML.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCLISTAPROD_TMP](../tables/fiscal/PCLISTAPROD_TMP.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCMOVTEMP](../tables/outros/PCMOVTEMP.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCRESSARCIMENTONACIONAL](../tables/outros/PCRESSARCIMENTONACIONAL.md)
 
 ### Assinaturas e Parâmetros
 

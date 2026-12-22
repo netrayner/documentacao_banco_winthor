@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_XML
 
-**Tabelas `PC*` referenciadas:** [PCCODFABRICA](../PCCODFABRICA.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCMOVPREENT](../PCMOVPREENT.md), [PCNFENTPREENT](../PCNFENTPREENT.md), [PCNFENTXML](../PCNFENTXML.md), [PCPRODUT](../PCPRODUT.md), [PCXMLEAN](../PCXMLEAN.md)
+**Tabelas `PC*` referenciadas:** [PCCODFABRICA](../tables/outros/PCCODFABRICA.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCMOVPREENT](../tables/outros/PCMOVPREENT.md), [PCNFENTPREENT](../tables/fiscal/PCNFENTPREENT.md), [PCNFENTXML](../tables/compras/PCNFENTXML.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCXMLEAN](../tables/fiscal/PCXMLEAN.md)
 
 ### Comentários do Código (Oracle)
 

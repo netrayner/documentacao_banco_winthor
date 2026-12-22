@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_BALANCETE
 
-**Tabelas `PC*` referenciadas:** [PCCONFEXERCICIO](../PCCONFEXERCICIO.md), [PCMODELOPC](../PCMODELOPC.md), [PCPLANOCONTA](../PCPLANOCONTA.md), [PCSALDO](../PCSALDO.md)
+**Tabelas `PC*` referenciadas:** [PCCONFEXERCICIO](../tables/fiscal/PCCONFEXERCICIO.md), [PCMODELOPC](../tables/outros/PCMODELOPC.md), [PCPLANOCONTA](../tables/financeiro/PCPLANOCONTA.md), [PCSALDO](../tables/financeiro/PCSALDO.md)
 
 ### Comentários do Código (Oracle)
 

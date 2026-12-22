@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_PRAZOCC
 
-**Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md)
+**Tabelas `PC*` referenciadas:** [PCCOB](../tables/core/PCCOB.md)
 
 ### Assinaturas e Parâmetros
 

@@ -1,6 +1,6 @@
 # 👁️ View: V_CTBENCERRAMENTO
 
-**Tabelas base referenciadas:** [PCENCERRAMENTO](../PCENCERRAMENTO.md), [PCLANCAMENTO](../PCLANCAMENTO.md)
+**Tabelas base referenciadas:** [PCENCERRAMENTO](../tables/outros/PCENCERRAMENTO.md), [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md)
 
 ### Colunas Expostas
 

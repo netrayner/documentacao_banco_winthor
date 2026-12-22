@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_GERA_CIAP
 
-**Tabelas base referenciadas:** [PCBENSPATRIMONIAIS](../PCBENSPATRIMONIAIS.md), [PCCIAPSALDOINICIAL](../PCCIAPSALDOINICIAL.md), [PCMOVCIAP](../PCMOVCIAP.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPRODCIAP](../PCPRODCIAP.md)
+**Tabelas base referenciadas:** [PCBENSPATRIMONIAIS](../tables/outros/PCBENSPATRIMONIAIS.md), [PCCIAPSALDOINICIAL](../tables/fiscal/PCCIAPSALDOINICIAL.md), [PCMOVCIAP](../tables/fiscal/PCMOVCIAP.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODCIAP](../tables/fiscal/PCPRODCIAP.md)
 
 ### Colunas Expostas
 

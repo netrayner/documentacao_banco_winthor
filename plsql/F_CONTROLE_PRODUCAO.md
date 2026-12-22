@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_CONTROLE_PRODUCAO
 
-**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../PCDADOS1070_TEMP.md), [PCDEVFORNEC](../PCDEVFORNEC.md), [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCMOVSAID](../PCMOVSAID.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../tables/outros/PCDADOS1070_TEMP.md), [PCDEVFORNEC](../tables/compras/PCDEVFORNEC.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCMOVSAID](../tables/outros/PCMOVSAID.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

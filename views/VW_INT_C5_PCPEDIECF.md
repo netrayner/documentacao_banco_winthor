@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PCPEDIECF
 
-**Tabelas base referenciadas:** [PCCEST](../PCCEST.md), [PCCESTPRODUTO](../PCCESTPRODUTO.md), [PCCONSOLIDATRIBUTACAO](../PCCONSOLIDATRIBUTACAO.md), [PCDEPARAREGIAOC5](../PCDEPARAREGIAOC5.md), [PCDEPARATRIBUTACAOC5](../PCDEPARATRIBUTACAOC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCPEDI](../PCPEDI.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCCEST](../tables/fiscal/PCCEST.md), [PCCESTPRODUTO](../tables/fiscal/PCCESTPRODUTO.md), [PCCONSOLIDATRIBUTACAO](../tables/fiscal/PCCONSOLIDATRIBUTACAO.md), [PCDEPARAREGIAOC5](../tables/vendas/PCDEPARAREGIAOC5.md), [PCDEPARATRIBUTACAOC5](../tables/fiscal/PCDEPARATRIBUTACAOC5.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

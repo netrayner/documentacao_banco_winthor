@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CCTCODIGOTRIBUTARIO
 
-**Tabelas base referenciadas:** [PCCSTTRIBUTACAOIBSCBS](../PCCSTTRIBUTACAOIBSCBS.md), [PCTRIBUTACAO](../PCTRIBUTACAO.md)
+**Tabelas base referenciadas:** [PCCSTTRIBUTACAOIBSCBS](../tables/fiscal/PCCSTTRIBUTACAOIBSCBS.md), [PCTRIBUTACAO](../tables/fiscal/PCTRIBUTACAO.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_BUSCARDADOSOUTRASDESP
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md), [PCPEDC](../PCPEDC.md), [PCTRIBOUTROS](../PCTRIBOUTROS.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCTRIBOUTROS](../tables/outros/PCTRIBOUTROS.md)
 
 ### Comentários do Código (Oracle)
 

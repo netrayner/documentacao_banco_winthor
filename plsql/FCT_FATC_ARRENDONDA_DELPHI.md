@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FCT_FATC_ARRENDONDA_DELPHI
 
-**Tabelas `PC*` referenciadas:** [PCCAIXA](../PCCAIXA.md), [PCPEDC](../PCPEDC.md)
+**Tabelas `PC*` referenciadas:** [PCCAIXA](../tables/financeiro/PCCAIXA.md), [PCPEDC](../tables/vendas/PCPEDC.md)
 
 ### Assinaturas e Parâmetros
 

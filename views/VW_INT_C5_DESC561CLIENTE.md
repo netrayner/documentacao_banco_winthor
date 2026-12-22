@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_DESC561CLIENTE
 
-**Tabelas base referenciadas:** [PCATIVI](../PCATIVI.md), [PCCLIENT](../PCCLIENT.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCDESCONTO](../PCDESCONTO.md), [PCDESCONTOLOG](../PCDESCONTOLOG.md), [PCPRACA](../PCPRACA.md), [PCREDECLIENTE](../PCREDECLIENTE.md)
+**Tabelas base referenciadas:** [PCATIVI](../tables/outros/PCATIVI.md), [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCDESCONTO](../tables/vendas/PCDESCONTO.md), [PCDESCONTOLOG](../tables/vendas/PCDESCONTOLOG.md), [PCPRACA](../tables/core/PCPRACA.md), [PCREDECLIENTE](../tables/financeiro/PCREDECLIENTE.md)
 
 ### Colunas Expostas
 

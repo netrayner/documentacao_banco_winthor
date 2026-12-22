@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: FORMULA
 
-**Tabelas `PC*` referenciadas:** [PCFORMULA](../PCFORMULA.md), [PCFORMULATIPO](../PCFORMULATIPO.md), [PCVARIAVEL](../PCVARIAVEL.md)
+**Tabelas `PC*` referenciadas:** [PCFORMULA](../tables/outros/PCFORMULA.md), [PCFORMULATIPO](../tables/outros/PCFORMULATIPO.md), [PCVARIAVEL](../tables/outros/PCVARIAVEL.md)
 
 ### Comentários do Código (Oracle)
 

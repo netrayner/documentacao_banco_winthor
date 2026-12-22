@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_CALCULARCMV_INTEGRACAO
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCCONSUM](../PCCONSUM.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Assinaturas e Parâmetros
 

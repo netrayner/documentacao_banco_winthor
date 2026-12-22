@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_FAMEMBALAGEM
 
-**Tabelas base referenciadas:** [PCDEPARAPRODC5](../PCDEPARAPRODC5.md)
+**Tabelas base referenciadas:** [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md)
 
 ### Colunas Expostas
 

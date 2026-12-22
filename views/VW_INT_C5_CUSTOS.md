@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CUSTOS
 
-**Tabelas base referenciadas:** [PCEMBALAGEM](../PCEMBALAGEM.md), [PCEST](../PCEST.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CODGERALOPERCFOP
 
-**Tabelas base referenciadas:** [PCALIQUOTACF](../PCALIQUOTACF.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCALIQUOTACF](../tables/outros/PCALIQUOTACF.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

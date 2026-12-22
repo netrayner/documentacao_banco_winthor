@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CAB_CESTA
 
-**Tabelas base referenciadas:** [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCFORMPROD](../PCFORMPROD.md), [PCPRECOCESTAC](../PCPRECOCESTAC.md), [PCPRECOCESTAI](../PCPRECOCESTAI.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCFORMPROD](../tables/outros/PCFORMPROD.md), [PCPRECOCESTAC](../tables/fiscal/PCPRECOCESTAC.md), [PCPRECOCESTAI](../tables/fiscal/PCPRECOCESTAI.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

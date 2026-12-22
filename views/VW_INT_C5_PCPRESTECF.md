@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PCPRESTECF
 
-**Tabelas base referenciadas:** [PCCOB](../PCCOB.md), [PCPLPAG](../PCPLPAG.md)
+**Tabelas base referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCPLPAG](../tables/core/PCPLPAG.md)
 
 ### Colunas Expostas
 

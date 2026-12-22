@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_CALCULARPISCOFINS_VENDA
 
-**Tabelas `PC*` referenciadas:** [PCNFSAID](../PCNFSAID.md)
+**Tabelas `PC*` referenciadas:** [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Comentários do Código (Oracle)
 

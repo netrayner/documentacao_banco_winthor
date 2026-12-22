@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_MONITOR_TRIBUTARIO
 
-**Tabelas `PC*` referenciadas:** [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCVERSAOBD](../PCVERSAOBD.md)
+**Tabelas `PC*` referenciadas:** [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCVERSAOBD](../tables/outros/PCVERSAOBD.md)
 
 ### Assinaturas e Parâmetros
 

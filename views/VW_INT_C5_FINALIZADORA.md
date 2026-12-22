@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_FINALIZADORA
 
-**Tabelas base referenciadas:** [PCCOB](../PCCOB.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCFINALIZADORA](../PCFINALIZADORA.md)
+**Tabelas base referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCFINALIZADORA](../tables/outros/PCFINALIZADORA.md)
 
 ### Colunas Expostas
 

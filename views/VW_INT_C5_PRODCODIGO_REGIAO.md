@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PRODCODIGO_REGIAO
 
-**Tabelas base referenciadas:** [PCDEPARAEMBALAGENSC5](../PCDEPARAEMBALAGENSC5.md)
+**Tabelas base referenciadas:** [PCDEPARAEMBALAGENSC5](../tables/outros/PCDEPARAEMBALAGENSC5.md)
 
 ### Colunas Expostas
 

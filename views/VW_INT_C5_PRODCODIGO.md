@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PRODCODIGO
 
-**Tabelas base referenciadas:** [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md)
+**Tabelas base referenciadas:** [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: FORCAVENDA
 
-**Tabelas `PC*` referenciadas:** [PCCLIENTFV](../PCCLIENTFV.md), [PCCOB](../PCCOB.md), [PCCONSUM](../PCCONSUM.md), [PCEMPR](../PCEMPR.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPLPAG](../PCPLPAG.md), [PCPRACA](../PCPRACA.md), [PCPRODUT](../PCPRODUT.md), [PCREGIAO](../PCREGIAO.md), [PCTHFORCAVENDA](../PCTHFORCAVENDA.md), [PCTRIBUT](../PCTRIBUT.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENTFV](../tables/vendas/PCCLIENTFV.md), [PCCOB](../tables/core/PCCOB.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMPR](../tables/core/PCEMPR.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPLPAG](../tables/core/PCPLPAG.md), [PCPRACA](../tables/core/PCPRACA.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCREGIAO](../tables/core/PCREGIAO.md), [PCTHFORCAVENDA](../tables/vendas/PCTHFORCAVENDA.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Assinaturas e Parâmetros
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_RECALCULA_PCDTPROD_PORNOTA
 
-**Tabelas `PC*` referenciadas:** [PCAPLICVERBAPEDI](../PCAPLICVERBAPEDI.md), [PCDEPTO](../PCDEPTO.md), [PCDTPROD](../PCDTPROD.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCFORNEC](../PCFORNEC.md), [PCHISTEST](../PCHISTEST.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCSECAO](../PCSECAO.md)
+**Tabelas `PC*` referenciadas:** [PCAPLICVERBAPEDI](../tables/financeiro/PCAPLICVERBAPEDI.md), [PCDEPTO](../tables/core/PCDEPTO.md), [PCDTPROD](../tables/outros/PCDTPROD.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCSECAO](../tables/core/PCSECAO.md)
 
 ### Assinaturas e Parâmetros
 

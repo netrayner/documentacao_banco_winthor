@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_RECALCULAR_CONSIGNADO
 
-**Tabelas `PC*` referenciadas:** [PCHISTMOVESTCLI](../PCHISTMOVESTCLI.md), [PCMOVESTCLI](../PCMOVESTCLI.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCHISTMOVESTCLI](../tables/fiscal/PCHISTMOVESTCLI.md), [PCMOVESTCLI](../tables/fiscal/PCMOVESTCLI.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Assinaturas e Parâmetros
 

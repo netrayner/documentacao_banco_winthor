@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_B2B_STATUSCLI
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCECOMMERCEB2BCLIENTE](../PCECOMMERCEB2BCLIENTE.md), [PCECOMMERCEB2BFILA](../PCECOMMERCEB2BFILA.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCECOMMERCEB2BCLIENTE](../tables/vendas/PCECOMMERCEB2BCLIENTE.md), [PCECOMMERCEB2BFILA](../tables/vendas/PCECOMMERCEB2BFILA.md)
 
 ### Colunas Expostas
 

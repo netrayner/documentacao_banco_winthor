@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_CADOBSSPED
 
-**Tabelas base referenciadas:** [PCESTADO](../PCESTADO.md)
+**Tabelas base referenciadas:** [PCESTADO](../tables/fiscal/PCESTADO.md)
 
 ### Colunas Expostas
 

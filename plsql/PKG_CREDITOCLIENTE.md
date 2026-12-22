@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_CREDITOCLIENTE
 
-**Tabelas `PC*` referenciadas:** [PCCRECLI](../PCCRECLI.md), [PCDESDCRECLI](../PCDESDCRECLI.md), [PCLOGALTERACAODADOS](../PCLOGALTERACAODADOS.md), [PCPRESTECF](../PCPRESTECF.md), [PCVERSAOBD](../PCVERSAOBD.md)
+**Tabelas `PC*` referenciadas:** [PCCRECLI](../tables/outros/PCCRECLI.md), [PCDESDCRECLI](../tables/outros/PCDESDCRECLI.md), [PCLOGALTERACAODADOS](../tables/outros/PCLOGALTERACAODADOS.md), [PCPRESTECF](../tables/fiscal/PCPRESTECF.md), [PCVERSAOBD](../tables/outros/PCVERSAOBD.md)
 
 ### Comentários do Código (Oracle)
 

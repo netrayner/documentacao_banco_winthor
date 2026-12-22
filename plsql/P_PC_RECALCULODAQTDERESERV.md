@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_RECALCULODAQTDERESERV
 
-**Tabelas `PC*` referenciadas:** [PCFILIAL](../PCFILIAL.md), [PCFINANC](../PCFINANC.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md)
+**Tabelas `PC*` referenciadas:** [PCFILIAL](../tables/core/PCFILIAL.md), [PCFINANC](../tables/financeiro/PCFINANC.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md)
 
 ### Comentários do Código (Oracle)
 

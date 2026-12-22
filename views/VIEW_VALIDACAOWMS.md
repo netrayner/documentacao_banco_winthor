@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_VALIDACAOWMS
 
-**Tabelas base referenciadas:** [PCENDERECO](../PCENDERECO.md), [PCFILIAL](../PCFILIAL.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md), [PCPRODUTPICKING](../PCPRODUTPICKING.md)
+**Tabelas base referenciadas:** [PCENDERECO](../tables/estoque-wms/PCENDERECO.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCPRODUTPICKING](../tables/estoque-wms/PCPRODUTPICKING.md)
 
 ### Colunas Expostas
 

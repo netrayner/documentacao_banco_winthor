@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_FATU_BUSCA_NUM_NOTA_TRANS
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCFILIAL](../tables/core/PCFILIAL.md)
 
 ### Comentários do Código (Oracle)
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_TRIB_UF
 
-**Tabelas base referenciadas:** [PCCONSOLIDATRIBUTACAO](../PCCONSOLIDATRIBUTACAO.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCESTADO](../PCESTADO.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCCONSOLIDATRIBUTACAO](../tables/fiscal/PCCONSOLIDATRIBUTACAO.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCESTADO](../tables/fiscal/PCESTADO.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_CONVERSAO_ESTOQUE_PACOTE
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCFILIAL](../PCFILIAL.md), [PCLOTE](../PCLOTE.md), [PCMOV](../PCMOV.md), [PCPAIFILHO](../PCPAIFILHO.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCLOTE](../tables/estoque-wms/PCLOTE.md), [PCMOV](../tables/vendas/PCMOV.md), [PCPAIFILHO](../tables/outros/PCPAIFILHO.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

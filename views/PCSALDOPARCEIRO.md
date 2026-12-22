@@ -1,6 +1,6 @@
 # 👁️ View: PCSALDOPARCEIRO
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCFORNEC](../PCFORNEC.md), [PCLANCAMENTO](../PCLANCAMENTO.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Colunas Expostas
 

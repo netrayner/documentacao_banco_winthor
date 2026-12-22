@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PC_PKG_CONTROLASALDORCAFORNEC
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEMPR](../PCEMPR.md), [PCEST](../PCEST.md), [PCFORNEC](../PCFORNEC.md), [PCLOGSALDORCAFORNEC](../PCLOGSALDORCAFORNEC.md), [PCMOVSALDORCAFORNEC](../PCMOVSALDORCAFORNEC.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRODUT](../PCPRODUT.md), [PCROTINA](../PCROTINA.md), [PCSALDORCAFORNEC](../PCSALDORCAFORNEC.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEMPR](../tables/core/PCEMPR.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCLOGSALDORCAFORNEC](../tables/financeiro/PCLOGSALDORCAFORNEC.md), [PCMOVSALDORCAFORNEC](../tables/financeiro/PCMOVSALDORCAFORNEC.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCROTINA](../tables/outros/PCROTINA.md), [PCSALDORCAFORNEC](../tables/financeiro/PCSALDORCAFORNEC.md)
 
 ### Comentários do Código (Oracle)
 

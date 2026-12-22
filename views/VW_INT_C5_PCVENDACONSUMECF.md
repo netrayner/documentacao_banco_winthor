@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PCVENDACONSUMECF
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCFILIAL](../PCFILIAL.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCFILIAL](../tables/core/PCFILIAL.md)
 
 ### Colunas Expostas
 

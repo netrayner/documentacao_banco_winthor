@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_GRAVAR_LOGCOBMAG
 
-**Tabelas `PC*` referenciadas:** [PCLOGCOBMAG](../PCLOGCOBMAG.md)
+**Tabelas `PC*` referenciadas:** [PCLOGCOBMAG](../tables/outros/PCLOGCOBMAG.md)
 
 ### Assinaturas e Parâmetros
 

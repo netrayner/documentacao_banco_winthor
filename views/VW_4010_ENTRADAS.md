@@ -1,6 +1,6 @@
 # 👁️ View: VW_4010_ENTRADAS
 
-**Tabelas base referenciadas:** [PCMOV](../PCMOV.md), [PCMOVCIAP](../PCMOVCIAP.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFBASE](../PCNFBASE.md), [PCNFENT](../PCNFENT.md), [PCNFENTPISCOFINS](../PCNFENTPISCOFINS.md)
+**Tabelas base referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCIAP](../tables/fiscal/PCMOVCIAP.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFBASE](../tables/fiscal/PCNFBASE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFENTPISCOFINS](../tables/fiscal/PCNFENTPISCOFINS.md)
 
 ### Colunas Expostas
 

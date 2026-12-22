@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_MOV_BANCARIA_TITULOS
 
-**Tabelas `PC*` referenciadas:** [PCBANCO](../PCBANCO.md), [PCCONSUM](../PCCONSUM.md), [PCESTCR](../PCESTCR.md), [PCMOVCR](../PCMOVCR.md)
+**Tabelas `PC*` referenciadas:** [PCBANCO](../tables/core/PCBANCO.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCESTCR](../tables/fiscal/PCESTCR.md), [PCMOVCR](../tables/financeiro/PCMOVCR.md)
 
 ### Comentários do Código (Oracle)
 

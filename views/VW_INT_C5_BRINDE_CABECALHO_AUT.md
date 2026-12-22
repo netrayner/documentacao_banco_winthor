@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_BRINDE_CABECALHO_AUT
 
-**Tabelas base referenciadas:** [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCPRODUT](../PCPRODUT.md), [PCPROMC](../PCPROMC.md)
+**Tabelas base referenciadas:** [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCPRODUT](../tables/core/PCPRODUT.md), [PCPROMC](../tables/outros/PCPROMC.md)
 
 ### Colunas Expostas
 

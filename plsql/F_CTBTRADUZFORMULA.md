@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_CTBTRADUZFORMULA
 
-**Tabelas `PC*` referenciadas:** [PCREGRACONTABIL](../PCREGRACONTABIL.md)
+**Tabelas `PC*` referenciadas:** [PCREGRACONTABIL](../tables/financeiro/PCREGRACONTABIL.md)
 
 ### Comentários do Código (Oracle)
 

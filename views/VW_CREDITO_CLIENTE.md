@@ -1,6 +1,6 @@
 # 👁️ View: VW_CREDITO_CLIENTE
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCPEDC](../PCPEDC.md), [PCPREST](../PCPREST.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Colunas Expostas
 

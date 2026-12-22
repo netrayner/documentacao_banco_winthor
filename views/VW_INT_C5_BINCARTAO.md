@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_BINCARTAO
 
-**Tabelas base referenciadas:** [PCBINCARTAO](../PCBINCARTAO.md)
+**Tabelas base referenciadas:** [PCBINCARTAO](../tables/financeiro/PCBINCARTAO.md)
 
 ### Colunas Expostas
 

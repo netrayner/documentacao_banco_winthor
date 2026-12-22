@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_RECORD_ALERTA
 
-**Tabelas `PC*` referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCERRORLOGCONSINCO](../PCERRORLOGCONSINCO.md)
+**Tabelas `PC*` referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCERRORLOGCONSINCO](../tables/outros/PCERRORLOGCONSINCO.md)
 
 ### Assinaturas e Parâmetros
 

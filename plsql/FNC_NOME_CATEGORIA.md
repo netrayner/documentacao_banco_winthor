@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_NOME_CATEGORIA
 
-**Tabelas `PC*` referenciadas:** [PCCATEGORIA](../PCCATEGORIA.md)
+**Tabelas `PC*` referenciadas:** [PCCATEGORIA](../tables/core/PCCATEGORIA.md)
 
 ### Assinaturas e Parâmetros
 

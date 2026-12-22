@@ -1,6 +1,6 @@
 # 👁️ View: VW_NOTAS_CREDITO
 
-**Tabelas base referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas base referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Colunas Expostas
 

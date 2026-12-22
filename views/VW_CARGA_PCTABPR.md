@@ -1,6 +1,6 @@
 # 👁️ View: VW_CARGA_PCTABPR
 
-**Tabelas base referenciadas:** [PCPRODUT](../PCPRODUT.md), [PCTABPR](../PCTABPR.md)
+**Tabelas base referenciadas:** [PCPRODUT](../tables/core/PCPRODUT.md), [PCTABPR](../tables/vendas/PCTABPR.md)
 
 ### Colunas Expostas
 

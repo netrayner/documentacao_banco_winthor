@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FATC_BUSCARTRIBUTACAO
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCPEDC](../PCPEDC.md), [PCTABPR](../PCTABPR.md), [PCTABTRIB](../PCTABTRIB.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCTABPR](../tables/vendas/PCTABPR.md), [PCTABTRIB](../tables/outros/PCTABTRIB.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Assinaturas e Parâmetros
 

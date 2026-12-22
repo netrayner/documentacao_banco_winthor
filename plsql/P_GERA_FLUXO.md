@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_GERA_FLUXO
 
-**Tabelas `PC*` referenciadas:** [PCFLUXO](../PCFLUXO.md)
+**Tabelas `PC*` referenciadas:** [PCFLUXO](../tables/financeiro/PCFLUXO.md)
 
 ### Assinaturas e Parâmetros
 

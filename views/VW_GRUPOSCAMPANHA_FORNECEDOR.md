@@ -1,6 +1,6 @@
 # 👁️ View: VW_GRUPOSCAMPANHA_FORNECEDOR
 
-**Tabelas base referenciadas:** [PCGRUPOSCAMPANHAC](../PCGRUPOSCAMPANHAC.md), [PCGRUPOSCAMPANHAI](../PCGRUPOSCAMPANHAI.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCGRUPOSCAMPANHAC](../tables/vendas/PCGRUPOSCAMPANHAC.md), [PCGRUPOSCAMPANHAI](../tables/vendas/PCGRUPOSCAMPANHAI.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

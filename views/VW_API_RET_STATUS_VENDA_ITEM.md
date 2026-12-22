@@ -1,6 +1,6 @@
 # 👁️ View: VW_API_RET_STATUS_VENDA_ITEM
 
-**Tabelas base referenciadas:** [PCMOV](../PCMOV.md), [PCNFCANITEM](../PCNFCANITEM.md), [PCORIGEMPRECO](../PCORIGEMPRECO.md), [PCPEDCFV](../PCPEDCFV.md), [PCPEDI](../PCPEDI.md), [PCPEDIFV](../PCPEDIFV.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCMOV](../tables/vendas/PCMOV.md), [PCNFCANITEM](../tables/fiscal/PCNFCANITEM.md), [PCORIGEMPRECO](../tables/vendas/PCORIGEMPRECO.md), [PCPEDCFV](../tables/vendas/PCPEDCFV.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPEDIFV](../tables/vendas/PCPEDIFV.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

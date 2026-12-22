@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_CONTAS_A_PAGAR
 
-**Tabelas base referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCLANC](../PCLANC.md)
+**Tabelas base referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCLANC](../tables/financeiro/PCLANC.md)
 
 ### Colunas Expostas
 

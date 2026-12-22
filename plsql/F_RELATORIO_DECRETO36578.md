@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: F_RELATORIO_DECRETO36578
 
-**Tabelas `PC*` referenciadas:** [PCDADOSGENERICOS](../PCDADOSGENERICOS.md), [PCESTCOM](../PCESTCOM.md), [PCMOVSAID](../PCMOVSAID.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas `PC*` referenciadas:** [PCDADOSGENERICOS](../tables/outros/PCDADOSGENERICOS.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCMOVSAID](../tables/outros/PCMOVSAID.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Assinaturas e Parâmetros
 

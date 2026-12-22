@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_ATUALIZAR_REG0205_SPED
 
-**Tabelas `PC*` referenciadas:** [PCCONTROLEINTERNO](../PCCONTROLEINTERNO.md), [PCLOGFISCAL](../PCLOGFISCAL.md), [PCMOV](../PCMOV.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCCONTROLEINTERNO](../tables/outros/PCCONTROLEINTERNO.md), [PCLOGFISCAL](../tables/fiscal/PCLOGFISCAL.md), [PCMOV](../tables/vendas/PCMOV.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

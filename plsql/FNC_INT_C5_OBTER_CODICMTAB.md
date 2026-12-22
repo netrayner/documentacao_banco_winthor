@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_INT_C5_OBTER_CODICMTAB
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Assinaturas e Parâmetros
 

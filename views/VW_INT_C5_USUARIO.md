@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_USUARIO
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCEMPR](../PCEMPR.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCEMPR](../tables/core/PCEMPR.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_CACELA_NF_SIMPLES_REMESSA
 
-**Tabelas `PC*` referenciadas:** [PCEMPR](../PCEMPR.md), [PCEST](../PCEST.md), [PCMOV](../PCMOV.md), [PCNFBASE](../PCNFBASE.md), [PCNFCAN](../PCNFCAN.md), [PCNFSAID](../PCNFSAID.md)
+**Tabelas `PC*` referenciadas:** [PCEMPR](../tables/core/PCEMPR.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFBASE](../tables/fiscal/PCNFBASE.md), [PCNFCAN](../tables/fiscal/PCNFCAN.md), [PCNFSAID](../tables/vendas/PCNFSAID.md)
 
 ### Comentários do Código (Oracle)
 

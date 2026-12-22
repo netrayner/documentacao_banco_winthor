@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_GERA_UEPS_UE
 
-**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../PCDADOS1070_TEMP.md), [PCMOV](../PCMOV.md), [PCMOVCOMPLE](../PCMOVCOMPLE.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCUEPSSAIDUE](../PCUEPSSAIDUE.md)
+**Tabelas `PC*` referenciadas:** [PCDADOS1070_TEMP](../tables/outros/PCDADOS1070_TEMP.md), [PCMOV](../tables/vendas/PCMOV.md), [PCMOVCOMPLE](../tables/vendas/PCMOVCOMPLE.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCUEPSSAIDUE](../tables/outros/PCUEPSSAIDUE.md)
 
 ### Comentários do Código (Oracle)
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_API_RET_STATUS_VENDA_CAB
 
-**Tabelas base referenciadas:** [PCNFCAN](../PCNFCAN.md), [PCNFSAID](../PCNFSAID.md), [PCPEDC](../PCPEDC.md), [PCPEDCFV](../PCPEDCFV.md), [PCPEDIFV](../PCPEDIFV.md)
+**Tabelas base referenciadas:** [PCNFCAN](../tables/fiscal/PCNFCAN.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDCFV](../tables/vendas/PCPEDCFV.md), [PCPEDIFV](../tables/vendas/PCPEDIFV.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_REGRADESTINO
 
-**Tabelas base referenciadas:** [PCDESCONTOFIDELIDADE](../PCDESCONTOFIDELIDADE.md)
+**Tabelas base referenciadas:** [PCDESCONTOFIDELIDADE](../tables/vendas/PCDESCONTOFIDELIDADE.md)
 
 ### Colunas Expostas
 

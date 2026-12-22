@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_DIARIO
 
-**Tabelas `PC*` referenciadas:** [PCCONFFILIAL](../PCCONFFILIAL.md), [PCLANCAMENTO](../PCLANCAMENTO.md), [PCMODELOPC](../PCMODELOPC.md)
+**Tabelas `PC*` referenciadas:** [PCCONFFILIAL](../tables/outros/PCCONFFILIAL.md), [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md), [PCMODELOPC](../tables/outros/PCMODELOPC.md)
 
 ### Assinaturas e Parâmetros
 

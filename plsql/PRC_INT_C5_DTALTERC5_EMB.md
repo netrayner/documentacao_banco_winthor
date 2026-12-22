@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_INT_C5_DTALTERC5_EMB
 
-**Tabelas `PC*` referenciadas:** [PCEMBALAGEM](../PCEMBALAGEM.md)
+**Tabelas `PC*` referenciadas:** [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md)
 
 ### Assinaturas e Parâmetros
 

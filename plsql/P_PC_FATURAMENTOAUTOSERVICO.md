@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_FATURAMENTOAUTOSERVICO
 
-**Tabelas `PC*` referenciadas:** [PCCARREG](../PCCARREG.md), [PCEMPR](../PCEMPR.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCARREG](../tables/vendas/PCCARREG.md), [PCEMPR](../tables/core/PCEMPR.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

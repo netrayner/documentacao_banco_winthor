@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_FAT_BUSCARDADOSPCCONSUM
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md)
 
 ### Assinaturas e Parâmetros
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_RECALCULA_PCFINANC_ESTOQUE
 
-**Tabelas `PC*` referenciadas:** [PCDEPTO](../PCDEPTO.md), [PCFINANC](../PCFINANC.md), [PCFINANC2](../PCFINANC2.md), [PCFORNEC](../PCFORNEC.md), [PCHISTEST](../PCHISTEST.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCDEPTO](../tables/core/PCDEPTO.md), [PCFINANC](../tables/financeiro/PCFINANC.md), [PCFINANC2](../tables/financeiro/PCFINANC2.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

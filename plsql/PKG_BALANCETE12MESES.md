@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_BALANCETE12MESES
 
-**Tabelas `PC*` referenciadas:** [PCAUXLAN](../PCAUXLAN.md), [PCCONSUM](../PCCONSUM.md), [PCCONTA](../PCCONTA.md), [PCESTCOM](../PCESTCOM.md), [PCFILIAL](../PCFILIAL.md), [PCLANC](../PCLANC.md), [PCLANCADIANTFORNEC](../PCLANCADIANTFORNEC.md), [PCMOV](../PCMOV.md), [PCNFSAID](../PCNFSAID.md), [PCORCLAN](../PCORCLAN.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md)
+**Tabelas `PC*` referenciadas:** [PCAUXLAN](../tables/financeiro/PCAUXLAN.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCONTA](../tables/financeiro/PCCONTA.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCLANCADIANTFORNEC](../tables/financeiro/PCLANCADIANTFORNEC.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCORCLAN](../tables/outros/PCORCLAN.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md)
 
 ### Assinaturas e Parâmetros
 

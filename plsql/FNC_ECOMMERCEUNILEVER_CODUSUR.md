@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_ECOMMERCEUNILEVER_CODUSUR
 
-**Tabelas `PC*` referenciadas:** [PCCLIENT](../PCCLIENT.md), [PCECOMMERCEUNILEVER](../PCECOMMERCEUNILEVER.md), [PCFORNEC](../PCFORNEC.md), [PCUSUARI](../PCUSUARI.md), [PCUSURCLI](../PCUSURCLI.md), [PCUSURFORNEC](../PCUSURFORNEC.md)
+**Tabelas `PC*` referenciadas:** [PCCLIENT](../tables/core/PCCLIENT.md), [PCECOMMERCEUNILEVER](../tables/vendas/PCECOMMERCEUNILEVER.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCUSUARI](../tables/core/PCUSUARI.md), [PCUSURCLI](../tables/outros/PCUSURCLI.md), [PCUSURFORNEC](../tables/compras/PCUSURFORNEC.md)
 
 ### Assinaturas e Parâmetros
 

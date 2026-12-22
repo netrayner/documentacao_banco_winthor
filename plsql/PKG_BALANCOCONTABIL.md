@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_BALANCOCONTABIL
 
-**Tabelas `PC*` referenciadas:** [PCMODELOPC](../PCMODELOPC.md), [PCPLANOCONTA](../PCPLANOCONTA.md)
+**Tabelas `PC*` referenciadas:** [PCMODELOPC](../tables/outros/PCMODELOPC.md), [PCPLANOCONTA](../tables/financeiro/PCPLANOCONTA.md)
 
 ### Comentários do Código (Oracle)
 

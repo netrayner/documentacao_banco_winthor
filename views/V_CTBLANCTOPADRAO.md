@@ -1,6 +1,6 @@
 # 👁️ View: V_CTBLANCTOPADRAO
 
-**Tabelas base referenciadas:** [PCCONTALANCTOPADRAO](../PCCONTALANCTOPADRAO.md), [PCHISTORICO](../PCHISTORICO.md), [PCLANCTOPADRAO](../PCLANCTOPADRAO.md), [PCMODELOPC](../PCMODELOPC.md), [PCPLANOCONTA](../PCPLANOCONTA.md)
+**Tabelas base referenciadas:** [PCCONTALANCTOPADRAO](../tables/financeiro/PCCONTALANCTOPADRAO.md), [PCHISTORICO](../tables/fiscal/PCHISTORICO.md), [PCLANCTOPADRAO](../tables/financeiro/PCLANCTOPADRAO.md), [PCMODELOPC](../tables/outros/PCMODELOPC.md), [PCPLANOCONTA](../tables/financeiro/PCPLANOCONTA.md)
 
 ### Colunas Expostas
 

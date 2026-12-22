@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_B2B_ESTOQUE
 
-**Tabelas base referenciadas:** [PCECOMMERCEB2B](../PCECOMMERCEB2B.md), [PCECOMMERCEB2BFILA](../PCECOMMERCEB2BFILA.md), [PCECOMMERCEB2BPRODUTO](../PCECOMMERCEB2BPRODUTO.md), [PCEST](../PCEST.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCECOMMERCEB2B](../tables/vendas/PCECOMMERCEB2B.md), [PCECOMMERCEB2BFILA](../tables/vendas/PCECOMMERCEB2BFILA.md), [PCECOMMERCEB2BPRODUTO](../tables/vendas/PCECOMMERCEB2BPRODUTO.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

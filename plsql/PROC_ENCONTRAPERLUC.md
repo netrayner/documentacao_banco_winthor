@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PROC_ENCONTRAPERLUC
 
-**Tabelas `PC*` referenciadas:** [PCCOMISSAOPLPAG](../PCCOMISSAOPLPAG.md), [PCCOMISSAOREGIAO](../PCCOMISSAOREGIAO.md), [PCCOMISSAOUSUR](../PCCOMISSAOUSUR.md), [PCCONSUM](../PCCONSUM.md), [PCFILIAL](../PCFILIAL.md), [PCORIGEMCOMIS](../PCORIGEMCOMIS.md), [PCPEDI](../PCPEDI.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCTABCOMISS](../PCTABCOMISS.md)
+**Tabelas `PC*` referenciadas:** [PCCOMISSAOPLPAG](../tables/fiscal/PCCOMISSAOPLPAG.md), [PCCOMISSAOREGIAO](../tables/fiscal/PCCOMISSAOREGIAO.md), [PCCOMISSAOUSUR](../tables/fiscal/PCCOMISSAOUSUR.md), [PCCONSUM](../tables/outros/PCCONSUM.md), [PCFILIAL](../tables/core/PCFILIAL.md), [PCORIGEMCOMIS](../tables/outros/PCORIGEMCOMIS.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCTABCOMISS](../tables/fiscal/PCTABCOMISS.md)
 
 ### Assinaturas e Parâmetros
 

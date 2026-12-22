@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_BAIRRODELIVERY
 
-**Tabelas base referenciadas:** [PCBAIRRODELIV](../PCBAIRRODELIV.md), [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md)
+**Tabelas base referenciadas:** [PCBAIRRODELIV](../tables/outros/PCBAIRRODELIV.md), [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_GERAROTACLI
 
-**Tabelas `PC*` referenciadas:** [PCROTACLI](../PCROTACLI.md)
+**Tabelas `PC*` referenciadas:** [PCROTACLI](../tables/vendas/PCROTACLI.md)
 
 ### Comentários do Código (Oracle)
 

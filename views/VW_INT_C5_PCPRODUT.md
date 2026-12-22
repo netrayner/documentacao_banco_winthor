@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_PCPRODUT
 
-**Tabelas base referenciadas:** [PCCEST](../PCCEST.md), [PCCESTPRODUTO](../PCCESTPRODUTO.md), [PCDEPARAPRODC5](../PCDEPARAPRODC5.md), [PCEMBALAGEM](../PCEMBALAGEM.md), [PCPRODFILIAL](../PCPRODFILIAL.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCCEST](../tables/fiscal/PCCEST.md), [PCCESTPRODUTO](../tables/fiscal/PCCESTPRODUTO.md), [PCDEPARAPRODC5](../tables/outros/PCDEPARAPRODC5.md), [PCEMBALAGEM](../tables/core/PCEMBALAGEM.md), [PCPRODFILIAL](../tables/outros/PCPRODFILIAL.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 

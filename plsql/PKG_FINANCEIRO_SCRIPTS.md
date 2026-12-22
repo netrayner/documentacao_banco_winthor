@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_FINANCEIRO_SCRIPTS
 
-**Tabelas `PC*` referenciadas:** [PCLANC](../PCLANC.md), [PCLANCBLOQ](../PCLANCBLOQ.md), [PCRATEIOCENTROCUSTO](../PCRATEIOCENTROCUSTO.md), [PCRATEIOCENTROCUSTOBLOQ](../PCRATEIOCENTROCUSTOBLOQ.md)
+**Tabelas `PC*` referenciadas:** [PCLANC](../tables/financeiro/PCLANC.md), [PCLANCBLOQ](../tables/financeiro/PCLANCBLOQ.md), [PCRATEIOCENTROCUSTO](../tables/fiscal/PCRATEIOCENTROCUSTO.md), [PCRATEIOCENTROCUSTOBLOQ](../tables/fiscal/PCRATEIOCENTROCUSTOBLOQ.md)
 
 ### Assinaturas e Parâmetros
 

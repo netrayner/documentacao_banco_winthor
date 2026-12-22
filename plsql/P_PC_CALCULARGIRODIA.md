@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_PC_CALCULARGIRODIA
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCEST](../PCEST.md), [PCHISTEST](../PCHISTEST.md), [PCMOV](../PCMOV.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCEST](../tables/estoque-wms/PCEST.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCMOV](../tables/vendas/PCMOV.md)
 
 ### Comentários do Código (Oracle)
 

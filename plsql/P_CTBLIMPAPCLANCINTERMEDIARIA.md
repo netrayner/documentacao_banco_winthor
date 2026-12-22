@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: P_CTBLIMPAPCLANCINTERMEDIARIA
 
-**Tabelas `PC*` referenciadas:** [PCBLOQCONTABMES](../PCBLOQCONTABMES.md), [PCLANCAMENTO](../PCLANCAMENTO.md), [PCLANCINTERMEDIARIA](../PCLANCINTERMEDIARIA.md)
+**Tabelas `PC*` referenciadas:** [PCBLOQCONTABMES](../tables/financeiro/PCBLOQCONTABMES.md), [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md), [PCLANCINTERMEDIARIA](../tables/financeiro/PCLANCINTERMEDIARIA.md)
 
 ### Assinaturas e Parâmetros
 

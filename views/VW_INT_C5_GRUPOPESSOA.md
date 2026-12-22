@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_GRUPOPESSOA
 
-**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../PCCONTROLECONSINCO.md), [PCGRUPOFIDELIDADE](../PCGRUPOFIDELIDADE.md)
+**Tabelas base referenciadas:** [PCCONTROLECONSINCO](../tables/outros/PCCONTROLECONSINCO.md), [PCGRUPOFIDELIDADE](../tables/outros/PCGRUPOFIDELIDADE.md)
 
 ### Colunas Expostas
 

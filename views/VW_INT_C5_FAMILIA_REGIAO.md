@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_FAMILIA_REGIAO
 
-**Tabelas base referenciadas:** [PCCEST](../PCCEST.md), [PCCESTPRODUTO](../PCCESTPRODUTO.md)
+**Tabelas base referenciadas:** [PCCEST](../tables/fiscal/PCCEST.md), [PCCESTPRODUTO](../tables/fiscal/PCCESTPRODUTO.md)
 
 ### Colunas Expostas
 

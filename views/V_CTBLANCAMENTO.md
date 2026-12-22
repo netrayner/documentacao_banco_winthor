@@ -1,6 +1,6 @@
 # 👁️ View: V_CTBLANCAMENTO
 
-**Tabelas base referenciadas:** [PCHISTORICO](../PCHISTORICO.md), [PCLANCAMENTO](../PCLANCAMENTO.md), [PCMODELOPC](../PCMODELOPC.md)
+**Tabelas base referenciadas:** [PCHISTORICO](../tables/fiscal/PCHISTORICO.md), [PCLANCAMENTO](../tables/financeiro/PCLANCAMENTO.md), [PCMODELOPC](../tables/outros/PCMODELOPC.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # ⚙️ FUNCTION: FNC_GERAR_NUM_TRANSAC_SUPPLI
 
-**Tabelas `PC*` referenciadas:** [PCFILASUPPLI](../PCFILASUPPLI.md)
+**Tabelas `PC*` referenciadas:** [PCFILASUPPLI](../tables/outros/PCFILASUPPLI.md)
 
 ### Assinaturas e Parâmetros
 

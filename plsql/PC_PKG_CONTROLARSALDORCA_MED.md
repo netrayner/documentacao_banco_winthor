@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PC_PKG_CONTROLARSALDORCA_MED
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCGERENTE](../PCGERENTE.md), [PCLOGRCA](../PCLOGRCA.md), [PCNFENT](../PCNFENT.md), [PCNFSAIDPREFAT](../PCNFSAIDPREFAT.md), [PCPEDC](../PCPEDC.md), [PCPEDI](../PCPEDI.md), [PCPRESTPREFAT](../PCPRESTPREFAT.md), [PCSUPERV](../PCSUPERV.md), [PCUSUARI](../PCUSUARI.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCGERENTE](../tables/core/PCGERENTE.md), [PCLOGRCA](../tables/vendas/PCLOGRCA.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAIDPREFAT](../tables/outros/PCNFSAIDPREFAT.md), [PCPEDC](../tables/vendas/PCPEDC.md), [PCPEDI](../tables/vendas/PCPEDI.md), [PCPRESTPREFAT](../tables/fiscal/PCPRESTPREFAT.md), [PCSUPERV](../tables/core/PCSUPERV.md), [PCUSUARI](../tables/core/PCUSUARI.md)
 
 ### Comentários do Código (Oracle)
 

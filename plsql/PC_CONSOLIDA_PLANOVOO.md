@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PC_CONSOLIDA_PLANOVOO
 
-**Tabelas `PC*` referenciadas:** [PCDTPROD](../PCDTPROD.md), [PCESTCOM](../PCESTCOM.md), [PCHISTEST](../PCHISTEST.md), [PCLOGERRO](../PCLOGERRO.md), [PCLOGJOB](../PCLOGJOB.md), [PCMOV](../PCMOV.md), [PCNFENT](../PCNFENT.md), [PCNFSAID](../PCNFSAID.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas `PC*` referenciadas:** [PCDTPROD](../tables/outros/PCDTPROD.md), [PCESTCOM](../tables/compras/PCESTCOM.md), [PCHISTEST](../tables/estoque-wms/PCHISTEST.md), [PCLOGERRO](../tables/outros/PCLOGERRO.md), [PCLOGJOB](../tables/outros/PCLOGJOB.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFENT](../tables/compras/PCNFENT.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Comentários do Código (Oracle)
 

@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PRC_DESD_CARTAO_SUPPLIERCARD
 
-**Tabelas `PC*` referenciadas:** [PCCOB](../PCCOB.md), [PCFILASUPPLI](../PCFILASUPPLI.md), [PCPREST](../PCPREST.md)
+**Tabelas `PC*` referenciadas:** [PCCOB](../tables/core/PCCOB.md), [PCFILASUPPLI](../tables/outros/PCFILASUPPLI.md), [PCPREST](../tables/financeiro/PCPREST.md)
 
 ### Comentários do Código (Oracle)
 

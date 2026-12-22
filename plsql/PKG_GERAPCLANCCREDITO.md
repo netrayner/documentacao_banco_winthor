@@ -1,6 +1,6 @@
 # ⚙️ PACKAGE: PKG_GERAPCLANCCREDITO
 
-**Tabelas `PC*` referenciadas:** [PCCONSUM](../PCCONSUM.md), [PCCRECLI](../PCCRECLI.md), [PCEMPR](../PCEMPR.md), [PCLANC](../PCLANC.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md)
+**Tabelas `PC*` referenciadas:** [PCCONSUM](../tables/outros/PCCONSUM.md), [PCCRECLI](../tables/outros/PCCRECLI.md), [PCEMPR](../tables/core/PCEMPR.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md)
 
 ### Assinaturas e Parâmetros
 

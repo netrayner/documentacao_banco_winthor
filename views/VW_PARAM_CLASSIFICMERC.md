@@ -1,6 +1,6 @@
 # 👁️ View: VW_PARAM_CLASSIFICMERC
 
-**Tabelas base referenciadas:** [PCPARAMFILIAL](../PCPARAMFILIAL.md)
+**Tabelas base referenciadas:** [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md)
 
 ### Colunas Expostas
 

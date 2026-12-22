@@ -1,6 +1,6 @@
 # ⚙️ PROCEDURE: PROCESSACENTRODECUSTO
 
-**Tabelas `PC*` referenciadas:** [PCCENTROCUSTO](../PCCENTROCUSTO.md), [PCCONTA](../PCCONTA.md), [PCCONTACENTROCUSTO](../PCCONTACENTROCUSTO.md), [PCLANC](../PCLANC.md), [PCPARAMFILIAL](../PCPARAMFILIAL.md), [PCRATEIOCENTROCUSTO](../PCRATEIOCENTROCUSTO.md)
+**Tabelas `PC*` referenciadas:** [PCCENTROCUSTO](../tables/fiscal/PCCENTROCUSTO.md), [PCCONTA](../tables/financeiro/PCCONTA.md), [PCCONTACENTROCUSTO](../tables/fiscal/PCCONTACENTROCUSTO.md), [PCLANC](../tables/financeiro/PCLANC.md), [PCPARAMFILIAL](../tables/outros/PCPARAMFILIAL.md), [PCRATEIOCENTROCUSTO](../tables/fiscal/PCRATEIOCENTROCUSTO.md)
 
 ### Comentários do Código (Oracle)
 

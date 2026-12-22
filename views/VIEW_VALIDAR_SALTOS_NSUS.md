@@ -1,6 +1,6 @@
 # 👁️ View: VIEW_VALIDAR_SALTOS_NSUS
 
-**Tabelas base referenciadas:** [PCRETCONSMANIFDEST](../PCRETCONSMANIFDEST.md)
+**Tabelas base referenciadas:** [PCRETCONSMANIFDEST](../tables/fiscal/PCRETCONSMANIFDEST.md)
 
 ### Colunas Expostas
 

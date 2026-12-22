@@ -1,6 +1,6 @@
 # 👁️ View: VW_INT_C5_TRIBUTOS
 
-**Tabelas base referenciadas:** [PCTRIBUT](../PCTRIBUT.md)
+**Tabelas base referenciadas:** [PCTRIBUT](../tables/fiscal/PCTRIBUT.md)
 
 ### Colunas Expostas
 

@@ -1,6 +1,6 @@
 # 👁️ View: VW_INTEGRA_VENDA_FATU
 
-**Tabelas base referenciadas:** [PCALIENAFORNEC](../PCALIENAFORNEC.md), [PCFORNEC](../PCFORNEC.md), [PCMOV](../PCMOV.md), [PCNFSAID](../PCNFSAID.md), [PCPRODUT](../PCPRODUT.md)
+**Tabelas base referenciadas:** [PCALIENAFORNEC](../tables/compras/PCALIENAFORNEC.md), [PCFORNEC](../tables/core/PCFORNEC.md), [PCMOV](../tables/vendas/PCMOV.md), [PCNFSAID](../tables/vendas/PCNFSAID.md), [PCPRODUT](../tables/core/PCPRODUT.md)
 
 ### Colunas Expostas
 
