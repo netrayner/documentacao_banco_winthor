@@ -69,6 +69,21 @@ def tool_get_table(args: dict) -> str:
         return "Erro: informe `table_name`."
     path = ROOT / f"{name}.md"
     if not path.is_file():
+        conn = ensure_db()
+        try:
+            row = conn.execute(
+                "SELECT file_path FROM tables WHERE table_name = ?",
+                (name,),
+            ).fetchone()
+        finally:
+            conn.close()
+        if row and row[0]:
+            path = ROOT / row[0]
+    if not path.is_file():
+        matches = list(ROOT.glob(f"tables/*/{name}.md"))
+        if matches:
+            path = matches[0]
+    if not path.is_file():
         return f"Tabela `{name}` não encontrada."
     text = path.read_text(encoding="utf-8")
     if not col_filter:

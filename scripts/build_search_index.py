@@ -78,9 +78,16 @@ def compute_schema_signature(root: Path) -> str:
     """Assinatura leve baseada em mtime/tamanho dos índices para auto-refresh."""
     watched = [
         root / "schema_metadata.json",
+        root / "_INDICE_GERAL.md",
         root / "views" / "_INDICE_VIEWS.md",
         root / "plsql" / "_INDICE_PLSQL.md",
         root / "triggers" / "_INDICE_TRIGGERS.md",
+        root / "sequences" / "_INDICE_SEQUENCES.md",
+        root / "indexes" / "_INDICE_INDEXES.md",
+        root / "types" / "_INDICE_TYPES.md",
+        root / "jobs" / "_INDICE_JOBS.md",
+        root / "mviews" / "_INDICE_MVIEWS.md",
+        root / "synonyms" / "_INDICE_SYNONYMS.md",
     ]
     parts = []
     for p in watched:
@@ -236,6 +243,44 @@ def build_index(root: Path, db_path: Path) -> tuple[int, int, int]:
                     ("TRIGGER", tname, refs, summary),
                 )
                 obj_count += 1
+
+    # Indexa objetos extras (sequences, indexes, types, jobs, mviews, synonyms)
+    extra_specs = [
+        ("SEQUENCE", "sequences/_INDICE_SEQUENCES.md", 0, None),
+        ("INDEX", "indexes/_INDICE_INDEXES.md", 1, 0),
+        ("TYPE", "types/_INDICE_TYPES.md", 0, None),
+        ("JOB", "jobs/_INDICE_JOBS.md", 0, None),
+        ("MVIEW", "mviews/_INDICE_MVIEWS.md", 0, None),
+        ("SYNONYM", "synonyms/_INDICE_SYNONYMS.md", 0, 2),
+    ]
+    for obj_type, rel_file, name_col, ref_col in extra_specs:
+        idx_path = root / rel_file
+        if not idx_path.is_file():
+            continue
+        for line in idx_path.read_text(encoding="utf-8").splitlines():
+            if not line.startswith("|") or line.startswith(("| ---", "| Sequence |", "| Tabela |", "| Type |", "| Job |", "| MView |", "| Synonym |")):
+                continue
+            parts = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(parts) <= name_col:
+                continue
+            oname = re.sub(r"[`]", "", parts[name_col]).strip()
+            if not oname:
+                continue
+            refs = ""
+            if ref_col is not None and ref_col < len(parts):
+                m = re.search(r"\[([A-Z0-9_]+)\]", parts[ref_col])
+                refs = m.group(1) if m else re.sub(r"[`]", "", parts[ref_col]).strip()
+            summary = " | ".join(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", p) for p in parts)
+            cur.execute(
+                "INSERT INTO objects (object_type, object_name, related_tables, summary, file_path) "
+                "VALUES (?, ?, ?, ?, ?)",
+                (obj_type, oname, refs, summary, rel_file),
+            )
+            cur.execute(
+                "INSERT INTO objects_fts VALUES (?, ?, ?, ?)",
+                (obj_type, oname, refs, summary),
+            )
+            obj_count += 1
 
     cur.execute(
         "INSERT OR REPLACE INTO meta (key, value) VALUES ('schema_signature', ?)",
