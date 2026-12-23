@@ -3,7 +3,7 @@
 Guia compacto e de alto sinal para consultar o banco Oracle do **TOTVS WinThor** (`9.0.17.000`) com baixo risco de alucinação, joins corretos e boa performance.
 
 > **Onde buscar detalhes completos:**
-> - **Queries-modelo oficiais:** `queries/rotina_1464/modelo_16_faturamento.md` (filtros oficiais de faturamento da Rotina 1464)
+> - **Queries-modelo oficiais:** `queries/rotina_1464/modelo_16_faturamento.md` (faturamento) e `queries/rotina_336/liberacao_e_bloqueio_pedidos.md` (bloqueio/liberação de pedidos)
 > - **Tabelas (por setor):** `tables/core/`, `tables/vendas/`, `tables/compras/`, `tables/estoque-wms/`, `tables/financeiro/`, `tables/fiscal/`, `tables/outros/`
 > - **Objetos Oracle:** `views/`, `plsql/`, `triggers/`, `sequences/`, `indexes/`, `types/`, `jobs/`, `mviews/`, `synonyms/`
 > - **Metadados de negócio:** `metadata/_INDICE_ROTINAS.md`, `metadata/_INDICE_PARAMETROS.md`, `metadata/_INDICE_PARAMETROS_WMS.md`, `metadata/_INDICE_CHECK_CONSTRAINTS.md`, `metadata/_INDICE_TABLE_STATS.md`
