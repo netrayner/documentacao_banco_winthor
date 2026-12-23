@@ -12,6 +12,10 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 - **Descrições preenchidas por referência cruzada nas 7 tabelas secundárias de alto uso:** **428 descrições** recuperadas de colunas já documentadas no repositório: `PCMOV` (+237), `PCLANC` (+61), `PCNFENT` (+58), `PCCARREG` (+37), `PCTABPR` (+34) e `PCITEM` (+1).
 - **FKs lógicas mapeadas nas 7 tabelas secundárias:** **56 FKs lógicas** adicionadas no formato `[TABELA](TABELA.md) (lógica)`: `PCMOV` (+22), `PCPEDIDO` (+8), `PCNFENT` (+7), `PCLANC` (+7), `PCCARREG` (+6), `PCTABPR` (+3) e `PCITEM` (+3).
+- **Reorganização por setor (`tables/<setor>/`):** **2.647 tabelas** movidas para `core` (22), `vendas` (384), `compras` (105), `estoque-wms` (143), `financeiro` (204), `fiscal` (641) e `outros` (1.148), com **7.900 links internos** reescritos automaticamente.
+- **Objetos extras do Oracle:** **928 sequences** (`sequences/`), **3.383 índices** (`indexes/`), **150 object types** (`types/`), **3 scheduler jobs** (`jobs/`), **2 materialized views** (`mviews/`) e **1 synonym local** (`synonyms/`).
+- **Metadados de negócio (`metadata/`):** **184 check constraints de domínio**, **2.645 estatísticas de porte** (`NUM_ROWS`), **1.582 rotinas** (`PCROTINA` + `PCMODULO` + `PCSUBMODULO`), **2.418 parâmetros de filial** (`PCMETAPARAMFILIAL`, sem valores) e **230 parâmetros WMS** (`PCPARAMETROWMS`, sem valores).
+- **Camada semântica e MCP:** criado `WINTHOR_PLAYBOOK.md`, atualizados `README.md` e `llms.txt`, adicionada a tool `get_table_profile` no `scripts/mcp_server.py`, corrigida resolução de `tables/<setor>/`, e ampliado o índice FTS5 de **962 para 12.488 objetos**.
 
 ## 2026-12-21
 

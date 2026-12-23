@@ -99,6 +99,61 @@ def tool_get_table(args: dict) -> str:
     return "\n".join(out)
 
 
+def tool_get_table_profile(args: dict) -> str:
+    name = (args.get("table_name") or "").strip().upper()
+    if not name:
+        return "Erro: informe `table_name`."
+    conn = ensure_db()
+    try:
+        trow = conn.execute(
+            "SELECT table_name, oracle_desc, col_count, file_path FROM tables WHERE table_name = ?",
+            (name,),
+        ).fetchone()
+        if not trow:
+            return f"Tabela `{name}` não encontrada."
+        tname, oracle_desc, col_count, file_path = trow
+        stats = conn.execute(
+            "SELECT summary FROM objects WHERE object_type = 'STATS' AND related_tables = ? LIMIT 1",
+            (name,),
+        ).fetchone()
+        indexes = conn.execute(
+            "SELECT object_name, summary FROM objects WHERE object_type = 'INDEX' AND related_tables = ? ORDER BY object_name LIMIT 25",
+            (name,),
+        ).fetchall()
+        checks = conn.execute(
+            "SELECT object_name, summary FROM objects WHERE object_type = 'CHECK' AND related_tables = ? ORDER BY object_name LIMIT 20",
+            (name,),
+        ).fetchall()
+        seqs = conn.execute(
+            "SELECT object_name FROM objects WHERE object_type = 'SEQUENCE' AND object_name LIKE ? ORDER BY object_name LIMIT 10",
+            (f"%{name}%",),
+        ).fetchall()
+    finally:
+        conn.close()
+
+    lines = [
+        f"# Perfil da Tabela `{tname}`",
+        f"- **Arquivo:** `{file_path}`",
+        f"- **Colunas:** {col_count}",
+    ]
+    if oracle_desc:
+        lines.append(f"- **Descrição Oracle:** {oracle_desc}")
+    if stats:
+        lines.append(f"- **Porte (`STATS`):** {stats[0]}")
+    if indexes:
+        lines.append(f"\n## Índices ({len(indexes)})")
+        for iname, isum in indexes:
+            lines.append(f"- `{iname}`: {isum}")
+    if checks:
+        lines.append(f"\n## Check Constraints ({len(checks)})")
+        for cname, csum in checks:
+            lines.append(f"- `{cname}`: {csum}")
+    if seqs:
+        lines.append(f"\n## Sequences ({len(seqs)})")
+        lines.append(", ".join(f"`{s[0]}`" for s in seqs))
+    return "\n".join(lines)
+
+
 def tool_search_columns(args: dict) -> str:
     raw_q = (args.get("query") or "").strip()
     limit = min(max(int(args.get("limit") or 25), 1), 100)
@@ -314,10 +369,22 @@ TOOLS = [
             "required": ["query"],
         },
     },
+    {
+        "name": "get_table_profile",
+        "description": "Retorna em 1 chamada o perfil resumido de uma tabela WinThor: arquivo, colunas, porte (NUM_ROWS), índices, check constraints e sequences.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "table_name": {"type": "string", "description": "Nome da tabela (ex.: PCMOV, PCPEDC)"},
+            },
+            "required": ["table_name"],
+        },
+    },
 ]
 
 TOOL_DISPATCH = {
     "get_table": tool_get_table,
+    "get_table_profile": tool_get_table_profile,
     "search_columns": tool_search_columns,
     "search_tables": tool_search_tables,
     "get_related": tool_get_related,
