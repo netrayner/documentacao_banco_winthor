@@ -5,6 +5,7 @@
 
 # Exports temporários do Oracle
 scripts/*.csv
+scripts/extracts/*.csv
 
 # Sistema / Python
 .DS_Store
