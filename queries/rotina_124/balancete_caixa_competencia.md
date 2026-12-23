@@ -52,3 +52,19 @@ ORDER BY
 ```
 
 > **Dica:** para replicar exatamente o DRE/Balancete gerencial da Rotina 124, confira também `PCAUXLAN` (contas auxiliares) e `CODROTINABAIXA` em `PCLANC` para filtrar estornos/transferências entre contas.
+
+---
+
+## 4. Fórmula Gerencial da Tela 124 e Flags Principais
+
+- **Faturamento líquido:** `Faturamento bruto - Devoluções de cliente - Devoluções avulsas + Outros faturamentos`
+- **Saldo bruto:** `Faturamento líquido - CMV` (considerando `CMV devolução` e `CMV devol. avulsa`)
+- **Principais filtros/flags da tela:**
+  - Regime de apuração: **Caixa** vs **Competência**
+  - *Não considerar desp./receitas ref. verbas de fornecedores*
+  - *Incluir T.V. 10* / *Incluir devolução TV8*
+  - *Incluir saldos de verbas*
+  - *Desconsiderar lançamentos de adiantamento a fornecedor*
+  - *Desconsiderar valores de beneficiamento*
+  - *Considerar títulos baixados 100% desconto*
+  - *Exibir grupos/contas sem movimento* / *Vl. Lucro / Venda líquida*
