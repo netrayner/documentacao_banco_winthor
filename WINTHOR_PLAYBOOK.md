@@ -3,7 +3,7 @@
 Guia compacto e de alto sinal para consultar o banco Oracle do **TOTVS WinThor** (`9.0.17.000`) com baixo risco de alucinação, joins corretos e boa performance.
 
 > **Onde buscar detalhes completos:**
-> - **Queries-modelo oficiais:** `queries/rotina_1464/modelo_16_faturamento.md` (faturamento), `queries/rotina_336/liberacao_e_bloqueio_pedidos.md` (bloqueio/liberação) e `queries/rotina_220/pedidos_de_compra.md` (pedidos de compra)
+> - **Queries-modelo oficiais:** `queries/rotina_1464/modelo_16_faturamento.md` (faturamento), `queries/rotina_111/faturamento_lucro_drilldown.md` (vendas/devolução/lucro), `queries/rotina_336/liberacao_e_bloqueio_pedidos.md` (bloqueio/liberação) e `queries/rotina_220/pedidos_de_compra.md` (pedidos de compra)
 > - **Tabelas (por setor):** `tables/core/`, `tables/vendas/`, `tables/compras/`, `tables/estoque-wms/`, `tables/financeiro/`, `tables/fiscal/`, `tables/outros/`
 > - **Objetos Oracle:** `views/`, `plsql/`, `triggers/`, `sequences/`, `indexes/`, `types/`, `jobs/`, `mviews/`, `synonyms/`
 > - **Metadados de negócio:** `metadata/_INDICE_ROTINAS.md`, `metadata/_INDICE_PARAMETROS.md`, `metadata/_INDICE_PARAMETROS_WMS.md`, `metadata/_INDICE_CHECK_CONSTRAINTS.md`, `metadata/_INDICE_TABLE_STATS.md`
