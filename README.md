@@ -16,18 +16,23 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 
 | Item | Quantidade / tamanho |
 | :--- | :--- |
-| Tabelas documentadas | **2.647** arquivos `PC*.md` em tabelas Markdown |
+| Tabelas documentadas | **2.647** arquivos em `tables/<setor>/` (`core`, `vendas`, `compras`, `estoque-wms`, `financeiro`, `fiscal`, `outros`) |
 | Colunas documentadas | **55.736** |
+| Playbook semântico para IAs | [`WINTHOR_PLAYBOOK.md`](WINTHOR_PLAYBOOK.md) — fluxos ponta a ponta, joins, armadilhas SQL e performance |
 | Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.647 tabelas |
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
 | Contextos fatiados (IA) | [`llms-core.txt`](llms-core.txt) + [`llms-vendas.txt`](llms-vendas.txt), [`llms-fiscal-reforma.txt`](llms-fiscal-reforma.txt), [`llms-compras.txt`](llms-compras.txt), [`llms-financeiro.txt`](llms-financeiro.txt), [`llms-estoque-wms.txt`](llms-estoque-wms.txt) |
-| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 83.343 linhas, 4,99 MB |
+| Contexto completo para IA (canônico) | [`llms-full.txt`](llms-full.txt) — 83.343 linhas, 5,00 MB |
 | Metadados da extração | [`schema_metadata.json`](schema_metadata.json) — versão do WinThor, datas e contagens |
 | Views do banco | [`views/_INDICE_VIEWS.md`](views/_INDICE_VIEWS.md) — **199** views com colunas e tabelas base |
 | Functions / Packages PL/SQL | [`plsql/_INDICE_PLSQL.md`](plsql/_INDICE_PLSQL.md) — **334** objetos com assinaturas e dependências |
 | Triggers | [`triggers/_INDICE_TRIGGERS.md`](triggers/_INDICE_TRIGGERS.md) — **429** triggers mapeadas por tabela |
+| Sequences | [`sequences/_INDICE_SEQUENCES.md`](sequences/_INDICE_SEQUENCES.md) — **928** sequences Oracle |
+| Índices (`PC*`) | [`indexes/_INDICE_INDEXES.md`](indexes/_INDICE_INDEXES.md) — **3.383** índices para performance SQL |
+| Types / Jobs / MViews / Synonyms | [`types/`](types/_INDICE_TYPES.md) (**150**), [`jobs/`](jobs/_INDICE_JOBS.md) (**3**), [`mviews/`](mviews/_INDICE_MVIEWS.md) (**2**), [`synonyms/`](synonyms/_INDICE_SYNONYMS.md) (**1**) |
+| Metadados de negócio (`metadata/`) | [`CHECKs`](metadata/_INDICE_CHECK_CONSTRAINTS.md) (**184**), [`Stats`](metadata/_INDICE_TABLE_STATS.md) (**2.645**), [`Rotinas`](metadata/_INDICE_ROTINAS.md) (**1.582**), [`Parâmetros`](metadata/_INDICE_PARAMETROS.md) (**2.418**), [`WMS`](metadata/_INDICE_PARAMETROS_WMS.md) (**230**) |
 
-Última atualização do repositório: **21/12/2026** (WinThor **`9.0.17.000`**, extração Oracle **`2026-12-17`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
+Última atualização do repositório: **22/12/2026** (WinThor **`9.0.17.000`**, extração Oracle **`2026-12-17`**). Veja [`schema_metadata.json`](schema_metadata.json) e [Limitações conhecidas](#limitações-conhecidas).
 
 ---
 

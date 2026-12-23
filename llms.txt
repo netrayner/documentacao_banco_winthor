@@ -3,7 +3,9 @@
 > Este repositório contém a documentação técnica completa e o modelo estrutural do banco de dados Oracle do ERP TOTVS WinThor. Ele foi otimizado para ingestão e consulta semântica por IAs, LLMs, ferramentas de contexto (Cursor, Copilot, Continue) e agentes autônomos de dados.
 
 ## Visão Geral e Boas Práticas
-- **Banco de Dados**: Oracle SQL.
+- **Comece por aqui (Guia Semântico):** [WINTHOR_PLAYBOOK.md](WINTHOR_PLAYBOOK.md) — fluxos ponta a ponta, joins canônicos, armadilhas de SQL e tabelas gigantes.
+- **Banco de Dados**: Oracle SQL (`tables/<setor>/` com `core`, `vendas`, `compras`, `estoque-wms`, `financeiro`, `fiscal`, `outros`).
+- **Objetos Extras e Metadados**: [sequences](sequences/_INDICE_SEQUENCES.md) (928), [indexes](indexes/_INDICE_INDEXES.md) (3.383), [types](types/_INDICE_TYPES.md) (150), [jobs](jobs/_INDICE_JOBS.md) (3), [mviews](mviews/_INDICE_MVIEWS.md) (2), [synonyms](synonyms/_INDICE_SYNONYMS.md) (1), [check constraints](metadata/_INDICE_CHECK_CONSTRAINTS.md) (184), [stats de porte](metadata/_INDICE_TABLE_STATS.md) (2.645), [rotinas](metadata/_INDICE_ROTINAS.md) (1.582), [parâmetros de filial](metadata/_INDICE_PARAMETROS.md) (2.418) e [parâmetros WMS](metadata/_INDICE_PARAMETROS_WMS.md) (230).
 - **Metadados da Extração**: Consulte [schema_metadata.json](schema_metadata.json) para versão do WinThor, datas e contagens exatas (2.647 tabelas / 55.736 colunas).
 - **Convenções WinThor**:
   - Chaves de data são comumente tratadas com `TRUNC(DATA)` em queries de faturamento e movimentação.
