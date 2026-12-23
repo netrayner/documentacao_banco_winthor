@@ -303,12 +303,12 @@ TOOLS = [
     },
     {
         "name": "search_objects",
-        "description": "Busca Views, Functions, Procedures, Packages e Triggers do WinThor.",
+        "description": "Busca Views, Functions, Procedures, Packages, Triggers, Sequences, Indexes, Types, Jobs, MViews, Synonyms, Checks, Stats, Rotinas e Parâmetros do WinThor.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "query": {"type": "string", "description": "Termo ou nome de tabela"},
-                "object_type": {"type": "string", "description": "Filtro opcional: VIEW, FUNCTION, PROCEDURE, PACKAGE, TRIGGER"},
+                "object_type": {"type": "string", "description": "Filtro opcional: VIEW, FUNCTION, PROCEDURE, PACKAGE, TRIGGER, SEQUENCE, INDEX, TYPE, JOB, MVIEW, SYNONYM, CHECK, STATS, ROTINA, PARAMETRO, PARAMETRO_WMS"},
                 "limit": {"type": "integer", "description": "Máximo de resultados (padrão 20)"},
             },
             "required": ["query"],

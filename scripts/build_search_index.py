@@ -88,6 +88,11 @@ def compute_schema_signature(root: Path) -> str:
         root / "jobs" / "_INDICE_JOBS.md",
         root / "mviews" / "_INDICE_MVIEWS.md",
         root / "synonyms" / "_INDICE_SYNONYMS.md",
+        root / "metadata" / "_INDICE_CHECK_CONSTRAINTS.md",
+        root / "metadata" / "_INDICE_TABLE_STATS.md",
+        root / "metadata" / "_INDICE_ROTINAS.md",
+        root / "metadata" / "_INDICE_PARAMETROS.md",
+        root / "metadata" / "_INDICE_PARAMETROS_WMS.md",
     ]
     parts = []
     for p in watched:
@@ -252,13 +257,18 @@ def build_index(root: Path, db_path: Path) -> tuple[int, int, int]:
         ("JOB", "jobs/_INDICE_JOBS.md", 0, None),
         ("MVIEW", "mviews/_INDICE_MVIEWS.md", 0, None),
         ("SYNONYM", "synonyms/_INDICE_SYNONYMS.md", 0, 2),
+        ("CHECK", "metadata/_INDICE_CHECK_CONSTRAINTS.md", 1, 0),
+        ("STATS", "metadata/_INDICE_TABLE_STATS.md", 0, 0),
+        ("ROTINA", "metadata/_INDICE_ROTINAS.md", 0, None),
+        ("PARAMETRO", "metadata/_INDICE_PARAMETROS.md", 1, None),
+        ("PARAMETRO_WMS", "metadata/_INDICE_PARAMETROS_WMS.md", 0, None),
     ]
     for obj_type, rel_file, name_col, ref_col in extra_specs:
         idx_path = root / rel_file
         if not idx_path.is_file():
             continue
         for line in idx_path.read_text(encoding="utf-8").splitlines():
-            if not line.startswith("|") or line.startswith(("| ---", "| Sequence |", "| Tabela |", "| Type |", "| Job |", "| MView |", "| Synonym |")):
+            if not line.startswith("|") or line.startswith(("| ---", "| Sequence |", "| Tabela |", "| Type |", "| Job |", "| MView |", "| Synonym |", "| Código |", "| ID |", "| Parâmetro |")):
                 continue
             parts = [c.strip() for c in line.strip().strip("|").split("|")]
             if len(parts) <= name_col:
