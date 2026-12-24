@@ -50,3 +50,13 @@ python3 scripts/build_dictionary.py \
 ## Código de conduta
 
 Seja respeitoso e objetivo. Divergência sobre o significado de uma coluna se resolve com evidência: tela/rotina do WinThor ou documentação oficial.
+
+---
+
+## Contribuindo com novas rotinas (Statement Tracer)
+
+1. Capture o SQL/comportamento da rotina usando o Statement Tracer do WinThor (salve temporariamente em `scripts/extracts/`).
+2. **Anonimize e parametrize 100%:** troque datas, códigos de filial, CNPJ, clientes e valores reais por `:DTINI`, `:DTFIM`, `:CODFILIAL`, etc.
+3. **Remova filtros `PCLIB`** das queries-modelo para que rodem fora do ERP sem depender de usuário logado.
+4. Salve em `queries/rotina_<CODIGO>/<descricao>.md`, adicione referência em `WINTHOR_PLAYBOOK.md` e apague o log/print bruto.
+5. Valide com `python3 scripts/build_dictionary.py --check` antes do PR.
