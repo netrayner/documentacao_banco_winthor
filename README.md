@@ -19,6 +19,7 @@ Documentação técnica aberta do modelo relacional e do dicionário de dados do
 | Tabelas documentadas | **2.647** arquivos em `tables/<setor>/` (`core`, `vendas`, `compras`, `estoque-wms`, `financeiro`, `fiscal`, `outros`) |
 | Colunas documentadas | **55.736** |
 | Playbook semântico para IAs | [`WINTHOR_PLAYBOOK.md`](WINTHOR_PLAYBOOK.md) — fluxos ponta a ponta, joins, armadilhas SQL e performance |
+| Skill própria (`winthor-sql`) | [`skills/winthor-sql/SKILL.md`](skills/winthor-sql/SKILL.md) — skill pronta para agentes IA (compatível também com [oracle/skills](https://github.com/oracle/skills)) |
 | Índice geral | [`_INDICE_GERAL.md`](_INDICE_GERAL.md) — lista navegável das 2.647 tabelas |
 | Índice semântico para IA | [`llms.txt`](llms.txt) — tabelas por módulo, com PKs |
 | Contextos fatiados (IA) | [`llms-core.txt`](llms-core.txt) + [`llms-vendas.txt`](llms-vendas.txt), [`llms-fiscal-reforma.txt`](llms-fiscal-reforma.txt), [`llms-compras.txt`](llms-compras.txt), [`llms-financeiro.txt`](llms-financeiro.txt), [`llms-estoque-wms.txt`](llms-estoque-wms.txt) |
