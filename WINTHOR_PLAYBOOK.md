@@ -3,7 +3,7 @@
 Guia compacto e de alto sinal para consultar o banco Oracle do **TOTVS WinThor** (`9.0.17.000`) com baixo risco de alucinação, joins corretos e boa performance.
 
 > **Onde buscar detalhes completos:**
-> - **Queries-modelo oficiais:** `queries/` — Rotinas **103** (excesso de estoque), **105** (posição de estoque), **111** (resumo faturamento/lucro), **118** (resumo de cobrança), **124** (balancete caixa/competência), **125** (balancete 12 meses), **147** (custo/venda/lucro), **154** (fluxo de caixa realizado), **220** (pedidos de compra), **336** (bloqueio/liberação), **750** (contas a pagar), **1007** (NF entrada), **1008** (NF saída) e **1464** (faturamento líquido)
+> - **Queries-modelo oficiais:** `queries/` — Rotinas **103** (excesso de estoque), **105** (posição de estoque), **111** (resumo faturamento/lucro), **118** (resumo de cobrança), **120** (resumo de inadimplência), **124** (balancete caixa/competência), **125** (balancete 12 meses), **147** (custo/venda/lucro), **154** (fluxo de caixa realizado), **220** (pedidos de compra), **336** (bloqueio/liberação), **750** (contas a pagar), **1007** (NF entrada), **1008** (NF saída) e **1464** (faturamento líquido)
 > - **Tabelas (por setor):** `tables/core/`, `tables/vendas/`, `tables/compras/`, `tables/estoque-wms/`, `tables/financeiro/`, `tables/fiscal/`, `tables/outros/`
 > - **Objetos Oracle:** `views/`, `plsql/`, `triggers/`, `sequences/`, `indexes/`, `types/`, `jobs/`, `mviews/`, `synonyms/`
 > - **Metadados de negócio:** `metadata/_INDICE_ROTINAS.md`, `metadata/_INDICE_PARAMETROS.md`, `metadata/_INDICE_PARAMETROS_WMS.md`, `metadata/_INDICE_CHECK_CONSTRAINTS.md`, `metadata/_INDICE_TABLE_STATS.md`

@@ -6,6 +6,13 @@ Todas as mudanças relevantes deste repositório são registradas aqui, em ordem
 
 - Preencher as colunas restantes marcadas como `Sem descrição` nas tabelas principais (`PCCLIENT`, `PCPEDC`, `PCEST`) e secundárias (`PCTABPR`, `PCCARREG`, `PCNFENT`).
 
+## 2026-12-23 / 2026-12-24
+
+### Adicionado
+
+- **Biblioteca de queries-modelo e mapas de rotinas oficiais (`queries/`):** **15 rotinas** extraídas do Statement Tracer e telas do WinThor (100% parametrizadas e anonimizadas, sem logs brutos): **103** (ABC excesso estoque), **105** (posição estoque), **111** (resumo faturamento/lucro), **118** (resumo cobrança), **120** (resumo inadimplência), **124** (balancete caixa/competência), **125** (balancete 12 meses), **147** (custo/venda/lucro), **154** (fluxo de caixa realizado), **220** (pedidos de compra), **336** (bloqueio/liberação), **750** (contas a pagar), **1007** (NF entrada), **1008** (NF saída) e **1464** (faturamento líquido).
+- **CI e `.gitignore`:** `scripts/extracts/*.csv` adicionado ao `.gitignore` e smoke test do MCP expandido para 7 verificações JSON-RPC.
+
 ## 2026-12-22
 
 ### Adicionado
